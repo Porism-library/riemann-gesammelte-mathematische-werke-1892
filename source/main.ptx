@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: Bernhard Riemann, Bernhard Riemann's Gesammelte mathematische Werke und wissenschaftlicher Nachlass, Leipzig, B. G. Teubner, 1892. -->
+<!-- Catalog record: books/riemann-gesammelte-mathematische-werke-1892.yml.  Scan: internet-archive gesammeltemathem00riemuoft. -->
+<!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
+<pretext xml:lang="de-DE" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
+        <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
+        <macros>
+        </macros>
+    </docinfo>
+
+    <book xml:id="book-riemann-gesammelte-mathematische-werke-1892">
+        <title>Bernhard Riemann's Gesammelte mathematische Werke und wissenschaftlicher Nachlass</title>
+        <subtitle>Edited by Heinrich Weber with Richard Dedekind. Supplement (Nachträge) edited by M. Noether and W. Wirtinger</subtitle>
+
+        <frontmatter>
+            <!-- The authors and the colophon's text, kept up to date by the catalog. -->
+            <xi:include href="bibinfo.ptx"/>
+            <titlepage>
+                <titlepage-items/>
+            </titlepage>
+            <colophon xml:id="porism-colophon">
+                <colophon-items/>
+            </colophon>
+            <!-- Original: Vorrede zur ersten Auflage, printed pages III-V -->
+            <xi:include href="entries/vorrede-1.ptx"/>
+            <!-- Original: Vorrede zur zweiten Auflage, printed pages VI-VII -->
+            <xi:include href="entries/vorrede-2.ptx"/>
+        </frontmatter>
+
+        <!-- Original: Erste Abtheilung: Abhandlungen, die von Riemann selbst veröffentlicht sind -->
+        <part xml:id="abtheilung-1">
+            <title>Erste Abtheilung: Abhandlungen, die von Riemann selbst veröffentlicht sind</title>
+            <!-- Original: I. Grundlagen für eine allgemeine Theorie der Functionen einer veränderlichen complexen Grösse, printed pages 3-48 -->
+            <xi:include href="entries/ch1.ptx"/>
+            <!-- Original: II. Ueber die Gesetze der Vertheilung von Spannungselectricität in ponderablen Körpern, wenn diese nicht als vollkommene Leiter oder Nichtleiter, sondern als dem Enthalten von Spannungselectricität mit endlicher Kraft widerstrebend betrachtet werden, printed pages 49-54 -->
+            <xi:include href="entries/ch2.ptx"/>
+            <!-- Original: III. Zur Theorie der Nobili'schen Farbenringe, printed pages 55-66 -->
+            <xi:include href="entries/ch3.ptx"/>
+            <!-- Original: IV. Beiträge zur Theorie der durch die Gauss'sche Reihe F(α, β, γ, x) darstellbaren Functionen, printed pages 67-83 -->
+            <xi:include href="entries/ch4.ptx"/>
+            <!-- Original: V. Selbstanzeige der vorstehenden Abhandlung, printed pages 84-87 -->
+            <xi:include href="entries/ch5.ptx"/>
+            <!-- Original: VI. Theorie der Abel'schen Functionen, printed pages 88-144 -->
+            <xi:include href="entries/ch6.ptx"/>
+            <!-- Original: VII. Ueber die Anzahl der Primzahlen unter einer gegebenen Grösse, printed pages 145-155 -->
+            <xi:include href="entries/ch7.ptx"/>
+            <!-- Original: VIII. Ueber die Fortpflanzung ebener Luftwellen von endlicher Schwingungsweite, printed pages 156-175 -->
+            <xi:include href="entries/ch8.ptx"/>
+            <!-- Original: IX. Selbstanzeige der vorstehenden Abhandlung, printed pages 176-181 -->
+            <xi:include href="entries/ch9.ptx"/>
+            <!-- Original: X. Ein Beitrag zu den Untersuchungen über die Bewegung eines flüssigen gleichartigen Ellipsoides, printed pages 182-211 -->
+            <xi:include href="entries/ch10.ptx"/>
+            <!-- Original: XI. Ueber das Verschwinden der Theta-Functionen, printed pages 212-224 -->
+            <xi:include href="entries/ch11.ptx"/>
+        </part>
+        <!-- Original: Zweite Abtheilung: Abhandlungen, die nach Riemann's Tode bereits herausgegeben sind -->
+        <part xml:id="abtheilung-2">
+            <title>Zweite Abtheilung: Abhandlungen, die nach Riemann's Tode bereits herausgegeben sind</title>
+            <!-- Original: XII. Ueber die Darstellbarkeit einer Function durch eine trigonometrische Reihe, printed pages 227-271 -->
+            <xi:include href="entries/ch12.ptx"/>
+            <!-- Original: XIII. Ueber die Hypothesen, welche der Geometrie zu Grunde liegen, printed pages 272-287 -->
+            <xi:include href="entries/ch13.ptx"/>
+            <!-- Original: XIV. Ein Beitrag zur Electrodynamik, printed pages 288-293 -->
+            <xi:include href="entries/ch14.ptx"/>
+            <!-- Original: XV. Beweis des Satzes, dass eine einwerthige mehr als 2nfach periodische Function von n Veränderlichen unmöglich ist, printed pages 294-297 -->
+            <xi:include href="entries/ch15.ptx"/>
+            <!-- Original: XVI. Estratto di una lettera scritta in lingua Italiana il dì 21. Gennaio 1864 al Sig. Professore Enrico Betti, printed pages 298-300 -->
+            <xi:include href="entries/ch16.ptx"/>
+            <!-- Original: XVII. Ueber die Fläche vom kleinsten Inhalt bei gegebener Begrenzung, printed pages 301-337 -->
+            <xi:include href="entries/ch17.ptx"/>
+            <!-- Original: XVIII. Mechanik des Ohres, printed pages 338-350 -->
+            <xi:include href="entries/ch18.ptx"/>
+        </part>
+        <!-- Original: Dritte Abtheilung: Nachlass -->
+        <part xml:id="abtheilung-3">
+            <title>Dritte Abtheilung: Nachlass</title>
+            <!-- Original: XIX. Versuch einer allgemeinen Auffassung der Integration und Differentiation, printed pages 353-366 -->
+            <xi:include href="entries/ch19.ptx"/>
+            <!-- Original: XX. Neue Theorie des Rückstandes in electrischen Bindungsapparaten, printed pages 367-378 -->
+            <xi:include href="entries/ch20.ptx"/>
+            <!-- Original: XXI. Zwei allgemeine Lehrsätze über lineare Differentialgleichungen mit algebraischen Coefficienten, printed pages 379-390 -->
+            <xi:include href="entries/ch21.ptx"/>
+            <!-- Original: XXII. Commentatio mathematica, qua respondere tentatur quaestioni ab Ill^ma Academia Parisiensi propositae, printed pages 391-423 -->
+            <xi:include href="entries/ch22.ptx"/>
+            <!-- Original: XXIII. Sullo svolgimento del quoziente di due serie ipergeometriche in frazione continua infinita, printed pages 424-430 -->
+            <xi:include href="entries/ch23.ptx"/>
+            <!-- Original: XXIV. Ueber das Potential eines Ringes, printed pages 431-436 -->
+            <xi:include href="entries/ch24.ptx"/>
+            <!-- Original: XXV. Verbreitung der Wärme im Ellipsoid, printed pages 437-439 -->
+            <xi:include href="entries/ch25.ptx"/>
+            <!-- Original: XXVI. Gleichgewicht der Electricität auf Cylindern mit kreisförmigem Querschnitt und parallelen Axen. Conforme Abbildung von durch Kreise begrenzten Figuren, printed pages 440-444 -->
+            <xi:include href="entries/ch26.ptx"/>
+            <!-- Original: XXVII. Beispiele von Flächen kleinsten Inhalts bei gegebener Begrenzung, printed pages 445-454 -->
+            <xi:include href="entries/ch27.ptx"/>
+            <!-- Original: XXVIII. Fragmente über die Grenzfälle der elliptischen Modulfunctionen, printed pages 455-478 -->
+            <xi:include href="entries/ch28.ptx"/>
+            <!-- Original: XXIX. Fragment aus der Analysis Situs, printed pages 479-482 -->
+            <xi:include href="entries/ch29.ptx"/>
+            <!-- Original: XXX. Convergenz der p-fach unendlichen Theta-Reihe, printed pages 483-486 -->
+            <xi:include href="entries/ch30.ptx"/>
+            <!-- Original: XXXI. Zur Theorie der Abel'schen Functionen, printed pages 487-504 -->
+            <xi:include href="entries/ch31.ptx"/>
+        </part>
+        <!-- Original: Anhang: Fragmente philosophischen Inhalts -->
+        <part xml:id="anhang">
+            <title>Anhang: Fragmente philosophischen Inhalts</title>
+            <!-- Original: Fragmente philosophischen Inhalts, printed pages 507-508 -->
+            <xi:include href="entries/anhang-einleitung.ptx"/>
+            <!-- Original: I. Zur Psychologie und Metaphysik, printed pages 509-520 -->
+            <xi:include href="entries/anhang-1.ptx"/>
+            <!-- Original: II. Erkenntnisstheoretisches, printed pages 521-525 -->
+            <xi:include href="entries/anhang-2.ptx"/>
+            <!-- Original: III. Naturphilosophie, printed pages 526-538 -->
+            <xi:include href="entries/anhang-3.ptx"/>
+        </part>
+        <!-- Original: Nachträge -->
+        <part xml:id="nachtraege">
+            <title>Nachträge</title>
+            <!-- Original: Vorrede, printed pages III-VI -->
+            <xi:include href="entries/nachtraege-vorrede.ptx"/>
+            <!-- Original: I. Vorlesungen über die allgemeine Theorie der Integrale algebraischer Differentialien, printed pages 1-66 -->
+            <xi:include href="entries/nachtraege-1.ptx"/>
+            <!-- Original: II. Die Integrale einer linearen Differentialgleichung zweiter Ordnung in einem Verzweigungspunkt, printed pages 67-68 -->
+            <xi:include href="entries/nachtraege-2.ptx"/>
+            <!-- Original: III. Vorlesungen über die hypergeometrische Reihe, printed pages 69-94 -->
+            <xi:include href="entries/nachtraege-3.ptx"/>
+            <!-- Original: IV. Mathematische Noten, printed pages 95-108 -->
+            <xi:include href="entries/nachtraege-4.ptx"/>
+            <!-- Original: V. Berichte, printed pages 109-116 -->
+            <xi:include href="entries/nachtraege-5.ptx"/>
+        </part>
+
+        <backmatter>
+            <!-- Original: Bernhard Riemann's Lebenslauf, printed pages 539-558 -->
+            <xi:include href="entries/lebenslauf.ptx"/>
+        </backmatter>
+    </book>
+</pretext>
