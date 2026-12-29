@@ -1,0 +1,4 @@
+# Which catalog record this repository belongs to.  Written by the catalog; do not edit by hand.
+catalog: porism-library/porism-catalog
+book_id: riemann-gesammelte-mathematische-werke-1892
+scan: {provider: internet-archive, provider_id: "gesammeltemathem00riemuoft", sha256: 55f149d350e4541d0c536222b4a26d74ce5f751a2f0ef97c3b8d3559894de358}
