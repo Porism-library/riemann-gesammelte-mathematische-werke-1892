@@ -229,11 +229,9 @@
                 \frac{\partial d}{\partial a} = - 1.
             </md>
             Nach der Differentiation nach <m>a</m> ist dann <m>a + b + 1 = - (c + d + 1) = m</m>
-            zu setzen. Wir erhalten so:
-            <!-- As printed: the first quotient on the right reads ∂P(d, c, b, x)/∂a; from the
-                 relation above and the two lines that follow it should probably be ∂P(a, b, c, x)/∂a. -->
+            zu setzen. Wir erhalten so:<fn xml:id="nachtraege-3-corrected-1">The original prints <m>\partial P(d, c, b, x)/\partial a</m> as the first quotient on the right, an apparent misprint for <m>\partial P(a, b, c, x)/\partial a</m>. The display differentiates <m>\sin \pi(c + d) P(a, d, c, 1 - x) = \sin \pi b\, P(a, b, c, x) - \sin \pi c\, P(d, c, b, x) x^{c + d + 1}</m> with respect to <m>a</m>, so the factor of <m>\sin \pi b</m> is the derivative of <m>P(a, b, c, x)</m>, the quotient given by the integral just below.</fn>
             <md>
-                <mrow>(- 1)^m \pi P(a, d, c, 1 - x) = \frac{\partial P(d, c, b, x)}{\partial a} \sin \pi b + \frac{\partial P(d, c, b, x)}{\partial d} x^{-m} \sin \pi c</mrow>
+                <mrow>(- 1)^m \pi P(a, d, c, 1 - x) = \frac{\partial P(a, b, c, x)}{\partial a} \sin \pi b + \frac{\partial P(d, c, b, x)}{\partial d} x^{-m} \sin \pi c</mrow>
                 <mrow>+ lx \cdot x^{-m} P(d, c, b, x) \sin \pi c</mrow>
             </md>
             und bekommen
@@ -364,7 +362,7 @@
             </p>
             <p>
                 [Durch Integration längs beider Seiten einer geschlossenen Linie durch
-                <m>a</m>, <m>b</m>, <m>c</m>, <m>d</m> erhält man ähnlich wie im Text die Formel]:
+                <m>a</m>, <m>b</m>, <m>c</m>, <m>d</m> erhält man ähnlich wie im Text die Formel]:<fn xml:id="nachtraege-3-reading-1">The subscript of the last <m>P</m> in this formula is printed so small that it may be read as <m>3</m> or <m>8</m>; we give <m>P_8</m>. The four integrals between consecutive points of a closed line through <m>a, b, c, d</m> suggest that <m>P_4</m> is meant. <url href="https://github.com/Porism-library/riemann-gesammelte-mathematische-werke-1892/issues/59" visual="the question on GitHub">See the question on GitHub</url></fn>
                 <!-- The subscript of the last P is printed with a closed lower bowl, like an 8, where
                      the third P has an open 3; read as 8 on a 1200-dpi zoom. A fourth function
                      P_4 may be meant. -->
@@ -657,10 +655,9 @@
                 <m>u, v</m> und diese werden zufolge der Abbildung Funktionen von <m>\Theta, \varphi</m>.
             </p>
             <p>
-                Das Linienelement auf der Kugelfläche wird
-                <!-- As printed: dφ without the square that the next display gives it (dφ²). -->
+                Das Linienelement auf der Kugelfläche wird<fn xml:id="nachtraege-3-corrected-2">The original prints <m>d\varphi</m> in the last term, an apparent misprint for <m>d\varphi^2</m>. The line element on the unit sphere is quadratic in the differentials, and the ratio in the next display has the square.</fn>
                 <md>
-                    d\Theta^2 + \sin \Theta^2 d\varphi
+                    d\Theta^2 + \sin \Theta^2 d\varphi^2
                 </md>
                 und in der Ebene
                 <md>
@@ -842,8 +839,8 @@
                 wo die Konstante <m>c</m> durch die Bemerkung bestimmt werden kann, daß
                 bei einmaliger Umlaufung des Punktes <m>0</m> mit der Variablen <m>z</m> der zugehörige
                 Wert von <m>x_1</m> einmal umkreist wird, dagegen von <m>x</m> der Wert <m>1</m>
-                zweimal. Also verschwindet, wenn <m>x_1</m> für <m>z = 0</m> den Wert <m>\xi_1</m> annimmt,
-                auch die Derivierte <m>\frac{dx}{dx_1}</m> für <m>x_1 = \xi_1</m>. Dies gibt <m>\xi_1 = \frac{1}{2}</m>, <m>c = 4</m>. Damit
+                zweimal. Also verschwindet, wenn <m>x_1</m> für <m>z = 0</m> den Wert <m>\mathfrak{x}_1</m> annimmt,
+                auch die Derivierte <m>\frac{dx}{dx_1}</m> für <m>x_1 = \mathfrak{x}_1</m>. Dies gibt <m>\mathfrak{x}_1 = \frac{1}{2}</m>, <m>c = 4</m>. Damit
                 ist die frühere Transformation
                 <md>
                     x = 4x_1 (1 - x_1)
@@ -1043,12 +1040,10 @@
                 gleich Null.
             </p>
             <p>
-                Es war
-                <!-- As printed: the exponent of (1 - xs) reads α - β - γ, where the integrals of
-                     part A (PDF 652) have -α - β' - γ. -->
+                Es war<fn xml:id="nachtraege-3-corrected-3">The original prints <m>(1 - xs)^{\alpha - \beta - \gamma}</m>, an apparent misprint for <m>(1 - xs)^{-\alpha - \beta' - \gamma}</m>. The formula recalls (<q>Es war</q>) the integral representation of part A, where the other two exponents agree with this line and the third is the one given here.</fn>
                 <md>
                     <mrow>P \begin{pmatrix} 0 \amp \infty \amp 1 \amp \\ \alpha \amp \beta \amp \gamma \amp x \\ \alpha' \amp \beta' \amp \gamma' \amp \end{pmatrix}</mrow>
-                    <mrow>= \text{const.}\, x^{\alpha} (1 - x)^{\gamma} \int s^{-\alpha' - \beta' - \gamma'} (1 - s)^{-\alpha' - \beta - \gamma} (1 - xs)^{\alpha - \beta - \gamma} ds,</mrow>
+                    <mrow>= \text{const.}\, x^{\alpha} (1 - x)^{\gamma} \int s^{-\alpha' - \beta' - \gamma'} (1 - s)^{-\alpha' - \beta - \gamma} (1 - xs)^{-\alpha - \beta' - \gamma} ds,</mrow>
                 </md>
                 das Integral genommen zwischen irgend zweien der Werte <m>0</m>, <m>1</m>, <m>\infty</m>, <m>x^{-1}</m>.
                 Wir wollen noch <m>\alpha</m> und <m>\gamma</m> gleich Null setzen und schreiben
@@ -1148,9 +1143,9 @@
             </p>
             <p>
                 <!-- page 89 (PDF 671) -->
-                Wir würden dann für <m>v</m> die Differentialgleichung erhalten
+                Wir würden dann für <m>v</m> die Differentialgleichung erhalten<fn xml:id="nachtraege-3-corrected-4">The original prints <m>v (\alpha - 1) f'(s) + g(s)</m> after <m>d/ds</m>, an apparent misprint for <m>v ((\alpha - 1) f'(s) + g(s))</m>. Expanding <m>f(x)</m> and <m>g(x)</m> about <m>s</m> makes the coefficient of <m>\alpha (x - s)^{\alpha - 1}</m> equal to <m>v</m> times <m>(\alpha - 1) f'(s) + g(s)</m>, whose derivative the integration by parts produces; the boundary expression below has this bracket.</fn>
                 <md>
-                    \frac{d^2 (v f(s))}{ds^2} + \frac{d}{ds} (v (\alpha - 1) f'(s) + g(s)) + \left(\frac{1}{2} \alpha (\alpha - 1) f''(s) + \alpha g'(s) + c_0\right) v = 0,
+                    \frac{d^2 (v f(s))}{ds^2} + \frac{d}{ds} (v ((\alpha - 1) f'(s) + g(s))) + \left(\frac{1}{2} \alpha (\alpha - 1) f''(s) + \alpha g'(s) + c_0\right) v = 0,
                 </md>
                 und die Grenzen <m>s_0</m>, <m>s_1</m> im Integral wären so zu bestimmen, daß
                 <md>
