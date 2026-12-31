@@ -2,7 +2,147 @@
 <!-- Original: IX. Selbstanzeige der vorstehenden Abhandlung -->
 <chapter xml:id="ch9" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Selbstanzeige der vorstehenden Abhandlung</title>
-    <p>
-        Not yet transcribed (printed pages 176-181).
-    </p>
+    <!-- The editors' "Anmerkungen" to VIII (entry ch8) are printed after this Selbstanzeige (PDF 195-197) and are transcribed here, as the survey assigns them, in the section at the end. -->
+    <introduction>
+        <!-- page 176 (PDF 192) -->
+        <!-- No byline: Riemann's own notice of entry ch8, in his collected works. -->
+        <!-- The line below is set in small type under the title, centred. -->
+        <p>
+            (<pubtitle>Göttinger Nachrichten</pubtitle>, 1859, Nr. 19.)
+        </p>
+
+        <p>
+            Diese Untersuchung macht nicht darauf Anspruch, der experimentellen Forschung nützliche Ergebnisse zu liefern; der Verfasser wünscht sie nur als einen Beitrag zur Theorie der nicht linearen partiellen Differentialgleichungen betrachtet zu sehen. Wie für die Integration der linearen partiellen Differentialgleichungen die fruchtbarsten Methoden nicht durch Entwicklung des allgemeinen Begriffs dieser Aufgabe gefunden worden, sondern vielmehr aus der Behandlung specieller physikalischer Probleme hervorgegangen sind, so scheint auch die Theorie der nichtlinearen partiellen Differentialgleichungen durch eine eingehende, alle Nebenbedingungen berücksichtigende, Behandlung specieller physikalischer Probleme am meisten gefördert zu werden, und in der That hat die Lösung der ganz speciellen Aufgabe, welche den Gegenstand dieser Abhandlung bildet, neue Methoden und Auffassungen erfordert, und zu Ergebnissen geführt, welche wahrscheinlich auch bei allgemeineren Aufgaben eine Rolle spielen werden.
+        </p>
+        <p>
+            Durch die vollständige Lösung dieser Aufgabe dürften die vor einiger Zeit zwischen den englischen Mathematikern Challis, Airy und Stokes lebhaft verhandelten Fragen<fn><pubtitle>Phil. mag.</pubtitle> voll. 33. 34. und 35.</fn>, soweit dies nicht schon durch Stokes<fn><pubtitle>Phil. mag.</pubtitle> vol. 33. p. 349.</fn> geschehen ist, zu klarer Entscheidung gebracht worden sein, so wie auch der Streit, welcher über eine andere denselben Gegenstand betreffende Frage in der K. K. Ges. d. W. zu Wien zwischen den Herrn Petzval, Doppler und A. von Ettinghausen<fn><pubtitle>Sitzungsberichte der K. K. Ges. d. W.</pubtitle> vom 15. Jan., 21. Mai und 1. Juni 1852.</fn> geführt wurde.
+        </p>
+        <p>
+            Das einzige empirische Gesetz, welches ausser den allgemeinen Bewegungsgesetzen bei dieser Untersuchung vorausgesetzt werden
+            <!-- page 177 (PDF 193) -->
+            musste, ist das Gesetz, nach welchem der Druck eines Gases sich mit der Dichtigkeit ändert, wenn es keine Wärme aufnimmt oder abgiebt. Die schon von Poisson gemachte, aber damals auf sehr unsicherer Grundlage ruhende Annahme, dass der Druck bei der Dichtigkeit <m>\varrho</m> proportional <m>\varrho^k</m> sich ändere, wenn <m>k</m> das Verhältniss der specifischen Wärme bei constantem Druck zu der bei constantem Volumen bedeutet, kann jetzt durch die Versuche von Regnault über die specifischen Wärmen der Gase und ein Princip der mechanischen Wärmetheorie begründet werden, und es schien nöthig diese Begründung des Poisson'schen Gesetzes, da sie noch wenig bekannt zu sein scheint, in der Einleitung voranzuschicken. Der Werth von <m>k</m> findet sich dabei <m>= 1{,}4101</m>, während die Schallgeschwindigkeit bei 0<degree/> C. und trockner Luft nach den Versuchen von Martins und A. Bravais<fn><pubtitle>Ann. de chim. et de phys.</pubtitle> Ser. III, T. XIII, p. 5.</fn> <m>= \frac{332^{\mathrm{m}}{,}37}{1''}</m> sich ergeben und für <m>k</m> den Werth 1,4095 liefern würde.
+        </p>
+        <p>
+            Obwohl die Vergleichung der Resultate unserer Untersuchung mit der Erfahrung durch Versuche und Beobachtungen grosse Schwierigkeiten hat und gegenwärtig kaum ausführbar sein wird, so mögen diese doch, soweit es ohne Weitläufigkeit möglich ist, hier mitgetheilt werden.
+        </p>
+        <p>
+            Die Abhandlung behandelt die Bewegung der Luft oder eines Gases nur für den Fall, wenn anfangs und also auch in der Folge die Bewegung allenthalben gleich gerichtet ist, und in jeder auf ihrer Richtung senkrechten Ebene Geschwindigkeit und Dichtigkeit constant sind. Für den Fall, wo die anfängliche Gleichgewichtsstörung auf eine endliche Strecke beschränkt ist, ergiebt sich bekanntlich bei der gewöhnlichen Voraussetzung, dass die Druckverschiedenheiten unendlich kleine Bruchtheile des ganzen Drucks sind, das Resultat, dass von der erschütterten Stelle zwei Wellen, in deren jeder die Geschwindigkeit eine bestimmte Function der Dichtigkeit ist, ausgehen und in entgegengesetzten Richtungen mit der bei dieser Voraussetzung constanten Geschwindigkeit <m>\sqrt{\varphi'(\varrho)}</m> fortschreiten, wenn <m>\varphi(\varrho)</m> den Druck bei der Dichtigkeit <m>\varrho</m> und <m>\varphi'(\varrho)</m> die Derivirte dieser Function bezeichnet. Etwas ganz ähnliches gilt nun für diesen Fall auch, wenn die Druckverschiedenheiten endlich sind. Die Stelle, wo das Gleichgewicht gestört ist, zerlegt sich ebenfalls nach Verlauf einer endlichen Zeit in zwei nach entgegengesetzten Richtungen fortschreitende Wellen. In diesen ist die Geschwindigkeit, in der Fortpflanzungsrichtung gemessen, eine bestimmte Function <m>\int \sqrt{\varphi'(\varrho)}\, d\log\varrho</m> der Dichtigkeit, wobei die
+            <!-- page 178 (PDF 194) -->
+            Integrationsconstante in beiden verschieden sein kann; in jeder ist also mit einem und demselben Werthe der Dichtigkeit stets derselbe Werth der Geschwindigkeit verbunden, und zwar mit einem grösseren Werthe ein algebraisch grösserer Werth der Geschwindigkeit. Beide Werthe rücken mit constanter Geschwindigkeit fort. Ihre Fortpflanzungsgeschwindigkeit im Gase ist <m>\sqrt{\varphi'(\varrho)}</m>, im Raume aber um die in der Fortpflanzungsrichtung gemessene Geschwindigkeit des Gases grösser. Unter der in der Wirklichkeit zutreffenden Voraussetzung, dass <m>\varphi'(\varrho)</m> bei wachsendem <m>\varrho</m> nicht abnimmt, rücken daher grössere Dichtigkeiten mit grösserer Geschwindigkeit fort, und hieraus folgt, dass die <term>Verdünnungswellen</term>, d. h. die Theile der Welle, in denen die Dichtigkeit in der Fortpflanzungsrichtung wächst, der Zeit proportional an Breite zunehmen, die Verdichtungswellen aber ebenso an Breite abnehmen, und schliesslich in Verdichtungsstösse übergehen müssen. Die Gesetze, welche vor der Scheidung beider Wellen oder bei einer über den ganzen Raum sich erstreckenden Gleichgewichtsstörung gelten, so wie die Gesetze für das Fortschreiten von Verdichtungsstössen, können hier, weil dazu grössere Formeln erforderlich wären, nicht angegeben werden.
+        </p>
+        <p>
+            In akustischer Beziehung liefert demnach diese Untersuchung das Resultat, dass in den Fällen, wo die Druckverschiedenheiten nicht als unendlich klein betrachtet werden können, eine Aenderung der Form der Schallwellen, also des Klanges, während der Fortpflanzung eintritt. Eine Prüfung dieses Resultats durch Versuche scheint aber trotz der Fortschritte, welche in der Analyse des Klanges in neuester Zeit durch Helmholtz u. A. gemacht worden sind, sehr schwer zu sein; denn in geringeren Entfernungen ist eine Aenderung des Klanges nicht merklich, und bei grösseren Entfernungen wird es schwer sein, die mannigfachen Ursachen, welche den Klang modificiren können, zu sondern. An eine Anwendung auf die Meteorologie ist wohl nicht zu denken, da die hier untersuchten Bewegungen der Luft solche Bewegungen sind, die sich mit der Schallgeschwindigkeit fortpflanzen, die Strömungen in der Atmosphäre aber allem Anschein nach mit viel geringerer Geschwindigkeit fortschreiten.
+        </p>
+        <!-- Original: a short rule ends the Selbstanzeige (PDF 194). -->
+    </introduction>
+
+    <!-- page 179 (PDF 195) -->
+    <!-- Original: Anmerkungen. (the editors' notes to entry ch8; heading in spaced type) -->
+    <section xml:id="ch9-anmerkungen">
+        <title>Anmerkungen</title>
+        <!-- The displays of this note are numbered (1) to (6) in the note's own run; their labels are written by hand. -->
+
+        <paragraphs xml:id="ch9-anm-1">
+            <title>(1)</title>
+            <p>
+                (Zu Seite 172<!-- XREF: ch8, Art. 9, page 172 (PDF 188), the place of the mark (1) -->.) Zum leichteren Verständniss dieser sehr kurzen Andeutungen sollen folgende Bemerkungen dienen.
+            </p>
+            <p>
+                Die durch die Bedingungen (3) des Art. 8<!-- XREF: ch8, Art. 8, conditions (3) --> definirte Function <m>v</m> enthält nichts mehr, was von den besonderen für die Function <m>w</m> geltenden Grenzbedingungen abhängt. Kann man aber unter einer speciellen Voraussetzung <m>w</m> bestimmen, so ergiebt umgekehrt die Formel (4)<!-- XREF: ch8, Art. 8, formula (4) --> eine auch für alle anderen Fälle gültige Bestimmung von <m>v</m>. Es kommt dabei nicht darauf an, dass die gewählten Grenzbedingungen von <m>w</m> auf das mechanische Problem passen; man kann <m>w</m> und seine beiden Differentialquotienten auf der Curve <m>c</m> beliebig wählen.
+            </p>
+            <p>
+                Wir nehmen also für <m>c</m> eine Curve, in der <m>\sigma</m> einen constanten Werth hat, und nehmen auf dieser Linie <m>w = 0</m>, <m>\dfrac{dw}{d\sigma}</m> aber gleich einer beliebigen Function von <m>u</m>.
+            </p>
+            <p>
+                Die Differentialgleichung (1) des Art. 8<!-- XREF: ch8, Art. 8, equation (1) --> wird nun durch Einführung von <m>u</m> und <m>\sigma</m> in folgende transformirt:
+                <md>
+                    <mrow xml:id="ch9-anm1-eq-1">\frac{\partial^2 w}{\partial \sigma^2} - \frac{\partial^2 w}{\partial u^2} - 2m\,\frac{\partial w}{\partial \sigma} = 0 \tag{1}</mrow>
+                </md>
+                und ergiebt als particulare Lösungen
+                <md>
+                    <mrow>\psi \cos \mu u, \qquad \psi \sin \mu u,</mrow>
+                </md>
+                wenn <m>\mu</m> ein willkürlicher Parameter ist, und <m>\psi</m> als Function von <m>\sigma</m> durch die Differentialgleichung
+                <md>
+                    <mrow xml:id="ch9-anm1-eq-2">\frac{d^2 \psi}{d\sigma^2} - 2m\,\frac{d\psi}{d\sigma} + \mu^2 \psi = 0 \tag{2}</mrow>
+                </md>
+                bestimmt wird. Sind <m>\psi_1</m> und <m>\psi_2</m> zwei particulare Lösungen dieser Gleichung, so ist nach einem bekannten Satz
+                <md>
+                    <mrow>\psi_1\,\frac{d\psi_2}{d\sigma} - \psi_2\,\frac{d\psi_1}{d\sigma} = \text{Const.}\ e^{\int 2m\, d\sigma}</mrow>
+                </md>
+                und da (nach Art. 2<!-- XREF: ch8, Art. 2 -->) <m>2m = -\dfrac{d\log\frac{d\varrho}{d\sigma}}{d\sigma}</m> ist, so kann man die particularen Lösungen <m>\psi_1</m>, <m>\psi_2</m> so bestimmen, dass
+                <md>
+                    <mrow xml:id="ch9-anm1-eq-3">\psi_1\,\frac{d\psi_2}{d\sigma} - \psi_2\,\frac{d\psi_1}{d\sigma} = \frac{d\sigma}{d\varrho}, \tag{3}</mrow>
+                </md>
+                wie im Text verlangt wird.
+            </p>
+            <p>
+                Bezeichnen wir den constanten Werth, den <m>\sigma</m> auf der Linie <m>c</m> hat, ohne Index, mit <m>\sigma'</m> einen beliebigen Werth von <m>\sigma</m>, so erhalten wir ein für <m>\sigma' = \sigma</m> der Grenzbedingung <m>w = 0</m> genügendes <m>w</m> in dem Ausdruck
+                <md>
+                    <mrow xml:id="ch9-anm1-eq-4">w_{\sigma', u} = \frac{1}{\pi} \int_0^\infty (A \cos \mu u + B \sin \mu u)\,(\psi_1(\sigma')\,\psi_2(\sigma) - \psi_2(\sigma')\,\psi_1(\sigma))\, d\mu, \tag{4}</mrow>
+                </md>
+                <!-- page 180 (PDF 196) -->
+                wenn <m>A</m>, <m>B</m> willkürliche Functionen von <m>\mu</m> sind. Differentiirt man nach <m>\sigma'</m> und setzt dann <m>\sigma' = \sigma</m>, so folgt
+                <md>
+                    <mrow>\left(\frac{\partial w}{\partial \sigma'}\right)_{\sigma, u} = \frac{-1}{\pi} \int_0^\infty (A \cos \mu u + B \sin \mu u)\, \frac{d\sigma}{d\varrho}\, d\mu.</mrow>
+                </md>
+            </p>
+            <p>
+                Nun ist nach dem Fourier'schen Lehrsatz, wenn <m>\varphi(u)</m> eine willkürliche Function von <m>u</m> ist,
+                <md>
+                    <mrow>\varphi(u') = \frac{1}{\pi} \int_0^\infty d\mu \int_{-\infty}^{+\infty} du\ \varphi(u) \cos \mu (u - u'),</mrow>
+                </md>
+                und man erhält also
+                <md>
+                    <mrow>A \cos \mu u' + B \sin \mu u' = -\frac{d\varrho}{d\sigma} \int_{-\infty}^{+\infty} du\, \frac{dw}{d\sigma} \cos \mu (u - u').</mrow>
+                </md>
+            </p>
+            <p>
+                Setzt man dies in <xref ref="ch9-anm1-eq-4" text="custom">(4)</xref> ein, so erhält man
+                <md>
+                    <mrow xml:id="ch9-anm1-eq-5">w_{\sigma', u'} = -\frac{1}{\pi} \int_{-\infty}^{+\infty} du\, \frac{\partial w}{\partial \sigma} \int_0^\infty d\mu \cos \mu (u - u')\, \frac{d\varrho}{d\sigma}\, (\psi_1(\sigma')\,\psi_2(\sigma) - \psi_2(\sigma')\,\psi_1(\sigma)). \tag{5}</mrow>
+                </md>
+            </p>
+            <p>
+                Nun giebt die Formel (4) des Art. 8<!-- XREF: ch8, Art. 8, formula (4) --> unter den gegenwärtigen Voraussetzungen
+                <md>
+                    <mrow xml:id="ch9-anm1-eq-6">w_{\sigma', u'} = -\frac{1}{2} \int_{u' - \sigma + \sigma'}^{u' + \sigma - \sigma'} \frac{\partial w}{\partial \sigma}\, v\, du. \tag{6}</mrow>
+                </md>
+            </p>
+            <p>
+                Nimmt man, was freisteht, <m>\dfrac{dw}{d\sigma}</m> nur in einer innerhalb des Intervalles <m>u' - \sigma + \sigma'</m> und <m>u' + \sigma - \sigma'</m> gelegenen Strecke von 0 verschieden, ausserhalb dieser Strecke <m>= 0</m> an, so ergiebt die Vergleichung von <xref ref="ch9-anm1-eq-5" text="custom">(5)</xref> und <xref ref="ch9-anm1-eq-6" text="custom">(6)</xref> unmittelbar die Formel des Textes
+                <md>
+                    <mrow>v = \frac{2}{\pi} \int_0^\infty \cos \mu (u - u')\, \frac{d\varrho}{d\sigma}\, (\psi_1(\sigma')\,\psi_2(\sigma) - \psi_2(\sigma')\,\psi_1(\sigma))\, d\mu.</mrow>
+                </md>
+            </p>
+            <p>
+                Die Differentialgleichung <xref ref="ch9-anm1-eq-2" text="custom">(2)</xref> wird unter Voraussetzung des Poisson'schen Gesetzes
+                <md>
+                    <mrow>\frac{d^2 \psi}{d\sigma^2} - \frac{2}{\sigma} \left(\frac{1}{2} - \frac{1}{k - 1}\right) \frac{d\psi}{d\sigma} + \mu^2 \psi = 0.</mrow>
+                </md>
+            </p>
+            <p>
+                Integrirt man sie durch Potenzreihen, so erhält man zwei particulare Integrale in der Form
+                <!-- As printed (PDF 196): the numerator is set as (-(σμ^{-2}/2))^n, the "2" with a dash before it raised after μ inside the inner bracket; (-(σμ/2)^2)^n is evidently meant. And the second Π has n + 1/k - 1, where n + 1/(k-1) - 1 is evidently meant (compare 1 - 1/(k-1) in the next line and the exponents on PDF 197). -->
+                <md>
+                    <mrow>\sum^{n} \frac{\left(-\left(\frac{\sigma \mu^{-2}}{2}\right)\right)^n}{\Pi(n)\, \Pi\left(n + \frac{1}{k} - 1\right)},</mrow>
+                </md>
+                wenn man <m>n</m> das eine Mal von Null, das andere Mal von <m>1 - \dfrac{1}{k - 1}</m> in Stufen von einer Einheit ins Unendliche wachsen lässt.
+            </p>
+            <p>
+                <!-- page 181 (PDF 197) -->
+                Durch Anwendung der Formel
+                <md>
+                    <mrow>\frac{1}{2i\pi} \int e^x\, x^{\alpha - 1}\, dx = \frac{1}{\Pi(-\alpha)}</mrow>
+                </md>
+                kann man diese Reihen summiren und erhält unter Weglassung des Factors <m>\dfrac{1}{2\pi i}</m> für die beiden particularen Integrale
+                <md>
+                    <mrow>\left(\frac{\sigma\mu}{2}\right)^{\frac{1}{k - 1}} \int e^{\frac{\sigma\mu}{2}\left(x - \frac{1}{x}\right)}\, x^{\frac{1}{k - 1} - 1}\, dx,</mrow>
+                    <mrow>\left(\frac{\sigma\mu}{2}\right)^{1 - \frac{3}{k - 1}} \int e^{\frac{\sigma\mu}{2}\left(x - \frac{1}{x}\right)}\, x^{1 - \frac{1}{k - 1}}\, dx,</mrow>
+                </md>
+                worin die Integrationen auf complexem Wege von <m>-\infty</m> nach <m>-\infty</m> um den Nullpunkt herum zu nehmen sind. Diese Formeln finden sich wenigstens angedeutet in Riemann's Papieren.
+            </p>
+            <!-- Original: a short rule ends the Anmerkungen (PDF 197). -->
+        </paragraphs>
+    </section>
 </chapter>
