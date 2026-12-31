@@ -1,8 +1,213 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: XXX. Convergenz der p-fach unendlichen Theta-Reihe -->
 <chapter xml:id="ch30" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Convergenz der p-fach unendlichen Theta-Reihe</title>
+    <title>Convergenz der <m>p</m>-fach unendlichen Theta-Reihe</title>
+    <!-- The running head prints the full title; the shorttitle is the same words without math markup, which PreTeXt asks for when a title holds math. -->
+    <shorttitle>Convergenz der p-fach unendlichen Theta-Reihe</shorttitle>
+    <!-- No byline is printed. The summation index of a sum is printed to the right of the sign, with the limits above and below it; it is written \sum\limits_{1}^{p}{}^{\iota}. -->
+
+    <!-- page 483 (PDF 499) -->
     <p>
-        Not yet transcribed (printed pages 483-486).
+        Es kann<!-- Original: footnote *) on the chapter title, moved to the first words, since a title holds no footnote --><fn xml:id="ch30-fn-title">Diese und <xref ref="ch31" text="custom">die folgende Abhandlung</xref> sind einer Vorlesung entnommen, welche Riemann in den Jahren 1861 und 1862 gehalten hat. Der Bearbeitung liegt ein von G. Roch geführtes Heft zu Grunde.</fn> die Untersuchung der Convergenz einer unendlichen Reihe mit positiven Gliedern immer reducirt werden auf die Untersuchung eines bestimmten Integrals nach folgendem Satz:
     </p>
+
+    <!-- Original: unheaded statement, introduced as "folgendem Satz" -->
+    <theorem xml:id="ch30-satz-1">
+        <statement>
+            <p>
+                Es sei
+                <md>
+                    <mrow>a_1 + a_2 + a_3 + \cdots</mrow>
+                </md>
+                eine Reihe mit positiven abnehmenden Gliedern, ferner <m>f(x)</m> eine mit wachsendem <m>x</m> abnehmende Function, so ist:
+                <md>
+                    <mrow>f(\alpha) \gt \int_{\alpha}^{\alpha+1} f(x)\,dx \gt f(\alpha + 1)</mrow>
+                </md>
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        und mithin:
+        <md>
+            <mrow>f(0) + f(1) + \cdots + f(n) \gt \int_{0}^{n+1} f(x)\,dx \gt f(1) + f(2) + \cdots + f(n + 1)</mrow>
+        </md>
+    </p>
+
+    <p>
+        Die Reihe
+        <md>
+            <mrow>f(0) + f(1) + f(2) + \cdots</mrow>
+        </md>
+        convergirt<!-- The page shows "conve?girt": the r is broken, its stem running below the line. --> und divergirt daher gleichzeitig mit dem Integral
+        <md>
+            <mrow>\int_{0}^{\infty} f(x)\,dx.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Ist nun <m>f(n)</m> positiv und <m>a_n \lt f(n)</m>, so wird die Reihe:
+        <md>
+            <mrow>a_1 + a_2 + a_3 + \cdots</mrow>
+        </md>
+        ebenfalls convergiren, sobald jenes Integral convergirt. Daraus folgt der Satz:
+    </p>
+
+    <!-- Original: unheaded statement, introduced as "der Satz" -->
+    <theorem xml:id="ch30-satz-2">
+        <statement>
+            <p>
+                Ist <m>a_n \lt f(x)</m>, sobald <m>n \geqq x</m> ist, so convergirt die Reihe <m>\Sigma a_n</m>, sobald das Integral <m>\int_{0}^{\infty} f(x)\,dx</m> convergirt.
+            </p>
+        </statement>
+    </theorem>
+
+    <!-- page 484 (PDF 500) -->
+    <p>
+        Setzt man nun <m>x = \varphi(y)</m>, <m>f(x) = f(\varphi(y)) = F(y)</m>, so erhält man
+        <md>
+            <mrow>\int_{0}^{\infty} f(x)\,dx = \int F(y)\,\varphi'(y)\,dy.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Wenn nun die beiden Variablen <m>x</m>, <m>y</m> gleichzeitig ab- und zunehmen (und zwar bis unendlich), so wird nach den gemachten Voraussetzungen mit wachsendem <m>y</m> <m>F(y)</m> abnehmen, <m>\varphi(y)</m> wachsen. Darnach gehen die oben gefundenen Bedingungen der Convergenz in folgende über:
+    </p>
+
+    <!-- Original: unheaded statement, the conditions of convergence restated -->
+    <theorem xml:id="ch30-satz-3">
+        <statement>
+            <p>
+                Die Reihe <m>\Sigma a_n</m> convergirt, wenn für <m>n \geqq \varphi(y)</m> <m>a_n \lt F(y)</m>, oder, was dasselbe ist, wenn für <m>a_n \geqq F(y)</m> <m>n \lt \varphi(y)</m> ist und das Integral
+                <md>
+                    <mrow>\int_{b}^{\infty} F(y)\,\varphi'(y)\,dy</mrow>
+                </md>
+                convergirt.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Ist nun <m>a_n \gt F(y)</m>, so sind es auch <m>a_1, a_2, \ldots, a_{n-1}</m>. Ist also <m>a_{n+1} \lt F(y)</m>, so ist <m>n</m> die Anzahl der Reihenglieder, welche grösser als <m>F(y)</m> sind. Daher lässt sich der Satz auch so ausdrücken:
+    </p>
+
+    <!-- Original: unheaded statement, introduced as "der Satz" -->
+    <theorem xml:id="ch30-satz-4">
+        <statement>
+            <p>
+                Sind <m>F(y)</m>, <m>\varphi(y)</m> zwei Functionen, von denen die erste mit wachsendem <m>y</m> abnimmt, die zweite (ins Unendliche) zunimmt, und ist die Anzahl der Glieder einer Reihe mit positiven Gliedern, die gleich oder grösser als <m>F(y)</m> sind, kleiner als <m>\varphi(y)</m>, so convergirt die Reihe, wenn das Integral <m>\int_{b}^{\infty} F(y)\,\varphi'(y)\,dy</m> convergirt.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Es sollen nun solche Functionen für die <m>p</m>-fach unendliche <m>\vartheta</m>-Reihe
+        <md>
+            <mrow>\left(\sum\limits_{-\infty}^{\infty}{}^{m}\right)^{p} e^{\sum\limits_{1}^{p}{}^{\iota} \sum\limits_{1}^{p}{}^{\iota'} a_{\iota,\iota'}\, m_\iota\, m_{\iota'} + 2 \sum\limits_{1}^{p}{}^{\iota} m_\iota\, v_\iota}</mrow>
+        </md>
+        <!-- A speck between the two lower limits 1 of the exponent (it looks like a comma) is taken for a blemish. -->
+        aufgesucht werden, in der wir, ohne die Allgemeinheit zu beeinträchtigen, zunächst voraussetzen können, die Grössen <m>a_{\iota,\iota'}</m> und <m>v_\iota</m> seien reell.
+    </p>
+
+    <p>
+        Das allgemeine Glied dieser Reihe:
+        <md>
+            <mrow>e^{\sum\limits_{1}^{p}{}^{\iota} \sum\limits_{1}^{p}{}^{\iota'} a_{\iota,\iota'}\, m_\iota\, m_{\iota'} + 2 \sum\limits_{1}^{p}{}^{\iota} m_\iota\, v_\iota}</mrow>
+        </md>
+        ist grösser als <m>e^{-h^2}</m>, wenn
+        <md>
+            <mrow>-\sum\limits_{1}^{p}{}^{\iota} \sum\limits_{1}^{p}{}^{\iota'} a_{\iota,\iota'}\, m_\iota\, m_{\iota'} - 2 \sum\limits_{1}^{p}{}^{\iota} m_\iota\, v_\iota \lt h^2.</mrow>
+        </md>
+        Für unsern Zweck kommt es also darauf an, festzustellen, wie viele Combinationen der ganzen Zahlen <m>m_1, m_2, \ldots, m_p</m> dieser Ungleichung genügen.
+    </p>
+
+    <!-- page 485 (PDF 501) -->
+    <p>
+        Zu dem Ende betrachten wir zunächst das mehrfache bestimmte Integral
+        <md>
+            <mrow>A = \int\int \cdots \int dx_1\, dx_2 \ldots dx_p,</mrow>
+        </md>
+        dessen Begrenzung gegeben ist durch die Ungleichung
+        <md>
+            <mrow>-\sum\limits_{1}^{p}{}^{\iota} \sum\limits_{1}^{p}{}^{\iota} a_{\iota,\iota'}\, x_\iota\, x_{\iota'} \lt 1.</mrow>
+        </md>
+        <!-- As printed: the second sum's index is ι, not ι' as in the term after it and on page 484; read at 600 dpi. -->
+        Das Integral wird immer, und nur dann einen endlichen Werth haben, wenn die homogene Function zweiten Grades
+        <md>
+            <mrow>-\sum\limits_{1}^{p}{}^{\iota} \sum\limits_{1}^{p}{}^{\iota} a_{\iota,\iota'}\, x_\iota\, x_{\iota'}</mrow>
+        </md>
+        <!-- As printed: here too the second sum's index is ι, not ι'; read at 600 dpi. -->
+        in eine Summe von <m>p</m> positiven Quadraten zerlegt werden kann. Denn ist
+        <md>
+            <mrow>-\sum \sum a_{\iota,\iota'}\, x_\iota\, x_{\iota'} = t_1^2 + t_2^2 + \cdots + t_p^2,</mrow>
+        </md>
+        so ist die Begrenzung des Integrals bestimmt durch die Ungleichung
+        <md>
+            <mrow>t_1^2 + t_2^2 + \cdots + t_p^2 \lt 1</mrow>
+        </md>
+        und das Integral <m>A</m> wird:
+        <md>
+            <mrow>A = \int\int \cdots \int \left(\sum \pm \frac{\partial x_1}{\partial t_1} \frac{\partial x_2}{\partial t_2} \cdots \frac{\partial x_p}{\partial t_p}\right) dt_1\, dt_2 \ldots dt_p.</mrow>
+        </md>
+        Die Functionaldeterminante ist eine endliche Constante und von den Variablen <m>t</m> kann keine absolut grösser als 1 werden.
+    </p>
+
+    <p>
+        Wären andererseits die <m>t^2</m> nicht alle positiv, oder würden einige in der transformirten Form fehlen, so würden im Integral <m>A</m> auch unendliche Werthe von <m>t</m> vorkommen und somit <m>A</m> selbst unendlich werden.
+    </p>
+
+    <p>
+        Dieses Ergebniss wird in Nichts geändert, wenn wir statt der oben angenommenen Begrenzung des Integrals <m>A</m> die folgende nehmen:
+        <md>
+            <mrow>-\sum_{\iota} \sum_{\iota'} a_{\iota,\iota'}\, x_\iota\, x_{\iota'} - 2 \sum_{\iota} \alpha_\iota\, x_\iota \lt 1,</mrow>
+        </md>
+        wenn die <m>\alpha_\iota</m> beliebige reelle Grössen sind. Betrachten wir nun die Ungleichung
+        <md>
+            <mrow>-\sum_{\iota} \sum_{\iota'} a_{\iota,\iota'}\, m_\iota\, m_{\iota'} - 2 \sum_{\iota} v_\iota\, m_\iota \lt h^2,</mrow>
+        </md>
+        oder, indem wir <m>\dfrac{m_\iota}{h} = x_\iota</m> setzen,
+        <md>
+            <mrow>-\sum_{\iota} \sum_{\iota'} a_{\iota,\iota'}\, x_\iota\, x_{\iota'} - 2 \sum_{\iota} \frac{v_\iota}{h}\, x_\iota \lt 1,</mrow>
+        </md>
+        so folgt zunächst, dass für jedes endliche <m>h</m> nur eine endliche Anzahl von Combinationen der ganzen Zahlen <m>m_1, m_2, \ldots, m_p</m> dieser Ungleichung genügt, denn die <m>x_\iota</m> müssen alle innerhalb gewisser endlicher Grenzen
+        <!-- page 486 (PDF 502) -->
+        bleiben, und innerhalb solcher Grenzen giebt es nur eine endliche Anzahl rationaler Zahlen mit gegebenem Nenner <m>h</m>.
+    </p>
+
+    <p>
+        Es sei also <m>\mathfrak{Z}_h</m> die Anzahl der zulässigen Combinationen der Zahlen <m>m</m>.
+    </p>
+
+    <p>
+        Betrachtet man nun die über alle diese Combinationen erstreckte Summe
+        <md>
+            <mrow>\sum_{m_1, m_2, \ldots, m_p} \int_{\frac{m_1}{h}}^{\frac{m_1+1}{h}} dx_1 \int_{\frac{m_2}{h}}^{\frac{m_2+1}{h}} dx_2 \ldots \int_{\frac{m_p}{h}}^{\frac{m_p+1}{h}} dx_p = \frac{\mathfrak{Z}_h}{h^p},</mrow>
+        </md>
+        so ist dieselbe für jedes endliche <m>h</m> endlich und nähert sich mit unendlich wachsendem <m>h</m> der Grenze <m>A</m>, von der wir nachgewiesen haben, dass sie gleichfalls endlich ist, falls die Function <m>-\mathop{\Sigma}\limits_{\iota} \mathop{\Sigma}\limits_{\iota'} a_{\iota,\iota'}\, x_\iota\, x_{\iota'}</m> durch <m>p</m> positive Quadrate darstellbar ist. Setzt man diese Summe daher gleich <m>A + k</m>, so ist <m>k</m> eine endliche Grösse, die mit unendlich wachsendem <m>h</m> gegen 0 convergirt. Es ist also
+        <md>
+            <mrow>\mathfrak{Z}_h = (A + k)\, h^p,</mrow>
+        </md>
+        und dies ist die Anzahl <m>n</m> der Glieder der Theta-Reihe, welche <m>\gt e^{-h^2}</m> sind. Es ist sonach
+        <md>
+            <mrow>n \lt (A + K)\, h^p,</mrow>
+        </md>
+        worin <m>K</m> eine Constante ist, der man, wenn man nur das <m>h</m>, von dem man ausgeht, gross genug annimmt, einen beliebig kleinen Werth ertheilen kann. Die Functionen <m>F(y)</m>, <m>\varphi(y)</m> können also folgendermassen angenommen werden
+        <md>
+            <mrow>F(y) = e^{-y^2}, \quad \varphi(y) = (A + K)\, y^p</mrow>
+        </md>
+        und da das Integral
+        <md>
+            <mrow>\int_{b}^{\infty} e^{-y^2} (A + K)\, p y^{p-1}\, dy</mrow>
+        </md>
+        convergirt, so gilt das gleiche von der <m>\vartheta</m>-Reihe unter der angegebenen Voraussetzung. Hieraus schliesst man:
+    </p>
+
+    <!-- Original: unheaded statement, set in spaced type -->
+    <theorem xml:id="ch30-satz-5">
+        <statement>
+            <p>
+                Die <m>p</m>-fach unendliche Theta-Reihe convergirt für alle Werthe der Variablen <m>v_1, v_2, \ldots, v_p</m>, falls der reelle Theil der quadratischen Form im Exponenten wesentlich negativ ist.
+            </p>
+        </statement>
+    </theorem>
 </chapter>
