@@ -2,7 +2,133 @@
 <!-- Original: V. Selbstanzeige der vorstehenden Abhandlung -->
 <chapter xml:id="ch5" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Selbstanzeige der vorstehenden Abhandlung</title>
-    <p>
-        Not yet transcribed (printed pages 84-87).
-    </p>
+    <!-- The editors' "Anmerkungen zur Abhandlung IV." are printed after this Selbstanzeige (PDF 102-103) and are transcribed here, as the survey assigns them, in the section at the end. -->
+    <introduction>
+        <!-- page 84 (PDF 100) -->
+        <!-- No byline: Riemann's own notice, in his collected works. -->
+        <!-- The line below is set in small type under the title, centred. -->
+        <p>
+            (<pubtitle>Göttinger Nachrichten</pubtitle>, 1857, Nr. 1.)
+        </p>
+
+        <p>
+            Am 6. November 1856 wurde der königlichen Societät eine von ihrem Assessor, Herrn Doctor Riemann, eingereichte mathematische Abhandlung vorgelegt, welche <q><xref ref="ch4" text="custom">Beiträge zur Theorie der durch die Gauss'sche Reihe <m>F(\alpha, \beta, \gamma, x)</m> darstellbaren Functionen</xref></q> enthält.
+        </p>
+        <p>
+            Diese Abhandlung ist einer Classe von Functionen gewidmet, welche bei der Lösung mancher Aufgaben der mathematischen Physik gebraucht werden. Aus ihnen gebildete Reihen leisten bei schwierigeren Problemen dieselben Dienste, wie in den einfacheren Fällen die jetzt so vielfach angewandten Reihen, welche nach Cosinus und Sinus der Vielfachen einer veränderlichen Grösse fortschreiten. Diese Anwendungen, namentlich astronomische, scheinen, nachdem schon Euler sich aus theoretischem Interesse mehrfach mit diesen Functionen beschäftigt hatte, Gauss zu seinen Untersuchungen über dieselben veranlasst zu haben, von denen er einen Theil in seiner der Kön. Soc. im J. 1812 übergebenen Abhandlung über die Reihe, welche er durch <m>F(\alpha, \beta, \gamma, x)</m> bezeichnet, veröffentlicht hat.
+        </p>
+        <p>
+            Diese Reihe ist eine Reihe, in welcher der Quotient des <m>(n + 1)</m> ten Gliedes in das folgende
+            <md>
+                <mrow>= \frac{(n + \alpha)\,(n + \beta)}{(n + 1)\,(n + \gamma)}\,x</mrow>
+            </md>
+            und das erste Glied <m>= 1</m> ist. Die für sie jetzt gewöhnliche Benennung <term>hypergeometrische Reihe</term> ist schon früher von Johann Friedrich Pfaff für die allgemeineren Reihen vorgeschlagen worden, in denen der Quotient eines Gliedes in das folgende eine rationale Function des Stellenzeigers ist; während Euler nach Wallis darunter eine Reihe verstand, in welcher dieser Quotient eine ganze Function ersten Grades des Stellenzeigers ist.
+        </p>
+        <p>
+            Der unveröffentlichte Theil der Gauss'schen Untersuchungen über diese Reihe, welcher sich in seinem Nachlasse vorgefunden hat, ist
+            <!-- page 85 (PDF 101) -->
+            unterdessen schon im J. 1835 durch die im 15. Bande des <pubtitle>Journals von Crelle</pubtitle> enthaltenen Arbeiten Kummer's ergänzt worden. Sie betreffen die Ausdrücke der Reihe durch ähnliche Reihen, in denen statt des Elements <m>x</m> eine algebraische Function dieser Grösse vorkommt. Einen speciellen Fall dieser Umformungen hatte schon Euler aufgefunden und in seiner Integralrechnung, so wie in mehren Abhandlungen behandelt (in der einfachsten Gestalt in den <pubtitle>N. Acta Acad. Petr.</pubtitle> T. XII. p. 58); und diese Relation ward später von Pfaff (<pubtitle>Disquis. anal.</pubtitle> Helmstadii 1797), Gudermann (<pubtitle>Crelle J.</pubtitle> Bd. 7. S. 306) und Jacobi auf verschiedenen Wegen bewiesen. Kummer gelang es, die Methode Euler's zu einem Verfahren auszubilden, durch welches sämmtliche Transformationen gefunden werden konnten; die wirkliche Ausführung desselben erforderte aber so weitläufige Discussionen, dass er für die Transformationen dritten Grades von der Durchführung derselben abstand und sich begnügte, die Transformationen<!-- A small speck after "Transformationen" (PDF 101), low on the line like a comma or point; taken as a blemish, since no punctuation belongs there. --> ersten und zweiten Grades und die aus ihnen zusammengesetzten vollständig abzuleiten.
+        </p>
+        <p>
+            In der anzuzeigenden Abhandlung wird auf diese Transcendenten eine Methode angewandt, deren Princip in der <xref ref="ch1" text="custom">Inaug. Diss.</xref> des Verfassers (<xref ref="ch1-art-20" text="custom">Art. 20</xref>) ausgesprochen worden ist und durch die sich sämmtliche früher gefundenen Resultate fast ohne Rechnung ergeben. Einige weitere mittelst derselben Methode gewonnenen Ergebnisse hofft der Verf. demnächst der Königlichen Societät vorlegen zu können.
+        </p>
+        <!-- Original: a short rule ends the Selbstanzeige (PDF 101). -->
+    </introduction>
+
+    <!-- page 86 (PDF 102) -->
+    <!-- Original: Anmerkungen zur Abhandlung IV. (the editors' notes to entry ch4) -->
+    <section xml:id="ch5-anmerkungen">
+        <title>Anmerkungen zur Abhandlung IV</title>
+
+        <paragraphs xml:id="ch5-anm-1">
+            <title>(1)</title>
+            <p>
+                (Zu <xref ref="ch4-art-3" text="custom">Seite 73</xref>.) In einer handschriftlichen Notiz von Riemann (vom Juli 1856) finden sich die folgenden Formeln, die man aus <xref ref="ch4-eq-3a" text="custom">(3)</xref> erhält, wenn man über die 5 willkürlichen Coefficienten angemessen verfügt:
+                <md>
+                    <mrow>\alpha_{\beta} \amp = \frac{\sin(\alpha + \beta' + \gamma')\pi}{\sin(\beta' - \beta)\pi}, \amp \alpha_{\beta'} \amp = -\frac{\sin(\alpha + \beta + \gamma)\pi}{\sin(\beta' - \beta)\pi},</mrow>
+                    <mrow>\alpha'_{\beta} \amp = \frac{\sin(\alpha' + \beta' + \gamma)\pi}{\sin(\beta' - \beta)\pi}, \amp \alpha'_{\beta'} \amp = -\frac{\sin(\alpha' + \beta + \gamma')\pi}{\sin(\beta' - \beta)\pi},</mrow>
+                    <mrow>\alpha_{\gamma} \amp = \frac{\sin(\alpha + \beta' + \gamma')\pi}{\sin(\gamma' - \gamma)\pi}\,e^{(\alpha' + \gamma)\pi i}, \amp \alpha_{\gamma'} \amp = -\frac{\sin(\alpha + \beta + \gamma)\pi}{\sin(\gamma' - \gamma)\pi}\,e^{(\alpha' + \gamma')\pi i},</mrow>
+                    <mrow>\alpha'_{\gamma} \amp = \frac{\sin(\alpha' + \beta + \gamma')\pi}{\sin(\gamma' - \gamma)\pi}\,e^{(\alpha + \gamma)\pi i}, \amp \alpha'_{\gamma'} \amp = -\frac{\sin(\alpha' + \beta' + \gamma)\pi}{\sin(\gamma' - \gamma)\pi}\,e^{(\alpha + \gamma')\pi i}.</mrow>
+                </md>
+            </p>
+        </paragraphs>
+
+        <paragraphs xml:id="ch5-anm-2">
+            <title>(2)</title>
+            <p>
+                (Zu <xref ref="ch4-art-7" text="custom">Seite 81</xref>.) Man erhält, wenn man zur Abkürzung
+                <md>
+                    <mrow>S = s^{-\alpha' - \beta' - \gamma'}\,(1 - s)^{-\alpha' - \beta - \gamma}\,(1 - xs)^{-\alpha - \beta' - \gamma}</mrow>
+                </md>
+                setzt, von constanten Factoren abgesehen,
+                <md>
+                    <mrow>P^{\alpha} = x^{\alpha}\,(1 - x)^{\gamma}\int_{0}^{1} S\,ds,\quad P^{\beta} = x^{\alpha}\,(1 - x)^{\gamma}\int_{0}^{\frac{1}{x}} S\,ds,\quad P^{\gamma} = x^{\alpha}\,(1 - x)^{\gamma}\int_{-\infty}^{0} S\,ds</mrow>
+                    <mrow>P^{\alpha'} = x^{\alpha}\,(1 - x)^{\gamma}\int_{\frac{1}{x}}^{\infty} S\,ds,\quad P^{\beta'} = x^{\alpha}\,(1 - x)^{\gamma}\int_{1}^{\infty} S\,ds,\quad P^{\gamma'} = x^{\alpha}\,(1 - x)^{\gamma}\int_{1}^{\frac{1}{x}} S\,ds.</mrow>
+                </md>
+            </p>
+            <p>
+                In jedem dieser Integrale kann die Bedeutung der mehrwerthigen Function <m>S</m> in beliebiger Weise festgelegt werden. Verfügt man in bestimmter Weise darüber, so erhält man zur Bestimmung constanter Factoren
+                <md>
+                    <mrow>\left(P^{\alpha}\,x^{-\alpha}\right)_{0} \amp = \frac{\Pi(-\alpha' - \beta' - \gamma')\,\Pi(-\alpha' - \beta - \gamma)}{\Pi(\alpha - \alpha')}</mrow>
+                    <mrow>\left(P^{\alpha'}\,x^{-\alpha'}\right)_{0} \amp = -\frac{\Pi(-\alpha - \beta - \gamma')\,\Pi(-\alpha - \beta' - \gamma)}{\Pi(\alpha' - \alpha)}\,e^{\pi i(\gamma - \gamma')}</mrow>
+                    <mrow>\left(P^{\beta}\,x^{\beta}\right)_{\infty} \amp = \frac{\Pi(-\alpha' - \beta' - \gamma')\,\Pi(-\alpha - \beta' - \gamma)}{\Pi(\beta - \beta')}\,e^{\pi i\gamma}</mrow>
+                    <mrow>\left(P^{\beta'}\,x^{\beta'}\right)_{\infty} \amp = \frac{\Pi(-\alpha - \beta - \gamma')\,\Pi(-\alpha' - \beta - \gamma)}{\Pi(\beta' - \beta)}\,e^{-\pi i\gamma'}</mrow>
+                    <mrow>\left(P^{\gamma}\,(1 - x)^{-\gamma}\right)_{1} \amp = \frac{\Pi(-\alpha' - \beta' - \gamma')\,\Pi(-\alpha - \beta - \gamma')}{\Pi(\gamma - \gamma')}\,e^{-\pi i(\alpha' + \beta' + \gamma')}</mrow>
+                    <mrow>\left(P^{\gamma'}\,(1 - x)^{-\gamma'}\right)_{1} \amp = \frac{\Pi(-\alpha - \beta' - \gamma)\,\Pi(-\alpha' - \beta - \gamma)}{\Pi(\gamma' - \gamma)}\,e^{\pi i(\alpha' + \beta + \gamma)}.</mrow>
+                </md>
+                <!-- In the last exponent the prime of α' touches the α, which then looks like a "d" (PDF 102); read α'. -->
+            </p>
+            <!-- page 87 (PDF 103) -->
+            <p>
+                Auch diese<!-- The d of "diese" is blotted in the print (PDF 103). --> Formeln finden sich in Riemann's Papieren an verschiedenen Stellen.
+            </p>
+            <p>
+                Man kann die Constanten <m>\alpha_{\beta} \ldots</m> auch auf folgendem Wege bestimmen. Nimmt man die Function <m>S</m> in dem Viereck <m>0, \infty\ 1, \frac{1}{x}</m><!-- As printed: no comma after ∞ (PDF 103); the list 0, ∞, 1, 1/x is meant. --> der nebenstehenden Figur an, so können die Zweige <m>P^{\alpha}</m>, <m>P^{\alpha'}</m>, <m>P^{\beta}</m>, <m>P^{\beta'}</m>, <m>P^{\gamma}</m>, <m>P^{\gamma'}</m> durch die in der Figur durch die Pfeile angedeuteten Integrationen definirt werden. Man liest dann unmittelbar aus der Figur die Relationen ab
+                <md>
+                    <mrow>P^{\alpha} \amp = P^{\beta} - P^{\gamma'} \amp \amp = -P^{\beta'} - P^{\gamma}</mrow>
+                    <mrow>P^{\alpha'} \amp = -P^{\beta} - P^{\gamma} \amp \amp = P^{\beta'} - P^{\gamma'},</mrow>
+                </md>
+                die zusammen mit den Formeln <xref ref="ch4-eq-3a" text="custom">(3)</xref> auf <xref ref="ch4-eq-3a" text="custom">S. 73</xref> zur Bestimmung der Coefficienten <m>\alpha_{\beta}</m>, <m>\alpha_{\beta'}</m>, <m>\alpha'_{\beta}</m>, <m>\alpha'_{\beta'}</m>, <m>a_{\gamma}</m><!-- As printed: italic a (closed bowl, PDF 103), where α_γ is meant, as in the rest of the list. -->, <m>\alpha_{\gamma'}</m>, <m>\alpha'_{\gamma}</m>, <m>\alpha'_{\gamma'}</m> ausreichen.
+            </p>
+            <!-- Original: the figure is set to the right of the paragraph above, unnumbered and without caption. -->
+            <figure xml:id="ch5-figure-1">
+                <caption/>
+                <image source="ch5-figure-1" width="35%">
+                    <description>
+                        <p>A quadrilateral shaped like a diamond, with vertices <m>1</m> at the top, <m>0</m> at the bottom, <m>\infty</m> at the left and <m>\frac{1}{x}</m> at the right. A vertical segment joins <m>0</m> and <m>1</m>, and a horizontal segment joins <m>\infty</m> and <m>\frac{1}{x}</m>; they cross in the middle. Arrows mark the integrations: <m>\beta'</m> on the upper left side, pointing from <m>1</m> towards <m>\infty</m>; <m>\gamma'</m> on the upper right side, pointing from <m>1</m> towards <m>\frac{1}{x}</m>; <m>\alpha'</m> on the right half of the horizontal segment, pointing from <m>\frac{1}{x}</m> towards the centre; <m>\gamma</m> on the lower left side, pointing from <m>\infty</m> towards <m>0</m>; <m>\alpha</m> on the lower half of the vertical segment, pointing up from <m>0</m>; <m>\beta</m> on the lower right side, pointing from <m>0</m> towards <m>\frac{1}{x}</m>.</p>
+                    </description>
+                </image>
+            </figure>
+        </paragraphs>
+
+        <paragraphs xml:id="ch5-anm-3">
+            <title>(3)</title>
+            <p>
+                (Zu <xref ref="ch4-art-7" text="custom">Seite 82</xref>.) Einen Integrationsweg, der in allen Fällen statthaft ist, erhält man nach Pochhammer (<pubtitle>Math. Annalen</pubtitle> Bd. 35) durch einen Doppelumlauf um zwei Verzweigungspunkte, wie ihn die Figur zeigt. Ist die Integration bis <m>a</m> und <m>b</m> gestattet, so kann dieser Integrationsweg so zusammengezogen werden, dass er aus vier zwischen <m>a</m> und <m>b</m> verlaufenden Linien besteht. Bezeichnet man mit <m>P</m> das Integral über eine dieser Linien, so ist das über den Doppelumlauf erstreckte Integral
+                <md>
+                    <mrow>\left(1 - e^{2\alpha\pi i}\right)\left(1 - e^{-2\beta\pi i}\right) P.</mrow>
+                </md>
+            </p>
+            <!-- Original: the figure is set to the right of the paragraph above, unnumbered and without caption. -->
+            <figure xml:id="ch5-figure-2">
+                <caption/>
+                <image source="ch5-figure-2" width="30%">
+                    <description>
+                        <p>Pochhammer's double loop. Two points <m>a</m> (left) and <m>b</m> (right), each marked with a small cross, are joined by a dashed line. A closed curve shaped like a figure eight winds once round <m>a</m> and once round <m>b</m>, crossing itself between them; a larger closed curve, crossing the figure eight near the same place, goes round both points. Arrows on the curves give the direction of the path: along the top of the outer curve to the right, along the bottom of the figure eight to the right, and two arrows at the crossing.</p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                F. Klein hat diesen Darstellungen der P-functionen durch Einführung homogener Variablen eine noch elegantere Fassung gegeben. (<pubtitle>Math. Annalen</pubtitle> Bd. 38.)
+            </p>
+        </paragraphs>
+
+        <paragraphs xml:id="ch5-anm-4">
+            <title>(4)</title>
+            <p>
+                (Zu <xref ref="ch4-art-8" text="custom">Seite 82</xref>.) Nach der Ergänzung, die Dirichlet seinem Convergenzbeweis der Fourier'schen Reihe in dem Zusatz zu der Abhandlung über Kugelfunctionen gegeben hat (<pubtitle>Crelle's Journal</pubtitle> Bd. 4, <pubtitle>Dove's Repertorium</pubtitle> Bd. I, <pubtitle>Crelle's Journal</pubtitle> Bd. 17, Dirichlet's <pubtitle>Werke</pubtitle> S. 117, 133, 305) kann eine periodische Function eines reellen Argumentes, die in einem Punkt von niedrigerer als der ersten Ordnung unendlich wird, in eine Fourier'sche Reihe entwickelt werden. Wendet man diesen Satz an auf die Werthe, die eine in eine hypergeometrische Reihe entwickelbare P-Function auf dem Einheitskreis hat, so ergiebt sich eine Reihe, die von der nicht verschieden sein kann, die man erhält, wenn man in der hypergeometrischen Reihe den Modul (absoluten Werth) von <m>x = 1</m> setzt.
+            </p>
+            <!-- Original: a short rule ends the Anmerkungen (PDF 103). -->
+        </paragraphs>
+    </section>
 </chapter>
