@@ -1,0 +1,109 @@
+entry: ch10
+decisions:
+  - pdf_page: 201
+    where: "Art. 2, unnumbered display after 'ausdrückt', equation for ∂ζ/∂t, first bracket"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: '\left(\frac{d\alpha''''}{dt}\,\alpha + \frac{d\beta''}{dt}\,\beta'
+    corrected: '\left(\frac{d\alpha''''}{dt}\,\alpha + \frac{d\beta''''}{dt}\,\beta'
+    prints: '$\frac{d\beta''}{dt}$ in the first bracket of the equation for $\frac{\partial \zeta}{\partial t}$'
+    means: '$\frac{d\beta''''}{dt}$'
+    reason: 'The equation comes from substituting for $y$ in the term $\frac{d\beta''''}{dt}\,y$ of the preceding display, so every coefficient in it carries $\beta''''$.'
+    note: "zoom shows a single prime on β in dβ'/dt; the term comes from dβ''/dt · y of the display just above, and the other brackets of the line have dβ''/dt"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 202
+    where: "Art. 2, equation (5), second line"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: '\frac{\partial \eta''}{dt}'
+    corrected: '\frac{\partial \eta''}{\partial t}'
+    prints: '$\frac{\partial \eta''}{dt}$'
+    means: '$\frac{\partial \eta''}{\partial t}$'
+    reason: 'The other two lines of the display and equation [[ch10-art2-eq-4]], of which this is the analogue, have the partial derivative with respect to $t$.'
+    note: "zoom shows a plain d under ∂η'; the first and third lines have ∂ξ'/∂t and ∂ζ'/∂t, and (4) has ∂η/∂t"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 205
+    where: "Art. 4, first paragraph, 'sieben Intergrale erster Ordnung'"
+    reviewers: []
+    severity: minor
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: 'Intergrale'
+    corrected: 'Integrale'
+    prints: '"Intergrale"'
+    means: '"Integrale"'
+    note: "listed in notes.md with an 'As printed' comment; the page clearly prints 'Intergrale'"
+  - pdf_page: 220
+    where: "Art. 9, 'aber negativ, wenn c/a diesen Werth überschreitet'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    about: mathematics
+    note: "The full-size photograph clearly prints 'wenn c/a diesen Werth überschreitet', so this is not a question of reading. As printed it contradicts the clause just before it (positive only when c/a > 0,303327…) and the conclusion further down the page that the motion is labile once the ratio of the smaller axis to the others is smaller than 0,303327. Two corrections work: 'unterschreitet' for 'überschreitet', or τ'² in place of c/a (then 'diesen Werth' is 8,64004… επρ⁴). Kept as printed with a reader's note; a mathematician decides whether to correct it, and how."
+    reading: 1
+    reader_note: 'The original says the coefficient is negative when $c/a$ "exceeds" $0.303327\ldots$, but it was just called positive exactly when $c/a > 0.303327\ldots$, and the next paragraph speaks of axis ratios below this value. The sense needs "falls below" (or the same statement with $\tau''^2$ in place of $c/a$). We keep the printed wording.'
+    card:
+      ask: "The page says the coefficient is positive only when $c/a > 0.303327\\ldots$, and then \"negative when $c/a$ exceeds this value\" (\"überschreitet\"). Should we correct this slip, and how?"
+      place: "Art. 9, the lines after the integral for the coefficient of $(\\delta a - \\delta b)^2$"
+      after: "aber negativ, wenn"
+      box: [85, 225, 680, 85]
+      marks: [[442, 274, 120, 28]]
+      compare:
+        - pdf_page: 220
+          box: [85, 636, 680, 56]
+          marks: [[262, 663, 262, 26]]
+          shows: "the conclusion drawn from it: the motion is labile when the axis ratio is smaller than 0.303327"
+          place: "p. 204, two paragraphs below"
+      ours: "aber negativ, wenn $\\frac{c}{a}$ diesen Werth überschreitet (as printed, with a reader's note pointing out the contradiction)"
+      choices:
+        - "Keep it as printed. The reader's note stays."
+        - "Correct \"überschreitet\" to \"unterschreitet\" (falls below), with a note giving what was printed."
+        - "Correct $\\frac{c}{a}$ to $\\tau'^2$, so that \"this value\" is $\\varepsilon\\pi\\varrho^4 \\cdot 8.64004\\ldots$, with a note giving what was printed."
+      suggest: B
+      why: "Changing one word mends it and keeps the clause parallel to the one before; the conclusion below speaks of ratios smaller than 0.303327."
+    number: 1
+    printed_page: '204'
+    asked: https://github.com/Porism-library/riemann-gesammelte-mathematische-werke-1892/issues/13
+  - pdf_page: 225
+    where: "Art. 11, 'aber negativ im Falle (I), wenn E = 0, und im Falle (II)'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 4
+    source: page
+    printed: 'wenn <m>E = 0</m>'
+    corrected: 'wenn <m>E \gt 0</m>'
+    prints: '$E = 0$'
+    means: '$E > 0$'
+    reason: 'The determinant $\frac{3(a^2 - b^2)(a^2 - c^2)}{4E(b^2 - c^2)^2}$ is undefined for $E = 0$, a case set aside just above, and in case (I) it changes sign with $E$; it was just called positive for $E < 0$.'
+    note: "zoom shows a clean two-bar '='; E = 0 is excluded two sentences earlier, the expression has E in the denominator, and the paragraph ends with 'wenn E > 0'"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 226
+    where: "Art. 11, display for δG after 'Durch Einsetzung dieses Werthes ergiebt sich', numerator"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Settled without asking: the full-size photograph clearly prints a closing ']' after (b²+4bc+c²) and no '[' anywhere in the numerator, and the entry has exactly that. Deleting the ']' and inserting '[' after the minus sign give the same formula, and the formula is correct as it stands, so the stray bracket changes neither the mathematics nor the sense; it is kept as printed, with a comment in the entry, and no reader's note. Earlier findings: I checked that the numerator without the bracket equals 2(2a²(b²+c²) − 4b²c²), as the substitution gives. Dropping the stray bracket is the smallest change. Left as printed: a second reviewer is not certain of the correction (The scan does print a closing ']' after (b²+4bc+c²), and there is no opening '[' anywhere in the numerator. The mathematics is correct as printed. With h/q = D = b²+c²−2a², ½((b²+c²)/(b²−c²)² − 1/D) = −[(b²+c²)(4a²−2b²−2c²) + 2(b²−c²)²]/(4(b²−c²)²D), and (b²+c²)(4a²−(b+c)²) + (b−c)²(b²+4bc+c²) equals the same bracket, so no letter or sign is wrong. The only fault is the unmatched bracket. It can be fixed either by deleting ']' or by inserting '[' after the minus sign, so I am not certain which correction is meant. The polynomial itself should not be changed)."
+  - pdf_page: 226
+    where: "Art. 11, variation of G, second brace, first line, second fraction"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 6
+    source: page
+    printed: '\frac{1 - \frac{\omega}{\omega}}{(a + b)^2}'
+    corrected: '\frac{1 - \frac{\omega_{\prime}}{\omega}}{(a + b)^2}'
+    prints: '$1 - \frac{\omega}{\omega}$ in the second fraction of the first line of the second brace'
+    means: '$1 - \frac{\omega_{\prime}}{\omega}$'
+    reason: 'Only with it does the value of $\delta G$ for $\delta h = \delta h_{\prime} = 0$, $\delta g_{\prime} = -\delta g$ given just below follow, since $2 + \frac{\omega_{\prime}}{\omega} + \frac{\omega}{\omega_{\prime}} = \frac{(\omega + \omega_{\prime})^2}{\omega\omega_{\prime}}$.'
+    note: "zoom shows ω/ω with no lower prime on either ω; the next display (δG with (ω+ω,)²/4ωω,) follows only with ω,/ω, and the first fraction of the line has ω,/ω"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+summary: "All six findings were confirmed on the zoomed scan as slips of the original. Five go forward as corrections (dβ'' on PDF 201, ∂t on PDF 202, E > 0 on PDF 225, the stray bracket and ω,/ω on PDF 226). The self-contradictory 'überschreitet' on PDF 220 is a reader-facing question, because two corrections fit. I added the misspelling 'Intergrale' (PDF 205, from notes.md) as a sixth correction, and removed the old 'As printed' comments."
