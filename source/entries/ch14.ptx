@@ -1,8 +1,210 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Original: XIV. Ein Beitrag zur Electrodynamik -->
+<!-- Original: XIV. Ein Beitrag zur Elektrodynamik -->
 <chapter xml:id="ch14" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Ein Beitrag zur Electrodynamik</title>
-    <p>
-        Not yet transcribed (printed pages 288-293).
-    </p>
+    <!-- The page prints "Elektrodynamik" (with k) in the title and the running heads; the survey's "Electrodynamik" is not the scan's spelling. -->
+    <title>Ein Beitrag zur Elektrodynamik</title>
+    <!-- page 288 (PDF 304) -->
+    <!-- No byline: Riemann's own paper, in his collected works. -->
+    <!-- The two unnumbered bold headings are sections (14.1, 14.2); the text before the first is the introduction, and the editor's closing note (small type, signed W.) is the conclusion. -->
+    <introduction>
+        <p>
+            (Aus <pubtitle>Poggendorff's Annalen der Physik und Chemie</pubtitle>, Bd. CXXXI.)
+        </p>
+        <p>
+            Der Königlichen Societät erlaube ich mir eine Bemerkung mitzutheilen, welche die Theorie der Elektricität und des Magnetismus mit der des Lichts und der strahlenden Wärme in einen nahen Zusammenhang bringt. Ich habe gefunden, dass die elektrodynamischen Wirkungen galvanischer Ströme sich erklären lassen, wenn man annimmt, dass die Wirkung einer elektrischen Masse auf die übrigen nicht momentan geschieht, sondern sich mit einer constanten (der Lichtgeschwindigkeit innerhalb der Grenzen der Beobachtungsfehler gleichen) Geschwindigkeit zu ihnen fortpflanzt. Die Differentialgleichung für die Fortpflanzung der elektrischen Kraft wird bei dieser Annahme dieselbe, wie die für die Fortpflanzung des Lichts und der strahlenden Wärme.
+        </p>
+        <p>
+            Es seien <m>S</m> und <m>S'</m> zwei von constanten galvanischen Strömen durchflossene und gegen einander nicht bewegte Leiter, <m>\varepsilon</m> sei ein elektrisches Massentheilchen im Leiter <m>S</m>, welches sich zur Zeit <m>t</m> im Punkte <m>(x, y, z)</m> befinde, <m>\varepsilon'</m> ein elektrisches Massentheilchen von <m>S'</m> und befinde sich zur Zeit <m>t</m> im Punkte <m>(x', y', z')</m>. Ueber die Bewegung der elektrischen Massentheilchen, welche in jedem Leitertheilchen für die positiv und negativ elektrischen entgegengesetzt ist, mache ich die Voraussetzung, dass sie in jedem Augenblicke so vertheilt sind, dass die Summen
+            <md>
+                <mrow>\Sigma\varepsilon f(x, y, z),\quad \Sigma\varepsilon' f(x', y', z'),</mrow>
+            </md>
+            über sämmtliche Massentheilchen der Leiter ausgedehnt gegen dieselben Summen, wenn sie nur über die positiv elektrischen oder nur über die negativ elektrischen Massentheilchen ausgedehnt werden, vernachlässigt werden dürfen, sobald die Function <m>f</m> und ihre Differentialquotienten stetig sind.
+        </p>
+        <p>
+            Diese Voraussetzung kann auf sehr mannigfaltige Weise erfüllt werden. Nimmt man z. B. an, dass die Leiter in den kleinsten Theilen krystallinisch sind, so dass sich dieselbe relative Vertheilung der
+            <!-- page 289 (PDF 305) -->
+            Elektricitäten in bestimmten gegen die Dimensionen der Leiter unendlich kleinen Abständen periodisch wiederholt, so sind, wenn <m>\beta</m> die Länge einer solchen Periode bezeichnet, jene Summen unendlich klein, wie <m>c\beta^n</m>, wenn <m>f</m> und ihre Derivirten bis zur <m>(n - 1)</m>ten Ordnung stetig sind, und unendlich klein wie <m>e^{-\frac{c}{\beta}}</m>, wenn sie sämmtlich stetig sind.
+        </p>
+    </introduction>
+
+    <!-- Original: Erfahrungsmässiges Gesetz der elektrodynamischen Wirkungen. (bold, unnumbered heading) -->
+    <section xml:id="ch14-sec-gesetz">
+        <title>Erfahrungsmässiges Gesetz der elektrodynamischen Wirkungen</title>
+        <p>
+            Sind die specifischen Stromintensitäten nach mechanischem Mass zur Zeit <m>t</m> im Punkte <m>(x, y, z)</m> parallel den drei Axen <m>u</m>, <m>v</m>, <m>w</m>, und im Punkte <m>(x', y', z')</m> <m>u'</m>, <m>v'</m>, <m>w'</m>, und bezeichnet <m>r</m> die Entfernung beider Punkte, <m>c</m> die von Kohlrausch und Weber bestimmte Constante, so ist der Erfahrung nach das Potential der von <m>S</m> auf <m>S'</m> ausgeübten Kräfte
+            <md>
+                <mrow>-\frac{2}{cc}\int\!\!\int\frac{uu' + vv' + ww'}{r}\,dS\,dS',</mrow>
+            </md>
+            dieses Integral über sämmtliche Elemente <m>dS</m> und <m>dS'</m> der Leiter <m>S</m> und <m>S'</m> ausgedehnt. Führt man statt der specifischen Stromintensitäten die Producte aus den Geschwindigkeiten in die specifischen Dichtigkeiten und dann für die Producte aus diesen in die Volumelemente die in ihnen enthaltenen Massen ein, so geht dieser Ausdruck über in
+            <md>
+                <mrow>\Sigma\Sigma\frac{\varepsilon\varepsilon'}{cc}\,\frac{1}{r}\,\frac{dd'(r^2)}{dt\,dt},</mrow>
+            </md>
+            wenn die Aenderung von <m>r^2</m> während der Zeit <m>dt</m>, welche von der Bewegung von <m>\varepsilon</m> herrührt, durch <m>d</m>, und die von der Bewegung von <m>\varepsilon'</m> herrührende durch <m>d'</m> bezeichnet wird.
+        </p>
+        <p>
+            Dieser Ausdruck kann durch Hinwegnahme von
+            <md>
+                <mrow>\frac{d\,\Sigma\Sigma\frac{\varepsilon\varepsilon'}{cc}\,\frac{1}{r}\,\frac{d'(r^2)}{dt}}{dt},</mrow>
+            </md>
+            welches durch die Summirung nach <m>\varepsilon</m> verschwindet, in
+            <md>
+                <mrow>-\Sigma\Sigma\frac{\varepsilon\varepsilon'}{cc}\,\frac{d\left(\frac{1}{r}\right)}{dt}\,\frac{d'(r^2)}{dt}</mrow>
+            </md>
+            und dieses wieder durch Addition von
+            <md>
+                <mrow>\frac{d'\,\Sigma\Sigma\frac{\varepsilon\varepsilon'}{cc}\,rr\,\frac{d\left(\frac{1}{r}\right)}{dt}}{dt},</mrow>
+            </md>
+            welches durch die Summation nach <m>\varepsilon'</m> Null wird, in
+            <!-- page 290 (PDF 306) -->
+            <md>
+                <mrow>\Sigma\Sigma\varepsilon\varepsilon'\frac{rr}{cc}\,\frac{dd'\left(\frac{1}{r}\right)}{dt\,dt}</mrow>
+            </md>
+            verwandelt werden.
+        </p>
+    </section>
+
+    <!-- Original: Ableitung dieses Gesetzes aus der neuen Theorie. (bold, unnumbered heading) -->
+    <section xml:id="ch14-sec-ableitung">
+        <title>Ableitung dieses Gesetzes aus der neuen Theorie</title>
+        <p>
+            Nach der bisherigen Annahme über die elektrostatische Wirkung wird die Potentialfunction <m>U</m> beliebig vertheilter elektrischer Massen, wenn <m>\varrho</m> ihre Dichtigkeit im Punkte <m>(x, y, z)</m> bezeichnet, durch die Bedingung
+            <md>
+                <mrow>\frac{\partial^2 U}{\partial x^2} + \frac{\partial^2 U}{\partial y^2} + \frac{\partial^2 U}{\partial z^2} - 4\pi\varrho = 0,</mrow>
+            </md>
+            und durch die Bedingung, dass <m>U</m> stetig und in unendlicher Entfernung von wirkenden Massen constant sei, bestimmt. Ein particulares Integral der Gleichung
+            <md>
+                <mrow>\frac{\partial^2 U}{\partial x^2} + \frac{\partial^2 U}{\partial y^2} + \frac{\partial^2 U}{\partial z^2} = 0,</mrow>
+            </md>
+            welches überall ausser dem Punkte <m>(x', y', z')</m> stetig bleibt, ist
+            <md>
+                <mrow>\frac{f(t)}{r}</mrow>
+            </md>
+            und diese Function bildet die vom Punkte <m>(x', y', z')</m> aus erzeugte Potentialfunction, wenn sich in demselben zur Zeit <m>t</m> die Masse <m>-f(t)</m> befindet.
+        </p>
+        <p>
+            Statt dessen nehme ich nun an, dass die Potentialfunction <m>U</m> durch die Bedingung
+            <md>
+                <mrow>\frac{\partial^2 U}{\partial t^2} - \alpha\alpha\left(\frac{\partial^2 U}{\partial x^2} + \frac{\partial^2 U}{\partial y^2} + \frac{\partial^2 U}{\partial z^2}\right) + \alpha\alpha 4\pi\varrho = 0</mrow>
+            </md>
+            bestimmt wird, so dass die vom Punkte <m>(x', y', z')</m> aus erzeugte Potentialfunction, wenn sich in demselben<!-- A speck over the first e of "demselben" on the page; not an accent. --> zur Zeit <m>t</m> die Masse <m>-f(t)</m> befindet,
+            <md>
+                <mrow>= \frac{f\left(t - \frac{r}{\alpha}\right)}{r}</mrow>
+            </md>
+            wird.
+        </p>
+        <p>
+            Bezeichnet man die Coordinaten der Masse <m>\varepsilon</m> zur Zeit <m>t</m> durch <m>x_t</m>, <m>y_t</m>, <m>z_t</m>, und die der Masse <m>\varepsilon'</m> zur Zeit <m>t'</m> durch <m>x'_{t'}</m>, <m>y'_{t'}</m>, <m>z'_{t'}</m>, und setzt zur Abkürzung
+            <md>
+                <mrow>\left((x_t - x'_{t'})^2 + (y_t - y'_{t'})^2 + (z_t - z'_{t'})^2\right)^{-\frac{1}{2}} = \frac{1}{r(t, t')} = F(t, t'),</mrow>
+            </md>
+            so wird nach dieser Annahme das Potential von <m>\varepsilon</m> auf <m>\varepsilon'</m> zur Zeit <m>t</m>
+            <md>
+                <mrow>= -\varepsilon\varepsilon' F\left(t - \frac{r}{\alpha},\, t\right).</mrow>
+            </md>
+        </p>
+        <!-- page 291 (PDF 307) -->
+        <p>
+            Das Potential der von sämmtlichen Massen <m>\varepsilon</m> des Leiters <m>S</m> auf die Massen <m>\varepsilon'</m> des Leiters <m>S'</m> von der Zeit 0 bis zur Zeit <m>t</m> ausgeübten Kräfte wird daher
+            <md>
+                <!-- As printed: the first argument of F is printed with a Latin t (zoomed at 600 dpi), "t - r/alpha"; the variable of integration is tau, and the same sum is written with tau - r/alpha below (PDF 307) and in the editor's note (PDF 309), so tau is probably meant. -->
+                <mrow>P = -\int_0^t \Sigma\Sigma\varepsilon\varepsilon' F\left(t - \frac{r}{\alpha},\, \tau\right) d\tau,</mrow>
+            </md>
+            die Summen über sämmtliche Massen beider Leiter ausgedehnt.
+        </p>
+        <p>
+            Da die Bewegung für entgegengesetzt elektrische Massen in jedem Leitertheilchen entgegengesetzt ist, so erlangt die Function <m>F(t, t')</m> durch die Derivation nach <m>t</m> die Eigenschaft, mit <m>\varepsilon</m>, und durch die Derivation nach <m>t'</m> die Eigenschaft, mit <m>\varepsilon'</m> ihr Zeichen zu ändern. Bei der vorausgesetzten Vertheilung der Elektricitäten wird daher, wenn man die Derivationen nach <m>t</m> durch obere und nach <m>t'</m> durch untere Accente bezeichnet, <m>\Sigma\Sigma\varepsilon\varepsilon' F^{(n)}_{n'}(\tau, \tau)</m>, über sämmtliche elektrische Massen ausgedehnt, nur dann nicht unendlich klein gegen die über die elektrischen Massen einer Art erstreckte Summe, wenn <m>n</m> und <m>n'</m> beide ungerade sind.
+        </p>
+        <p>
+            Man nehme nun an, dass die elektrischen Massen während der Fortpflanzungszeit der Kraft von einem Leiter zum anderen nur einen sehr kleinen Weg zurücklegen, und betrachte die Wirkung während eines Zeitraums, gegen welchen die Fortpflanzungszeit verschwindet. In dem Ausdrucke von <m>P</m> kann man dann zunächst
+            <md>
+                <mrow>F\left(\tau - \frac{r}{\alpha},\, \tau\right)</mrow>
+            </md>
+            durch
+            <md>
+                <mrow>F\left(\tau - \frac{r}{\alpha},\, \tau\right) - F(\tau, \tau) = -\int_0^{\frac{r}{\alpha}} F'(\tau - \sigma,\, \tau)\,d\sigma</mrow>
+            </md>
+            ersetzen, da <m>\Sigma\Sigma\varepsilon\varepsilon' F(\tau, \tau)</m> vernachlässigt werden darf. Man erhält dadurch
+            <md>
+                <mrow>P = \int_0^t d\tau\,\Sigma\Sigma\varepsilon\varepsilon' \int_0^{\frac{r}{\alpha}} F'(\tau - \sigma,\, \tau)\,d\sigma,</mrow>
+            </md>
+            oder wenn man die Ordnung der Integrationen umkehrt und <m>\tau + \sigma</m> für <m>\tau</m> setzt,
+            <md>
+                <mrow>P = \Sigma\Sigma\varepsilon\varepsilon' \int_0^{\frac{r}{\alpha}} d\sigma \int_{-\sigma}^{t - \sigma} d\tau\,F'(\tau,\, \tau + \sigma).</mrow>
+            </md>
+        </p>
+        <p>
+            Verwandelt man die Grenzen des innern Integrals in 0 und <m>t</m>, so wird dadurch an der obern Grenze der Ausdruck
+            <!-- page 292 (PDF 308) -->
+            <md>
+                <mrow>H(t) = \Sigma\Sigma\varepsilon\varepsilon' \int_0^{\frac{r}{\alpha}} d\sigma \int_{-\sigma}^{0} d\tau\,F'(t + \tau,\, t + \tau + \sigma)</mrow>
+            </md>
+            hinzugefügt, und an der untern Grenze der Werth dieses Ausdrucks für <m>t = 0</m> hinweggenommen. Man hat also
+            <md>
+                <mrow>P = \int_0^t d\tau\,\Sigma\Sigma\varepsilon\varepsilon' \int_0^{\frac{r}{\alpha}} d\sigma\,F'(\tau,\, \tau + \sigma) - H(t) + H(0).</mrow>
+            </md>
+        </p>
+        <p>
+            In diesem Ausdruck kann man <m>F'(\tau, \tau + \sigma)</m> durch <m>F'(\tau, \tau + \sigma) - F'(\tau, \tau)</m> ersetzen, da
+            <md>
+                <mrow>\Sigma\Sigma\varepsilon\varepsilon' \frac{r}{\alpha} F'(\tau,\, \tau)</mrow>
+            </md>
+            vernachlässigt werden darf. Man erhält dadurch als Factor von <m>\varepsilon\varepsilon'</m> einen Ausdruck, der sowohl mit <m>\varepsilon</m> als mit <m>\varepsilon'</m> sein Zeichen ändert, so dass sich bei den Summationen die Glieder nicht gegen einander aufheben, und unendlich kleine Bruchtheile der einzelnen Glieder vernachlässigt werden dürfen. Es ergiebt sich daher, indem man
+            <md>
+                <mrow>F'(\tau,\, \tau + \sigma) - F'(\tau,\, \tau) \text{ durch } \sigma\,\frac{dd'\left(\frac{1}{r}\right)}{d\tau\,d\tau}</mrow>
+            </md>
+            ersetzt und die Integration nach <m>\sigma</m> ausführt, bis auf einen zu vernachlässigenden Bruchtheil
+            <md>
+                <mrow>P = \int_0^t \Sigma\Sigma\varepsilon\varepsilon' \frac{rr}{2\alpha\alpha}\,\frac{dd'\left(\frac{1}{r}\right)}{d\tau\,d\tau}\,d\tau - H(t) + H(0).</mrow>
+            </md>
+        </p>
+        <p>
+            Es ist leicht zu sehen, dass <m>H(t)</m> und <m>H(0)</m> vernachlässigt werden dürfen; denn es ist
+            <md>
+                <mrow>F'(t + \tau,\, t + \tau + \sigma) = \frac{d\left(\frac{1}{r}\right)}{dt} + \frac{d^2\left(\frac{1}{r}\right)}{dt^2}\,\tau + \frac{dd'\left(\frac{1}{r}\right)}{dt\,dt}\,(\tau + \sigma) + \cdots,</mrow>
+            </md>
+            folglich:
+            <md>
+                <mrow>H(t) = \Sigma\Sigma\varepsilon\varepsilon'\left(\frac{rr}{2\alpha\alpha}\,\frac{d\left(\frac{1}{r}\right)}{dt} - \frac{r^3}{6\alpha^3}\,\frac{d^2\left(\frac{1}{r}\right)}{dt^2} + \frac{r^3}{6\alpha^3}\,\frac{dd'\left(\frac{1}{r}\right)}{dt\,dt} + \cdots\right).</mrow>
+            </md>
+            Hierin aber ist nur das erste Glied des Factors von <m>\varepsilon\varepsilon'</m> mit dem Factor in dem ersten Bestandtheile von <m>P</m> von<!-- The o of "von" is blotted on the page. --> gleicher Ordnung, und dieses liefert wegen der Summation nach <m>\varepsilon'</m> nur einen zu vernachlässigenden Bruchtheil desselben.
+        </p>
+        <p>
+            Der Werth von <m>P</m>, welcher sich aus unserer Theorie ergiebt, stimmt mit dem erfahrungsmässigen
+            <!-- page 293 (PDF 309) -->
+            <md>
+                <!-- No punctuation after d tau; a stray speck lies further right, level with the next line of text. -->
+                <mrow>P = \int_0^t \Sigma\Sigma\varepsilon\varepsilon' \frac{rr}{cc}\,\frac{dd'\left(\frac{1}{r}\right)}{d\tau\,d\tau}\,d\tau</mrow>
+            </md>
+            überein, wenn man <m>\alpha\alpha = \frac{1}{2}cc</m> annimmt.
+        </p>
+        <p>
+            Nach der Bestimmung von Weber und Kohlrausch ist
+            <md>
+                <mrow>c = 439450\cdot 10^6\,\frac{\text{Millimeter}}{\text{Secunde}},</mrow>
+            </md>
+            woraus sich <m>\alpha</m> zu 41949 geographischen Meilen in der Secunde ergiebt, während für die Lichtgeschwindigkeit von Busch aus Bradley's Aberrationsbeobachtungen 41994 Meilen, und von Fizeau durch directe Messung 41882 Meilen gefunden worden sind.
+        </p>
+    </section>
+
+    <!-- Original: a short centred rule; the note below, by the editor, is set in small type and signed "W." flush right on its last line. -->
+    <conclusion xml:id="ch14-editor-note">
+        <p>
+            Dieser Aufsatz wurde von Riemann der Königl. Gesellschaft der Wissenschaften zu Göttingen am 10. Februar 1858 überreicht, wie aus einer dem Titel des Manuscriptes hinzugefügten Bemerkung des damaligen Secretärs der Gesellschaft hervorgeht, später aber wieder zurückgezogen. Nachdem der Aufsatz nach Riemann's Tode veröffentlicht worden war, wurde er durch Clausius (<pubtitle>Poggendorff's Annalen</pubtitle> Bd. CXXXV p. 606) einer Kritik unterworfen, deren wesentlichster Einwand in Folgendem besteht:
+        </p>
+        <p>
+            Nach den Voraussetzungen hat die Summe:
+            <md>
+                <mrow>P = -\int_0^t \Sigma\Sigma\varepsilon\varepsilon' F\left(\tau - \frac{r}{\alpha},\, \tau\right) d\tau</mrow>
+            </md>
+            einen verschwindend kleinen Werth. Die Operation, vermöge deren später dafür ein nicht verschwindend kleiner Werth gefunden wird, muss daher einen Irrthum enthalten, den Clausius in der Ausführung einer unberechtigten Umkehrung der Integrationsfolge findet.
+        </p>
+        <p>
+            Der Einwand scheint mir begründet und ich bin mit Clausius der Meinung, dass Riemann sich denselben selbst gemacht und deshalb die Arbeit vor der Publication zurückgezogen hat.
+        </p>
+        <p>
+            Obwohl damit der wesentlichste Inhalt der Riemann'schen Deduction dahinfallen würde, habe ich mich doch zur Aufnahme dieses Aufsatzes in die vorliegende Sammlung entschlossen, weil ich nicht zu entscheiden wagte, ob er nicht doch noch Keime zu weiteren fruchtbaren Gedanken über diese höchst interessante Frage enthält.
+            <!-- Original: the signature "W." is set flush right on the last line of the note. -->
+            W.
+        </p>
+    </conclusion>
 </chapter>
