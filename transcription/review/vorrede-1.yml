@@ -1,0 +1,10 @@
+entry: vorrede-1
+decisions:
+  - pdf_page: 11
+    where: "page V, paragraph 'Obwohl die Vorlesungen ...', lines 3-5"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "At 300 dpi the connecting 'und über die' is spaced just like the titles around it (compare the tight 'Untersuchungen' and 'entschlossen' on the neighbouring lines), so the spaced type runs unbroken from 'über die Convergenz' to 'p = 3'. The single <em> and its comment match the page."
+summary: "The one finding (that 'und über die' on page V is in normal type) was rejected: the scan shows it spaced like the two titles, so the single emphasis is right. No changes to the entry."
