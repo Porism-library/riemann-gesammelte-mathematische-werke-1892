@@ -1,0 +1,23 @@
+entry: ch23
+decisions:
+  - pdf_page: 441
+    where: "§ II, paragraph 'Infatti, poichè ...', first line"
+    reviewers: []
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'divieni'
+    corrected: 'diviene'
+    prints: '"divieni"'
+    means: '"diviene"'
+    note: "the zoom shows 'divieni' clearly; the same sentence uses 'diviene' two lines later; the old As-printed comment was replaced by CORRECTED 1"
+  - pdf_page: 446
+    pdf_pages: [445, 446]
+    where: "top of PDF 446, 'Es ist demnach der asymptotische Werth ...'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: paragraph
+    note: "the line begins flush left with no indent, so it continues the paragraph '[Wird nun ...' from PDF 445; the two p elements are joined and the page comment now sits inside the paragraph"
+summary: "The reviewer's one finding (a paragraph wrongly split at the top of PDF 446) was right and is fixed. The misprint 'divieni' on PDF 441 that the transcriber noted is marked for correction to 'diviene'."
