@@ -27,11 +27,10 @@
             <md>
                 <mrow>\frac{1}{4\pi}\int\frac{\varrho'\,dx'\,dy'\,dz'}{\sqrt{(x-x')^2+(y-y')^2+(z-z')^2}},</mrow>
             </md>
-            wenn <m>\varrho'\,dx'\,dy'\,dz'</m> die Spannungselectricität des Elements <m>dx'\,dy'\,dz'</m> zur Zeit <m>t</m> bedeutet. Man hat dann
+            wenn <m>\varrho'\,dx'\,dy'\,dz'</m> die Spannungselectricität des Elements <m>dx'\,dy'\,dz'</m> zur Zeit <m>t</m> bedeutet. Man hat dann<fn xml:id="ch20-corrected-1">The original prints <m>dz^2</m> in the third denominator, an apparent misprint for <m>\partial z^2</m>. The other two terms of the equation have <m>\partial</m>, as does the same equation where it recurs in articles 2 and 3.</fn>
             <md>
-                <mrow>\frac{\partial^2 u}{\partial x^2}+\frac{\partial^2 u}{\partial y^2}+\frac{\partial^2 u}{dz^2} = -\varrho.</mrow>
+                <mrow>\frac{\partial^2 u}{\partial x^2}+\frac{\partial^2 u}{\partial y^2}+\frac{\partial^2 u}{\partial z^2} = -\varrho.</mrow>
             </md>
-            <!-- As printed: the third denominator is "d z^2" with an upright d, not ∂ as in the other two terms (∂z^2 is meant; the same equation on PDF 385 and 387 prints ∂z^2). -->
         </p>
         <p>
             Die hier anzuwendenden Gesetze für die Bewegungen der Electricität im Innern eines homogenen ponderabeln Körpers unter den erwähnten Umständen sind nun folgende:
@@ -164,6 +163,7 @@
             <md>
                 <mrow>= u_0+\frac{x}{a}(u_a-u_0).</mrow>
             </md>
+            <!-- The first u_0 is broken on the page (it looks like a v_0 with only a thin right stroke); read u_0, the value in the middle defined just above. -->
             Durch das Eindringen der Electricität ins Innere erhält die Spannungscurve die Form <m>B</m>. Für die Flächeneinheit ist die Gesammtmenge der geschiedenen Electricitäten gleich der Tangente ihrer Neigung in der Mitte
             <md>
                 <mrow>\left(\frac{\partial u}{\partial x}\right)_0,</mrow>
@@ -175,7 +175,7 @@
             also gleich der Spannungsdifferenz der Oberflächen.
         </p>
         <p>
-            Durch eine Entladung wird die Spannung in den Belegungen aufgehoben. Die vernichtete Spannung ist daher in den Belegungen <m>= u_a</m>, <m>u_{-\alpha}</m><!-- As printed: the second subscript is -α (Greek, compared at 600 dpi with the italic a of u_a beside it); u_{-a} is meant. -->, im Innern
+            Durch eine Entladung wird die Spannung in den Belegungen aufgehoben. Die vernichtete Spannung ist daher in den Belegungen <m>= u_a</m>, <m>u_{-a}</m><fn xml:id="ch20-corrected-2">The original prints <m>u_{-\alpha}</m>, an apparent misprint for <m>u_{-a}</m>. The two coatings are the surfaces <m>x = \pm a</m>, whose tensions article 4 writes with the subscripts <m>a</m> and <m>-a</m>; <m>\alpha</m> is the unit of time.</fn>, im Innern
             <md>
                 <mrow>= u_0+\frac{x}{a}(u_a-u_0),</mrow>
             </md>
@@ -187,6 +187,7 @@
             <md>
                 <mrow>= u-u_0-\frac{x}{a}(u_a-u_0),</mrow>
             </md>
+            <!-- Both u_0 here are broken on the page (the first looks like a v_0); read u_0, as in the displays around it. -->
             und für die Flächeneinheit der verborgene Rückstand
             <md>
                 <mrow>= \left(\frac{\partial u}{\partial x}\right)_0-\frac{1}{a}(u_a-u_0),</mrow>
@@ -376,7 +377,7 @@
             der Rückstand: <m>\left(\dfrac{\partial u}{\partial x}\right)_0 - \dfrac{u_a - u_{-a}}{2a} = \dfrac{e^a - e^{-a}}{a} - 2</m>,
         </p>
         <p>
-            die in der Zeiteinheit durchfliessende Menge:
+            die in der Zeiteinheit durchfliessende Menge<fn xml:id="ch20-reading-1">As printed, the bracket <m>\frac{\partial u}{\partial x}+\frac{\partial\varrho}{\partial x}</m> equals <m>e^a+e^{-a}</m> by the expressions for <m>u</m> and <m>\varrho</m> just above, not <m>-(e^a+e^{-a})</m>. Probably a minus sign before the bracket has been lost (by article 2 the current equals the electromotive force <m>-\frac{\partial u}{\partial x}-\beta\beta\frac{\partial\varrho}{\partial x}</m>, with <m>\beta\beta = 1</m> here); the text is left as printed. <url href="https://github.com/Porism-library/riemann-gesammelte-mathematische-werke-1892/issues/27" visual="the question on GitHub">See the question on GitHub</url></fn>:
             <md>
                 <mrow>= \left(\frac{\partial u}{\partial x}+\frac{\partial\varrho}{\partial x}\right) = -(e^a+e^{-a}),</mrow>
             </md>
