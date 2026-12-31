@@ -162,7 +162,7 @@
             </md>
         </p>
         <p>
-            Betrachtet man <m>X</m> und <m>X'</m> als unabhängige Variable und stellt die Bedingungen dafür auf, das<!-- As printed: "das"; "dass" is meant. --> <m>ds</m> und <m>ds'</m> vollständige Differentiale sind, so findet sich
+            Betrachtet man <m>X</m> und <m>X'</m> als unabhängige Variable und stellt die Bedingungen dafür auf, dass<fn xml:id="ch17-corrected-1">The original prints <q>das</q>, an apparent typo for <q>dass</q>.</fn> <m>ds</m> und <m>ds'</m> vollständige Differentiale sind, so findet sich
             <md>
                 \frac{\partial\eta}{\partial X'} = 0,\ \frac{\partial\eta'}{\partial X} = 0,
             </md>
@@ -416,7 +416,7 @@
                 <mrow>\amp\text{für } t = a \amp \amp \log\frac{du}{dt} = \left(\frac{n}{2} - 1\right)\log(t - a) + \text{f. c.},</mrow>
                 <mrow>\amp\text{,,}\ \ t = b \amp \amp \log\frac{du}{dt} = \left(\frac{n}{2} - 1\right)\log(t - b) + \text{f. c.},</mrow>
                 <mrow>\amp\text{,,}\ \ t = c \amp \amp \log\frac{du}{dt} = \left(\frac{m}{2} - 1\right)\log(t - c) + \text{f. c.},</mrow>
-                <mrow>\amp\text{,,}\ \ t = e \amp \amp u = \sqrt{\frac{A\alpha}{2\pi}}\log(t - c) + \text{f. c.}<!-- As printed: "log(t - c)" in the row t = e; the same formula below has "log(t - e)", which is meant. The letter may be a worn e, but it shows as c at 600 dpi. --></mrow>
+                <mrow>\amp\text{,,}\ \ t = e \amp \amp u = \sqrt{\frac{A\alpha}{2\pi}}\log(t - e) + \text{f. c.}</mrow>
             </md>
         </p>
         <p>
@@ -563,9 +563,9 @@
             <md>
                 \eta_1 = e^{\theta_1 i}\frac{H - \alpha_1}{1 + \alpha_1' H}
             </md>
-            ist, und wir erhalten zwei Functionen <m>k_1' = \sqrt{\frac{dv}{d\eta_1}}</m> und <m>k_2' = \eta_1\sqrt{\frac{dv}{d\eta_1}}</m>, die particuläre Integrale der Differentialgleichung <xref ref="ch17-eq-15" text="custom">(15)</xref> sind. Folglich haben wir
+            ist, und wir erhalten zwei Functionen <m>k_1' = \sqrt{\frac{dv}{d\eta_1}}</m> und <m>k_2' = \eta_1\sqrt{\frac{dv}{d\eta_1}}</m>, die particuläre Integrale der Differentialgleichung <xref ref="ch17-eq-15" text="custom">(15)</xref> sind. Folglich haben wir<fn xml:id="ch17-corrected-2">The original prints <m>k_1</m> in the denominator on the right, an apparent misprint for <m>k_1'</m>. The right side is the invariant of equation <xref ref="ch17-eq-15" text="custom">(15)</xref> formed with its particular integral <m>k_1'</m>, as in the next paragraph, where the same quotient is written with <m>k_1'</m> twice.</fn>
             <md>
-                \frac{1}{k}\frac{d^2 k}{dv^2} = \frac{1}{k_1}\frac{d^2 k_1'}{dv^2}.<!-- As printed: "k_1" without a prime in the denominator on the right; "k_1'" is presumably meant. -->
+                \frac{1}{k}\frac{d^2 k}{dv^2} = \frac{1}{k_1'}\frac{d^2 k_1'}{dv^2}.
             </md>
         </p>
         <p>
@@ -648,11 +648,11 @@
                 <mrow>\left(\frac{du}{d\log\eta}\right)^2 d\log\eta \amp = \frac{dt}{(t - b)(t - c)}.</mrow>
             </md>
             <!-- page 322 (PDF 338) -->
-            Folglich
+            Folglich<fn xml:id="ch17-corrected-3">The original prints <m>(t' - c)^{-\beta}</m>, an apparent misprint for <m>(t' - b)^{-\beta}</m>. With <m>\eta = (t - b)^{\beta}(t - c)^{\gamma}</m>, the term is <m>1/\eta'</m> written out, as in the line above and in both lines for <m>z</m>.</fn>
             <md>
                 <mrow>x \amp = -i\int \frac{dt}{(t - b)(t - c)} + i\int \frac{dt'}{(t' - b)(t' - c)}, \notag</mrow>
                 <mrow>y \amp = -\frac{i}{2}\int \frac{(t - b)^{\beta}(t - c)^{\gamma} - (t - b)^{-\beta}(t - c)^{-\gamma}}{(t - b)(t - c)}\, dt \notag</mrow>
-                <mrow xml:id="ch17-eq-b">\amp \quad + \frac{i}{2}\int \frac{(t' - b)^{\beta}(t' - c)^{\gamma} - (t' - c)^{-\beta}(t' - c)^{-\gamma}}{(t' - b)(t' - c)}\, dt', \tag{b}<!-- As printed: "(t' - c)^{-\beta}" in the numerator; "(t' - b)^{-\beta}" is meant (compare the line above and the formula for z). Checked at 600 dpi. --></mrow>
+                <mrow xml:id="ch17-eq-b">\amp \quad + \frac{i}{2}\int \frac{(t' - b)^{\beta}(t' - c)^{\gamma} - (t' - b)^{-\beta}(t' - c)^{-\gamma}}{(t' - b)(t' - c)}\, dt', \tag{b}</mrow>
                 <mrow>z \amp = -\frac{1}{2}\int \frac{(t - b)^{\beta}(t - c)^{\gamma} + (t - b)^{-\beta}(t - c)^{-\gamma}}{(t - b)(t - c)}\, dt \notag</mrow>
                 <mrow>\amp \quad - \frac{1}{2}\int \frac{(t' - b)^{\beta}(t' - c)^{\gamma} + (t' - b)^{-\beta}(t' - c)^{-\gamma}}{(t' - b)(t' - c)}\, dt'. \notag</mrow>
             </md>
@@ -688,7 +688,7 @@
         </p>
         <!-- page 323 (PDF 339) -->
         <p>
-            Die Functionen <m>k_1 = \sqrt{\frac{dv}{d\eta}}</m> und <m>k_2 = \eta\sqrt{\frac{dv}{d\eta}}</m> werden nur für die drei Sectoren unstetig, wenn man <m>\frac{dv}{d\eta} = \varphi(t)</m> nimmt. Und zwar ist die Unstetigkeit von <m>k_1</m> der Art, dass
+            Die Functionen <m>k_1 = \sqrt{\frac{dv}{d\eta}}</m> und <m>k_2 = \eta\sqrt{\frac{dv}{d\eta}}</m> werden nur für die drei Sectoren unstetig, wenn man <m>\frac{dv}{dt} = \varphi(t)</m><fn xml:id="ch17-corrected-4">The original prints <m>\frac{dv}{d\eta}</m>, an apparent misprint for <m>\frac{dv}{dt}</m>. With <m>k_1 = \sqrt{dv/d\eta}</m> and <m>k_2 = \eta k_1</m>, equation <xref ref="ch17-eq-c" text="custom">(c)</xref> gives <m>k_1^2\, d\eta/dt = dv/dt = \varphi(t)</m>, and only this choice gives the stated exponents of <m>k_1</m> at <m>t = 0, \infty, 1</m>.</fn> nimmt. Und zwar ist die Unstetigkeit von <m>k_1</m> der Art, dass
             <md>
                 <mrow>\amp\text{für } t = 0 \amp \amp t^{-\frac{1}{2} + \frac{\alpha}{2}} k_1,</mrow>
                 <mrow>\amp\text{für } t = \infty \amp \amp t^{-\frac{3}{2} - \frac{\beta}{2}} k_1,</mrow>
@@ -835,9 +835,9 @@
             Man kann die gesuchte Minimalfläche über ihre ursprüngliche Begrenzung dadurch stetig fortsetzen, dass man sie um jede ihrer Grenzlinien als Drehungsaxe um <m>180^{\circ}</m> dreht. Längs einer solchen Grenzlinie haben dann die ursprüngliche Fläche und die Fortsetzung gemeinschaftliche Normalen. Wiederholt man die Construction an den neuen Flächentheilen, so lässt sich die ursprüngliche Fläche beliebig weit fortsetzen. Welche Fortsetzung man aber auch betrachte, immer bildet sie sich auf der Kugel in einem der sechs congruenten Vierecke ab. Und zwar haben die Abbildungen von zwei Flächentheilen eine Seite gemein oder sie liegen einander gegenüber, je nachdem die Flächentheile selbst in einer Grenzlinie an einander stossen oder an gegenüberliegenden Grenzlinien eines mittleren Flächentheils gelegen sind. In dem letzteren Falle können die betreffenden Flächentheile durch parallele Verschiebung zur Deckung gebracht werden. Daher muss <m>\left(\frac{du}{d\log\eta}\right)^2</m> unverändert bleiben, wenn <m>\eta</m> mit <m>-\frac{1}{\eta}</m> vertauscht wird.
         </p>
         <p>
-            Legt man den Pol <m>(\eta = 0)</m> in den Mittelpunkt eines Vierecks, den Anfangsmeridian durch die Mitte einer Seite, so ist für die Eckpunkte dieses Vierecks
+            Legt man den Pol <m>(\eta = 0)</m> in den Mittelpunkt eines Vierecks, den Anfangsmeridian durch die Mitte einer Seite, so ist für die Eckpunkte dieses Vierecks<fn xml:id="ch17-corrected-5">The original prints <m>c^{\pm\frac{3\pi i}{4}}</m>, an apparent misprint for <m>e^{\pm\frac{3\pi i}{4}}</m>. The four corners of the regular quadrilateral lie at equal distance from the pole at the arguments <m>\pm\pi/4</m> and <m>\pm 3\pi/4</m>, so the factor is an exponential, as in the first term.</fn>
             <md>
-                \eta = \operatorname{tg}\frac{c}{2} e^{\pm\frac{\pi i}{4}}, \quad \operatorname{tg}\frac{c}{2} c^{\pm\frac{3\pi i}{4}}<!-- As printed: the base of the second exponential is "c" (no eye, checked at 600 dpi); "e" is meant, as in the first. -->
+                \eta = \operatorname{tg}\frac{c}{2} e^{\pm\frac{\pi i}{4}}, \quad \operatorname{tg}\frac{c}{2} e^{\pm\frac{3\pi i}{4}}
             </md>
             und
             <md>
@@ -1136,7 +1136,7 @@
         <paragraphs xml:id="ch17-anm-4">
             <title>(4)</title>
             <p>
-                (Zu <xref ref="ch17-art-14" text="custom">Seite 320</xref>.) Der Schlüssel zu <xref ref="ch17-art-14" text="custom">Art. 14</xref> ist in den Entwicklungen des Fragments XXV<!-- XREF: probably ch26, the fragment on the conformal mapping of figures bounded by circular arcs, numbered XXVI in this volume; the page prints "XXV", and ch25 is "Verbreitung der Wärme im Ellipsoid" --> zu suchen. Es handelt sich bei der Bestimmung von <m>\eta</m> als Function von <m>t</m> um die conforme Abbildung einer von Kreisbogen begrenzten Figur in der <m>\eta</m>-Ebene auf die positive <m>t</m>-Halbebene.
+                (Zu <xref ref="ch17-art-14" text="custom">Seite 320</xref>.) Der Schlüssel zu <xref ref="ch17-art-14" text="custom">Art. 14</xref> ist in den Entwicklungen des Fragments XXVI<fn xml:id="ch17-corrected-6">The original prints <q>XXV</q>, an apparent typo for <q>XXVI</q>. In this volume XXV is <q>Verbreitung der Wärme im Ellipsoid</q>; the conformal mapping of figures bounded by circular arcs is fragment XXVI.</fn><!-- XREF: ch26, XXVI --> zu suchen. Es handelt sich bei der Bestimmung von <m>\eta</m> als Function von <m>t</m> um die conforme Abbildung einer von Kreisbogen begrenzten Figur in der <m>\eta</m>-Ebene auf die positive <m>t</m>-Halbebene.
             </p>
             <p>
                 Setzt man
@@ -1225,7 +1225,7 @@
                 <md>
                     l_0 = \frac{15}{16}\alpha_0,
                 </md>
-                und die beiden nächsten Potenzen von <m>\tau</m> ergeben
+                und die beiden nächsten Potenzen von <m>\tau</m> ergeben<fn xml:id="ch17-reading-1">In the first of these two equations the original clearly prints <m>\frac{7}{16}</m> as the coefficient of <m>\alpha_0</m> (the <m>a_0</m> of <m>f</m>). Comparing the coefficients of <m>\tau</m> in equation (7) gives <m>c_1(l_0 + \frac{1}{16}a_0) + c_0(l_1 - \frac{9}{16}a_1) = 0</m>, so <m>\frac{1}{16}</m> seems to be meant. We keep the printed value. <url href="https://github.com/Porism-library/riemann-gesammelte-mathematische-werke-1892/issues/22" visual="the question on GitHub">See the question on GitHub</url></fn>
                 <md>
                     <mrow>c_1\left(l_0 + \frac{7}{16}\alpha_0\right) + c_0\left(l_1 - \frac{9}{16}\alpha_1\right) \amp = 0</mrow>
                     <mrow>c_1\left(l_1 - \frac{1}{16}\alpha_1\right) + c_0\left(l_2 - \frac{3}{16}\alpha_2\right) \amp = 0,</mrow>

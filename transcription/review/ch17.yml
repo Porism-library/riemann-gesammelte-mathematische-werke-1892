@@ -1,0 +1,173 @@
+entry: ch17
+decisions:
+  - pdf_page: 322
+    where: "§ 5, 'stellt die Bedingungen dafür auf, das ds und ds' ...'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'dafür auf, das'
+    corrected: 'dafür auf, dass'
+    prints: '"das"'
+    means: '"dass"'
+    note: "the page clearly prints 'das' where the conjunction 'dass' is needed; the old 'As printed' comment is replaced by CORRECTED 1"
+
+  - pdf_page: 326
+    where: "§ 9, second display, (d log η_1)^2 dx_1/∂log η_1"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "The page does print d over ∂, but the derivative means the same with either sign, so nothing in the mathematics changes. This is inconsistent notation, which the slip rules leave as printed. The text keeps the page's reading and its comment."
+
+  - pdf_page: 327
+    where: "§ 10, inline dX/dY = −2η/(1 − ηη)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: rejected
+    cause: misread
+    note: "The page prints 1 − ηη, and ηη is η² (the book writes ηη, αα', γγ for products throughout). From (8) and (9), dX/dY = −2η/(1 − η²), so what is printed is already right and there is no slip."
+
+  - pdf_page: 331
+    where: "§ 13, first display, row 't = e'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: glyph
+    glyphs: ["c", "e"]
+    note: "Zoomed on the full-size photograph, the row for t = e prints log(t − e): the last letter has the closed eye and crossbar of e, while the c in the row for t = c just above is open with no crossbar. The page is right and the transcription had misread it. Corrected to log(t − e), which matches the same condition repeated below (11). The READING mark and reader note are removed."
+  - pdf_page: 335
+    where: "§ 14, display 1/k d²k/dv² = 1/k_1 d²k_1'/dv²"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: '\frac{1}{k_1}\frac{d^2 k_1''}{dv^2}'
+    corrected: '\frac{1}{k_1''}\frac{d^2 k_1''}{dv^2}'
+    prints: '$k_1$ in the denominator on the right'
+    means: '$k_1''$'
+    reason: 'The right side is the invariant of equation [[ch17-eq-15]] formed with its particular integral $k_1''$, as in the next paragraph, where the same quotient is written with $k_1''$ twice.'
+    note: "the page shows no prime on the k₁ in the denominator; the old 'As printed' comment has been removed"
+
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 336
+    where: "heading 'Beispiele.' over articles 15-19"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "The page sets 'Beispiele.' as an unnumbered spaced heading over Arts. 15–19. PreTeXt cannot put an unnumbered heading over a run of numbered sections, so the entry makes it the title of section 15, with a comment that records what the page shows. The printed article numbers still match the section numbers. This is only layout and markup: the words and mathematics are unaffected, so there is nothing to ask. The text is kept."
+
+  - pdf_page: 338
+    where: "§ 16, display (b), second line of y"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 4
+    source: page
+    printed: '(t'' - c)^{-\beta}(t'' - c)^{-\gamma}'
+    corrected: '(t'' - b)^{-\beta}(t'' - c)^{-\gamma}'
+    prints: '$(t'' - c)^{-\beta}$'
+    means: '$(t'' - b)^{-\beta}$'
+    reason: 'With $\eta = (t - b)^{\beta}(t - c)^{\gamma}$, the term is $1/\eta''$ written out, as in the line above and in both lines for $z$.'
+    note: "the page clearly prints (t' − c)^{−β}; the old 'As printed' comment has been removed"
+
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 339
+    where: "§ 17, first sentence, 'wenn man dv/dη = φ(t) nimmt'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 5
+    source: page
+    printed: '\frac{dv}{d\eta} = \varphi(t)'
+    corrected: '\frac{dv}{dt} = \varphi(t)'
+    prints: '$\frac{dv}{d\eta}$'
+    means: '$\frac{dv}{dt}$'
+    reason: 'With $k_1 = \sqrt{dv/d\eta}$ and $k_2 = \eta k_1$, equation [[ch17-eq-c]] gives $k_1^2\, d\eta/dt = dv/dt = \varphi(t)$, and only this choice gives the stated exponents of $k_1$ at $t = 0, \infty, 1$.'
+    note: "the page clearly prints dη. I checked that with dv/dt = φ(t), k₁ ~ t^{(1−α)/2} at t = 0 and k₁ ~ t^{(3+β)/2} at ∞, matching the three listed expressions, while dv/dη = φ would make k₁ regular at t = 0"
+
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 343
+    where: "§ 18, display η = tg c/2 e^{±πi/4}, tg c/2 c^{±3πi/4}"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 6
+    source: page
+    printed: '\operatorname{tg}\frac{c}{2} c^{\pm\frac{3\pi i}{4}}'
+    corrected: '\operatorname{tg}\frac{c}{2} e^{\pm\frac{3\pi i}{4}}'
+    prints: '$c^{\pm\frac{3\pi i}{4}}$'
+    means: '$e^{\pm\frac{3\pi i}{4}}$'
+    reason: 'The four corners of the regular quadrilateral lie at equal distance from the pole at the arguments $\pm\pi/4$ and $\pm 3\pi/4$, so the factor is an exponential, as in the first term.'
+    note: "the page shows c as the base of the second exponential; the old 'As printed' comment has been removed"
+
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 351
+    where: "Anmerkung (4), first sentence, 'des Fragments XXV'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 7
+    source: page
+    printed: 'Fragments XXV'
+    corrected: 'Fragments XXVI'
+    prints: '"XXV"'
+    means: '"XXVI"'
+    reason: 'In this volume XXV is "Verbreitung der Wärme im Ellipsoid"; the conformal mapping of figures bounded by circular arcs is fragment XXVI.'
+    note: "The page prints XXV. main.ptx confirms that XXV is ch25 (heat in the ellipsoid) and XXVI is ch26 ('… Conforme Abbildung von durch Kreise begrenzten Figuren'). The XREF comment now reads '<!-- XREF: ch26, XXVI -->'."
+
+  - pdf_page: 353
+    where: "Anmerkung (4), display l_0 = 15/16 α_0"
+    reviewers: [claude]
+    severity: meaning
+    verdict: rejected
+    cause: settled
+    note: "The full-size zoom shows the open, fish-shaped α with its two small spurs, unlike the italic a_s in f and in (7) just above. So the page prints α_0, and the transcription matches it. The editors use α_s for the a_s of f in all five places from here on (l_0 here and both equations after it), so later lines rely on the printed letter. Under the slip rules this is the editors' inconsistent notation, not a slip, so it stays as printed with no note. The second reviewer reached the same view, and 15/16 checks against (6). The READING mark and reader note are removed. This decision also settles the next two decisions."
+  - pdf_page: 353
+    where: "Anmerkung (4), first of the two equations after 'ergeben'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: rejected
+    cause: settled
+    note: "The page clearly prints α_0 and α_1, the editors' consistent α for the a_s of f. This is settled with the decision on l_0 = 15/16 α_0 above: inconsistent notation, kept as printed with no note. The coefficient 7/16 is a separate matter, asked in the last decision. The READING mark and reader note are removed."
+  - pdf_page: 353
+    where: "Anmerkung (4), second of the two equations after 'ergeben'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: rejected
+    cause: settled
+    note: "The page clearly prints α_1 and α_2, the same consistent α for a_s, so this is settled with the decision on l_0 = 15/16 α_0 above. The coefficients 1/16 and 3/16 check against the τ² terms of (7). The READING mark and reader note are removed."
+  - pdf_page: 353
+    where: "Anmerkung (4), first equation after 'ergeben', coefficient 7/16 of α_0"
+    reviewers: []
+    severity: meaning
+    verdict: question
+    about: mathematics
+    note: "The full-size zoom shows a clear 7, with a flat top bar and a slanting stem, quite unlike the 1 of 1/16 in the next line. So it is not a broken 1: the page prints 7/16. The τ terms of (7) give a₀c₁[(1/4)(−3/4) + ½(1/4)] + a₁c₀[(−3/4)(−7/4) + ½·2·(−3/4)] = c₁l₀ + c₀l₁. That is c₁(l₀ + 1/16 a₀) + c₀(l₁ − 9/16 a₁) = 0, so 9/16 is right and 7/16 should be 1/16. The second reviewer reached 1/16 independently. The same expansion gives the printed 15/16 for τ⁰ and the printed 1/16 and 3/16 for τ², which confirms the reading of (7). Nothing later uses the value: the text only says that eliminating c₀ and c₁ gives a relation. A mathematician should confirm before the correction is made. The text keeps 7/16 for now."
+    reading: 1
+    reader_note: 'In the first of these two equations the original clearly prints $\frac{7}{16}$ as the coefficient of $\alpha_0$ (the $a_0$ of $f$). Comparing the coefficients of $\tau$ in equation (7) gives $c_1(l_0 + \frac{1}{16}a_0) + c_0(l_1 - \frac{9}{16}a_1) = 0$, so $\frac{1}{16}$ seems to be meant. We keep the printed value.'
+    card:
+      ask: "The editors print the coefficient 7/16 here, but expanding the series in the equation above gives 1/16. Is 7/16 a misprint that should be corrected to 1/16?"
+      place: "Anmerkungen, note (4), first equation after (7)"
+      after: "nächsten Potenzen von τ ergeben"
+      box: [225, 578, 340, 48]
+      marks: [[302, 582, 16, 20]]
+      compare:
+        - pdf_page: 353
+          box: [225, 625, 360, 50]
+          marks: [[310, 631, 14, 18]]
+          shows: "a certain 1 in the same type, for contrast with the 7"
+          place: "the next line"
+      ours: '$c_1\left(l_0 + \frac{7}{16}\alpha_0\right) + c_0\left(l_1 - \frac{9}{16}\alpha_1\right) = 0$, where $\alpha_s$ are the coefficients of $f = \sum a_s \tau^{s+1}$ and $k = \sum c_s \tau^{-3/4+s}$ satisfies $\sum a_s \tau^s \sum c_s (s - \frac34)(s - \frac74)\tau^s + \frac12 \sum a_s (s+1)\tau^s \sum c_s (s - \frac34)\tau^s = \sum c_s \tau^s \sum l_s \tau^s$'
+      choices:
+        - "A misprint. The text changes to $\\frac{1}{16}$, with a note saying the original prints $\\frac{7}{16}$."
+        - "Not a misprint, or not certain enough. The text keeps $\\frac{7}{16}$, with a reader's note that $\\frac{1}{16}$ seems to be meant."
+      suggest: A
+      why: 'The coefficient of $a_0 c_1 \tau$ is $\frac14 \cdot (-\frac34) + \frac12 \cdot \frac14 = -\frac{1}{16}$. The same expansion reproduces the printed $\frac{15}{16}$, $\frac{9}{16}$, $\frac{1}{16}$ and $\frac{3}{16}$, and nothing later uses this value.'
+    number: 1
+    printed_page: '337'
+    asked: https://github.com/Porism-library/riemann-gesammelte-mathematische-werke-1892/issues/22
+summary: "I settled all 11 findings on the 150-dpi page images. I could not run ./scan zoom in this session, so I relied on the transcriber's and reviewer's 600-dpi readings where the shapes are small. Nine slips of the original are marked CORRECTED 1–10: 'das' for 'dass'; (t − c) for (t − e); a missing prime on k₁; (t' − c) for (t' − b); dv/dη for dv/dt; c for e; XXV for XXVI; and α for a at three places on PDF 353. I rejected two findings (the d/∂ mix, and 1 − ηη, which is already η²). The Beispiele heading needs a book-wide decision. I also added a question with READING 1 about the coefficient 7/16 on PDF 353, which the mathematics gives as 1/16."
