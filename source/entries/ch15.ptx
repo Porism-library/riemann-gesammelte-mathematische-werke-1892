@@ -1,8 +1,99 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: XV. Beweis des Satzes, dass eine einwerthige mehr als 2nfach periodische Function von n Veränderlichen unmöglich ist -->
 <chapter xml:id="ch15" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Beweis des Satzes, dass eine einwerthige mehr als 2nfach periodische Function von n Veränderlichen unmöglich ist</title>
+    <title>Beweis des Satzes, dass eine einwerthige mehr als <m>2n</m>fach periodische Function von <m>n</m> Veränderlichen unmöglich ist</title>
+    <!-- The short title is the running head the original prints on pages 295-297. -->
+    <shorttitle>Beweis des Satzes, dass eine einwerthige etc.</shorttitle>
+    <!-- page 294 (PDF 310) -->
+    <!-- No byline: an extract from Riemann's own letter, in his collected works. -->
+    <!-- The greatest common divisors theta_1, theta_2 (PDF 312) are printed with the closed, upright-looking theta, not the script form used for the theta function; written \theta. -->
     <p>
-        Not yet transcribed (printed pages 294-297).
+        (Auszug aus einem Schreiben Riemann's an Herrn Weierstrass.)
+    </p>
+    <p>
+        (Aus <pubtitle>Borchardt's Journal für reine und angewandte Mathematik</pubtitle>, Bd. 71.)
+    </p>
+    <p>
+        <ellipsis/> Den Beweis des Satzes, auf welchen Sie neulich die Unterhaltung lenkten, dass eine einwerthige mehr als <m>2n</m>fach periodische Function von <m>n</m> Veränderlichen unmöglich ist, habe ich im Gespräch wohl nicht ganz klar ausgedrückt, auch nur die Grundgedanken angegeben; ich<!-- The page shows a speck after "ich" at the line end: noise. --> theile ihn Ihnen daher hier noch einmal mit.
+    </p>
+    <p>
+        Es sei <m>f</m> eine <m>2n</m>fach periodische Function von <m>n</m> Veränderlichen <m>x_1, x_2, \ldots, x_n</m> und <mdash/> ich darf wohl meine Ihnen bekannten Benennungen gebrauchen <mdash/> der Periodicitätsmodul von <m>x_{\nu}</m> für die <m>\mu</m>te Periode <m>a_{\mu}^{\nu}</m>. Es lassen sich dann bekanntlich die Grössen <m>x</m> in die Form
+        <md>
+            <mrow>x_{\nu} = \sum_{\mu=1}^{\mu=2n} a_{\mu}^{\nu} \xi_{\mu} \quad \text{für } \nu = 1, 2, \ldots, n</mrow>
+        </md>
+        setzen<!-- Original: footnote *) --><fn>Dies ist nicht immer der Fall, sondern nur, wenn die <m>2n</m> Gleichungen, durch welche die Grössen <m>\xi</m> bestimmt werden, von einander unabhängig sind; die Ausnahmen sind aber leicht zu behandeln.</fn>, so dass die Grössen <m>\xi</m> reell sind. Lässt man nun die Grössen <m>\xi</m> die Werthe von 0 bis 1 mit Ausschluss eines von diesen Grenzwerthen durchlaufen, so hat das dadurch entstehende <m>2n</m>fach ausgedehnte Grössengebiet die Eigenschaft, dass jedes System von Werthen der <m>n</m> Veränderlichen einem und nur einem Werthsysteme innerhalb dieses Grössengebiets nach den <m>2n</m> Modulsystemen<!-- The page shows a speck over the u of "Modulsystemen": noise. --> congruent ist. Ich werde, um mich später kürzer ausdrücken zu können, dieses Gebiet <q><term>das bei diesen <m>2n</m> Modulsystemen periodisch sich wiederholende Grössengebiet</term></q><!-- The page shows a speck over the o of "wiederholende", like an accent: noise. --> nennen.
+    </p>
+    <p>
+        Hat die Function nun noch ein <m>(2n + 1)</m>tes Modulsystem, welches sich nicht aus den <m>2n</m> ersten Modulsystemen zusammensetzen lässt, so
+        <!-- page 295 (PDF 311) -->
+        kann man die einem Grössensysteme nach diesem Modulsysteme congruenten Grössensysteme auf innerhalb dieses Gebiets liegende nach den <m>2n</m> ersten Modulsystemen ihnen congruente zurückführen und dadurch offenbar beliebig viele innerhalb dieses Gebiets liegende und nach den <m>2n + 1</m> Modulsystemen einander congruente Grössensysteme erhalten, wenn nicht zwei von den nach dem <m>(2n + 1)</m>ten Modulsysteme congruente Grössensysteme auch nach den <m>2n</m> ersten Modulsystemen congruent sind. In diesem Falle würden zwischen den <m>2n + 1</m> Modulsystemen <m>n</m> Gleichungen von der Form
+        <md>
+            <mrow>\sum_{\mu=1}^{\mu=2n+1} a_{\mu}^{\nu} m_{\mu} = 0,</mrow>
+        </md>
+        worin die Grössen <m>m</m> ganze Zahlen wären, stattfinden, und folglich, wie ich später zeigen werde, die <m>2n + 1</m> Modulsysteme sich aus <m>2n</m> Modulsystemen zusammensetzen lassen.
+    </p>
+    <p>
+        Man theile nun für jede der Grössen <m>\xi</m> die Strecke von 0 bis 1 in <m>q</m> gleiche Theile, wodurch das bei den <m>2n</m> ersten Modulsystemen periodisch wiederkehrende Gebiet in <m>q^{2n}</m> Gebiete zerfällt, in deren jedem sich die Grössen <m>\xi</m> nur um <m>\frac{1}{q}</m> ändern. Offenbar müssen dann von mehr als <m>q^{2n}</m> nach den <m>2n + 1</m> Modulsystemen einander congruenten und in jenem Gebiete liegenden Grössensystemen nothwendig zwei in dasselbe Theilgebiet fallen, so dass sich die Werthe derselben Grösse <m>\xi</m> in beiden keinenfalls um mehr als <m>\frac{1}{q}</m> von einander unterscheiden. Die Function bleibt also dann ungeändert, während keine der Grössen <m>\xi</m> um mehr als <m>\frac{1}{q}</m> geändert wird, und ist folglich, da <m>q</m> beliebig gross genommen werden kann, wenn sie stetig ist, eine Function von weniger als <m>n</m> linearen Ausdrücken der Grössen <m>x</m>.
+    </p>
+    <p>
+        Es ist nun noch zu zeigen, dass sich <m>2n + 1</m> Modulsysteme, zwischen denen die <m>n</m> Gleichungen
+        <md>
+            <mrow>\sum_{\mu=1}^{\mu=2n+1} a_{\mu}^{\nu} m_{\mu} = 0</mrow>
+        </md>
+        stattfinden, aus <m>2n</m> Modulsystemen zusammensetzen lassen.
+    </p>
+    <p>
+        Man kann zunächst leicht beweisen, dass sich zu einem Modulsysteme
+        <md>
+            <mrow>\sum_{\mu=1}^{\mu=2n} a_{\mu}^{\nu} m_{\mu} = b_1^{\nu},</mrow>
+        </md>
+        worin die Grössen <m>m</m> ganze Zahlen ohne gemeinschaftlichen Theiler sind, immer <m>2n-1</m> andere Modulsysteme <m>b_2, b_3, \ldots, b_{2n}</m> so finden lassen,
+        <!-- page 296 (PDF 312) -->
+        dass Congruenz nach den Modulsystemen <m>a</m> mit Congruenz nach den Modulsystemen <m>b</m> identisch ist. Es seien <m>\theta_1</m> der grösste gemeinschaftliche Theiler von <m>m_1</m> und <m>m_2</m> und <m>\alpha</m>, <m>\beta</m> zwei der Gleichung
+        <md>
+            <mrow>\beta m_1 - \alpha m_2 = \theta_1</mrow>
+        </md>
+        genügende ganze Zahlen. Setzt man dann
+        <md>
+            <mrow>a_1^{\nu} m_1 + a_2^{\nu} m_2 = c_1^{\nu} \theta_1</mrow>
+        </md>
+        und
+        <md>
+            <mrow>\alpha a_1^{\nu} + \beta a_2^{\nu} = b_{2n}^{\nu},</mrow>
+        </md>
+        so hat man
+        <md>
+            <mrow>a_1^{\nu} = \beta c_1^{\nu} - \frac{m_2}{\theta_1} b_{2n}^{\nu}, \quad a_2^{\nu} = - \alpha c_1^{\nu} + \frac{m_1}{\theta_1} b_{2n}^{\nu}.</mrow>
+        </md>
+        <!-- The closing full stop of this display is printed raised, like a centred dot. -->
+        Es lassen sich also auch umgekehrt die Modulsysteme <m>a_1</m> und <m>a_2</m> aus den Modulsystemen <m>b_{2n}</m> und <m>c_1</m> zusammensetzen, und folglich ist Congruenz nach jenen mit Congruenz nach diesen gleichbedeutend. Man kann daher die Modulsysteme <m>a_1</m> und <m>a_2</m> durch die Modulsysteme <m>c_1</m> und <m>b_{2n}</m> ersetzen. Auf dieselbe Weise kann man nun, wenn <m>\theta_2</m> der grösste gemeinschaftliche Theiler von <m>\theta_1</m> und <m>m_2</m><!-- As printed: m_2; the display below (m_3 a_3) requires m_3. --> ist, die Modulsysteme <m>c_1</m> und <m>a_3</m><!-- The subscript is an old-style 3 that looks like 8 at this size; read 3, as in m_3 a_3 of the display below. --> durch das Modulsystem
+        <md>
+            <mrow>\frac{1}{\theta_2} (\theta_1 c_1^{\nu} + m_3 a_3^{\nu}) = c_2^{\nu}</mrow>
+        </md>
+        und durch ein Modulsystem <m>b_{2n-1}</m> ersetzen. Durch Fortsetzung dieses Verfahrens erhält man offenbar den zu beweisenden Satz. Der Inhalt des periodisch sich wiederholenden Gebiets ist für die neuen Modulsysteme <m>b</m> derselbe wie für die alten.
+    </p>
+    <p>
+        Mit Hülfe dieses Satzes lassen sich in den <m>n</m> Gleichungen
+        <md>
+            <mrow>\sum_{1}^{2n+1} a_{\mu}^{\nu} m_{\mu} = 0</mrow>
+        </md>
+        die <m>2n</m> ersten Modulsysteme so durch <m>2n</m> neue <m>b_1, b_2, \ldots, b_{2n}</m> ersetzen, dass diese Gleichungen die Form
+        <md>
+            <mrow>p b_1^{\nu} - q a_{2n+1}^{\nu} = 0</mrow>
+        </md>
+        annehmen, worin <m>p</m> und <m>q</m> ganze Zahlen ohne gemeinschaftlichen Theiler sind. Sind nun <m>\gamma</m>, <m>\delta</m> zwei der Gleichung
+        <md>
+            <mrow>p \delta + q \gamma = 1</mrow>
+        </md>
+        genügende ganze Zahlen, so lassen sich offenbar die beiden Modulsysteme <m>b_1</m> und <m>a_{2n+1}</m> durch das eine Modulsystem
+        <md>
+            <mrow>\gamma b_1^{\nu} + \delta a_{2n+1}^{\nu} = \frac{a_{2n+1}^{\nu}}{p} = \frac{b_1^{\nu}}{q}</mrow>
+        </md>
+        ersetzen. Sämmtliche Modulsysteme, welche sich aus den Modulsystemen
+        <!-- page 297 (PDF 313) -->
+        <m>a_1, a_2, \ldots, a_{2n+1}</m> zusammensetzen lassen, können also auch aus den <m>2n</m> Modulsystemen <m>\frac{b_1}{q}, b_2, b_3, \ldots, b_{2n}</m> zusammengesetzt werden, und umgekehrt. Der Inhalt des periodisch wiederkehrenden Gebiets beträgt für diese <m>2n</m> Modulsysteme nur <m>\frac{1}{q}</m> von dem für die <m>2n</m> ersten Modulsysteme <m>a</m>. Hat die Function nun ausser diesen Modulsystemen noch ein durch ähnliche ganzzahlige Gleichungen mit ihnen verbundenes, so lassen sich wieder <m>2n</m> neue Modulsysteme finden, aus welchen sich alle diese Modulsysteme zusammensetzen lassen, und der Inhalt des periodisch sich wiederholenden Gebiets wird dabei wieder auf einen aliquoten Theil reducirt. Wenn dieses Gebiet unendlich klein wird, so wird die Function eine Function von weniger als <m>n</m> linearen Ausdrücken der Veränderlichen und zwar von <m>n - 1</m> oder <m>n - 2</m> oder <m>n - m</m>, jenachdem nur eine, oder zwei oder <m>m</m> Dimensionen dieses Grössengebiets unendlich klein werden. Soll dies aber nicht eintreten, so muss die Operation schliesslich abbrechen, und man wird also zu <m>2n</m> Modulsystemen gelangen, aus welchen sich sämmtliche Modulsysteme der Function zusammensetzen lassen.
+    </p>
+    <p>
+        Göttingen, den 26ten October 1859.
     </p>
 </chapter>
