@@ -1,7 +1,86 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="anhang-einleitung" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 507 (PDF 523) -->
     <title>Fragmente philosophischen Inhalts</title>
     <p>
-        Not yet transcribed (printed pages 507-508).
+        Die philosophischen Speculationen, deren Ergebnisse, so weit sie
+        sich aus dem Nachlass zusammenstellen lassen, hier mitgetheilt sind,
+        haben Riemann einen grossen Theil seines Lebens hindurch begleitet.
+        Ueber die Zeit der Entstehung der einzelnen Bruchstücke lässt sich
+        schwer etwas Sicheres feststellen. Die vorhandenen Entwürfe sind
+        weit entfernt von einer zusammenhängenden, zur Publication bereiten
+        Ausarbeitung, wenn auch manche Stellen darauf deuten, dass Riemann
+        zu gewissen Zeiten eine solche beabsichtigt hat; sie genügen allenfalls,
+        um den Standpunkt Riemann's zu den psychologischen und naturphilosophischen
+        Fragen im Allgemeinen zu charakterisiren, und den
+        Gang anzudeuten, den seine Untersuchungen genommen haben, leider
+        aber fehlt fast jede Ausführung ins Einzelne. Welchen Werth Riemann
+        selbst diesen Arbeiten beigelegt hat, ergiebt sich aus folgender
+        Notiz:
     </p>
+    <!-- Original: the quotation is printed as indented paragraphs of the running text, opened
+         by „ before "Die Arbeiten" and closed by “ after "bedingt ist." (PDF 524). It spans four
+         paragraphs, so it is a blockquote here and the printed marks are not typed. -->
+    <blockquote xml:id="anhang-einleitung-notiz">
+        <p>
+            Die Arbeiten, welche mich jetzt vorzüglich beschäftigen, sind
+        </p>
+        <p>
+            1. In ähnlicher Weise wie dies bereits bei den algebraischen
+            Functionen, den Exponential- oder Kreisfunctionen, den elliptischen
+            und Abel'schen Functionen mit so grossem Erfolge geschehen ist, das
+            Imaginäre in die Theorie anderer transcendenter Functionen einzuführen;
+            ich habe dazu in meiner Inauguraldissertation die nothwendigsten allgemeinen
+            Vorarbeiten geliefert. (Vgl. diese <xref ref="ch1" text="custom">Dissertation</xref>
+            Art. 20<!-- XREF: ch1, Art. 20 -->.)
+        </p>
+        <p>
+            2. In Verbindung damit stehen neue Methoden zur Integration
+            partieller Differentialgleichungen, welche ich bereits auf mehrere physikalische
+            Gegenstände mit Erfolg angewandt habe.
+        </p>
+        <p>
+            3. Meine Hauptarbeit betrifft eine neue Auffassung der bekannten
+            Naturgesetze <mdash/> Ausdruck derselben mittelst anderer Grundbegriffe <mdash/>
+            wodurch die Benutzung der experimentellen Data über die Wechselwirkung
+            zwischen Wärme, Licht, Magnetismus und Electricität zur
+            Erforschung ihres Zusammenhangs möglich wurde. Ich wurde dazu
+            hauptsächlich durch das Studium der Werke Newton's, Euler's
+            und <mdash/> andererseits <mdash/> Herbart's geführt. Was letzteren betrifft, so
+            konnte ich mich den frühesten Untersuchungen Herbart's, deren Resultate
+            <!-- page 508 (PDF 524) -->
+            in seinen Promotions- und Habilitationsthesen (vom 22. u. 23.
+            October 1802) ausgesprochen sind, fast völlig anschliessen, musste aber
+            von dem späteren Gange seiner Speculation in einem wesentlichen
+            Punkte abweichen, wodurch eine Verschiedenheit in Bezug auf seine
+            Naturphilosophie und diejenigen Sätze der Psychologie, welche deren
+            Verbindung mit der Naturphilosophie betreffen, bedingt ist.
+        </p>
+    </blockquote>
+    <p>
+        Ferner an einer andern Stelle zu genauerer Bezeichnung des Standpunktes:
+    </p>
+    <p>
+        <q>Der Verfasser ist Herbartianer in Psychologie und Erkenntnisstheorie
+        (Methodologie und Eidolologie), Herbart's Naturphilosophie
+        und den darauf bezüglichen metaphysischen Disciplinen (Ontologie und
+        Synechologie) kann er meistens nicht sich anschliessen.</q>
+    </p>
+    <p>
+        Die drei unter dem gemeinsamen Titel <q><xref ref="anhang-3" text="custom">III. Naturphilosophie</xref></q>
+        vereinigten Fragmente haben in dieser zweiten Auflage eine Umstellung
+        erfahren. Die Nummer 2 der ersten Auflage ist mit Nr. 3 vertauscht
+        worden. Nach einer durch innere Gründe gut unterstützten Vermuthung
+        des Herrn Dr. Isenkrahe in Bonn ist es nämlich der mit der Ueberschrift
+        <q><xref ref="anhang-3-gravitation-licht" text="custom">Gravitation und Licht</xref></q> bezeichnete Aufsatz, auf den sich die
+        im <xref ref="lebenslauf" text="custom">Lebenslauf</xref> mitgetheilte Stelle eines Briefes von Riemann vom
+        28. Dec. 1853<!-- XREF: lebenslauf, the passage of Riemann's letter of 28 December 1853 --> bezieht, wonach Riemann eine Veröffentlichung dieser
+        Untersuchungen im Auge hat. Der in ganz anderen Gedankenkreisen
+        sich bewegende Aufsatz <q><xref ref="anhang-3-principien" text="custom">Neue mathematische Principien der Naturphilosophie</xref></q>,
+        mit der Bemerkung <q>gefunden am 1. März 1853</q> ist
+        demnach früheren Ursprungs, und die darin ausgesprochene kühne
+        Hypothe<!-- As printed: "Hypothe"; "Hypothese" is meant. --> des Verschwindens der Materie später von Riemann nicht
+        weiter verfolgt worden.
+    </p>
+    <!-- Original: a short centred rule closes the entry. -->
 </chapter>
