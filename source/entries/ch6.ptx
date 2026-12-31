@@ -2,7 +2,1379 @@
 <!-- Original: VI. Theorie der Abel'schen Functionen -->
 <chapter xml:id="ch6" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Theorie der Abel'schen Functionen</title>
-    <p>
-        Not yet transcribed (printed pages 88-144).
-    </p>
+    <!-- page 88 (PDF 104) -->
+    <!-- No byline: Riemann's own paper, in his collected works. -->
+    <!-- The four parts printed "I." (so on the page), "2.", "3.", "4." are sections, numbered by PreTeXt; their printed numbers are kept in the Original comments. The articles 1-27 of part 4 are subsubsections titled with their printed numbers. -->
+    <introduction>
+        <p>
+            (Aus Borchardt's <pubtitle>Journal für reine und angewandte Mathematik</pubtitle>, Bd. 54. 1857.)
+        </p>
+    </introduction>
+
+    <!-- Original: I. (printed so, though the next parts are numbered 2., 3., 4.) -->
+    <section xml:id="ch6-teil-1">
+        <title>Allgemeine Voraussetzungen und Hülfsmittel für die Untersuchung von Functionen unbeschränkt veränderlicher Grössen</title>
+        <p>
+            Die Absicht, den Lesern des Journals für Mathematik Untersuchungen über verschiedene Transcendenten, insbesondere auch über Abel'sche Functionen vorzulegen, macht es mir wünschenswerth, um Wiederholungen zu vermeiden, eine Zusammenstellung der allgemeinen Voraussetzungen, von denen ich bei ihrer Behandlung ausgehen werde, in einem besonderen Aufsatze voraufzuschicken.
+        </p>
+        <p>
+            Für die unabhängig veränderliche Grösse setze ich stets die jetzt allgemein bekannte Gauss'sche geometrische Repräsentation voraus, nach welcher eine complexe Grösse <m>z = x + yi</m> vertreten wird durch einen Punkt einer unendlichen Ebene, dessen rechtwinklige Coordinaten <m>x</m>, <m>y</m> sind; ich werde dabei die complexen Grössen und die sie repräsentirenden Punkte durch dieselben Buchstaben bezeichnen. Als Function von <m>x + yi</m> betrachte ich jede Grösse <m>w</m>, die sich mit ihr der Gleichung
+            <md>
+                <mrow>i\frac{\partial w}{\partial x} = \frac{\partial w}{\partial y}</mrow>
+            </md>
+            gemäss ändert, ohne einen Ausdruck von <m>w</m> durch <m>x</m> und <m>y</m> vorauszusetzen. Aus dieser Differentialgleichung folgt nach einem bekannten Satze, dass die Grösse <m>w</m> durch eine nach ganzen Potenzen von <m>z - a</m> fortschreitende Reihe von der Form <m>\sum_{n=0}^{n=\infty} a_n(z - a)^n</m> darstellbar ist, sobald sie in der Umgebung von <m>a</m> allenthalben <em>einen</em> bestimmten mit <m>z</m> stetig sich ändernden Werth hat, und dass diese Darstellbarkeit stattfindet bis zu einem Abstande von <m>a</m> oder Modul von <m>z - a</m>, für welchen eine Unstetigkeit eintritt. Es ergiebt sich aber aus den Betrachtungen, welche der Methode der unbestimmten Coefficienten zu Grunde liegen, dass
+            <!-- page 89 (PDF 105) -->
+            die Coefficienten <m>a_n</m> völlig bestimmt sind, wenn <m>w</m> in einer endlichen übrigens beliebig kleinen von <m>a</m> ausgehenden Linie gegeben ist.
+        </p>
+        <p>
+            Beide Ueberlegungen verbindend, wird man sich leicht von der Richtigkeit des Satzes überzeugen:
+        </p>
+        <!-- Original: unheaded theorem in italic, page 89 -->
+        <theorem xml:id="ch6-theorem-fortsetzung">
+            <statement>
+                <p>
+                    Eine Function von <m>x + yi</m>, die in einem Theile der <m>(x, y)</m>-Ebene gegeben ist, kann darüber hinaus nur auf Eine Weise stetig fortgesetzt werden.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Man denke sich nun die zu untersuchende Function nicht durch irgend welche <m>z</m> enthaltende analytische Ausdrücke oder Gleichungen bestimmt, sondern dadurch, dass der Werth der Function in einem beliebig begrenzten Theile der <m>z</m>-Ebene gegeben ist und sie von dort aus stetig (der partiellen Differentialgleichung
+            <md>
+                <mrow>i\frac{\partial w}{\partial x} = \frac{\partial w}{\partial y}</mrow>
+            </md>
+            gemäss) fortgesetzt wird. Diese Fortsetzung ist nach den obigen Sätzen eine völlig bestimmte, vorausgesetzt, dass sie nicht in blossen Linien geschieht, wobei eine partielle Differentialgleichung nicht zur Anwendung kommen könnte, sondern durch Flächenstreifen von endlicher Breite. Je nach der Beschaffenheit der fortzusetzenden Function wird nun entweder die Function für denselben Werth von <m>z</m> immer wieder denselben Werth annehmen, auf welchem Wege auch die Fortsetzung geschehen sein möge, oder nicht. Im ersteren Falle nenne ich sie <term>einwerthig</term>, sie bildet dann eine für jeden Werth von <m>z</m> völlig bestimmte und nicht längs einer Linie unstetige Function. Im letzteren Falle, wo sie <term>mehrwerthig</term> heissen soll, hat man, um ihren Verlauf aufzufassen, vor Allem seine Aufmerksamkeit auf gewisse Punkte der <m>z</m>-Ebene zu richten, um welche herum sich die Function in eine andere fortsetzt. Ein solcher Punkt ist z. B. bei der Function <m>\log(z - a)</m> der Punkt <m>a</m>. Denkt man sich von diesem Punkte <m>a</m> aus eine beliebige Linie gezogen, so wird man in der Umgebung von <m>a</m> den Werth der Function so wählen können, dass sie sich ausser dieser Linie überall stetig ändert; zu beiden Seiten dieser Linie nimmt sie aber dann verschiedene Werthe an, auf der negativen<!-- Original: footnote *) --><fn xml:id="ch6-fn-seitenrichtung">Im Anschlusse an die von Gauss vorgeschlagene Benennung <term>positiv laterale Einheit</term> für <m>+i</m> werde ich als <term>positive Seitenrichtung</term> zu einer gegebenen Richtung diejenige bezeichnen, welche zu ihr ebenso liegt, wie <m>+i</m> zu 1.</fn> einen um <m>2\pi i</m> grösseren, als auf der positiven. Die Fortsetzung der Function von einer Seite dieser Linie aus, z. B. von der negativen, über sie hinüber in das jenseitige Gebiet giebt dann offenbar eine von der dort schon vorhandenen verschiedene Function und zwar im hier betrachteten Falle eine allenthalben um <m>2\pi i</m> grössere.
+        </p>
+        <!-- page 90 (PDF 106) -->
+        <p>
+            Zur bequemeren Bezeichnung dieser Verhältnisse sollen die verschiedenen Fortsetzungen <em>einer</em> Function für denselben Theil der <m>z</m>-Ebene <term>Zweige</term> dieser Function genannt werden und ein Punkt, um welchen sich ein Zweig einer Function in einen andern fortsetzt, eine <term>Verzweigungsstelle</term> dieser Function; wo keine Verzweigung stattfindet, heisst die Function <term>einändrig</term> oder <term>monodrom</term>.
+        </p>
+        <p>
+            Ein Zweig einer Function von mehreren unabhängig veränderlichen Grössen, <m>z</m>, <m>s</m>, <m>t</m>, <m>\ldots</m> ist <term>einändrig</term> in der Umgebung eines bestimmten Werthensystems <m>z = a</m>, <m>s = b</m>, <m>t = c</m>, <m>\ldots</m>, wenn allen Werthencombinationen bis zu einem endlichen Abstande von demselben (oder bis zu einer bestimmten endlichen Grösse der Moduln von <m>z - a</m>, <m>s - b</m>, <m>t - c</m>, <m>\ldots</m>) ein bestimmter mit den veränderlichen Grössen stetig sich ändernder Werth dieses Zweiges der Function entspricht. Eine Verzweigungsstelle oder eine Stelle, um welche sich ein Zweig in einen andern fortsetzt, wird bei einer Function von mehreren Veränderlichen durch sämmtliche einer Gleichung zwischen ihnen genügende Werthe der unabhängig veränderlichen Grössen gebildet.
+        </p>
+        <p>
+            Nach einem oben angeführten bekannten Satze ist die Einändrigkeit einer Function identisch mit ihrer Entwickelbarkeit, ihre Verzweigung mit ihrer Nichtentwickelbarkeit nach ganzen positiven oder negativen Potenzen der Aenderungen der veränderlichen Grössen. Es scheint aber nicht zweckmässig, jene von ihrer Darstellungsweise unabhängigen Eigenschaften durch diese an eine bestimmte Form ihres Ausdrucks geknüpften Merkmale auszudrücken.
+        </p>
+        <p xml:id="ch6-p90-flaeche">
+            Für manche Untersuchungen, namentlich für die Untersuchung algebraischer und Abel'scher Functionen ist es vortheilhaft, die Verzweigungsart einer mehrwerthigen Function in folgender Weise geometrisch darzustellen. Man denke sich in der <m>(x, y)</m>-Ebene eine andere mit ihr zusammenfallende Fläche (oder auf der Ebene einen unendlich dünnen Körper) ausgebreitet, welche sich so weit und nur so weit erstreckt, als die Function gegeben ist. Bei Fortsetzung dieser Function wird also diese Fläche ebenfalls weiter ausgedehnt werden. In einem Theile der Ebene, für welchen zwei oder mehrere Fortsetzungen der Function vorhanden sind, wird die Fläche doppelt oder mehrfach sein; sie wird dort aus zwei oder mehreren <term>Blättern</term> bestehen, deren jedes einen Zweig der Function vertritt. Um einen Verzweigungspunkt der Function herum wird sich ein Blatt der Fläche in ein anderes fortsetzen, so dass in der Umgebung eines solchen Punktes die Fläche als eine Schraubenfläche mit einer in diesem Punkte auf der <m>(x, y)</m>-Ebene senkrechten Axe und unendlich kleiner Höhe des Schraubenganges betrachtet werden kann. Wenn die Function nach mehreren
+            <!-- page 91 (PDF 107) -->
+            Umläufen des <m>z</m> um den Verzweigungswerth ihren vorigen Werth wieder erhält (wie z. B. <m>(z - a)^{\frac{m}{n}}</m>, wenn <m>m</m>, <m>n</m> relative Primzahlen sind, nach <m>n</m> Umläufen von <m>z</m> um <m>a</m>), muss man dann freilich annehmen, dass sich das oberste Blatt der Fläche durch die übrigen hindurch in das unterste fortsetzt.
+        </p>
+        <p>
+            Die mehrwerthige Function hat für jeden Punkt einer solchen ihre Verzweigungsart darstellenden Fläche nur <em>einen</em> bestimmten Werth und kann daher als eine völlig bestimmte Function des Orts in dieser Fläche angesehen werden.
+        </p>
+    </section>
+
+    <!-- Original: 2. -->
+    <section xml:id="ch6-teil-2">
+        <title>Lehrsätze aus der analysis situs für die Theorie der Integrale von zweigliedrigen vollständigen Differentialien</title>
+        <p>
+            Bei der Untersuchung der Functionen, welche aus der Integration vollständiger Differentialien entstehen, sind einige der analysis situs angehörige Sätze fast unentbehrlich. Mit diesem von Leibnitz, wenn auch vielleicht nicht ganz in derselben Bedeutung, gebrauchten Namen darf wohl ein Theil der Lehre von den stetigen Grössen bezeichnet werden, welcher die Grössen nicht als unabhängig von der Lage existirend und durch einander messbar betrachtet, sondern von den Massverhältnissen ganz absehend, nur ihre Orts- und Gebietsverhältnisse der Untersuchung unterwirft. Indem ich eine von Massverhältnissen ganz abstrahirende Behandlung dieses Gegenstandes mir vorbehalte, werde ich hier nur die bei der Integration zweigliedriger vollständiger Differentialien nöthigen Sätze in einem geometrischen Gewande darstellen.
+        </p>
+        <p>
+            Es sei eine in der <m>(x, y)</m>-Ebene einfach oder mehrfach ausgebreitete Fläche <m>T</m> gegeben<!-- Original: footnote *) --><fn>Man sehe die vorhergehende Abhandlung <xref ref="ch6-p90-flaeche" text="custom">S. 90</xref>.</fn> und <m>X</m>, <m>Y</m> seien solche stetige Functionen des Orts in dieser Fläche, dass in ihr allenthalben <m>Xdx + Ydy</m> ein vollständiges Differential, also
+            <md>
+                <mrow>\frac{\partial X}{\partial y} - \frac{\partial Y}{\partial x} = 0</mrow>
+            </md>
+            ist. Bekanntlich ist dann
+            <md>
+                <mrow>\int(Xdx + Ydy),</mrow>
+            </md>
+            um einen Theil der Fläche <m>T</m> positiv oder negativ herum <mdash/> d. h. durch die ganze Begrenzung entweder allenthalben nach der positiven
+            <!-- page 92 (PDF 108) -->
+            oder allenthalben nach der negativen Seite gegen die Richtung von Innen nach Aussen (siehe die Anmerkung <xref ref="ch6-fn-seitenrichtung" text="custom">Seite 89</xref> der vorhergehenden Abhandlung) <mdash/> erstreckt, <m>= 0</m>, da dies Integral dem über diesen Theil ausgedehnten Flächenintegrale
+            <md>
+                <mrow>\int\left(\frac{\partial Y}{\partial x} - \frac{\partial X}{\partial y}\right)dT</mrow>
+            </md>
+            identisch im ersteren Falle gleich, im zweiten entgegengesetzt ist. Das Integral
+            <md>
+                <mrow>\int(Xdx + Ydy)</mrow>
+            </md>
+            hat daher, zwischen zwei festen Punkten auf zwei verschiedenen Wegen erstreckt, denselben Werth, wenn diese beiden Wege zusammengenommen die ganze Begrenzung eines Theils der Fläche <m>T</m> bilden. Wenn also jede im Innern von <m>T</m> in sich zurücklaufende Curve die ganze Begrenzung eines Theils von <m>T</m> bildet, so hat das Integral von einem festen Anfangspunkte bis zu einem und demselben Endpunkte erstreckt immer denselben Werth und ist eine von dem Wege der Integration unabhängige allenthalben in <m>T</m> stetige Function von der Lage des Endpunkts. Dies veranlasst zu einer Unterscheidung der Flächen in <term>einfach zusammenhängende</term>, in welchen jede geschlossene Curve einen Theil der Fläche vollständig begrenzt <mdash/> wie z. B. ein Kreis <mdash/>, und <term>mehrfach zusammenhängende</term>, für welche dies nicht stattfindet, <mdash/> wie z. B. eine durch zwei concentrische Kreise begrenzte Ringfläche. Eine mehrfach zusammenhängende Fläche lässt sich durch Zerschneidung in eine einfach zusammenhängende verwandeln (s. die durch Zeichnungen erläuterten Beispiele am <xref ref="ch6-beispiele" text="custom">Schluss dieser Abhandlung</xref>). Da diese Operation wichtige Dienste bei der Untersuchung der Integrale algebraischer Functionen leistet, so sollen die darauf bezüglichen Sätze kurz zusammengestellt werden; sie gelten für beliebig im Raume liegende Flächen.
+        </p>
+        <p>
+            Wenn in einer Fläche <m>F</m> zwei Curvensysteme <m>a</m> und <m>b</m> zusammengenommen einen Theil dieser Fläche vollständig begrenzen, so bildet jedes andere Curvensystem, das mit <m>a</m> zusammen einen Theil von <m>F</m> vollständig begrenzt, auch mit <m>b</m> die ganze Begrenzung eines Flächentheils, der aus den beiden ersteren Flächentheilen längs <m>a</m> (durch Addition oder Subtraction, jenachdem sie auf entgegengesetzter oder auf gleicher Seite von <m>a</m> liegen) zusammengesetzt ist. Beide Curvensysteme leisten daher für völlige Begrenzung eines Theils von <m>F</m> dasselbe und können für die Erfüllung dieser Forderung einander ersetzen. <xref ref="ch6-anm-1" text="custom">(1)</xref>
+        </p>
+        <!-- Original: unheaded definition in italic, pages 92-93 -->
+        <definition xml:id="ch6-definition-zusammenhang">
+            <statement>
+                <p>
+                    Wenn in einer Fläche <m>F</m> sich <m>n</m> geschlossene Curven <m>a_1, a_2, \ldots, a_n</m> ziehen lassen, welche weder für sich noch mit einander einen Theil dieser
+                    <!-- page 93 (PDF 109) -->
+                    Fläche <m>F</m> vollständig begrenzen, mit deren Zuziehung aber jede andere geschlossene Curve die vollständige Begrenzung eines Theils der Fläche <m>F</m> bilden kann, so heisst die Fläche eine <term><m>(n + 1)</m>fach zusammenhängende</term>.
+                </p>
+            </statement>
+        </definition>
+        <p>
+            Dieser Charakter der Fläche ist unabhängig von der Wahl des Curvensystems <m>a_1, a_2, \ldots, a_n</m>, da je <m>n</m> andere geschlossene Curven <m>b_1, b_2, \ldots b_n</m>, welche zu völliger Begrenzung eines Theils dieser Fläche nicht ausreichen, ebenfalls mit jeder andern geschlossenen Curve zusammengenommen einen Theil von <m>F</m> völlig begrenzen.
+        </p>
+        <p>
+            In der That, da <m>b_1</m> mit Linien <m>a</m> zusammengenommen einen Theil von <m>F</m> vollständig begrenzt, so kann eine dieser Curven <m>a</m> durch <m>b_1</m> und die übrigen Curven <m>a</m> ersetzt werden. Es ist daher mit <m>b_1</m> und diesen <m>n - 1</m> Curven <m>a</m> jede andere Curve, und folglich auch <m>b_2</m>, zu völliger Begrenzung eines Theils von <m>F</m> ausreichend, und es kann eine dieser <m>n - 1</m> Curven <m>a</m> durch <m>b_1</m>, <m>b_2</m> und die übrigen <m>n - 2</m> Curven <m>a</m> ersetzt werden. Dieses Verfahren kann offenbar, wenn, wie vorausgesetzt, die Curven <m>b</m> zu vollständiger Begrenzung eines Theils von <m>F</m> nicht ausreichen, so lange fortgesetzt werden, bis sämmtliche <m>a</m> durch die <m>b</m> ersetzt worden sind.
+        </p>
+        <!-- Original: unheaded theorem in italic, page 93 -->
+        <theorem xml:id="ch6-theorem-querschnitt">
+            <statement>
+                <p>
+                    Eine <m>(n + 1)</m>fach zusammenhängende Fläche <m>F</m> kann durch einen <term>Querschnitt</term> <mdash/> d. h. eine von einem Begrenzungspunkte durch das Innere bis zu einem Begrenzungspunkte geführte Schnittlinie <mdash/> in eine <m>n</m>fach zusammenhängende <m>F'</m> verwandelt werden. Es gelten dabei die durch die Zerschneidung entstehenden Begrenzungstheile schon während der weiteren Zerschneidung als Begrenzung, so dass ein Querschnitt keinen Punkt mehrfach durchschneiden, aber in einem seiner früheren Punkte enden kann.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Da die Linien <m>a_1, a_2, \ldots, a_n</m> zu völliger Begrenzung eines Theils von <m>F</m> nicht ausreichen, so muss, wenn man sich <m>F</m> durch diese Linien zerschnitten denkt, sowohl das auf der rechten, als das auf der linken Seite von <m>a_n</m> anliegende Flächenstück noch andere von den Linien <m>a</m> verschiedene und also zur Begrenzung von <m>F</m> gehörige Begrenzungstheile enthalten. Man kann daher von einem Punkte von <m>a_n</m> sowohl in dem einen, als in dem andern dieser Flächenstücke eine die Curven <m>a</m> nicht schneidende Linie bis zur Begrenzung von <m>F</m> ziehen. Diese beiden Linien <m>q'</m> und <m>q''</m> zusammengenommen bilden alsdann einen Querschnitt <m>q</m> der Fläche <m>F</m>, welcher das Verlangte leistet.
+        </p>
+        <p>
+            In der That sind in der durch diesen Querschnitt aus <m>F</m> entstehenden Fläche <m>F'</m> die Linien <m>a_1, a_2, \ldots, a_{n-1}</m> im Innern von <m>F'</m> verlaufende geschlossene Curven, welche zur Begrenzung eines Theils von <m>F</m>, also auch von <m>F'</m> nicht hinreichen. Jede andere im Innern von <m>F'</m> verlaufende geschlossene Curve <m>l</m> aber bildet mit ihnen die ganze Begrenzung eines Theils von <m>F'</m>. Denn die Linie <m>l</m> bildet mit einem
+            <!-- page 94 (PDF 110) -->
+            Complex aus den Linien <m>a_1, a_2, \ldots, a_n</m> die ganze Begrenzung eines Theils <m>f</m> von <m>F</m>. Es lässt sich aber zeigen, dass in der Begrenzung desselben <m>a_n</m> nicht vorkommen kann; denn dann würde, je nachdem <m>f</m> auf der linken oder rechten Seite von <m>a_n</m> läge, <m>q'</m> oder <m>q''</m> aus dem Innern von <m>f</m> nach einem Begrenzungspunkte von <m>F</m>, also nach einem ausserhalb <m>f</m> gelegenen Punkte, führen und also die Begrenzung von <m>f</m> schneiden müssen gegen die Voraussetzung, dass <m>l</m> sowohl als die Linien <m>a</m>, den Durchschnittspunkt von <m>a_n</m> und <m>q</m> ausgenommen, stets im Innern von <m>F'</m> bleiben.
+        </p>
+        <p>
+            Die Fläche <m>F'</m>, in welche <m>F</m> durch den Querschnitt <m>q</m> zerfällt, ist demnach, wie verlangt, eine <m>n</m>fach zusammenhängende.
+        </p>
+        <p>
+            Es soll jetzt bewiesen werden, dass die Fläche <m>F</m> durch jeden Querschnitt <m>p</m>, welcher sie nicht in getrennte Stücke zerfällt, in eine <m>n</m>fach zusammenhängende <m>F'</m> verwandelt wird. Wenn die zu beiden Seiten des Querschnitts <m>p</m> angrenzenden Flächentheile zusammenhängen, so lässt sich eine Linie <m>b</m> von der einen Seite desselben durch das Innere von <m>F'</m> auf die andere Seite zum Anfangspunkte zurück ziehen. Diese Linie <m>b</m> bildet eine im Innern von <m>F</m> in sich zurücklaufende Linie, welche, da der Querschnitt von ihr aus nach beiden Seiten zu einem Begrenzungspunkte führt, von keinem der beiden Flächenstücke, in welche sie <m>F</m> zerschneidet, die ganze Begrenzung bildet. Man kann daher eine der Curven <m>a</m> durch die Curve <m>b</m> und jede der übrigen <m>n - 1</m> Curven <m>a</m> durch eine im Innern von <m>F'</m> verlaufende Curve und wenn nöthig die Curve <m>b</m> ersetzen, worauf der Beweis, dass <m>F'</m> <m>n</m>fach zusammenhängend ist, durch dieselben Schlüsse, wie vorhin, geführt werden kann.
+        </p>
+        <!-- Original: unheaded theorem in italic, page 94 -->
+        <theorem xml:id="ch6-theorem-zerschneidung">
+            <statement>
+                <p>
+                    Eine <m>(n + 1)</m>fach zusammenhängende Fläche wird daher durch jeden sie nicht in Stücke zerschneidenden Querschnitt in eine <m>n</m>fach zusammenhängende verwandelt.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Die durch einen Querschnitt entstandene Fläche kann durch einen neuen Querschnitt weiter zerlegt werden, und bei <m>n</m>maliger Wiederholung dieser Operation wird eine <m>(n + 1)</m>fach zusammenhängende Fläche durch <m>n</m> nach einander gemachte sie nicht zerstückelnde Querschnitte in eine einfach zusammenhängende verwandelt.
+        </p>
+        <p>
+            Um diese Betrachtungen auf eine Fläche ohne Begrenzung, eine <term>geschlossene Fläche</term>, anwendbar zu machen, muss diese durch Ausscheidung eines beliebigen Punktes in eine begrenzte verwandelt werden, so dass die erste Zerlegung durch diesen Punkt und einen in ihm anfangenden und endenden Querschnitt, also durch eine geschlossene Curve, geschieht. Die Oberfläche eines Ringes z. B., welche eine dreifach
+            <!-- page 95 (PDF 111) -->
+            zusammenhängende ist, wird durch eine geschlossene Curve und einen Querschnitt in eine einfach zusammenhängende verwandelt.
+        </p>
+        <p>
+            Auf das im Eingange betrachtete Integral des vollständigen Differentials <m>Xdx + Ydy</m> wird nun die eben behandelte Zerschneidung der mehrfach zusammenhängenden Flächen in einfach zusammenhängende, wie folgt, angewandt. Ist die die <m>(x, y)</m>-Ebene bedeckende Fläche <m>T</m>, in welcher <m>X</m>, <m>Y</m> allenthalben stetige der Gleichung
+            <md>
+                <mrow>\frac{\partial X}{\partial y} - \frac{\partial Y}{\partial x} = 0</mrow>
+            </md>
+            genügende Functionen des Orts sind, <m>n</m>fach zusammenhängend, so wird sie durch <m>n</m> Querschnitte in eine einfach zusammenhängende <m>T'</m> zerschnitten. Die Integration von <m>Xdx + Ydy</m> von einem festen Anfangspunkte aus durch Curven im Innern von <m>T'</m> liefert dann einen nur von der Lage des Endpunkts abhängigen Werth, welcher als Function von dessen Coordinaten betrachtet werden kann. Substituirt man für die Coordinaten die Grössen <m>x</m>, <m>y</m>, so erhält man eine Function
+            <md>
+                <mrow>z = \int(Xdx + Ydy)</mrow>
+            </md>
+            von <m>x</m>, <m>y</m>, welche für jeden Punkt von <m>T'</m> völlig bestimmt ist und sich innerhalb <m>T'</m> allenthalben stetig, beim Ueberschreiten eines Querschnitts aber, allgemein zu reden, um eine endliche von einem Knotenpunkte des Schnittnetzes zum andern constante Grösse ändert. Die Aenderungen beim Ueberschreiten der Querschnitte sind von einer der Zahl der Querschnitte gleichen Anzahl von einander unabhängiger Grössen abhängig; denn wenn man das Schnittsystem rückwärts, <mdash/> die späteren Theile zuerst <mdash/>, durchläuft, so ist diese Aenderung überall bestimmt, wenn ihr Werth beim Beginn jedes Querschnitts gegeben wird; letztere Werthe aber sind von einander unabhängig.
+        </p>
+        <p xml:id="ch6-beispiele">
+            Um das, was oben (<xref ref="ch6-definition-zusammenhang" text="custom">S. 92, 93</xref>) unter einer <m>n</m>fach zusammenhängenden Fläche verstanden wird, anschaulicher zu machen, folgen in den nachstehenden Zeichnungen Beispiele von einfach, zweifach und dreifach zusammenhängenden Flächen.
+        </p>
+        <!-- Original: unnumbered drawing under the heading "Einfach zusammenhängende Fläche.", with the text beside it at the left -->
+        <figure xml:id="ch6-figure-einfach">
+            <caption>Einfach zusammenhängende Fläche.</caption>
+            <image source="ch6-figure-1" width="57%">
+                <description>
+                    <p>A shaded rectangle with an oval cut out of it, left white: the oval is the surface, bounded by one closed curve, with no holes and no lines drawn in it.</p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            Sie wird durch jeden Querschnitt in getrennte Stücke zerfällt, und es bildet in ihr jede geschlossene Curve die ganze Begrenzung eines Theils der Fläche.
+        </p>
+        <!-- page 96 (PDF 112) -->
+        <!-- Original: unnumbered drawing under the heading "Zweifach zusammenhängende Fläche.", with the text beside it at the right -->
+        <figure xml:id="ch6-figure-zweifach">
+            <caption>Zweifach zusammenhängende Fläche.</caption>
+            <image source="ch6-figure-2" width="58%">
+                <description>
+                    <p>A white ring-shaped surface on a shaded ground: an oval with a shaded oval hole in the middle. A closed curve labelled <m>a</m> runs round the hole inside the ring, and a straight cross-cut labelled <m>q</m> runs from the edge of the hole to the outer edge, crossing <m>a</m>.</p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            Sie wird durch jeden sie nicht zerstückelnden Querschnitt <m>q</m> in eine einfach zusammenhängende zerschnitten. Mit Zuziehung der Curve <m>a</m> kann in ihr jede geschlossene Curve die ganze Begrenzung eines Theils der Fläche bilden.
+        </p>
+        <!-- Original: two unnumbered drawings, one above the other, under the heading "Dreifach zusammenhängende Fläche.", with the text beside them at the right -->
+        <figure xml:id="ch6-figure-dreifach">
+            <caption>Dreifach zusammenhängende Fläche.</caption>
+            <image source="ch6-figure-3" width="58%">
+                <description>
+                    <p>Two drawings, one above the other, each a white surface on a shaded ground with two shaded holes.</p>
+                    <p>Upper drawing: an oval surface with two holes side by side. A closed curve <m>a_1</m> goes round the left hole and a closed curve <m>a_2</m> round the right one; cross-cuts <m>q_1</m> and <m>q_2</m> run from each hole to the outer edge, each crossing its curve.</p>
+                    <p>Lower drawing: a surface shaped like a figure eight whose two arms overlap in the middle, where a small quadrilateral with corners <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m>, <m>\delta</m> marks the part of the plane covered twice; a third hole lies below the crossing. The curves <m>a_1</m> and <m>a_2</m> run round the arms, and cross-cuts <m>q_1</m>, <m>q_2</m> run from the holes to the outer edge. Where the arm containing <m>a_1</m> passes under the other arm, its lines are dotted.</p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            In dieser Fläche kann jede geschlossene Curve mit Zuziehung der Curven <m>a_1</m> und <m>a_2</m> die ganze Begrenzung eines Theils der Fläche bilden. Sie zerfällt durch jeden sie nicht zerstückelnden Querschnitt in eine zweifach zusammenhängende und durch zwei solche Querschnitte, <m>q_1</m> und <m>q_2</m>, in eine einfach zusammenhängende.
+        </p>
+        <p>
+            In dem Theile <m>\alpha\beta\gamma\delta</m> der Ebene ist die Fläche doppelt. Der <m>a_1</m> enthaltende Arm der Fläche ist als unter dem andern fortgehend betrachtet und daher durch punktirte Linien angedeutet.
+        </p>
+    </section>
+
+    <!-- Original: 3. -->
+    <section xml:id="ch6-teil-3">
+        <title>Bestimmung einer Function einer veränderlichen complexen Grösse durch Grenz- und Unstetigkeitsbedingungen</title>
+        <p>
+            Wenn in einer Ebene, in welcher die rechtwinkligen Coordinaten eines Punkts <m>x</m>, <m>y</m> sind, der Werth einer Function von <m>x + yi</m> in einer endlichen Linie gegeben ist, so kann diese von dort aus nur auf eine Weise stetig fortgesetzt werden und ist also dadurch völlig bestimmt (siehe oben <xref ref="ch6-theorem-fortsetzung" text="custom">S. 89</xref>). Sie kann aber auch in dieser Linie nicht willkürlich angenommen werden, wenn sie von ihr aus einer stetigen Fortsetzung in die anstossenden Flächentheile nach beiden Seiten hin fähig
+            <!-- page 97 (PDF 113) -->
+            sein soll, da sie durch ihren Verlauf in einem noch so kleinen endlichen Theile dieser Linie schon für den übrigen Theil bestimmt ist. Bei dieser Bestimmungsweise einer Function sind also die zu ihrer Bestimmung dienenden Bedingungen nicht von einander unabhängig.
+        </p>
+        <p>
+            Als Grundlage für die Untersuchung einer Transcendenten ist es vor allen Dingen nöthig, ein System zu ihrer Bestimmung hinreichender von einander unabhängiger Bedingungen aufzustellen. Hierzu kann in vielen Fällen, namentlich bei den Integralen algebraischer Functionen und ihren inversen Functionen, ein Princip dienen, welches Dirichlet zur Lösung dieser Aufgabe für eine der Laplace'schen partiellen Differentialgleichung genügende Function von drei Veränderlichen, <mdash/> wohl durch einen ähnlichen Gedanken von Gauss veranlasst <mdash/> in seinen Vorlesungen über die dem umgekehrten Quadrat der Entfernung proportional wirkenden Kräfte seit einer Reihe von Jahren zu geben pflegt. Für diese Anwendung auf die Theorie von Transcendenten ist jedoch gerade ein Fall besonders wichtig, auf welchen dies Princip in seiner dortigen einfachsten Form nicht anwendbar ist, und welcher dort als von ganz untergeordneter Bedeutung unberücksichtigt bleiben kann. Dieser Fall ist der, wenn die Function an gewissen Stellen des Gebiets, wo sie zu bestimmen ist, vorgeschriebene Unstetigkeiten annehmen soll; was so zu verstehen ist, dass sie an jeder solchen Stelle der Bedingung unterworfen ist, unstetig zu werden, wie eine dort gegebene unstetige Function, oder sich nur um eine dort stetige Function von ihr zu unterscheiden. Ich werde hier das Princip in der für die beabsichtigte Anwendung erforderlichen Form darstellen und erlaube mir dabei in Betreff einiger Nebenuntersuchungen auf die in meiner Doctordissertation (<xref ref="ch1" text="custom">Grundlagen für eine allgemeine Theorie der Functionen einer veränderlichen complexen Grösse</xref>. Göttingen 1851) gegebene Darstellung desselben zu verweisen.
+        </p>
+        <p>
+            Man nehme an, dass eine die <m>(x, y)</m>-Ebene einfach oder mehrfach bedeckende beliebig begrenzte Fläche <m>T</m> und in derselben zwei für jeden ihrer Punkte eindeutig bestimmte reelle Functionen von <m>x</m>, <m>y</m>, die Functionen <m>\alpha</m> und <m>\beta</m> gegeben seien, und bezeichne das durch die Fläche <m>T</m> ausgedehnte Integral
+            <md>
+                <mrow>\int\left(\left(\frac{\partial\alpha}{\partial x} - \frac{\partial\beta}{\partial y}\right)^2 + \left(\frac{\partial\alpha}{\partial y} + \frac{\partial\beta}{\partial x}\right)^2\right)dT</mrow>
+            </md>
+            durch <m>\Omega(\alpha)</m>, wobei die Functionen <m>\alpha</m> und <m>\beta</m> beliebige Unstetigkeiten besitzen können, wenn nur das Integral dadurch nicht unendlich wird. Es bleibt dann auch <m>\Omega(\alpha - \lambda)</m> endlich, wenn <m>\lambda</m> allenthalben stetig ist und endliche Differentialquotienten hat. Wird diese stetige Function <m>\lambda</m>
+            <!-- page 98 (PDF 114) -->
+            der Bedingung unterworfen, nur in einem unendlich kleinen Theile der Fläche <m>T</m> von einer unstetigen Function <m>\gamma</m> verschieden zu sein, so wird <m>\Omega(\alpha - \lambda)</m> unendlich gross, wenn <m>\gamma</m> längs einer Linie unstetig ist oder in einem Punkte so unstetig ist, dass
+            <md>
+                <mrow>\int\left(\left(\frac{\partial\gamma}{\partial x}\right)^2 + \left(\frac{\partial\gamma}{\partial y}\right)^2\right)dT</mrow>
+            </md>
+            unendlich wird (Meine Inaug. Diss. <xref ref="ch1-art-17" text="custom">Art. 17</xref>); es bleibt aber <m>\Omega(\alpha - \lambda)</m> endlich, wenn <m>\gamma</m> nur in einzelnen Punkten und nur so unstetig ist, dass
+            <md>
+                <mrow>\int\left(\left(\frac{\partial\gamma}{\partial x}\right)^2 + \left(\frac{\partial\gamma}{\partial y}\right)^2\right)dT</mrow>
+            </md>
+            durch die Fläche <m>T</m> erstreckt endlich bleibt, wie z. B. wenn <m>\gamma</m> in der Umgebung eines Punktes im Abstande <m>r</m> von demselben <m>= (-\log r)^\varepsilon</m> und <m>0 \lt \varepsilon \lt \frac{1}{2}</m> ist. Zur Abkürzung mögen hier die Functionen, in welche <m>\lambda</m> unbeschadet der Endlichkeit von <m>\Omega(\alpha - \lambda)</m> übergehen kann, <term>unstetig von der ersten Art</term>, die Functionen, für welche dies nicht möglich ist, <term>unstetig von der zweiten Art</term> genannt werden. Denkt man sich nun in <m>\Omega(\alpha - \mu)</m> für <m>\mu</m> alle stetigen oder von der ersten Art unstetigen Functionen gesetzt, welche an der Grenze verschwinden, so erhält dies Integral immer einen endlichen, aber seiner Natur nach nie einen negativen Werth, und es muss daher wenigstens einmal, für <m>\alpha - \mu = u</m>, ein Minimumwerth eintreten, so dass <m>\Omega</m> für jede Function <m>\alpha - \mu</m>, die unendlich wenig von <m>u</m> verschieden ist, grösser als <m>\Omega(u)</m> wird.
+        </p>
+        <p>
+            Bezeichnet daher <m>\sigma</m> eine beliebige stetige oder von erster Art unstetige Function des Orts in der Fläche <m>T</m>, die an der Grenze allenthalben gleich 0 ist, und <m>h</m> eine von <m>x</m>, <m>y</m> unabhängige Grösse, so muss <m>\Omega(u + h\sigma)</m> sowohl für ein positives, als für ein negatives hinreichend kleines <m>h</m> grösser als <m>\Omega(u)</m> werden, und daher in der Entwicklung dieses Ausdrucks nach Potenzen von <m>h</m> der Coefficient von <m>h</m> verschwinden. Ist dieser 0, so ist
+            <md>
+                <mrow>\Omega(u + h\sigma) = \Omega(u) + h^2\int\left(\left(\frac{\partial\sigma}{\partial x}\right)^2 + \left(\frac{\partial\sigma}{\partial y}\right)^2\right)dT</mrow>
+            </md>
+            und folglich <m>\Omega</m> immer ein Minimum. Das Minimum tritt nur für eine einzige Function <m>u</m> ein; denn fände auch ein Minimum für <m>u + \sigma</m> statt, so könnte <m>\Omega(u + \sigma)</m> nicht <m>\gt \Omega(u)</m> sein, weil sonst
+            <md>
+                <mrow>\Omega(u + h\sigma) \lt \Omega(u + \sigma)</mrow>
+            </md>
+            für <m>h \lt 1</m> würde; also könnte <m>\Omega(u + \sigma)</m> nicht kleiner als die anliegenden Werthe sein. Ist aber <m>\Omega(u + \sigma) = \Omega(u)</m>, so muss <m>\sigma</m> constant, also da es in der Begrenzung 0 ist, überall 0 sein. Es wird daher
+            <!-- page 99 (PDF 115) -->
+            nur für eine einzige Function <m>u</m> das Integral <m>\Omega</m> ein Minimum und die Variation erster Ordnung oder das <m>h</m> proportionale Glied in <m>\Omega(u + h\sigma)</m>
+            <md>
+                <mrow>2h\int dT\left(\left(\frac{\partial u}{\partial x} - \frac{\partial\beta}{\partial y}\right)\frac{\partial\sigma}{\partial x} + \left(\frac{\partial u}{\partial y} + \frac{\partial\beta}{\partial x}\right)\frac{\partial\sigma}{\partial y}\right) = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Aus dieser Gleichung folgt, dass das Integral
+            <md>
+                <mrow>\int\left(\left(\frac{\partial\beta}{\partial x} + \frac{\partial u}{\partial y}\right)dx + \left(\frac{\partial\beta}{\partial y} - \frac{\partial u}{\partial x}\right)dy\right)</mrow>
+            </md>
+            durch die ganze Begrenzung eines Theils der Fläche <m>T</m> erstreckt stets <m>= 0</m> ist. Zerlegt man nun (nach der vorhergehenden Abhandlung) die Fläche <m>T</m>, wenn sie eine mehrfach zusammenhängende ist, in eine einfach zusammenhängende <m>T'</m>, so liefert die Integration durch das Innere von <m>T'</m> von einem festen Anfangspunkte bis zum Punkte <m>(x, y)</m> eine Function von <m>x</m>, <m>y</m>,
+            <md>
+                <mrow>\nu = \int\left(\left(\frac{\partial\beta}{\partial x} + \frac{\partial u}{\partial y}\right)dx + \left(\frac{\partial\beta}{\partial y} - \frac{\partial u}{\partial x}\right)dy\right) + \text{const.},</mrow>
+            </md>
+            welche in <m>T'</m> überall stetig oder unstetig von der ersten Art ist und sich beim Ueberschreiten der Querschnitte um endliche von einem Knotenpunkte des Schnittnetzes zum andern constante Grössen ändert. Es genügt dann <m>v = \beta - \nu</m> den Gleichungen
+            <md>
+                <mrow>\frac{\partial v}{\partial x} = -\frac{\partial u}{\partial y}, \quad \frac{\partial v}{\partial y} = \frac{\partial u}{\partial x},</mrow>
+            </md>
+            und folglich ist <m>u + vi</m> eine Lösung der Differentialgleichung
+            <md>
+                <mrow>\frac{\partial(u + vi)}{\partial y} - i\frac{\partial(u + vi)}{\partial x} = 0</mrow>
+            </md>
+            oder eine Function von <m>x + yi</m>.
+        </p>
+        <p>
+            Man erhält auf diesem Wege den in der erwähnten Abhandlung <xref ref="ch1-art-18" text="custom">Art. 18</xref> ausgesprochenen Satz:
+        </p>
+        <!-- Original: unheaded theorem in italic, pages 99-100 -->
+        <theorem xml:id="ch6-theorem-dirichlet">
+            <statement>
+                <p>
+                    Ist in einer zusammenhängenden durch Querschnitte in eine einfach zusammenhängende <m>T'</m> zerlegten Fläche <m>T</m> eine complexe Function <m>\alpha + \beta i</m> von <m>x</m>, <m>y</m> gegeben, für welche
+                    <md>
+                        <mrow>\int\left(\left(\frac{\partial\alpha}{\partial x} - \frac{\partial\beta}{\partial y}\right)^2 + \left(\frac{\partial\alpha}{\partial y} + \frac{\partial\beta}{\partial x}\right)^2\right)dT</mrow>
+                    </md>
+                    durch die ganze Fläche ausgedehnt einen endlichen Werth hat, so kann sie immer und nur auf Eine Art in eine Function von <m>x + yi</m> verwandelt werden durch Subtraction einer Function <m>\mu + \nu i</m> von <m>x</m>, <m>y</m>, welche folgenden Bedingungen genügt:
+                    <ol marker="1)">
+                        <li>
+                            <m>\mu</m> ist am Rande <m>= 0</m> oder doch nur in einzelnen Punkten davon verschieden, <m>\nu</m> in Einem Punkte beliebig gegeben.
+                        </li>
+                        <li>
+                            <!-- page 100 (PDF 116) -->
+                            Die Aenderungen von <m>\mu</m> sind in <m>T</m>, von <m>\nu</m> in <m>T'</m> nur in einzelnen Punkten und nur so unstetig, dass
+                            <md>
+                                <mrow>\int\left(\left(\frac{\partial\mu}{\partial x}\right)^2 + \left(\frac{\partial\mu}{\partial y}\right)^2\right)dT</mrow>
+                            </md>
+                            und
+                            <md>
+                                <mrow>\int\left(\left(\frac{\partial\nu}{\partial x}\right)^2 + \left(\frac{\partial\nu}{\partial y}\right)^2\right)dT,</mrow>
+                            </md>
+                            durch die ganze Fläche erstreckt, endlich bleiben, und letztere längs der Querschnitte beiderseits gleich.
+                        </li>
+                    </ol>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Wenn die Function <m>\alpha + \beta i</m>, wo ihre Differentialquotienten unendlich werden, unstetig wird, wie eine gegebene dort unstetige Function von <m>x + yi</m>, und keine durch eine Abänderung ihres Werthes in einem einzelnen Punkte hebbare Unstetigkeit besitzt, so bleibt <m>\Omega(\alpha)</m> endlich, und es wird <m>\mu + \nu i</m> in <m>T'</m> allenthalben stetig. Denn da eine Function von <m>x + yi</m> gewisse Unstetigkeiten, wie z. B. Unstetigkeiten erster Art, gar nicht annehmen kann (Meine Diss. <xref ref="ch1-art-12" text="custom">Art. 12</xref>), so muss die Differenz zweier solcher Functionen stetig sein, sobald sie nicht von der zweiten Art unstetig ist.
+        </p>
+        <p>
+            Nach dem eben bewiesenen Satze lässt sich daher eine Function von <m>x + yi</m> so bestimmen, dass sie im Innern von <m>T</m>, von der Unstetigkeit des imaginären Theils in den Querschnitten abgesehen, gegebene Unstetigkeiten annimmt, und ihr reeller Theil an der Grenze einen dort allenthalben beliebig gegebenen Werth erhält; wenn nur für jeden Punkt, wo ihre Differentialquotienten unendlich werden sollen, die vorgeschriebene Unstetigkeit die einer gegebenen dort unstetigen Function von <m>x + yi</m> ist. Die Bedingung an der Grenze kann man, wie leicht zu sehen, ohne eine wesentliche Aenderung der gemachten Schlüsse durch manche andere ersetzen.
+        </p>
+    </section>
+
+    <!-- Original: 4. -->
+    <section xml:id="ch6-teil-4">
+        <title>Theorie der Abel'schen Functionen</title>
+        <introduction>
+            <p>
+                In der folgenden Abhandlung habe ich die Abel'schen Functionen nach einer Methode behandelt, deren Principien in meiner Inauguraldissertation<!-- Original: footnote *) --><fn><xref ref="ch1" text="custom">Grundlagen für eine allgemeine Theorie der Functionen einer veränderlichen complexen Grösse</xref>. Göttingen 1851.</fn> aufgestellt und in einer etwas veränderten Form in den drei vorhergehenden Aufsätzen dargestellt worden sind. Zur Erleichterung der Uebersicht schicke ich eine kurze Inhaltsangabe vorauf.
+            </p>
+            <p>
+                Die erste Abtheilung enthält die Theorie eines Systems von gleichverzweigten algebraischen Functionen und ihren Integralen, soweit für dieselbe nicht die Betrachtung von <m>\vartheta</m>-Reihen massgebend ist, und handelt
+                <!-- page 101 (PDF 117) -->
+                im <xref ref="ch6-art-1" text="custom">§. 1</xref><mdash/><xref ref="ch6-art-5" text="custom">5</xref> von der Bestimmung dieser Functionen durch ihre Verzweigungsart und ihre Unstetigkeiten, im <xref ref="ch6-art-6" text="custom">§. 6</xref><mdash/><xref ref="ch6-art-10" text="custom">10</xref> von den rationalen Ausdrücken derselben in zwei durch eine algebraische Gleichung verknüpfte veränderliche Grössen, und im <xref ref="ch6-art-11" text="custom">§. 11</xref><mdash/><xref ref="ch6-art-13" text="custom">13</xref> von der Transformation dieser Ausdrücke durch rationale Substitutionen. Der bei dieser Untersuchung sich darbietende Begriff einer <em>Klasse</em> von algebraischen Gleichungen, welche sich durch rationale Substitutionen in einander transformiren lassen, dürfte auch für andere Untersuchungen wichtig und die Transformation einer solchen Gleichung in Gleichungen niedrigsten Grades ihrer Klasse (<xref ref="ch6-art-13" text="custom">§. 13</xref>) auch bei anderen Gelegenheiten von Nutzen sein. Diese Abtheilung behandelt endlich im <xref ref="ch6-art-14" text="custom">§. 14</xref><mdash/><xref ref="ch6-art-16" text="custom">16</xref> zur Vorbereitung der folgenden die Anwendung des Abel'schen Additionstheorems für ein beliebiges System allenthalben endlicher Integrale von gleichverzweigten algebraischen Functionen zur Integration eines Systems von Differentialgleichungen.
+            </p>
+            <p>
+                In der zweiten Abtheilung werden für ein beliebiges System von immer endlichen Integralen gleichverzweigter, algebraischer, <m>\overline{2p + 1}</m>fach zusammenhängender Functionen die Jacobi'schen Umkehrungsfunctionen von <m>p</m> veränderlichen Grössen durch <m>p</m>fach unendliche <m>\vartheta</m>-Reihen ausgedrückt, d. h. durch Reihen von der Form
+                <md>
+                    <mrow>\vartheta(v_1, v_2, \ldots, v_p) = \left(\sum_{-\infty}^{\infty}\right)^p e^{\left(\sum_1^p\right)^2 a_{\mu,\mu'} m_\mu m_{\mu'} + 2\sum_1^p v_\mu m_\mu},</mrow>
+                </md>
+                worin die Summationen im Exponenten sich auf <m>\mu</m> und <m>\mu'</m>, die äusseren Summationen auf <m>m_1, m_2, \ldots, m_p</m> beziehen. Es ergiebt sich, dass zur allgemeinen Lösung dieser Aufgabe eine <mdash/> wenn <m>p \gt 3</m> specielle <mdash/> Gattung von <m>\vartheta</m>-Reihen ausreicht, in denen zwischen den <m>\frac{p(p + 1)}{2}</m> Grössen <m>a</m> <m>\frac{(p - 2)(p - 3)}{1 \cdot 2}</m> Relationen stattfinden, so dass nur <m>3p - 3</m> willkürlich bleiben. Dieser Theil der Abhandlung bildet zugleich eine Theorie dieser speciellen Gattung von <m>\vartheta</m>-Functionen; die allgemeinen <m>\vartheta</m>-Functionen bleiben hier ausgeschlossen, lassen sich jedoch nach einer ganz ähnlichen Methode behandeln.
+            </p>
+            <p>
+                Das hier erledigte Jacobi'sche Umkehrungsproblem ist für die hyperelliptischen Integrale schon auf mehreren Wegen durch die beharrlichen mit so schönem Erfolge gekrönten Arbeiten von Weierstrass gelöst worden, von denen eine Uebersicht im 47. Bande des <pubtitle>Journ. für Mathem.</pubtitle> (S. 289) mitgetheilt worden ist. Es ist jedoch bis jetzt nur von dem Theile dieser Arbeiten, welcher in den §§. 1 und 2 und der ersten die elliptischen Functionen betreffenden Hälfte des § 3 der
+                <!-- page 102 (PDF 118) -->
+                angeführten Abhandlung skizzirt wird, die wirkliche Ausführung veröffentlicht (Bd. 52, S. 285 d. <pubtitle>Journ. f. Math.</pubtitle>); in wie weit zwischen den späteren Theilen dieser Arbeiten und meinen hier dargestellten eine Uebereinstimmung nicht bloss in Resultaten, sondern auch in den zu ihnen führenden Methoden stattfindet, wird grossentheils erst die versprochene ausführliche Darstellung derselben ergeben können.
+            </p>
+            <p>
+                Die gegenwärtige Abhandlung bildet mit Ausnahme der beiden letzten §§. <xref ref="ch6-art-26" text="custom">26</xref> und <xref ref="ch6-art-27" text="custom">27</xref>, deren Gegenstand damals nur kurz angedeutet werden konnte, einen Auszug aus einem Theile meiner von Michaelis 1855 bis Michaelis 1856 zu Göttingen gehaltenen Vorlesungen. Was die Auffindung der einzelnen Resultate betrifft, so wurde ich auf das im <xref ref="ch6-art-1" text="custom">§. 1</xref><mdash/><xref ref="ch6-art-5" text="custom">5</xref>, <xref ref="ch6-art-9" text="custom">9</xref> und <xref ref="ch6-art-12" text="custom">12</xref> Mitgetheilte und die dazu nöthigen vorbereitenden Sätze, welche später Behufs der Vorlesungen so, wie es in dieser Abhandlung geschehen ist, weiter ausgeführt wurden, im Herbste 1851 und zu Anfang 1852 durch Untersuchungen über die conforme Abbildung mehrfach zusammenhängender Flächen geführt, ward aber dann durch einen andern Gegenstand von dieser Untersuchung abgezogen. Erst um Ostern 1855 wurde sie wieder aufgenommen und in den Oster- und Michaelisferien jenes Jahres bis zu <xref ref="ch6-art-21" text="custom">§. 21</xref> incl. fortgeführt; das Uebrige wurde bis Michaelis 1856 hinzugefügt. Einzelne ergänzende Zusätze sind an manchen Stellen während der Ausarbeitung hinzugekommen.
+            </p>
+        </introduction>
+
+        <subsection xml:id="ch6-abtheilung-1">
+            <title>Erste Abtheilung</title>
+
+            <!-- Original: 1. -->
+            <subsubsection xml:id="ch6-art-1">
+                <title>1.</title>
+                <p>
+                    Ist <m>s</m> die Wurzel einer irreductibeln Gleichung <m>n</m>ten Grades, deren Coefficienten ganze Functionen <m>m</m>ten Grades von <m>z</m> sind, so entsprechen jedem Werthe von <m>z</m> <m>n</m> Werthe von <m>s</m>, die sich mit <m>z</m> überall, wo sie nicht unendlich werden, stetig ändern. Stellt man daher (nach <xref ref="ch6-p90-flaeche" text="custom">S. 90</xref>) die Verzweigungsart dieser Function durch eine in der <m>z</m>-Ebene ausgebreitete unbegrenzte Fläche <m>T</m> dar, so ist diese in jedem Theile der Ebene <m>n</m>fach, und <m>s</m> ist dann eine einwerthige Function des Orts in dieser Fläche. Eine unbegrenzte Fläche kann entweder als eine Fläche mit unendlich weit entfernter Begrenzung oder als eine geschlossene angesehen werden, und Letzteres soll bei der Fläche <m>T</m> geschehen, so dass dem Werthe <m>z = \infty</m> in jedem der <m>n</m> Blätter der Fläche Ein Punkt entspricht, wenn nicht etwa für <m>z = \infty</m> eine Verzweigung stattfindet.
+                </p>
+                <p>
+                    Jede rationale Function von <m>s</m> und <m>z</m> ist offenbar ebenfalls eine einwerthige Function des Orts in der Fläche <m>T</m> und besitzt also dieselbe
+                    <!-- page 103 (PDF 119) -->
+                    Verzweigungsart wie die Function <m>s</m>, und es wird sich unten ergeben, dass auch das Umgekehrte gilt.
+                </p>
+                <p>
+                    Durch Integration einer solchen Function erhält man eine Function, deren verschiedene Fortsetzungen für denselben Theil der Fläche <m>T</m> sich nur um Constanten unterscheiden, da ihre Derivirte für denselben Punkt dieser Fläche immer denselben Werth wieder annimmt.
+                </p>
+                <p>
+                    Ein solches System von gleichverzweigten algebraischen Functionen und Integralen dieser Functionen bildet zunächst den Gegenstand unserer Betrachtung; statt aber von diesen Ausdrücken dieser Functionen auszugehen, werden wir sie mit Anwendung des Dirichlet'schen Princips (<xref ref="ch6-theorem-dirichlet" text="custom">S. 99</xref>) durch ihre Unstetigkeiten definiren.
+                </p>
+            </subsubsection>
+
+            <!-- Original: 2. -->
+            <subsubsection xml:id="ch6-art-2">
+                <title>2.</title>
+                <p>
+                    Zur Vereinfachung des Folgenden heisse eine Function <term>für einen Punkt der Fläche <m>T</m> unendlich klein von der ersten Ordnung</term>, wenn ihr Logarithmus bei einem positiven Umlaufe um ein diesen Punkt umgebendes Flächenstück, in welchem sie endlich und von Null verschieden bleibt, um <m>2\pi i</m> wächst. Es ist demnach für einen Punkt, um den die Fläche <m>T</m> sich <m>\mu</m> mal windet, wenn dort <m>z</m> einen endlichen Werth <m>a</m> hat, <m>(z - a)^{\frac{1}{\mu}}</m>, also <m>(dz)^{\frac{1}{\mu}}</m>, wenn aber <m>z = \infty</m>, <m>\left(\frac{1}{z}\right)^{\frac{1}{\mu}}</m> unendlich klein von der ersten Ordnung. Der Fall, wo eine Function in einem Punkte der Fläche <m>T</m> unendlich klein oder unendlich gross von der <m>\nu</m>ten Ordnung wird, kann so betrachtet werden, als wenn die Function in <m>\nu</m> dort zusammenfallenden (oder unendlich nahen) Punkten unendlich klein oder unendlich gross von der ersten Ordnung wird, wie in der Folge bisweilen geschehen soll.
+                </p>
+                <p>
+                    Die Art und Weise, wie jene hier zu betrachtenden Functionen unstetig werden, kann dann so ausgedrückt werden. Wird eine von ihnen in einem Punkte der Fläche <m>T</m> unendlich, so kann sie, wenn <m>r</m> eine beliebige Function bezeichnet, die in diesem Punkte unendlich klein von der ersten Ordnung wird, stets durch Subtraction eines endlichen Ausdrucks von der Form
+                    <md>
+                        <mrow>A\log r + Br^{-1} + Cr^{-2} + \cdots</mrow>
+                    </md>
+                    in eine dort stetige verwandelt werden, wie sich aus den bekannten <mdash/> nach Cauchy oder durch die Fourier'sche Reihe zu beweisenden <mdash/> Sätzen über die Entwicklung einer Function in Potenzreihen ergiebt.
+                </p>
+            </subsubsection>
+
+            <!-- page 104 (PDF 120) -->
+            <!-- Original: 3. -->
+            <subsubsection xml:id="ch6-art-3">
+                <title>3.</title>
+                <p>
+                    Man denke sich jetzt eine in der <m>z</m>-Ebene allenthalben <m>n</m>fach ausgebreitete unbegrenzte und nach dem Obigen als geschlossen zu betrachtende zusammenhängende Fläche <m>T</m> gegeben und diese in eine einfach zusammenhängende <m>T'</m> zerschnitten. Da die Begrenzung einer einfach zusammenhängenden Fläche aus Einem Stücke besteht, eine geschlossene Fläche aber durch eine ungerade Anzahl von Schnitten eine gerade Zahl von Begrenzungsstücken, durch eine gerade eine ungerade erhält, so ist zu dieser Zerschneidung eine gerade Anzahl von Schnitten erforderlich. Die Anzahl dieser Querschnitte sei <m>= 2p</m>. Die Zerschneidung werde zur Vereinfachung des Folgenden so ausgeführt, dass jeder spätere Schnitt von einem Punkte eines früheren bis zu dem anstossenden Punkte auf der anderen Seite desselben geht: wenn sich dann eine Grösse längs der ganzen Begrenzung von <m>T'</m> stetig ändert und im ganzen Schnittsysteme zu beiden Seiten gleiche Aenderungen erleidet, so ist die Differenz der beiden Werthe, die sie in demselben Punkte des Schnittnetzes annimmt, in allen Theilen Eines Querschnitts derselben Constanten gleich.
+                </p>
+                <p>
+                    Man setze nun <m>z = x + yi</m> und nehme in <m>T</m> eine Function <m>\alpha + \beta i</m> von <m>x</m>, <m>y</m> folgendermassen an:
+                </p>
+                <p>
+                    In der Umgebung der Punkte <m>\varepsilon_1</m>, <m>\varepsilon_2</m>, <m>\ldots</m> bestimme man sie gleich gegebenen in diesen Punkten unendlich werdenden Functionen von <m>x + yi</m>, und zwar um <m>\varepsilon_\nu</m>, indem man eine beliebige Function von <m>z</m>, die in <m>\varepsilon_\nu</m> unendlich klein von der ersten Ordnung wird, durch <m>r_\nu</m> bezeichnet, gleich einem endlichen Ausdrucke von der Form
+                    <md>
+                        <mrow>A_\nu\log r_\nu + B_\nu r_\nu^{-1} + C_\nu r_\nu^{-2} + \cdots = \varphi_\nu(r_\nu),</mrow>
+                    </md>
+                    worin <m>A_\nu</m>, <m>B_\nu</m>, <m>C_\nu</m>, <m>\ldots</m> willkürliche Constanten sind. Man ziehe ferner nach einem beliebigen Punkte von allen Punkten <m>\varepsilon</m>, für welche die Grösse <m>A</m> von Null verschieden ist, einander nicht schneidende Linien durch das Innere von <m>T'</m>, von <m>\varepsilon_\nu</m> die Linie <m>l_\nu</m>. Man nehme endlich die Function in der ganzen noch übrigen Fläche <m>T</m> so an, dass sie ausser den Linien <m>l</m> und den Querschnitten überall stetig, auf der positiven (linken) Seite der Linie <m>l_\nu</m> um <m>-2\pi iA_\nu</m> und auf der positiven Seite des <m>\nu</m>ten Querschnitts um die gegebene Constante <m>h^{(\nu)}</m> grösser ist, als auf der andern, und dass das Integral<fn xml:id="ch6-corrected-1">The original prints a closing parenthesis after the first square, <m>\bigl(\frac{\partial\alpha}{\partial x} - \frac{\partial\beta}{\partial y}\bigr)^2\bigr)</m>, an apparent misprint for <m>\bigl(\frac{\partial\alpha}{\partial x} - \frac{\partial\beta}{\partial y}\bigr)^2</m>. The brackets as printed do not balance; the integrand is the sum of the two squares, as the same integral reads on pages 97 and 99.</fn>
+                    <md>
+                        <mrow>\int\Bigl(\Bigl(\frac{\partial\alpha}{\partial x} - \frac{\partial\beta}{\partial y}\Bigr)^2 + \Bigl(\frac{\partial\alpha}{\partial y} + \frac{\partial\beta}{\partial x}\Bigr)^2\Bigr)dT</mrow>
+                    </md>
+                    durch die Fläche <m>T</m> ausgedehnt einen endlichen Werth erhält. Dies ist wie leicht zu sehen immer möglich, wenn die Summe sämmtlicher
+                    <!-- page 105 (PDF 121) -->
+                    Grössen <m>A</m> gleich Null ist, aber auch nur unter dieser Bedingung, weil nur dann die Function nach einem Umlaufe um das System der Linien <m>l</m> den vorigen Werth wieder annehmen kann.
+                </p>
+                <p>
+                    Die Constanten <m>h^{(1)}, h^{(2)}, \ldots, h^{(2p)}</m>, um welche eine solche Function auf der positiven Seite der Querschnitte grösser ist, als auf der andern, sollen die <term>Periodicitätsmoduln</term> dieser Function genannt werden.
+                </p>
+                <p>
+                    Nach dem Dirichlet'schen Princip kann nun die Function <m>\alpha + \beta i</m> in eine Function <m>\varpi</m> von <m>x + yi</m> verwandelt werden durch Subtraction einer ähnlichen in <m>T'</m> allenthalben stetigen Function von <m>x</m>, <m>y</m> mit rein imaginären Periodicitätsmoduln, und diese ist bis auf eine additive Constante völlig bestimmt. Die Function <m>\varpi</m> stimmt dann mit <m>\alpha + \beta i</m> in den Unstetigkeiten im Innern von <m>T'</m> und in den reellen Theilen der Periodicitätsmoduln überein. Für <m>\varpi</m> können daher die Functionen <m>\varphi_\nu</m> und die reellen Theile ihrer Periodicitätsmoduln willkürlich gegeben werden. Durch diese Bedingungen ist sie bis auf eine additive Constante völlig bestimmt, folglich auch der imaginäre Theil ihrer Periodicitätsmoduln.
+                </p>
+                <p>
+                    Es wird sich zeigen, dass diese Function <m>\varpi</m> sämmtliche im <xref ref="ch6-art-1" text="custom">§. 1</xref> bezeichneten Functionen als specielle Fälle unter sich enthält.
+                </p>
+            </subsubsection>
+
+            <!-- Original: 4. -->
+            <subsubsection xml:id="ch6-art-4">
+                <title>4.</title>
+                <paragraphs xml:id="ch6-art4-erste-gattung">
+                    <title>Allenthalben endliche Functionen <m>\varpi</m>. (Integrale erster Gattung.)</title>
+                    <p>
+                        Wir wollen jetzt die einfachsten von ihnen betrachten und zwar zuerst diejenigen, die immer endlich bleiben und also im Innern von <m>T'</m> allenthalben stetig sind. Sind <m>w_1, w_2, \ldots, w_p</m> solche Functionen, so ist auch
+                        <md>
+                            <mrow>w = \alpha_1 w_1 + \alpha_2 w_2 + \cdots + \alpha_p w_p + \text{const.},</mrow>
+                        </md>
+                        worin <m>\alpha_1, \alpha_2, \ldots, \alpha_p</m> beliebige Constanten sind, eine solche Function. Es seien die Periodicitätsmoduln der Functionen <m>w_1, w_2, \ldots, w_p</m> für den <m>\nu</m>ten Querschnitt <m>k_1^{(\nu)}, k_2^{(\nu)}, \ldots, k_p^{(\nu)}</m>. Der Periodicitätsmodul von <m>w</m> für diesen Querschnitt ist dann <m>\alpha_1 k_1^{(\nu)} + \alpha_2 k_2^{(\nu)} + \cdots + \alpha_p k_p^{(\nu)} = k^{(\nu)}</m>; und setzt man die Grössen <m>\alpha</m> in die Form <m>\gamma + \delta i</m>, so sind die reellen Theile der <m>2p</m> Grössen <m>k^{(1)}, k^{(2)}, \ldots, k^{(2p)}</m> lineare Functionen der Grössen <m>\gamma_1, \gamma_2, \ldots, \gamma_p, \delta_1, \delta_2, \ldots, \delta_p</m>. Wenn nun zwischen den Grössen <m>w_1, w_2, \ldots, w_p</m> keine lineare Gleichung mit constanten Coefficienten stattfindet, so kann die Determinante dieser linearen Ausdrücke nicht verschwinden; denn es liessen sich sonst die Verhältnisse der Grössen <m>\alpha</m> so bestimmen, dass die Periodicitätsmoduln des reellen Theils von <m>w</m> sämmtlich 0 würden, folglich der reelle Theil von <m>w</m> und also auch <m>w</m>
+                        <!-- page 106 (PDF 122) -->
+                        selbst nach dem Dirichlet'schen Princip eine Constante sein müsste. Es können daher dann die <m>2p</m> Grössen <m>\gamma</m> und <m>\delta</m> so bestimmt werden, dass die reellen Theile der Periodicitätsmoduln gegebene Werthe erhalten; und folglich kann <m>w</m> jede immer endlich bleibende Function <m>\varpi</m> darstellen, wenn <m>w_1, w_2, \ldots, w_p</m> keiner linearen Gleichung mit constanten Coefficienten genügen. Diese Functionen lassen sich aber immer dieser Bedingung gemäss wählen; denn so lange <m>\mu \lt p</m>, finden zwischen den Periodicitätsmoduln des reellen Theils von
+                        <md>
+                            <mrow>\alpha_1 w_1 + \alpha_2 w_2 + \cdots + \alpha_\mu w_\mu + \text{const.}</mrow>
+                        </md>
+                        lineare Bedingungsgleichungen statt; es ist daher <m>w_{\mu+1}</m> nicht in dieser Form enthalten, wenn man, was nach dem Obigen immer möglich ist, die Periodicitätsmoduln des reellen Theils dieser Function so bestimmt, dass sie diesen Bedingungsgleichungen nicht genügen.
+                    </p>
+                </paragraphs>
+                <paragraphs xml:id="ch6-art4-zweite-gattung">
+                    <title>Functionen <m>\varpi</m>, die für einen Punkt der Fläche <m>T</m> unendlich von der ersten Ordnung werden. (Integrale zweiter Gattung.)</title>
+                    <p>
+                        Es sei <m>\varpi</m> nur für einen Punkt <m>\varepsilon</m> der Fläche <m>T</m> unendlich, und für diesen seien alle Coefficienten in <m>\varphi</m> ausser <m>B</m> gleich 0. Eine solche Function ist dann bis auf eine additive Constante bestimmt durch die Grösse <m>B</m> und die reellen Theile ihrer Periodicitätsmoduln. Bezeichnet <m>t^0(\varepsilon)</m> irgend eine solche Function, so können in dem Ausdrucke
+                        <md>
+                            <mrow>t(\varepsilon) = \beta t^0(\varepsilon) + \alpha_1 w_1 + \alpha_2 w_2 + \cdots + \alpha_p w_p + \text{const.}</mrow>
+                        </md>
+                        die Constanten <m>\beta, \alpha_1, \alpha_2, \ldots, \alpha_p</m> immer so bestimmt werden, dass für ihn die Grösse <m>B</m> und die reellen Theile der Periodicitätsmoduln beliebig gegebene Werthe erhalten. Dieser Ausdruck stellt also jede solche Function dar.
+                    </p>
+                </paragraphs>
+                <paragraphs xml:id="ch6-art4-dritte-gattung">
+                    <title>Functionen <m>\varpi</m>, welche für zwei Punkte der Fläche <m>T</m> logarithmisch unendlich werden. (Integrale dritter Gattung.)</title>
+                    <p>
+                        Betrachten wir drittens den Fall, wo die Function <m>\varpi</m> nur logarithmisch unendlich wird, so muss dies, da die Summe der Grössen <m>A</m> gleich 0 sein muss, wenigstens für zwei Punkte der Fläche <m>T</m>, <m>\varepsilon_1</m> und <m>\varepsilon_2</m>, geschehen und <m>A_2 = -A_1</m> sein. Ist von den Functionen, bei denen dies statt hat und die beiden letztern Grössen <m>= 1</m> sind, irgend eine <m>\varpi^0(\varepsilon_1, \varepsilon_2)</m>, so sind nach ähnlichen Schlüssen, wie oben, alle übrigen in der Form
+                        <md>
+                            <mrow>\varpi(\varepsilon_1, \varepsilon_2) = \varpi^0(\varepsilon_1, \varepsilon_2) + \alpha_1 w_1 + \alpha_2 w_2 + \cdots + \alpha_p w_p + \text{const.}</mrow>
+                        </md>
+                        enthalten.
+                    </p>
+                    <!-- page 107 (PDF 123) -->
+                    <p>
+                        Für die folgenden Bemerkungen nehmen wir zur Vereinfachung an, dass die Punkte <m>\varepsilon</m> keine Verzweigungspunkte sind und nicht im Unendlichen liegen. Man kann dann <m>r_\nu = z - z_\nu</m> setzen, indem man durch <m>z_\nu</m> den Werth von <m>z</m> in <m>\varepsilon_\nu</m> bezeichnet. Wenn man dann <m>\varpi(\varepsilon_1, \varepsilon_2)</m> so nach <m>z_1</m> differentiirt, dass die reellen Theile der Periodicitätsmoduln (oder auch <m>p</m> von den Periodicitätsmoduln) und der Werth von <m>\varpi(\varepsilon_1, \varepsilon_2)</m> für einen beliebigen Punkt der Fläche <m>T</m> constant bleiben, so erhält man eine Function <m>t(\varepsilon_1)</m>, die in <m>\varepsilon_1</m> unstetig wie <m>\frac{1}{z - z_1}</m> wird. Umgekehrt ist, wenn <m>t(\varepsilon_1)</m> eine solche Function ist, <m>\int_{z_2}^{z_3} t(\varepsilon_1)\,dz_1</m>, durch eine beliebige in <m>T</m> von <m>\varepsilon_2</m> nach <m>\varepsilon_3</m> führende Linie genommen, gleich einer Function <m>\varpi(\varepsilon_2, \varepsilon_3)</m>. Auf ähnliche Art erhält man durch <m>n</m> successive Differentiationen eines solchen <m>t(\varepsilon_1)</m> nach <m>z_1</m> Functionen <m>\varpi</m>, welche im Punkte <m>\varepsilon_1</m> wie <m>n!(z - z_1)^{-n-1}</m> unstetig werden und übrigens endlich bleiben.
+                    </p>
+                    <p>
+                        Für die ausgeschlossenen Lagen der Punkte <m>\varepsilon</m> bedürfen diese Sätze einer leichten Modification.
+                    </p>
+                    <p>
+                        Offenbar kann nun ein mit constanten Coefficienten aus Functionen <m>w</m>, aus Functionen <m>\varpi</m> und ihren Derivirten nach den Unstetigkeitswerthen gebildeter linearer Ausdruck so bestimmt werden, dass er im Innern von <m>T'</m> beliebig gegebene Unstetigkeiten von der Form, wie <m>\varpi</m>, erhält, und die reellen Theile seiner Periodicitätsmoduln beliebig gegebene Werthe annehmen. Durch einen solchen Ausdruck kann also jede gegebene Function <m>\varpi</m> dargestellt werden.
+                    </p>
+                </paragraphs>
+            </subsubsection>
+
+            <!-- Original: 5. -->
+            <subsubsection xml:id="ch6-art-5">
+                <title>5.</title>
+                <p>
+                    Der allgemeine Ausdruck einer Function <m>\varpi</m>, die für <m>m</m> Punkte der Fläche <m>T</m>, <m>\varepsilon_1, \varepsilon_2, \ldots, \varepsilon_m</m> unendlich gross von der ersten Ordnung wird, ist nach dem Obigen
+                    <md>
+                        <mrow>s = \beta_1 t_1 + \beta_2 t_2 + \cdots + \beta_m t_m + \alpha_1 w_1 + \alpha_2 w_2 + \cdots + \alpha_p w_p + \text{const.},</mrow>
+                    </md>
+                    worin <m>t_\nu</m> eine beliebige Function <m>t(\varepsilon_\nu)</m> und die Grössen <m>\alpha</m> und <m>\beta</m> Constanten sind. Wenn von den <m>m</m> Punkten <m>\varepsilon</m> eine Anzahl <m>\varrho</m> in denselben Punkt <m>\eta</m> der Fläche <m>T</m> zusammenfallen, so sind die <m>\varrho</m> diesen Punkten zugehörigen Functionen <m>t</m> zu ersetzen durch eine Function <m>t(\eta)</m> und deren <m>\varrho - 1</m> erste Derivirte nach ihrem Unstetigkeitswerthe (<xref ref="ch6-art-2" text="custom">§. 2</xref>).
+                </p>
+                <p>
+                    Die <m>2p</m> Periodicitätsmoduln dieser Function <m>s</m> sind lineare homogene Functionen der <m>p + m</m> Grössen <m>\alpha</m> und <m>\beta</m>. Wenn <m>m \geqq p + 1</m>, lassen sich also <m>2p</m> von den Grössen <m>\alpha</m> und <m>\beta</m> als lineare homogene Functionen der übrigen so bestimmen, dass die Periodicitätsmoduln sämmtlich 0
+                    <!-- page 108 (PDF 124) -->
+                    werden. Die Function enthält dann noch <m>m - p + 1</m> willkürliche Constanten, von denen sie eine lineare homogene Function ist, und kann als ein linearer Ausdruck von <m>m - p</m> Functionen betrachtet werden, deren jede nur für <m>p + 1</m> Werthe unendlich von der ersten Ordnung wird.
+                </p>
+                <p>
+                    Wenn <m>m = p + 1</m> ist, so sind die Verhältnisse der <m>2p + 1</m> Grössen <m>\alpha</m> und <m>\beta</m> bei jeder Lage der <m>p + 1</m> Punkte <m>\varepsilon</m> völlig bestimmt. Es können jedoch für besondere Lagen dieser Punkte einige der Grössen <m>\beta</m> gleich 0 werden. Die Anzahl dieser Grössen sei <m>= m - \mu</m>, so dass die Function nur für <m>\mu</m> Punkte unendlich von der ersten Ordnung wird. Diese <m>\mu</m> Punkte müssen dann eine solche Lage haben, dass von den <m>2p</m> Bedingungsgleichungen zwischen den <m>p + \mu</m> übrigen Grössen <m>\beta</m> und <m>\alpha</m> <m>p + 1 - \mu</m> eine identische Folge der übrigen sind, und es können daher nur <m>2\mu - p - 1</m> von ihnen beliebig gewählt werden. Ausserdem enthält die Function noch 2 willkürliche Constanten.
+                </p>
+                <p>
+                    Es sei nun <m>s</m> so zu bestimmen, dass <m>\mu</m> möglichst klein wird. Wenn <m>s</m> <m>\mu</m> mal unendlich von der ersten Ordnung wird, so ist dies auch mit jeder rationalen Function ersten Grades von <m>s</m> der Fall; man kann daher für die Lösung dieser Aufgabe einen der <m>\mu</m> Punkte beliebig wählen. Die Lage der übrigen muss dann so bestimmt werden, dass <m>p + 1 - \mu</m> von den Bedingungsgleichungen zwischen den Grössen <m>\alpha</m> und <m>\beta</m> eine identische Folge der übrigen sind; es muss also, wenn die Verzweigungswerthe der Fläche <m>T</m> nicht besondern Bedingungsgleichungen genügen, <m>p + 1 - \mu \leqq \mu - 1</m> oder <m>\mu \geqq \frac{1}{2}p + 1</m> sein.
+                </p>
+                <p>
+                    Die Anzahl der in einer Function <m>s</m>, die nur für <m>m</m> Punkte der Fläche <m>T</m> unendlich von der ersten Ordnung wird und übrigens stetig bleibt, enthaltenen willkürlichen Constanten ist in allen Fällen <m>= 2m - p + 1</m>.
+                </p>
+                <!-- Original: unheaded theorem in italic, page 108 -->
+                <theorem xml:id="ch6-theorem-algebraisch">
+                    <statement>
+                        <p>
+                            Eine solche Function ist die Wurzel einer Gleichung <m>n^{\text{ten}}</m> Grades, deren Coefficienten ganze Functionen <m>m^{\text{ten}}</m> Grades von <m>z</m> sind.
+                        </p>
+                    </statement>
+                </theorem>
+                <p>
+                    Sind <m>s_1, s_2, \ldots, s_n</m> die <m>n</m> Werthe der Function <m>s</m> für dasselbe <m>z</m>, und bezeichnet <m>\sigma</m> eine beliebige Grösse, so ist <m>(\sigma - s_1)(\sigma - s_2)\ldots(\sigma - s_n)</m> eine einwerthige Function von <m>z</m>, die nur für einen Punkt der <m>z</m>-Ebene, der mit einem Punkte <m>\varepsilon</m> zusammenfällt, unendlich wird und unendlich von einer so hohen Ordnung, als Punkte <m>\varepsilon</m> auf ihn fallen. In der That wird für jeden auf ihn fallenden Punkt <m>\varepsilon</m>, der kein Verzweigungspunkt ist, nur <em>ein</em> Factor dieses Products von einer um 1 höheren Ordnung unendlich, für einen Punkt <m>\varepsilon</m>, um den die Fläche <m>T</m> sich <m>\mu</m> mal windet, aber <m>\mu</m> Factoren von einer um <m>\frac{1}{\mu}</m> höheren Ordnung. Bezeichnet man nun die Werthe von <m>z</m> in <em>den</em> Punkten <m>\varepsilon</m>, wo <m>z</m> nicht
+                    <!-- page 109 (PDF 125) -->
+                    unendlich ist, durch <m>\zeta_1, \zeta_2, \ldots, \zeta_\nu</m> und <m>(z - \zeta_1)(z - \zeta_2)\ldots(z - \zeta_\nu)</m> durch <m>a_0</m>, so ist <m>a_0(\sigma - s_1)\ldots(\sigma - s_n)</m> eine einwerthige Function von <m>z</m>, die für alle endlichen Werthe von <m>z</m> endlich ist und für <m>z = \infty</m> unendlich von der <m>m^{\text{ten}}</m> Ordnung wird, also eine ganze Function <m>m^{\text{ten}}</m> Grades von <m>z</m>. Sie ist zugleich eine ganze Function <m>n^{\text{ten}}</m> Grades von <m>\sigma</m>, die für <m>\sigma = s</m> verschwindet. Bezeichnet man sie durch <m>F</m> und, wie wir in der Folge thun wollen, <em>eine ganze Function <m>F</m> <m>n^{\text{ten}}</m> Grades von <m>\sigma</m> und <m>m^{\text{ten}}</m> Grades von <m>z</m></em> durch <m>F(\overset{n}{\sigma}, \overset{m}{z})</m>, so ist <m>s</m> die Wurzel der Gleichung <m>F(\overset{n}{s}, \overset{m}{z}) = 0</m>.
+                </p>
+                <p>
+                    Die Function <m>F</m> ist eine Potenz einer <term>unzerfällbaren</term> <mdash/> d. h. nicht als ein Product aus ganzen Functionen von <m>\sigma</m> und <m>z</m> darstellbaren <mdash/> Function. Denn jeder ganze rationale Factor von <m>F(\sigma, z)</m> bildet, da er für einige der Wurzeln <m>s_1, s_2, \ldots s_n</m> verschwinden muss, für <m>\sigma = s</m> eine Function von <m>z</m>, die in einem Theile der Fläche <m>T</m> verschwindet und folglich, da diese Fläche zusammenhängend ist, in der ganzen Fläche 0 sein muss. Zwei unzerfällbare Factoren von <m>F(\sigma, z)</m> könnten aber nur für eine endliche Anzahl von Werthenpaaren zugleich verschwinden, wenn die eine nicht durch Multiplication mit einer Constanten aus der andern erhalten werden könnte. Folglich muss <m>F</m> eine Potenz einer unzerfällbaren Function sein.
+                </p>
+                <p>
+                    Wenn der Exponent <m>\nu</m> dieser Potenz <m>\gt 1</m> ist, so wird die Verzweigungsart der Function <m>s</m> nicht dargestellt durch die Fläche <m>T</m>, sondern durch eine in der <m>z</m>-Ebene allenthalben <m>\frac{n}{\nu}</m>fach ausgebreitete Fläche <m>\tau</m>, in welcher die Fläche <m>T</m> allenthalben <m>\nu</m>fach ausgebreitet ist. Es kann dann zwar <m>s</m> als eine wie <m>T</m> verzweigte Function betrachtet werden, nicht aber umgekehrt <m>T</m> als verzweigt, wie <m>s</m>.
+                </p>
+                <p>
+                    Eine solche nur in einzelnen Punkten von <m>T</m> unstetige Function, wie <m>s</m>, ist auch <m>\frac{d\varpi}{dz}</m>. Denn diese Function nimmt zu beiden Seiten der Querschnitte und der Linien <m>l</m> denselben Werth an, da die Differenz der beiden Werthe von <m>\varpi</m> in diesen Linien längs denselben constant ist; sie kann nur unendlich werden, wo <m>\varpi</m> unendlich wird, und in den Verzweigungspunkten der Fläche und ist sonst allenthalben stetig, da die Derivirte einer einändrig und endlich bleibenden Function ebenfalls einändrig und endlich bleibt.
+                </p>
+                <p>
+                    Es sind daher sämmtliche Functionen <m>\varpi</m> algebraische wie <m>T</m> verzweigte Functionen von <m>z</m> oder Integrale solcher Functionen. Dieses System von Functionen ist bestimmt, wenn die Fläche <m>T</m> gegeben ist und hängt nur von der Lage ihrer Verzweigungspunkte ab.
+                </p>
+            </subsubsection>
+
+            <!-- page 110 (PDF 126) -->
+            <!-- Original: 6. -->
+            <subsubsection xml:id="ch6-art-6">
+                <title>6.</title>
+                <p>
+                    Es sei jetzt die irreductible Gleichung <m>F(\overset{n}{s}, \overset{m}{z}) = 0</m> gegeben und die Art der Verzweigung der Function <m>s</m> oder der sie darstellenden Fläche <m>T</m> zu bestimmen. Wenn für einen Werth <m>\beta</m> von <m>z</m> <m>\mu</m> Zweige der Function zusammenhängen, so dass einer dieser Zweige sich erst nach <m>\mu</m> Umläufen des <m>z</m> um <m>\beta</m> wieder in sich selbst fortsetzt, so können diese <m>\mu</m> Zweige der Function (wie nach Cauchy oder durch die Fourier'sche Reihe leicht bewiesen werden kann) dargestellt werden durch eine Reihe nach steigenden rationalen Potenzen von <m>z - \beta</m> mit Exponenten vom kleinsten gemeinschaftlichen Nenner <m>\mu</m>, und umgekehrt.
+                </p>
+                <p>
+                    Ein Punkt der Fläche <m>T</m>, in welchem nur zwei Zweige einer Function zusammenhängen, so dass sich um diesen Punkt der erste in den zweiten und dieser in jenen fortsetzt, heisse ein <term>einfacher Verzweigungspunkt</term>.
+                </p>
+                <p>
+                    Ein Punkt der Fläche, um welchen sie sich <m>(\mu + 1)</m>mal windet, kann dann angesehen werden als <m>\mu</m> zusammengefallene (oder unendlich nahe) einfache Verzweigungspunkte.
+                </p>
+                <p>
+                    Um dies zu zeigen, seien in einem diesen Punkt umgebenden Stücke der <m>z</m>-Ebene <m>s_1, s_2, \ldots s_{\mu+1}</m> einändrige Zweige der Function <m>s</m> und in der Begrenzung desselben, bei positiver Umschreibung auf einander folgend, <m>a_1, a_2, \ldots, a_\mu</m> einfache Verzweigungspunkte. Durch einen positiven Umlauf um <m>a_1</m> werde <m>s_1</m> mit <m>s_2</m>, um <m>a_2</m> <m>s_1</m> mit <m>s_3</m>, <m>\ldots</m>, um <m>a_\mu</m> <m>s_1</m> mit <m>s_{\mu+1}</m> vertauscht. Es gehen dann nach einem positiven Umlaufe um ein alle diese Punkte (und keinen andern Verzweigungspunkt) enthaltendes Gebiet
+                    <md>
+                        <mrow>s_1, s_2, \ldots, s_\mu, s_{\mu+1}</mrow>
+                        <mrow>\text{in } s_2, s_3, \ldots, s_{\mu+1}, s_1, \text{ über},</mrow>
+                    </md>
+                    und es entsteht daher, wenn sie zusammenfallen, ein <m>\mu</m>facher Windungspunkt.
+                </p>
+                <p>
+                    Die Eigenschaften der Functionen <m>\varpi</m> hängen wesentlich davon ab, wie vielfach zusammenhängend die Fläche <m>T</m> ist. Um dies zu entscheiden, wollen wir zunächst die Anzahl der einfachen Verzweigungspunkte der Function <m>s</m> bestimmen.
+                </p>
+                <p>
+                    In einem Verzweigungspunkte nehmen die dort zusammenhängenden Zweige der Function denselben Werth an, und es werden daher zwei oder mehrere Wurzeln der Gleichung
+                    <md>
+                        <mrow>F(s) = a_0 s^n + a_1 s^{n-1} + \cdots + a_n = 0</mrow>
+                    </md>
+                    einander gleich. Dies kann nur geschehen, wenn
+                    <!-- page 111 (PDF 127) -->
+                    <md>
+                        <mrow>F'(s) = a_0 ns^{n-1} + a_1\overline{n - 1}\,s^{n-2} + \cdots + a_{n-1}</mrow>
+                    </md>
+                    oder die einwerthige Function von <m>z</m>, <m>F'(s_1)F'(s_2)\ldots F'(s_n)</m>, verschwindet. Diese Function wird für endliche Werthe von <m>z</m> nur unendlich, wenn <m>s = \infty</m>, also <m>a_0 = 0</m> ist und muss, um endlich zu bleiben, mit <m>a_0^{n-2}</m> multiplicirt werden. Sie wird dann eine einwerthige, für ein endliches <m>z</m> endliche Function von <m>z</m>, welche für <m>z = \infty</m> unendlich von der <m>2m(n - 1)</m>ten Ordnung wird, also eine ganze Function <m>2m(n - 1)</m>ten Grades. Die Werthe von <m>z</m>, für welche <m>F'(s)</m> und <m>F(s)</m> gleichzeitig verschwinden, sind also die Wurzeln der Gleichung <m>2m(n - 1)</m>ten Grades
+                    <md>
+                        <mrow>Q(z) = a_0^{n-2}\prod_i F'(s_i) = 0 \text{ oder auch, da } F'(s_i) = a_0\prod_{i'}(s_i - s_{i'}), \ (i \gtrless i'),</mrow>
+                        <mrow>= a_0^{2(n-1)}\prod_{i,i'}(s_i - s_{i'}) = 0, \ (i \gtrless i'),</mrow>
+                    </md>
+                    welche durch Elimination von <m>s</m> aus <m>F'(s) = 0</m> und <m>F(s) = 0</m> gebildet werden kann.
+                </p>
+                <p>
+                    Wird <m>F(s, z) = 0</m> für <m>s = \alpha</m>, <m>z = \beta</m>, so ist
+                    <md>
+                        <mrow>F(s, z) \amp = \frac{\partial F}{\partial s}(s - \alpha) + \frac{\partial F}{\partial z}(z - \beta)</mrow>
+                        <mrow>\amp \quad + \tfrac{1}{2}\left\{\frac{\partial^2 F}{\partial s^2}(s - \alpha)^2 + 2\frac{\partial^2 F}{\partial s\partial z}(s - \alpha)(z - \beta) + \frac{\partial^2 F}{\partial z^2}(z - \beta)^2\right\}</mrow>
+                        <mrow>\amp \quad + \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ ,</mrow>
+                        <mrow>F'(s) \amp = \frac{\partial F}{\partial s} + \frac{\partial^2 F}{\partial s^2}(s - \alpha) + \frac{\partial^2 F}{\partial s\partial z}(z - \beta) + \cdots</mrow>
+                    </md>
+                    Ist also für <m>(s = \alpha, z = \beta)</m> <m>\frac{\partial F}{\partial s} = 0</m> und verschwinden <m>\frac{\partial F}{\partial z}</m>, <m>\frac{\partial^2 F}{\partial s^2}</m> dann nicht, so wird <m>s - \alpha</m> unendlich klein, wie <m>(z - \beta)^{\frac{1}{2}}</m>, und findet also ein einfacher Verzweigungspunkt statt. Es werden zugleich in dem Producte <m>\prod_i F'(s_i)</m> zwei Factoren unendlich klein wie <m>(z - \beta)^{\frac{1}{2}}</m>, und <m>Q(z)</m> erhält dadurch den Factor <m>(z - \beta)</m>. In dem Falle, dass <m>\frac{\partial F}{\partial z}</m> und <m>\frac{\partial^2 F}{\partial s^2}</m> nie verschwinden, wenn gleichzeitig <m>F = 0</m> und <m>\frac{\partial F}{\partial s} = 0</m> werden, entspricht demnach jedem linearen Factor von <m>Q(z)</m> <em>ein</em> einfacher Verzweigungspunkt, und die Anzahl dieser Punkte ist also <m>= 2m(n - 1)</m>.
+                </p>
+                <p>
+                    Die Lage der Verzweigungspunkte hängt von den Coefficienten der Potenzen von <m>z</m> in den Functionen <m>a</m> ab und ändert sich stetig mit denselben.
+                </p>
+                <p>
+                    Wenn diese Coefficienten solche Werthe annehmen, dass zwei demselben Zweigepaar angehörige einfache Verzweigungspunkte zu<!-- page 112 (PDF 128) -->sammenfallen, so heben diese sich auf, und es werden zwei Wurzeln von <m>F(s)</m> einander gleich, ohne dass eine Verzweigung stattfindet. Setzt sich um jeden von ihnen <m>s_1</m> in <m>s_2</m> und <m>s_2</m> in <m>s_1</m> fort, so geht durch einen Umlauf um ein beide enthaltendes Stück der <m>z</m>-Ebene <m>s_1</m> in <m>s_1</m> und <m>s_2</m> in <m>s_2</m> über, und beide Zweige werden einändrig, wenn sie zusammenfallen. Es bleibt dann also auch ihre Derivirte <m>\frac{ds}{dz}</m> einändrig und endlich, und folglich wird <m>\frac{\partial F}{\partial z} = -\frac{ds}{dz}\frac{\partial F}{\partial s} = 0</m>.
+                </p>
+                <p>
+                    Wird <m>F = \frac{\partial F}{\partial s} = \frac{\partial F}{\partial z} = 0</m> für <m>s = \alpha</m>, <m>z = \beta</m>, so ergeben sich aus den drei folgenden Gliedern der Entwicklung von <m>F(s, z)</m> zwei Werthe für <m>\frac{s - \alpha}{z - \beta} = \frac{ds}{dz}</m>, <m>(s = \alpha, z = \beta)</m>. Sind diese Werthe ungleich und endlich, so können die beiden Zweige der Function <m>s</m>, denen sie angehören, dort nicht zusammenhängen und sich nicht verzweigen. Es wird dann <m>\frac{\partial F}{\partial s}</m> für beide unendlich klein wie <m>z - \beta</m>, und <m>Q(z)</m> erhält dadurch den Factor <m>(z - \beta)^2</m>; es fallen also nur zwei einfache Verzweigungspunkte zusammen.
+                </p>
+                <p>
+                    Um in jedem Falle, wenn für <m>z = \beta</m> mehrere Wurzeln der Gleichung <m>F(s) = 0</m> gleich <m>\alpha</m> werden, zu entscheiden, wie viele einfache Verzweigungspunkte für <m>(s = \alpha, z = \beta)</m> zusammenfallen, und wie viele von diesen sich aufheben, muss man diese Wurzeln (nach dem Verfahren von Lagrange<!-- Original: footnote *), signed W. --><fn>Lagrange, <articletitle>Nouvelle méthode pour résoudre les équations littérales par le moyen des séries</articletitle>. <pubtitle>Mém. de l'Académie de Berlin</pubtitle> XXIV 1780, <pubtitle>Oeuvres de Lagrange</pubtitle> Tome III p. 5. W.</fn>) soweit nach steigenden Potenzen von <m>z - \beta</m> entwickeln, bis diese Entwicklungen sämmtlich von einander verschieden werden, wodurch sich die wirklich noch stattfindenden Verzweigungen ergeben. Und man muss dann untersuchen, von welcher Ordnung <m>F'(s)</m> für jede dieser Wurzeln unendlich klein wird, um die Anzahl der ihnen zugehörigen linearen Factoren von <m>Q(z)</m> oder der für <m>(s = \alpha, z = \beta)</m> zusammengefallenen einfachen Verzweigungspunkte zu bestimmen.
+                </p>
+                <p>
+                    Bezeichnet die Zahl <m>\varrho</m>, wie oft sich die Fläche <m>T</m> um den Punkt <m>(s, z)</m> windet, so wird im Punkte <m>(z)</m> <m>F'(s)</m> so oft unendlich klein von der ersten Ordnung, als dort einfache Verzweigungspunkte zusammenfallen, <m>dz^{1-\frac{1}{\varrho}}</m> so oft, als deren wirklich stattfinden, folglich <m>F'(s)\,dz^{\frac{1}{\varrho}-1}</m> so oft, als von ihnen sich aufheben.
+                </p>
+                <p xml:id="ch6-p112-werthenpaare">
+                    Ist die Anzahl der wirklich stattfindenden einfachen Verzweigungen <m>\mathrm{w}</m>, die Anzahl der sich aufhebenden <m>2r</m>, so ist
+                    <md>
+                        <mrow>\mathrm{w} + 2r = 2(n - 1)m.</mrow>
+                    </md>
+                    <!-- page 113 (PDF 129) -->
+                    Nimmt man an, dass die Verzweigungspunkte nur paarweise und sich aufhebend zusammenfallen, so ist für <m>r</m> Werthenpaare <m>(s = \gamma_\varrho, z = \delta_\varrho)</m>
+                    <md>
+                        <mrow>F = \frac{\partial F}{\partial s} = \frac{\partial F}{\partial z} = 0 \text{ und } \frac{\partial^2 F}{\partial z^2}\frac{\partial^2 F}{\partial s^2} - \left(\frac{\partial^2 F}{\partial s\partial z}\right)^2</mrow>
+                    </md>
+                    nicht Null und für <m>\mathrm{w}</m> Werthenpaare von <m>s</m> und <m>z</m> <m>F = 0</m>, <m>\frac{\partial F}{\partial s} = 0</m>, <m>\frac{\partial F}{\partial z}</m> nicht Null und <m>\frac{\partial^2 F}{\partial s^2}</m> nicht Null.
+                </p>
+                <p>
+                    Wir beschränken uns meistens auf die Behandlung dieses Falles, da sich die Resultate auf die übrigen als Grenzfälle desselben leicht ausdehnen lassen, und wir können dies hier um so mehr thun, da wir die Theorie dieser Functionen auf eine von der Ausdrucksform unabhängige, keinen Ausnahmefällen unterworfene Grundlage gestützt haben.
+                </p>
+            </subsubsection>
+
+            <!-- Original: 7. -->
+            <subsubsection xml:id="ch6-art-7">
+                <title>7.</title>
+                <p>
+                    Es findet nun bei einer einfach zusammenhängenden, über einen endlichen Theil der <m>z</m>-Ebene ausgebreiteten Fläche zwischen der Anzahl ihrer einfachen Verzweigungspunkte und der Anzahl der Umdrehungen, welche die Richtung ihrer Begrenzungslinie macht, die Relation statt, dass die letztere um eine Einheit grösser ist, als die erstere; und aus dieser ergiebt sich für eine mehrfach zusammenhängende Fläche eine Relation zwischen diesen Anzahlen und der Anzahl der Querschnitte, welche sie in eine einfach zusammenhängende verwandeln. Wir können diese Relation, welche im Grunde von Massverhältnissen unabhängig ist und der <em>analysis situs</em> angehört, hier für die Fläche <m>T</m> so ableiten.
+                </p>
+                <p>
+                    Nach dem Dirichlet'schen Princip lässt sich in der einfach zusammenhängenden Fläche <m>T'</m> die Function <m>\log\zeta</m> von <m>z</m> so bestimmen, dass <m>\zeta</m> für einen beliebigen Punkt im Innern derselben unendlich klein von der ersten Ordnung wird, und <m>\log\zeta</m> längs einer beliebigen sich nicht schneidenden, von dort nach der Begrenzung führenden Linie auf der positiven Seite um <m>-2\pi i</m> grösser, als auf der negativen, übrigens aber allenthalben stetig und längs der Begrenzung von <m>T'</m> rein imaginär ist. Es nimmt dann die Function <m>\zeta</m> jeden Werth, dessen Modul <m>\lt 1</m>, einmal an; die Gesammtheit ihrer Werthe wird folglich durch eine über einen Kreis in der <m>\zeta</m>-Ebene einfach ausgebreitete Fläche vertreten. Jedem Punkte von <m>T'</m> entspricht ein Punkt des Kreises, und umgekehrt. Es wird daher für einen beliebigen Punkt der Fläche, wo <m>z = z'</m>, <m>\zeta = \zeta'</m>, die Function <m>\zeta - \zeta'</m> unendlich klein von der ersten Ordnung, und folglich bleibt dort, wenn die Fläche <m>T'</m> sich <m>(\mu + 1)</m>mal um ihn windet, bei endlichem <m>z'</m>
+                    <!-- page 114 (PDF 130) -->
+                    <md>
+                        <mrow>(\mu + 1)\frac{z - z'}{(\zeta - \zeta')^{\mu+1}} = \frac{dz}{d\zeta(\zeta - \zeta')^\mu},</mrow>
+                    </md>
+                    bei unendlichem <m>z'</m> aber
+                    <md>
+                        <mrow>(\mu + 1)\frac{z^{-1}}{(\zeta - \zeta')^{\mu+1}} = -\frac{dz}{zz\,d\zeta(\zeta - \zeta')^\mu}</mrow>
+                    </md>
+                    endlich. Das Integral <m>\int d\log\frac{dz}{d\zeta}</m>, um den ganzen Kreis positiv herumgenommen, ist gleich der Summe der Integrale um die Punkte, wo <m>\frac{dz}{d\zeta}</m> unendlich oder Null wird, und also <m>= 2\pi i(\mathrm{w} - 2n)</m>. Bezeichnet <m>s</m> ein Stück der Begrenzung von <m>T'</m> von einem und demselben bestimmten Punkte bis zu einem veränderlichen Punkte der Begrenzung, und <m>\sigma</m> das entsprechende Stück auf dem Kreisumfange, so ist
+                    <md>
+                        <mrow>\log\frac{dz}{d\zeta} = \log\frac{dz}{ds} + \log\frac{ds}{d\sigma} - \log\frac{d\zeta}{d\sigma},</mrow>
+                    </md>
+                    und, durch die ganze Begrenzung ausgedehnt,
+                    <md>
+                        <mrow>\int d\log\frac{dz}{ds} = (2p - 1)2\pi i, \quad \int d\log\frac{ds}{d\sigma} = 0, \quad -\int d\log\frac{d\zeta}{d\sigma} = -2\pi i,</mrow>
+                    </md>
+                    also
+                    <md>
+                        <mrow>\int d\log\frac{dz}{d\zeta} = (2p - 2)2\pi i.</mrow>
+                    </md>
+                    Es ergiebt sich demnach <m>\mathrm{w} - 2n = 2(p - 1)</m>. Da nun
+                    <md>
+                        <mrow>\mathrm{w} = 2((n - 1)m - r),</mrow>
+                    </md>
+                    so ist
+                    <md>
+                        <mrow>p = (n - 1)(m - 1) - r.</mrow>
+                    </md>
+                    <xref ref="ch6-anm-2" text="custom">(2)</xref>
+                </p>
+            </subsubsection>
+
+            <!-- Original: 8. -->
+            <subsubsection xml:id="ch6-art-8">
+                <title>8.</title>
+                <p>
+                    Der allgemeine Ausdruck der wie <m>T</m> verzweigten Functionen <m>s'</m> von <m>z</m>, die für <m>m'</m> beliebig gegebene Punkte von <m>T</m> unendlich von der ersten Ordnung werden und übrigens stetig bleiben, enthält nach dem Obigen <m>m' - p + 1</m> willkürliche Constanten und ist eine lineare Function derselben (<xref ref="ch6-art-5" text="custom">§. 5</xref>). Lassen sich also, wie jetzt gezeigt werden soll, rationale Ausdrücke von <m>s</m> und <m>z</m> bilden, die für <m>m'</m> beliebig gegebene, der Gleichung <m>F = 0</m> genügende Werthenpaare von <m>s</m> und <m>z</m> unendlich von der ersten Ordnung werden und lineare Functionen von <m>m' - p + 1</m> willkürlichen Constanten sind, so kann durch diese Ausdrücke jede Function <m>s'</m> dargestellt werden.
+                </p>
+                <p>
+                    Damit der Quotient zweier ganzen Functionen <m>\chi(s, z)</m> und <m>\psi(s, z)</m> für <m>s = \infty</m> und <m>z = \infty</m> beliebige endliche Werthe annehmen kann, müssen beide von gleichem Grade sein; der Ausdruck, durch welchen
+                    <!-- page 115 (PDF 131) -->
+                    <m>s'</m> dargestellt werden soll, sei daher von der Form <m>\frac{\psi(\overset{\nu}{s}, \overset{\mu}{z})}{\chi(\overset{\nu}{s}, \overset{\mu}{z})}</m>, und überdies sei <m>\nu \gt n - 1</m>, <m>\mu \gt m - 1</m>. Wenn zwei Zweige der Function <m>s</m> ohne zusammenzuhängen einander gleich werden, also für zwei verschiedene Punkte der Fläche <m>T</m> <m>z = \gamma</m> und <m>s = \delta</m> wird, so wird <m>s'</m>, allgemein zu reden, in diesen beiden Punkten verschiedene Werthe annehmen; soll also <m>\psi - s'\chi</m> allenthalben <m>= 0</m> sein, so muss für zwei verschiedene Werthe von <m>s'</m> <m>\psi(\gamma, \delta) - s'\chi(\gamma, \delta) = 0</m> sein, folglich <m>\chi(\gamma, \delta) = 0</m> und <m>\psi(\gamma, \delta) = 0</m>. Es müssen also die Functionen <m>\chi</m> und <m>\psi</m> für die <m>r</m> Werthenpaare <m>s = \gamma_\varrho</m>, <m>z = \delta_\varrho</m> (<xref ref="ch6-p112-werthenpaare" text="custom">S. 112</xref>) verschwinden<!-- Original: footnote *) --><fn>Es ist hier, wie gesagt, nur der Fall berücksichtigt, wo die Verzweigungspunkte der Function <m>s</m> nur paarweise und sich aufhebend zusammenfallen. Im Allgemeinen müssen in einem Punkte von <m>T</m>, wo nach der Auffassung im <xref ref="ch6-art-6" text="custom">§. 6</xref> sich aufhebende Verzweigungspunkte zusammenfallen, <m>\chi</m> und <m>\psi</m>, wenn <m>T</m> sich um diesen Punkt <m>\varrho</m> mal windet, unendlich klein werden, wie <m>F'(s)\,dz^{\frac{1}{\varrho}-1}</m>, damit die ersten Glieder in der Entwicklung der darzustellenden Function nach ganzen Potenzen von <m>(\Delta z)^{\frac{1}{\varrho}}</m> beliebige Werthe annehmen können.</fn>.
+                </p>
+                <p>
+                    Die Function <m>\chi</m> verschwindet für einen Werth von <m>z</m>, für welchen die einwerthige und für ein endliches <m>z</m> endliche Function von <m>z</m>
+                    <md>
+                        <mrow>K(z) = a_0^\nu\chi(s_1)\chi(s_2)\ldots\chi(s_n) = 0</mrow>
+                    </md>
+                    ist; diese Function wird für ein unendliches <m>z</m> unendlich von der Ordnung <m>m\nu + n\mu</m> und ist also eine ganze Function <m>(m\nu + n\mu)</m>ten Grades. Da für die Werthenpaare <m>(\gamma, \delta)</m> zwei Factoren des Products <m>\prod_i\chi(s_i)</m> unendlich klein von der ersten Ordnung werden, also <m>K(z)</m> unendlich klein von der zweiten Ordnung, so wird <m>\chi</m> ausserdem noch unendlich klein von der ersten Ordnung für
+                    <md>
+                        <mrow>i = m\nu + n\mu - 2r</mrow>
+                    </md>
+                    Werthenpaare von <m>s</m> und <m>z</m> oder Punkte von <m>T</m>.
+                </p>
+                <p>
+                    Ist <m>\nu \gt n - 1</m>, <m>\mu \gt m - 1</m>, so bleibt der Werth der Function <m>\chi</m> ungeändert, wenn man
+                    <md>
+                        <mrow>\chi(\overset{\nu}{s}, \overset{\mu}{z}) + \varrho(\overset{\nu-n}{s}, \overset{\mu-m}{z})F(\overset{n}{s}, \overset{m}{z}),</mrow>
+                    </md>
+                    worin <m>\varrho</m> beliebig ist, für <m>\chi(\overset{\nu}{s}, \overset{\mu}{z})</m> setzt; es können also
+                    <md>
+                        <mrow>(\nu - n + 1)(\mu - m + 1)</mrow>
+                    </md>
+                    von den Coefficienten dieses Ausdrucks willkürlich angenommen werden. Werden nun von den
+                    <!-- page 116 (PDF 132) -->
+                    <md>
+                        <mrow>(\mu + 1)(\nu + 1) - (\nu - n + 1)(\mu - m + 1)</mrow>
+                    </md>
+                    noch übrigen <m>r</m> als lineare Functionen der übrigen so bestimmt, dass <m>\chi</m> für die <m>r</m> Werthenpaare <m>(\gamma, \delta)</m> verschwindet, so enthält die Function <m>\chi</m> noch
+                    <md>
+                        <mrow>\varepsilon \amp = (\mu + 1)(\nu + 1) - (\nu - n + 1)(\mu - m + 1) - r</mrow>
+                        <mrow>\amp = n\mu + m\nu - (n - 1)(m - 1) - r + 1</mrow>
+                    </md>
+                    willkürliche Constanten. Es ist also
+                    <md>
+                        <mrow>i - \varepsilon = (n - 1)(m - 1) - r - 1 = p - 1.</mrow>
+                    </md>
+                </p>
+                <p>
+                    Nimmt man <m>\mu</m> und <m>\nu</m> so an, dass <m>\varepsilon \gt m'</m> ist, so kann man <m>\chi</m> so bestimmen, dass es für <m>m'</m> beliebig gegebene Werthenpaare unendlich klein von der ersten Ordnung wird, und dann, wenn <m>m' \gt p</m>, <m>\psi</m> so einrichten, dass <m>\frac{\psi}{\chi}</m> für alle übrigen Werthe endlich bleibt. In der That ist <m>\psi</m> ebenfalls eine lineare homogene Function von <m>\varepsilon</m> willkürlichen Constanten, und es lassen sich also, wenn <m>\varepsilon - i + m' \gt 1</m> ist, <m>i - m'</m> von ihnen als lineare Functionen der übrigen so bestimmen, dass <m>\psi</m> für die <m>i - m'</m> Werthenpaare von <m>s</m> und <m>z</m>, für welche <m>\chi</m> noch unendlich klein von der ersten Ordnung wird, ebenfalls verschwindet. Die Function <m>\psi</m> enthält demnach <m>\varepsilon - i + m' = m' - p + 1</m> willkürliche Constanten, und <m>\frac{\psi}{\chi}</m> kann also jede Function <m>s'</m> darstellen.
+                </p>
+            </subsubsection>
+
+            <!-- Original: 9. -->
+            <subsubsection xml:id="ch6-art-9">
+                <title>9.</title>
+                <p>
+                    Da die Functionen <m>\frac{d\varpi}{dz}</m> algebraische wie <m>s</m> verzweigte Functionen von <m>z</m> sind (<xref ref="ch6-art-5" text="custom">§. 5</xref>), so lassen sie sich zufolge des eben bewiesenen Satzes rational in <m>s</m> und <m>z</m> ausdrücken, und sämmtliche Functionen <m>\varpi</m> als Integrale rationaler Functionen von <m>s</m> und <m>z</m>.
+                </p>
+                <p>
+                    Ist <m>w</m> eine allenthalben endliche Function <m>\varpi</m>, so wird <m>\frac{dw}{dz}</m> unendlich von der ersten Ordnung für jeden einfachen Verzweigungspunkt der Fläche <m>T</m>, da <m>dw</m> und <m>(dz)^{\frac{1}{2}}</m> dort unendlich klein von der ersten Ordnung sind, bleibt aber sonst allenthalben stetig und wird für <m>z = \infty</m> unendlich klein von der zweiten Ordnung. Umgekehrt bleibt das Integral einer Function, die sich so verhält, allenthalben endlich.
+                </p>
+                <p>
+                    Um diese Function <m>\frac{dw}{dz}</m> als Quotient zweier ganzen Functionen von <m>s</m> und <m>z</m> auszudrücken, muss man (nach <xref ref="ch6-art-8" text="custom">§. 8</xref>) zum Nenner eine Function nehmen, die verschwindet in den Verzweigungspunkten und für die <m>r</m> Werthenpaare <m>(\gamma, \delta)</m>. Dieser Bedingung genügt man am einfachsten
+                    <!-- page 117 (PDF 133) -->
+                    durch eine Function, die nur für diese Werthe 0 wird. Eine solche ist
+                    <md>
+                        <mrow>\frac{\partial F}{\partial s} = a_0 ns^{n-1} + a_1(n - 1)s^{n-2} + \cdots + a_{n-1}.</mrow>
+                    </md>
+                    Diese wird für ein unendliches <m>s</m> unendlich von der <m>(n - 2)</m>ten Ordnung (da <m>a_0</m> dann unendlich klein von der ersten Ordnung wird) und für ein unendliches <m>z</m> unendlich von der <m>m</m>ten Ordnung. Damit <m>\frac{dw}{dz}</m> ausser den Verzweigungspunkten endlich und für ein unendliches <m>z</m> unendlich klein von der zweiten Ordnung ist, muss also der Zähler eine ganze Function <m>\varphi(\overset{n-2}{s}, \overset{m-2}{z})</m> sein, die für die <m>r</m> Werthenpaare <m>(\gamma, \delta)</m> (<xref ref="ch6-p112-werthenpaare" text="custom">S. 112</xref>) verschwindet. Demnach ist
+                    <md>
+                        <mrow>w = \int\frac{\varphi(\overset{n-2}{s}, \overset{m-2}{z})\,dz}{\frac{\partial F}{\partial s}} = -\int\frac{\varphi(\overset{n-2}{s}, \overset{m-2}{z})\,ds}{\frac{\partial F}{\partial z}},</mrow>
+                    </md>
+                    worin <m>\varphi = 0</m> für <m>s = \gamma_\varrho</m>, <m>z = \delta_\varrho</m>, <m>\varrho = 1, 2, \ldots, r</m>.
+                </p>
+                <p>
+                    Die Function <m>\varphi</m> enthält <m>(n - 1)(m - 1)</m> constante Coefficienten, und wenn <m>r</m> von ihnen als lineare Functionen der übrigen so bestimmt werden, dass <m>\varphi = 0</m> für die <m>r</m> Werthenpaare <m>s = \gamma</m>, <m>z = \delta</m>, so bleiben noch <m>(m - 1)(n - 1) - r</m> oder <m>p</m> willkürlich, und es erhält <m>\varphi</m> die Form
+                    <md>
+                        <mrow>\alpha_1\varphi_1 + \alpha_2\varphi_2 + \cdots + \alpha_p\varphi_p,</mrow>
+                    </md>
+                    worin <m>\varphi_1, \varphi_2, \ldots, \varphi_p</m> besondere Functionen <m>\varphi</m>, von denen keine eine lineare Function der übrigen ist, und <m>\alpha_1, \alpha_2, \ldots \alpha_p</m> beliebige Constanten sind. Als allgemeiner Ausdruck von <m>w</m> ergiebt sich, wie oben auf anderem Wege<fn xml:id="ch6-corrected-2">The original prints no <m>+ \cdots</m> between <m>\alpha_2 w_2</m> and <m>\alpha_p w_p</m>, an apparent misprint. The general <m>w</m> is a combination of all <m>p</m> integrals <m>w_1, \ldots, w_p</m>, as in the sum of the <m>\alpha_\pi\varphi_\pi</m> just above and on page 105.</fn>
+                    <md>
+                        <mrow>\alpha_1 w_1 + \alpha_2 w_2 + \cdots + \alpha_p w_p + \text{const.}</mrow>
+                    </md>
+                </p>
+                <p>
+                    Die nicht allenthalben endlich bleibenden Functionen <m>\varpi</m> und also die Integrale zweiter und dritter Gattung lassen sich nach denselben Principien rational in <m>s</m> und <m>z</m> ausdrücken, wobei wir indess hier nicht verweilen, da die allgemeinen Regeln des vorigen Paragraphen keiner weitern Erläuterung bedürfen und zur Betrachtung bestimmter Formen dieser Integrale erst die Theorie der <m>\vartheta</m>-Functionen Anlass giebt.
+                </p>
+            </subsubsection>
+
+            <!-- Original: 10. -->
+            <subsubsection xml:id="ch6-art-10">
+                <title>10.</title>
+                <p>
+                    Die Function <m>\varphi</m> wird ausser für die <m>r</m> Werthenpaare <m>(\gamma, \delta)</m> noch für <m>m(n - 2) + n(m - 2) - 2r</m> oder <m>2(p - 1)</m> der Gleichung <m>F = 0</m> genügende Werthenpaare von <m>s</m> und <m>z</m> unendlich klein von der ersten Ordnung. Sind nun
+                    <md>
+                        <mrow>\varphi^{(1)} = \alpha_1^{(1)}\varphi_1 + \alpha_2^{(1)}\varphi_2 + \cdots + \alpha_p^{(1)}\varphi_p</mrow>
+                    </md>
+                    und
+                    <md>
+                        <mrow>\varphi^{(2)} = \alpha_1^{(2)}\varphi_1 + \alpha_2^{(2)}\varphi_2 + \cdots + \alpha_p^{(2)}\varphi_p</mrow>
+                    </md>
+                    <!-- page 118 (PDF 134) -->
+                    zwei beliebige Functionen <m>\varphi</m>, so kann man in dem Ausdrucke <m>\frac{\varphi^{(2)}}{\varphi^{(1)}}</m> den Nenner so bestimmen, dass er für <m>p - 1</m> beliebig gegebene der Gleichung <m>F = 0</m> genügende Werthenpaare von <m>s</m> und <m>z</m> gleich Null wird, und dann den Zähler so, dass er für <m>p - 2</m> von den übrigen Werthenpaaren, für welche <m>\varphi^{(1)}</m> noch gleich 0 wird, gleichfalls verschwindet. Er ist dann noch eine lineare Function von zwei willkürlichen Constanten und folglich ein allgemeiner Ausdruck einer Function, die nur für <m>p</m> Punkte der Fläche <m>T</m> unendlich von der ersten Ordnung wird. Eine Function, die für weniger als <m>p</m> Punkte unendlich wird, bildet einen speciellen Fall dieser Function; es lassen sich daher alle Functionen, die für weniger als <m>p + 1</m> Punkte der Fläche <m>T</m> unendlich von der ersten Ordnung werden, in der Form <m>\frac{\varphi^{(2)}}{\varphi^{(1)}}</m> oder in der Form <m>\frac{dw^{(2)}}{dw^{(1)}}</m>, wenn <m>w^{(1)}</m> und <m>w^{(2)}</m> zwei allenthalben endliche Integrale rationaler Functionen von <m>s</m> und <m>z</m> sind, darstellen.
+                </p>
+            </subsubsection>
+
+            <!-- Original: 11. -->
+            <subsubsection xml:id="ch6-art-11">
+                <title>11.</title>
+                <p>
+                    Eine wie <m>T</m> verzweigte Function <m>z_1</m> von <m>z</m>, die für <m>n_1</m> Punkte dieser Fläche unendlich von der ersten Ordnung wird, ist nach dem Früheren (<xref ref="ch6-theorem-algebraisch" text="custom">S. 108</xref>) die Wurzel einer Gleichung von der Form
+                    <md>
+                        <mrow>G(\overset{n}{z_1}, \overset{n_1}{z}) = 0</mrow>
+                    </md>
+                    und nimmt daher jeden Werth für <m>n_1</m> Punkte der Fläche <m>T</m> an. Wenn man sich also jeden Punkt von <m>T</m> durch einen den Werth von <m>z_1</m> in diesem Punkte geometrisch repräsentirenden Punkt einer Ebene abgebildet denkt, so bildet die Gesammtheit dieser Punkte eine in der <m>z_1</m>-Ebene allenthalben <m>n_1</m>fach ausgebreitete und die Fläche <m>T</m> <mdash/> bekanntlich in den kleinsten Theilen ähnlich <mdash/> abbildende Fläche <m>T_1</m>. Jedem Punkt in der einen Fläche entspricht dann <em>ein</em> Punkt in der andern. Die Functionen <m>\varpi</m> oder die Integrale wie <m>T</m> verzweigter Functionen von <m>z</m> gehen daher, wenn man für <m>z</m> als unabhängig veränderliche Grösse <m>z_1</m> einführt, in Functionen über, welche in der Fläche <m>T_1</m> allenthalben <em>einen</em> bestimmten Werth und dieselben Unstetigkeiten haben, wie die Functionen <m>\varpi</m> in den entsprechenden Punkten von <m>T</m>, und welche folglich Integrale wie <m>T_1</m> verzweigter Functionen von <m>z_1</m> sind.
+                </p>
+                <p>
+                    Bezeichnet <m>s_1</m> irgend eine andere wie <m>T</m> verzweigte Function von <m>z</m>, die für <m>m_1</m> Punkte von <m>T</m> und also auch von <m>T_1</m> unendlich von der ersten Ordnung wird, so findet (<xref ref="ch6-art-5" text="custom">§. 5</xref>) zwischen <m>s_1</m> und <m>z_1</m> eine Gleichung von der Form
+                    <!-- page 119 (PDF 135) -->
+                    <md>
+                        <mrow>F_1(\overset{n_1}{s_1}, \overset{m_1}{z_1}) = 0</mrow>
+                    </md>
+                    statt, worin <m>F_1</m> eine Potenz einer unzerfällbaren ganzen Function von <m>s_1</m> und <m>z_1</m> ist, und es lassen sich, wenn diese Potenz die erste ist, alle wie <m>T_1</m> verzweigten Functionen von <m>z_1</m>, folglich alle rationalen Functionen von <m>s</m> und <m>z</m> rational in <m>s_1</m> und <m>z_1</m> ausdrücken (<xref ref="ch6-art-8" text="custom">§. 8</xref>).
+                </p>
+                <p>
+                    Die Gleichung <m>F(\overset{n}{s}, \overset{m}{z}) = 0</m> kann also durch eine rationale Substitution in <m>F_1(\overset{n_1}{s_1}, \overset{m_1}{z_1}) = 0</m><fn xml:id="ch6-corrected-3">The original prints <m>F</m> before <m>(s_1, z_1)</m>, an apparent misprint for <m>F_1</m>. The equation between <m>s_1</m> and <m>z_1</m> is the <m>F_1(s_1, z_1) = 0</m> of the display just above, as also in § 12.</fn> und diese in jene transformirt werden.
+                </p>
+                <p>
+                    Die Grössengebiete <m>(s, z)</m> und <m>(s_1, z_1)</m> sind gleichvielfach zusammenhängend, da jedem Punkte des einen <em>ein</em> Punkt des andern entspricht. Bezeichnet daher <m>r_1</m> die Anzahl der Fälle, in welchen <m>s_1</m> und <m>z_1</m> für zwei verschiedene Punkte des Grössengebiets <m>(s_1, z_1)</m> beide denselben Werth annehmen und folglich gleichzeitig <m>F_1</m>, <m>\frac{\partial F_1}{\partial s_1}</m> und <m>\frac{\partial F_1}{\partial z_1}</m> gleich 0 und
+                    <md>
+                        <mrow>\frac{\partial^2 F_1}{\partial s_1{}^2}\frac{\partial^2 F_1}{\partial z_1{}^2} - \left(\frac{\partial^2 F_1}{\partial s_1\partial z_1}\right)^2</mrow>
+                    </md>
+                    nicht Null ist, so muss
+                    <md>
+                        <mrow>(n_1 - 1)(m_1 - 1) - r_1 = p = (n - 1)(m - 1) - r</mrow>
+                    </md>
+                    sein.
+                </p>
+            </subsubsection>
+
+            <!-- Original: 12. -->
+            <subsubsection xml:id="ch6-art-12">
+                <title>12.</title>
+                <p>
+                    Man betrachte nun als zu Einer <term>Klasse</term> gehörend <em>alle irreductiblen algebraischen Gleichungen zwischen zwei veränderlichen Grössen, welche sich durch rationale Substitutionen in einander transformiren lassen</em>, so dass <m>F(s, z) = 0</m> und <m>F_1(s_1, z_1) = 0</m> zu derselben Klasse gehören, wenn sich für <m>s</m> und <m>z</m> solche rationale Functionen von <m>s_1</m> und <m>z_1</m> setzen lassen, dass <m>F(s, z) = 0</m> in <m>F_1(s_1, z_1) = 0</m> übergeht und zugleich <m>s_1</m> und <m>z_1</m> rationale Functionen von <m>s</m> und <m>z</m> sind.
+                </p>
+                <p>
+                    Die rationalen Functionen von <m>s</m> und <m>z</m> bilden, als Functionen von irgend einer von ihnen <m>\zeta</m> betrachtet, ein System gleichverzweigter algebraischer Functionen. Auf diese Weise führt jede Gleichung offenbar zu einer Klasse von Systemen gleichverzweigter algebraischer Functionen, welche sich durch Einführung einer Function des Systems als unabhängig veränderlicher Grösse in einander transformiren lassen und zwar alle Gleichungen Einer Klasse zu derselben Klasse von Systemen algebraischer Functionen, und umgekehrt führt (<xref ref="ch6-art-11" text="custom">§. 11</xref>) jede Klasse von solchen Systemen zu Einer Klasse von Gleichungen.
+                </p>
+                <p>
+                    Ist das Grössengebiet <m>(s, z)</m> <m>(2p + 1)</m>fach zusammenhängend und
+                    <!-- page 120 (PDF 136) -->
+                    die Function <m>\zeta</m> in <m>\mu</m> Punkten desselben unendlich von der ersten Ordnung, so ist die Anzahl der Verzweigungswerthe der gleichverzweigten Functionen von <m>\zeta</m>, welche durch die übrigen rationalen Functionen von <m>s</m> und <m>z</m> gebildet werden, <m>2(\mu + p - 1)</m>, und die Anzahl der willkürlichen Constanten in der Function <m>\zeta</m> <m>2\mu - p + 1</m> (<xref ref="ch6-art-5" text="custom">§. 5</xref>). Diese lassen sich so bestimmen, dass <m>2\mu - p + 1</m> Verzweigungswerthe gegebene Werthe annehmen, wenn diese Verzweigungswerthe von einander unabhängige Functionen von ihnen sind, und zwar nur auf eine endliche Anzahl Arten, da die Bedingungsgleichungen algebraisch sind. In jeder Klasse von Systemen gleichverzweigter <m>(2p + 1)</m>fach zusammenhängender Functionen giebt es daher eine endliche Anzahl von Systemen <m>\mu</m>werthiger Functionen, in welchen <m>2\mu - p + 1</m> Verzweigungswerthe gegebene Werthe annehmen. Wenn andererseits die <m>2(\mu + p - 1)</m> Verzweigungspunkte einer die <m>\zeta</m>-Ebene allenthalben <m>\mu</m>fach bedeckenden <m>(2p + 1)</m>fach zusammenhängenden Fläche beliebig gegeben sind, so giebt es (§§. <xref ref="ch6-art-3" text="custom">3</xref><mdash/><xref ref="ch6-art-5" text="custom">5</xref>) immer ein System wie diese Fläche verzweigter algebraischer Functionen von <m>\zeta</m>. Die <m>3p - 3</m> übrigen Verzweigungswerthe in jenen Systemen gleichverzweigter <m>\mu</m>werthiger Functionen können daher beliebige Werthe annehmen; und es hängt also eine Klasse von Systemen gleichverzweigter <m>(2p + 1)</m>fach zusammenhängender Functionen und die zu ihr gehörende Klasse algebraischer Gleichungen von <m>3p - 3</m> stetig veränderlichen Grössen ab, welche die <term>Moduln</term> dieser Klasse genannt werden sollen.
+                </p>
+                <p>
+                    Diese Bestimmung der Anzahl der Moduln einer Klasse <m>(2p + 1)</m>fach zusammenhängender algebraischer Functionen gilt jedoch nur unter der Voraussetzung, dass es <m>2\mu - p + 1</m> Verzweigungswerthe giebt, welche von einander unabhängige Functionen der willkürlichen Constanten in der Function <m>\zeta</m> sind. Diese Voraussetzung trifft nur zu, wenn <m>p \gt 1</m>, und die Anzahl der Moduln ist nur dann <m>= 3p - 3</m>, für <m>p = 1</m> aber <m>= 1</m>. Die directe Untersuchung derselben wird indess schwierig durch die Art und Weise, wie die willkürlichen Constanten in <m>\zeta</m> enthalten sind. Man führe deshalb in einem Systeme gleichverzweigter <m>(2p + 1)</m>fach zusammenhängender Functionen, um die Anzahl der Moduln zu bestimmen, als unabhängig veränderliche Grösse nicht eine dieser Functionen, sondern ein allenthalben endliches Integral einer solchen Function ein.
+                </p>
+                <p>
+                    Die Werthe, welche die Function <m>w</m> von <m>z</m> innerhalb der Fläche <m>T'</m> annimmt, werden geometrisch repräsentirt durch eine einen endlichen Theil der <m>w</m>-Ebene einfach oder mehrfach bedeckende und die Fläche <m>T'</m> (in den kleinsten Theilen ähnlich) abbildende Fläche, welche durch <m>S</m> bezeichnet werden soll. Da <m>w</m> auf der positiven Seite des
+                    <!-- page 121 (PDF 137) -->
+                    <m>\nu</m>ten Querschnitts um die Constante <m>k^{(\nu)}</m> grösser ist, als auf der negativen, so besteht die Begrenzung von <m>S</m> aus Paaren von parallelen Curven, welche denselben Theil des <m>T'</m> begrenzenden Schnittsystems abbilden, und es wird die Ortsverschiedenheit der entsprechenden Punkte in den parallelen, den <m>\nu</m>ten Querschnitt abbildenden Begrenzungstheilen von <m>S</m> durch die complexe Grösse <m>k^{(\nu)}</m> ausgedrückt. Die Anzahl der einfachen Verzweigungspunkte der Fläche <m>S</m> ist <m>2p - 2</m>, da <m>dw</m> in <m>2p - 2</m> Punkten der Fläche <m>T</m> unendlich klein von der zweiten Ordnung wird. Die rationalen Functionen von <m>s</m> und <m>z</m> sind dann Functionen von <m>w</m>, welche für jeden Punkt von <m>S</m> Einen bestimmten, wo sie nicht unendlich werden, stetig sich ändernden Werth haben und in den entsprechenden Punkten paralleler Begrenzungstheile denselben Werth annehmen. Sie bilden daher ein System gleichverzweigter und <m>2p</m>fach periodischer Functionen von <m>w</m>. Es lässt sich nun (auf ähnlichem Wege, wie in den §§. <xref ref="ch6-art-3" text="custom">3</xref><mdash/><xref ref="ch6-art-5" text="custom">5</xref>) zeigen, dass, die <m>2p - 2</m> Verzweigungspunkte und die <m>2p</m> Ortsverschiedenheiten paralleler Begrenzungstheile der Fläche <m>S</m> als willkürlich gegeben vorausgesetzt, immer ein System wie diese Fläche verzweigter Functionen existirt, welche in den entsprechenden Punkten paralleler Begrenzungstheile denselben Werth annehmen und also <m>2p</m>fach periodisch sind, und die, als Functionen von einer von ihnen betrachtet, ein System gleichverzweigter <m>(2p + 1)</m>fach zusammenhängender algebraischer Functionen bilden, folglich zu einer Klasse von <m>(2p + 1)</m>fach zusammenhängenden algebraischen Functionen führen. In der That ergiebt sich nach dem Dirichlet'schen Princip, dass in der Fläche <m>S</m> eine Function von <m>w</m> bis auf eine additive Constante bestimmt ist durch die Bedingungen, im Innern von <m>S</m> beliebig gegebene Unstetigkeiten von der Form wie <m>\varpi</m> in <m>T'</m> anzunehmen und in den entsprechenden Punkten paralleler Begrenzungstheile um Constanten, deren reeller Theil gegeben ist, verschiedene Werthe zu erhalten. Hieraus schliesst man ähnlich, wie im <xref ref="ch6-art-5" text="custom">§. 5</xref>, die Möglichkeit von Functionen, welche nur in einzelnen Punkten von <m>S</m> unstetig werden und in den entsprechenden Punkten paralleler Begrenzungstheile denselben Werth annehmen. Wird eine solche Function <m>z</m> in <m>n</m> Punkten von <m>S</m> unendlich von der ersten Ordnung und sonst nicht unstetig, so nimmt sie jeden complexen Werth in <m>n</m> Punkten von <m>S</m> an; denn wenn <m>a</m> eine beliebige Constante ist, so ist <m>\int d\log(z - a)</m>, um <m>S</m> erstreckt, <m>= 0</m>, da die Integration durch parallele Begrenzungstheile sich aufhebt, und es wird daher <m>z - a</m> in <m>S</m> ebenso oft unendlich klein, als unendlich von der ersten Ordnung. Die Werthe, welche <m>z</m> annimmt, werden folglich durch eine über die <m>z</m>-Ebene allenthalben <m>n</m>fach ausgebreitete Fläche repräsentirt, und die übrigen ebenso
+                    <!-- page 122 (PDF 138) -->
+                    verzweigten und periodischen Functionen von <m>w</m> bilden daher ein System wie diese Fläche verzweigter <m>(2p + 1)</m>fach zusammenhängender algebraischer Functionen von <m>z</m>, w. z. b. w.
+                </p>
+                <p>
+                    Für eine beliebig gegebene Klasse <m>(2p + 1)</m>fach zusammenhängender algebraischer Functionen kann man nun in dem als unabhängig veränderliche Grösse einzuführenden
+                    <md>
+                        <mrow>w = \alpha_1 w_1 + \alpha_2 w_2 + \cdots + \alpha_p w_p + c</mrow>
+                    </md>
+                    die Grössen <m>\alpha</m> so bestimmen, dass <m>p</m> von den <m>2p</m> Periodicitätsmoduln gegebene Werthe annehmen, und <m>c</m> wenn <m>p \gt 1</m> so, dass einer von den <m>2p - 2</m> Verzweigungswerthen der periodischen Functionen von <m>w</m> einen gegebenen Werth erhält. Dadurch ist <m>w</m> völlig bestimmt, und also sind es auch die <m>3p - 3</m> übrigen Grössen, von denen die Verzweigungsart und Periodicität jener Functionen von <m>w</m> abhängt; und da jedweden Werthen dieser <m>3p - 3</m> Grössen eine Klasse von <m>(2p + 1)</m>fach zusammenhängenden algebraischen Functionen entspricht, so hängt eine solche von <m>3p - 3</m> unabhängig veränderlichen Grössen ab.
+                </p>
+                <p>
+                    Wenn <m>p = 1</m> ist, so ist kein Verzweigungspunkt vorhanden, und es lässt sich in
+                    <md>
+                        <mrow>w = \alpha_1 w_1 + c</mrow>
+                    </md>
+                    die Grösse <m>\alpha_1</m> so bestimmen, dass <em>ein</em> Periodicitätsmodul einen gegebenen Werth erhält, und dadurch ist der andere Periodicitätsmodul bestimmt. Die Anzahl der Moduln einer Klasse ist also dann <m>= 1</m>.
+                </p>
+            </subsubsection>
+
+            <!-- Original: 13. -->
+            <subsubsection xml:id="ch6-art-13">
+                <title>13.</title>
+                <p>
+                    Nach den obigen (im <xref ref="ch6-art-11" text="custom">§. 11</xref> entwickelten) Principien der Transformation muss man, um eine beliebig gegebene Gleichung <m>F(s, z) = 0</m> durch eine rationale Substitution in eine Gleichung derselben Klasse
+                    <md>
+                        <mrow>F_1(\overset{n_1}{s_1}, \overset{m_1}{z_1}) = 0</mrow>
+                    </md>
+                    von möglichst niedrigem Grade zu transformiren, zuerst für <m>z_1</m> einen rationalen Ausdruck in <m>s</m> und <m>z</m>, <m>r(s, z)</m>, so bestimmen, dass <m>n_1</m> möglichst klein wird, und dann <m>s_1</m> gleich einem andern rationalen Ausdrucke <m>r'(s, z)</m> so, dass <m>m_1</m> möglichst klein wird und zugleich die zu einem beliebigen Werthe von <m>z_1</m> gehörigen Werthe von <m>s_1</m> nicht in Gruppen unter einander gleicher zerfallen, so dass <m>F_1(\overset{n_1}{s_1}, \overset{m_1}{z_1})</m> nicht eine höhere Potenz einer unzerfällbaren Function sein kann.
+                </p>
+                <p>
+                    Wenn das Grössengebiet <m>(s, z)</m> <m>(2p + 1)</m>fach zusammenhängend ist, so ist der kleinste Werth, den <m>n_1</m> annehmen kann, allgemein zu reden,
+                    <!-- page 123 (PDF 139) -->
+                    <m>\geqq \frac{p}{2} + 1</m> (<xref ref="ch6-art-5" text="custom">§. 5</xref>) und die Anzahl der Fälle, in denen <m>s_1</m> und <m>z_1</m> für zwei verschiedene Punkte des Grössengebiets beide denselben Werth annehmen,
+                    <md>
+                        <mrow>= (n_1 - 1)(m_1 - 1) - p.</mrow>
+                    </md>
+                </p>
+                <p>
+                    In einer Klasse von algebraischen Gleichungen zwischen zwei veränderlichen Grössen haben demnach, wenn ihre Moduln nicht besonderen Bedingungsgleichungen genügen, die Gleichungen niedrigsten Grades folgende Form:
+                    <!-- In the original "p > 2" stands at the left, level with the gap between the last two rows, which it covers; here it is set in the third row. -->
+                    <md>
+                        <mrow>\begin{array}{llll} \amp \text{für } p = 1, \amp F(\overset{2}{s}, \overset{2}{z}) = 0, \amp r = 0\\ \amp p = 2, \amp F(\overset{2}{s}, \overset{3}{z}) = 0, \amp r = 0\\ p \gt 2 \amp p = 2\mu - 3, \amp F(\overset{\mu}{s}, \overset{\mu}{z}) = 0, \amp r = (\mu - 2)^2\\ \amp p = 2\mu - 2, \amp F(\overset{\mu}{s}, \overset{\mu}{z}) = 0, \amp r = (\mu - 1)(\mu - 3). \end{array}</mrow>
+                    </md>
+                </p>
+                <p>
+                    Von den Coefficienten der Potenzen von <m>s</m> und <m>z</m> in den ganzen Functionen <m>F</m> müssen <m>r</m> als lineare homogene Functionen der übrigen so bestimmt werden, dass <m>\frac{\partial F}{\partial s}</m> und <m>\frac{\partial F}{\partial z}</m> für <m>r</m> der Gleichung <m>F = 0</m> genügende Werthenpaare gleichzeitig verschwinden. Die rationalen Functionen von <m>s</m> und <m>z</m>, als Functionen von einer von ihnen betrachtet, stellen dann alle Systeme <m>(2p + 1)</m>fach zusammenhängender algebraischer Functionen dar.
+                </p>
+            </subsubsection>
+
+            <!-- Original: 14. -->
+            <subsubsection xml:id="ch6-art-14">
+                <title>14.</title>
+                <p>
+                    Ich benutze nun nach Jacobi (<pubtitle>Journ. f. Math.</pubtitle> Bd. 9 Nr. 32 §. 8<!-- Original: footnote *), signed W. --><fn><pubtitle>Jacobi's gesammelte Werke</pubtitle> Bd. II, S. 15. W.</fn>) das Abel'sche Additionstheorem zur Integration eines Systems von Differentialgleichungen; ich werde mich dabei auf das beschränken, was in dieser Abhandlung später nöthig ist.
+                </p>
+                <p>
+                    Führt man in einem allenthalben endlichen Integrale <m>w</m> einer rationalen Function von <m>s</m> und <m>z</m> als unabhängig veränderliche Grösse eine rationale Function von <m>s</m> und <m>z</m>, <m>\zeta</m>, ein, die für <m>m</m> Werthenpaare von <m>s</m> und <m>z</m> unendlich von der ersten Ordnung wird, so ist <m>\frac{dw}{dz}</m> eine <m>m</m>werthige Function von <m>\zeta</m>. Bezeichnet man die <m>m</m> Werthe von <m>w</m> für dasselbe <m>\zeta</m> durch <m>w^{(1)}, w^{(2)}, \ldots, w^{(m)}</m>, so ist
+                    <md>
+                        <mrow>\frac{dw^{(1)}}{d\zeta} + \frac{dw^{(2)}}{d\zeta} + \cdots + \frac{dw^{(m)}}{d\zeta}</mrow>
+                    </md>
+                    <!-- page 124 (PDF 140) -->
+                    eine einwerthige Function von <m>\zeta</m>, deren Integral allenthalben endlich bleibt, und folglich ist auch <m>\int d(w^{(1)} + w^{(2)} + \cdots + w^{(m)})</m> allenthalben einwerthig und endlich, mithin constant. Auf ähnliche Weise findet sich, wenn <m>\varpi^{(1)}, \varpi^{(2)}, \ldots \varpi^{(m)}</m> die demselben <m>\zeta</m> entsprechenden Werthe eines beliebigen Integrals <m>\varpi</m> einer rationalen Function von <m>s</m> und <m>z</m> bezeichnen, <m>\int d(\varpi^{(1)} + \varpi^{(2)} + \cdots + \varpi^{(m)})</m> bis auf eine additive Constante aus den Unstetigkeiten von <m>\varpi</m> und zwar als Summe von einer rationalen Function und mit constanten Coefficienten versehenen Logarithmen rationaler Functionen von <m>\zeta</m>.
+                </p>
+                <p>
+                    Mittelst dieses Satzes lassen sich, wie jetzt gezeigt werden soll, folgende <m>p</m> gleichzeitige Differentialgleichungen zwischen den <m>p + 1</m> der Gleichung <m>F(s, z) = 0</m> genügenden Werthenpaaren von <m>s</m> und <m>z</m>, <m>(s_1, z_1), (s_2, z_2), \ldots, (s_{p+1}, z_{p+1})</m>
+                    <md>
+                        <mrow>\frac{\varphi_\pi(s_1, z_1)\,dz_1}{\frac{\partial F(s_1, z_1)}{\partial s_1}} + \frac{\varphi_\pi(s_2, z_2)\,dz_2}{\frac{\partial F(s_2, z_2)}{\partial s_2}} + \cdots + \frac{\varphi_\pi(s_{p+1}, z_{p+1})\,dz_{p+1}}{\frac{\partial F(s_{p+1}, z_{p+1})}{\partial s_{p+1}}} = 0</mrow>
+                    </md>
+                    für <m>\pi = 1, 2, \ldots, p</m>, allgemein oder vollständig (complete) integriren.
+                </p>
+                <p>
+                    Durch diese Differentialgleichungen sind <m>p</m> von den Grössenpaaren <m>(s_\mu, z_\mu)</m> als Functionen des einen noch übrigen völlig bestimmt, wenn für einen beliebigen Werth des letzteren die Werthe der übrigen gegeben werden. Wenn man also diese <m>p + 1</m> Grössenpaare als Functionen <em>einer</em> veränderlichen Grösse <m>\zeta</m> so bestimmt, dass sie für denselben Werth 0 dieser Grösse <em>beliebig</em> gegebene Anfangswerthe <m>(s_1^0, z_1^0), (s_2^0, z_2^0), \ldots, (s_{p+1}^0, z_{p+1}^0)</m> annehmen und den Differentialgleichungen genügen, so hat man dadurch die Differentialgleichungen allgemein integrirt. Nun lässt sich die Grösse <m>\frac{1}{\zeta}</m> als einwerthige und folglich rationale Function von <m>(s, z)</m> immer so bestimmen, dass sie nur für alle oder einige von den <m>p + 1</m> Werthenpaaren <m>(s_\mu^0, z_\mu^0)</m> unendlich und für diese nur unendlich von der ersten Ordnung wird, da sich in dem Ausdrucke
+                    <md>
+                        <mrow>\sum_{\mu=1}^{\mu=p+1}\beta_\mu t(s_\mu^0, z_\mu^0) + \sum_{\mu=1}^{\mu=p}\alpha_\mu w_\mu + \text{const.}</mrow>
+                    </md>
+                    die Verhältnisse der Grössen <m>\alpha</m> und <m>\beta</m> immer so bestimmen lassen, dass die Periodicitätsmoduln sämmtlich 0 werden. Es genügen dann, wenn kein <m>\beta = 0</m> ist, den zu lösenden Differentialgleichungen die <m>p + 1</m> Zweige der <m>(p + 1)</m>werthigen gleichverzweigten Functionen <m>s</m> und <m>z</m> von <m>\zeta</m>, <m>(s_1, z_1), (s_2, z_2), \ldots, (s_{p+1}, z_{p+1})</m>, welche für <m>\zeta = 0</m> die Werthe <m>(s_1^0, z_1^0), (s_2^0, z_2^0), \ldots, (s_{p+1}^0, z_{p+1}^0)</m> annehmen. Wenn aber
+                    <!-- page 125 (PDF 141) -->
+                    von den Grössen <m>\beta</m> einige, etwa die <m>p + 1 - m</m> letzten gleich 0 werden, so werden die zu lösenden Differentialgleichungen befriedigt durch die <m>m</m> Zweige der <m>m</m>werthigen Functionen <m>s</m> und <m>z</m> von <m>\zeta</m>, <m>(s_1, z_1), (s_2, z_2), \ldots, (s_m, z_m)</m>, welche für <m>\zeta = 0</m> gleich <m>(s_1^0, z_1^0), (s_2^0, z_2^0), \ldots, (s_m^0, z_m^0)</m> werden, und durch constante, also ihren Anfangswerthen <m>s_{m+1}^0, \ldots, z_{p+1}^0</m> gleiche Werthe der Grössen <m>s_{m+1}, z_{m+1}; \ldots; s_{p+1}, z_{p+1}</m>. Im letzteren Falle sind von den <m>p</m> linearen homogenen Gleichungen
+                    <md>
+                        <mrow>\sum_{\mu=1}^{\mu=m}\frac{\varphi_\pi(s_\mu, z_\mu)\,dz_\mu}{\frac{\partial F(s_\mu, z_\mu)}{\partial s_\mu}} = 0</mrow>
+                    </md>
+                    für <m>\pi = 1, 2, \ldots, p</m> zwischen den Grössen <m>\frac{dz_\mu}{\frac{\partial F(s_\mu, z_\mu)}{\partial s_\mu}}</m> <m>p + 1 - m</m> eine Folge der übrigen; es ergeben sich hieraus <m>p + 1 - m</m> Bedingungsgleichungen, welche, damit dieser Fall eintritt, zwischen den Functionen <m>(s_1, z_1), \ldots, (s_m, z_m)</m> und also auch zwischen ihren Anfangswerthen <m>(s_1^0, z_1^0), \ldots, (s_m^0, z_m^0)</m> erfüllt sein müssen, und es können daher von diesen, wie oben (<xref ref="ch6-art-5" text="custom">§. 5</xref>) gefunden, nur <m>2m - p - 1</m> beliebig gegeben werden.
+                </p>
+            </subsubsection>
+
+            <!-- Original: 15. -->
+            <subsubsection xml:id="ch6-art-15">
+                <title>15.</title>
+                <p>
+                    Es sei nun
+                    <md>
+                        <mrow>\int\frac{\varphi_\pi(s, z)\,dz}{\frac{\partial F(s, z)}{\partial s}} + \text{const.},</mrow>
+                    </md>
+                    durch das Innere von <m>T'</m> integrirt, gleich <m>w_\pi</m> und der Periodicitätsmodul von <m>w_\pi</m> für den <m>\nu</m>ten Querschnitt gleich <m>k_\pi^{(\nu)}</m>, so dass sich die Functionen <m>w_1, w_2, \ldots, w_p</m> des Grössenpaars <m>(s, z)</m> beim Uebertritt des Punkts <m>(s, z)</m> von der negativen auf die positive Seite des <m>\nu</m>ten Querschnitts gleichzeitig um <m>k_1^{(\nu)}, k_2^{(\nu)}, \ldots, k_p^{(\nu)}</m> ändern. Zur Abkürzung mag ein System von <m>p</m> Grössen <m>(b_1, b_2, \ldots, b_p)</m> einem andern <m>(a_1, a_2, \ldots, a_p)</m> <term>congruent nach <m>2p</m> Systemen zusammengehöriger Moduln</term> genannt werden, wenn es aus ihm durch gleichzeitige Aenderungen sämmtlicher Grössen um zusammengehörige Moduln erhalten werden kann. Ist der Modul der <m>\pi</m>ten Grösse im <m>\nu</m>ten Systeme <m>= k_\pi^{(\nu)}</m>, so heisst demnach
+                    <md>
+                        <mrow>(b_1, b_2, \ldots, b_p) \equiv (a_1, a_2, \ldots, a_p),</mrow>
+                    </md>
+                    wenn
+                    <md>
+                        <mrow>b_\pi = a_\pi + \sum_{\nu=1}^{\nu=2p} m_\nu k_\pi^{(\nu)}</mrow>
+                    </md>
+                    für <m>\pi = 1, 2, \ldots, p</m> und <m>m_1, m_2, \ldots, m_{2p}</m> ganze Zahlen sind.
+                </p>
+                <!-- page 126 (PDF 142) -->
+                <p>
+                    Da sich <m>p</m> beliebige Grössen <m>a_1, a_2, \ldots, a_p</m> immer und nur auf eine Weise in die Form <m>a_\pi = \sum_{\nu=1}^{\nu=2p}\xi_\nu k_\pi^{(\nu)}</m> setzen lassen, so dass die <m>2p</m> Grössen <m>\xi</m> reell sind, und durch Aenderung dieser Grössen <m>\xi</m> um ganze Zahlen alle congruenten Systeme und nur diese sich ergeben, so erhält man aus jeder Reihe congruenter Systeme eins und nur eins, wenn man in diesen Ausdrücken jede Grösse <m>\xi</m> alle Werthe von einem beliebigen Werthe bis zu einem um 1 grösseren, einen der beiden Grenzwerthe eingeschlossen, stetig durchlaufen lässt.
+                </p>
+                <p>
+                    Dieses festgesetzt, folgt aus den obigen Differentialgleichungen oder aus den <m>p</m> Gleichungen
+                    <md>
+                        <mrow>\sum_{\mu=1}^{\mu=p+1} dw_\pi^{(\mu)} = 0 \text{ für } \pi = 1, 2, \ldots, p</mrow>
+                    </md>
+                    durch Integration
+                    <md>
+                        <mrow>\left(\sum w_1^{(\mu)}, \sum w_2^{(\mu)}, \ldots, \sum w_p^{(\mu)}\right) \equiv (c_1, c_2, \ldots, c_p),</mrow>
+                    </md>
+                    worin <m>c_1, c_2, \ldots, c_p</m> constante von den Werthen <m>(s^0, z^0)</m> abhängige Grössen sind.
+                </p>
+            </subsubsection>
+
+            <!-- Original: 16. -->
+            <subsubsection xml:id="ch6-art-16">
+                <title>16.</title>
+                <p>
+                    Drückt man <m>\zeta</m> als Quotienten zweier ganzen Functionen von <m>s</m> und <m>z</m>, <m>\frac{\chi}{\psi}</m>, aus, so sind die Grössenpaare <m>(s_1, z_1), \ldots, (s_m, z_m)</m> die gemeinschaftlichen Wurzeln der Gleichungen <m>F = 0</m> und <m>\frac{\chi}{\psi} = \zeta</m>. Da die ganze Function
+                    <md>
+                        <mrow>\chi - \zeta\psi = f(s, z)</mrow>
+                    </md>
+                    für alle Werthenpaare, für welche <m>\chi</m> und <m>\psi</m> gleichzeitig verschwinden ebenfalls, was auch <m>\zeta</m> sei, verschwindet, so können die Grössenpaare <m>(s_1, z_1), \ldots, (s_m, z_m)</m> auch definirt werden als gemeinschaftliche Wurzeln der Gleichung <m>F = 0</m> und einer Gleichung <m>f(s, z) = 0</m>, deren Coefficienten so sich ändern, dass alle übrigen gemeinschaftlichen Wurzeln constant bleiben. Wenn <m>m \lt p + 1</m>, kann <m>\zeta</m> in der Form <m>\frac{\varphi^{(1)}}{\varphi^{(2)}}</m> dargestellt werden (<xref ref="ch6-art-10" text="custom">§. 10</xref>) und <m>f</m> in der Form
+                    <md>
+                        <mrow>\varphi^{(1)} - \zeta\varphi^{(2)} = \varphi^{(3)}.</mrow>
+                    </md>
+                    Die allgemeinsten Werthe der den <m>p</m> Gleichungen
+                    <md>
+                        <mrow>\sum_{\mu=1}^{\mu=p} dw_\pi^{(\mu)} = 0 \text{ für } \pi = 1, 2, \ldots, p</mrow>
+                    </md>
+                    <!-- page 127 (PDF 143) -->
+                    genügenden Functionenpaare <m>(s_1, z_1), \ldots, (s_p, z_p)</m> werden daher gebildet durch <m>p</m> gemeinschaftliche Wurzeln der Gleichungen <m>F = 0</m> und <m>\varphi = 0</m>, welche so sich ändern, dass die übrigen gemeinschaftlichen Wurzeln constant bleiben. Hieraus folgt leicht der später nöthige Satz, dass die Aufgabe, <m>p - 1</m> von den <m>2p - 2</m> Grössenpaaren <m>(s_1, z_1), \ldots, (s_{2p-2}, z_{2p-2})</m> als Functionen der <m>p - 1</m> übrigen so zu bestimmen, dass die <m>p</m> Gleichungen
+                    <md>
+                        <mrow>\sum_{\mu=1}^{\mu=2p-2} dw_\pi^{(\mu)} = 0 \text{ für } \pi = 1, 2, \ldots, p</mrow>
+                    </md>
+                    erfüllt werden, völlig allgemein gelöst wird, wenn man für diese <m>2p - 2</m> Grössenpaare die von den <m>r</m> Wurzeln <m>s = \gamma_\varrho</m>, <m>z = \delta_\varrho</m> (<xref ref="ch6-art-6" text="custom">§. 6</xref>) verschiedenen gemeinschaftlichen Wurzeln der Gleichungen <m>F = 0</m> und <m>\varphi = 0</m> oder die <m>2p - 2</m> Werthenpaare nimmt, für welche <m>dw</m> unendlich klein von der zweiten Ordnung wird, und dass diese Aufgabe daher nur <em>eine</em> Lösung zulässt. Solche Grössenpaare sollen <term>durch die Gleichung <m>\varphi = 0</m> verknüpft</term> heissen. Infolge der Gleichungen
+                    <md>
+                        <mrow>\sum_1^{2p-2} dw_\pi^{(\mu)} = 0 \text{ wird } \left(\sum_1^{2p-2} w_1^{(\mu)}, \sum_1^{2p-2} w_2^{(\mu)}, \ldots, \sum_1^{2p-2} w_p^{(\mu)}\right),</mrow>
+                    </md>
+                    die Summe über solche Grössenpaare ausgedehnt, congruent einem constanten Grössensysteme <m>(c_1, c_2, \ldots, c_p)</m>, worin <m>c_\pi</m> nur von der additiven Constante in der Function <m>w_\pi</m> oder dem Anfangswerthe des sie ausdrückenden Integrals abhängt.
+                </p>
+            </subsubsection>
+        </subsection>
+
+        <subsection xml:id="ch6-abtheilung-2">
+            <title>Zweite Abtheilung</title>
+
+            <!-- Original: 17. -->
+            <subsubsection xml:id="ch6-art-17">
+                <title>17.</title>
+                <!-- The three displays of this article are labelled "(1.)", "(2.)", "(3.)" at the left in the original; they are written by hand (\tag). -->
+                <p>
+                    Für die ferneren Untersuchungen über Integrale von algebraischen, <m>(2p + 1)</m>fach zusammenhängenden Functionen ist die Betrachtung einer <m>p</m>fach unendlichen <m>\vartheta</m>-Reihe von grossem Nutzen, d. h. einer <m>p</m>fach unendlichen Reihe, in welcher der Logarithmus des allgemeinen Gliedes eine ganze Function zweiten Grades der Stellenzeiger ist. Es sei in dieser Function für ein Glied, dessen Stellenzeiger <m>m_1, m_2, \ldots, m_p</m> sind, der Coefficient des Quadrats <m>m_\mu^2</m> gleich <m>a_{\mu,\mu}</m>, des doppelten Products <m>m_\mu m_{\mu'}</m> gleich <m>a_{\mu,\mu'} = a_{\mu',\mu}</m>, der doppelten Grösse <m>m_\mu</m> gleich <m>v_\mu</m>, und das constante Glied <m>= 0</m>. Die Summe der Reihe, über alle ganzen positiven oder negativen Werthe der Grössen <m>m</m> ausgedehnt, werde als Function der <m>p</m> Grössen <m>v</m> betrachtet und durch <m>\vartheta(v_1, v_2, \ldots, v_p)</m> bezeichnet, so dass
+                    <!-- page 128 (PDF 144) -->
+                    <!-- Original: (1.) -->
+                    <md>
+                        <mrow xml:id="ch6-eq-1">\vartheta(v_1, v_2, \ldots, v_p) = \left(\sum_{-\infty}^{\infty}\right)^p e^{\left(\sum_1^p\right)^2 a_{\mu,\mu'} m_\mu m_{\mu'} + 2\sum_1^p v_\mu m_\mu}, \tag{1.}</mrow>
+                    </md>
+                    worin die Summationen im Exponenten sich auf <m>\mu</m> und <m>\mu'</m>, die äusseren Summationen auf <m>m_1, m_2, \ldots, m_p</m> beziehen. Damit diese Reihe convergirt, muss der reelle Theil von <m>\left(\sum_1^p\right)^2 a_{\mu,\mu'} m_\mu m_{\mu'}</m> wesentlich negativ sein oder, als eine Summe von positiven oder negativen Quadraten reeller linearer von einander unabhängiger Functionen der Grössen <m>m</m> dargestellt, aus <m>p</m> negativen Quadraten zusammengesetzt sein.
+                </p>
+                <p>
+                    Die Function <m>\vartheta</m> hat die Eigenschaft, dass es Systeme von gleichzeitigen Aenderungen der <m>p</m> Grössen <m>v</m> giebt, durch welche <m>\log\vartheta</m> nur um eine lineare Function der Grössen <m>v</m> geändert wird, und zwar <m>2p</m> von einander unabhängige Systeme (d. h. von denen keins eine Folge der übrigen ist). Denn man hat, die ungeändert bleibenden Grössen <m>v</m> unter dem Functionszeichen <m>\vartheta</m> weglassend, für <m>\mu = 1, 2, \ldots, p</m>
+                    <!-- Original: (2.) -->
+                    <md>
+                        <mrow xml:id="ch6-eq-2">\vartheta = \vartheta(v_\mu + \pi i) \quad \text{und} \tag{2.}</mrow>
+                    </md>
+                    <!-- Original: (3.) -->
+                    <md>
+                        <mrow xml:id="ch6-eq-3">\vartheta = e^{2v_\mu + a_{\mu,\mu}}\vartheta(v_1 + a_{1,\mu}, v_2 + a_{2,\mu}, \ldots, v_p + a_{p,\mu}), \tag{3.}</mrow>
+                    </md>
+                    wie sich sofort ergiebt, wenn man in der Reihe für <m>\vartheta</m> den Stellenzeiger <m>m_\mu</m> in <m>m_\mu + 1</m> verwandelt, wodurch sie, während ihr Werth ungeändert bleibt, in den Ausdruck zur Rechten übergeht.
+                </p>
+                <p>
+                    Die Function <m>\vartheta</m> ist durch diese Relationen und durch die Eigenschaft, allenthalben endlich zu bleiben, bis auf einen constanten Factor bestimmt. Denn in Folge der letzteren Eigenschaft und der Relationen <xref ref="ch6-eq-2" text="custom">(2.)</xref> ist sie eine einwerthige, für endliche <m>v</m> endliche Function von <m>e^{2v_1}, e^{2v_2}, \ldots, e^{2v_p}</m><fn xml:id="ch6-corrected-4">The original prints <m>v^{2v_p}</m>, an apparent misprint for <m>e^{2v_p}</m>. The list runs over the exponentials <m>e^{2v_\mu}</m>, in which the series that follows is expanded.</fn> und folglich in eine <m>p</m>fach unendliche Reihe von der Form
+                    <md>
+                        <mrow>\left(\sum_{-\infty}^{\infty}\right)^p A_{m_1, m_2, \ldots, m_p} e^{2\sum_1^p v_\mu m_\mu}</mrow>
+                    </md>
+                    mit den constanten Coefficienten <m>A</m> entwickelbar. Aus den Relationen <xref ref="ch6-eq-3" text="custom">(3.)</xref> ergiebt sich aber
+                    <md>
+                        <mrow>A_{m_1, \ldots, m_\nu + 1, \ldots, m_p} = A_{m_1, \ldots, m_\nu, \ldots, m_p} e^{2\sum_1^p a_{\mu,\nu} m_\mu + a_{\nu,\nu}}</mrow>
+                    </md>
+                    folglich
+                    <md>
+                        <mrow>A_{m_1, \ldots, m_p} = \text{const.}\, e^{\left(\sum_1^p\right)^2 a_{\mu,\mu'} m_\mu m_{\mu'}}, \text{ w. z. b. w.}</mrow>
+                    </md>
+                </p>
+                <!-- page 129 (PDF 145) -->
+                <p>
+                    Man kann daher diese Eigenschaften der Function zu ihrer Definition verwenden. Die Systeme gleichzeitiger Aenderungen der Grössen <m>v</m>, durch welche sich <m>\log\vartheta</m> nur um eine lineare Function von ihnen ändert, sollen <term>Systeme zusammengehöriger Periodicitätsmoduln der unabhängig veränderlichen Grössen</term> in dieser <m>\vartheta</m>-Function genannt werden.
+                </p>
+            </subsubsection>
+
+            <!-- Original: 18. -->
+            <subsubsection xml:id="ch6-art-18">
+                <title>18.</title>
+                <p>
+                    Ich substituire nun für die <m>p</m> Grössen <m>v_1, v_2, \ldots, v_p</m> <m>p</m> immer endlich bleibende Integrale <m>u_1, u_2, \ldots, u_p</m> rationaler Functionen einer veränderlichen Grösse <m>z</m> und einer <m>(2p + 1)</m>fach zusammenhängenden algebraischen Function <m>s</m> dieser Grösse, und für die zusammengehörigen Periodicitätsmoduln der Grössen <m>v</m> zusammengehörige (d. h. an demselben Querschnitte stattfindende) Periodicitätsmoduln dieser Integrale, so dass <m>\log\vartheta</m> in eine Function <em>einer</em> Veränderlichen <m>z</m> übergeht, welche sich, wenn <m>s</m> und <m>z</m> nach beliebiger stetiger Aenderung von <m>z</m> den vorigen Werth wieder annehmen, um lineare Functionen der Grössen <m>u</m> ändert.
+                </p>
+                <p>
+                    Es soll zunächst gezeigt werden, dass eine solche Substitution für jede <m>(2p + 1)</m>fach zusammenhängende Function <m>s</m> möglich ist. Die Zerschneidung der Fläche <m>T</m> muss zu diesem Zwecke so durch <m>2p</m> in sich zurücklaufende Schnitte <m>a_1, a_2, \ldots, a_p, b_1, b_2, \ldots, b_p</m> geschehen, dass folgende Bedingungen erfüllt werden. Wenn man <m>u_1, u_2, \ldots, u_p</m> so wählt, dass der Periodicitätsmodul von <m>u_\mu</m> an dem Schnitte <m>a_\mu</m> gleich <m>\pi i</m>, an den übrigen Schnitten <m>a</m> gleich 0 ist, und man den Periodicitätsmodul von <m>u_\mu</m> an dem Schnitte <m>b_\nu</m> durch <m>a_{\mu,\nu}</m> bezeichnet, so muss <m>a_{\mu,\nu} = a_{\nu,\mu}</m> und der reelle Theil von <m>\sum_{\mu,\mu'} a_{\mu,\mu'} m_\mu m_{\mu'}</m> für alle reellen (ganzen) Werthe der <m>p</m> Grössen <m>m</m> negativ sein.
+                </p>
+            </subsubsection>
+
+            <!-- Original: 19. -->
+            <subsubsection xml:id="ch6-art-19">
+                <title>19.</title>
+                <p>
+                    Die Zerlegung der Fläche <m>T</m> werde nicht wie bisher nur durch in sich zurücklaufende Querschnitte, sondern folgendermassen ausgeführt. Man mache zuerst einen in sich zurücklaufenden die Fläche nicht zerstückelnden Schnitt <m>a_1</m> und führe dann einen Querschnitt <m>b_1</m> von der positiven Seite von <m>a_1</m> auf die negative zum Anfangspunkte zurück, worauf die Begrenzung aus <em>einem</em> Stücke bestehen wird. Einen dritten die Fläche nicht zerstückelnden Querschnitt kann man demzufolge (wenn die Fläche noch nicht einfach zusammenhängend ist) von einem beliebigen Punkte dieser Begrenzung bis zu einem beliebigen Begrenzungspunkte, also auch zu einem früheren Punkte dieses Querschnitts
+                    <!-- page 130 (PDF 146) -->
+                    führen. Man thue das Letztere, so dass dieser Querschnitt aus einer in sich zurücklaufenden Linie <m>a_2</m> und einem dieser Linie voraufgehenden Theile <m>c_1</m> besteht, welcher das frühere Schnittsystem mit ihr verbindet. Den folgenden Querschnitt <m>b_2</m> ziehe man von der positiven Seite von <m>a_2</m> auf die negative zum Anfangspunkte zurück, worauf die Begrenzung wieder aus <em>einem</em> Stücke besteht. Die weitere Zerschneidung kann daher, wenn nöthig, wieder durch zwei in demselben Punkte anfangende und endende Schnitte <m>a_3</m> und <m>b_3</m> und eine das System der Linien <m>a_2</m> und <m>b_2</m> mit ihnen verbindende Linie <m>c_2</m> geschehen. Wird dieses Verfahren fortgesetzt, bis die Fläche einfach zusammenhängend ist, so erhält man ein Schnittnetz, welches aus <m>p</m> Paaren von zwei in einem und demselben Punkte anfangenden und endenden Linien <m>a_1</m> und <m>b_1</m>, <m>a_2</m> und <m>b_2</m>, <m>\ldots</m>, <m>a_p</m> und <m>b_p</m> besteht und aus <m>p - 1</m> Linien <m>c_1, c_2, \ldots, c_{p-1}</m>, welche jedes Paar mit dem folgenden verbinden. Es möge <m>c_\nu</m> von einem Punkte von <m>b_\nu</m> nach einem Punkte von <m>a_{\nu+1}</m> gehen. Das Schnittnetz wird als so entstanden betrachtet, dass der <m>(2\nu - 1)</m>te Querschnitt aus <m>c_{\nu-1}</m> und der von dem Endpunkte von <m>c_{\nu-1}</m> zu diesem zurückgezogenen Linie <m>a_\nu</m> besteht, und der <m>2\nu</m>te durch die von der <em>positiven</em> auf die <em>negative</em> Seite von <m>a_\nu</m> gezogene Linie <m>b_\nu</m> gebildet wird. Die Begrenzung der Fläche besteht bei dieser Zerschneidung nach einer geraden Anzahl von Schnitten aus <em>einem</em>, nach einer ungeraden aus zwei Stücken.
+                </p>
+                <p>
+                    Ein allenthalben endliches Integral <m>w</m> einer rationalen Function von <m>s</m> und <m>z</m> nimmt dann zu beiden Seiten einer Linie <m>c</m> denselben Werth an. Denn die ganze früher entstandene Begrenzung besteht aus <em>einem</em> Stücke und bei der Integration längs derselben von der einen Seite der Linie <m>c</m> bis auf die andere wird <m>\int dw</m> durch jedes früher entstandene Schnittelement zweimal, in entgegengesetzter Richtung, erstreckt. Eine solche Function ist daher in <m>T</m> allenthalben ausser den Linien <m>a</m> und <m>b</m> stetig. Die durch diese Linien zerschnittene Fläche <m>T</m> möge durch <m>T''</m> bezeichnet werden.
+                </p>
+            </subsubsection>
+
+            <!-- Original: 20. -->
+            <subsubsection xml:id="ch6-art-20">
+                <title>20.</title>
+                <p>
+                    Es seien nun <m>w_1, w_2, \ldots, w_p</m> von einander unabhängige solche Functionen, und der Periodicitätsmodul von <m>w_\mu</m> an dem Querschnitte <m>a_\nu</m> gleich <m>A_\mu^{(\nu)}</m> und an dem Querschnitte <m>b_\nu</m> gleich <m>B_\mu^{(\nu)}</m>. Es ist dann das Integral <m>\int w_\mu dw_{\mu'}</m>, um die Fläche <m>T''</m> positiv herum ausgedehnt, <m>= 0</m>, da die Function unter dem Integralzeichen allenthalben endlich ist. Bei dieser Integration wird jede der Linien <m>a</m> und <m>b</m> zweimal, einmal in positiver und einmal in negativer Richtung durchlaufen, und
+                    <!-- page 131 (PDF 147) -->
+                    es muss während jener Integration, wo sie als Begrenzung des positiverseits gelegenen Gebiets dient, für <m>w_\mu</m> der Werth auf der positiven Seite oder <m>w_\mu{}^+</m>, während dieser der Werth auf der negativen oder <m>w_\mu{}^-</m> genommen werden. Es ist also dies Integral gleich der Summe aller Integrale <m>\int(w_\mu{}^+ - w_\mu{}^-)dw_{\mu'}</m> durch die Linien <m>a</m> und <m>b</m>. Die Linien <m>b</m> führen von der positiven zur negativen Seite der Linien <m>a</m>, und folglich die Linien <m>a</m> von der negativen zur positiven Seite der Linien <m>b</m>. Das Integral durch die Linie <m>a_\nu</m> ist daher
+                    <md>
+                        <mrow>\int A_\mu^{(\nu)} dw_{\mu'} = A_\mu^{(\nu)}\int dw_{\mu'} = A_\mu^{(\nu)} B_{\mu'}^{(\nu)},</mrow>
+                    </md>
+                    und das Integral durch die Linie <m>b_\nu</m>
+                    <md>
+                        <mrow>= \int B_\mu^{(\nu)} dw_{\mu'} = -B_\mu^{(\nu)} A_{\mu'}^{(\nu)}.</mrow>
+                    </md>
+                    Das Integral <m>\int w_\mu dw_{\mu'}</m>, um die Fläche <m>T''</m> positiv herum erstreckt, ist also
+                    <md>
+                        <mrow>= \sum_\nu\left(A_\mu^{(\nu)} B_{\mu'}^{(\nu)} - B_\mu^{(\nu)} A_{\mu'}^{(\nu)}\right),</mrow>
+                    </md>
+                    und diese Summe folglich <m>= 0</m>. Diese Gleichung gilt für je zwei von den Functionen <m>w_1, w_2, \ldots, w_p</m> und liefert also <m>\frac{p(p - 1)}{1 \cdot 2}</m> Relationen zwischen deren Periodicitätsmoduln.
+                </p>
+                <p>
+                    Nimmt man für die Functionen <m>w</m> die Functionen <m>u</m> oder wählt man sie so, dass <m>A_\mu^{(\nu)}</m> für ein von <m>\mu</m> verschiedenes <m>\nu</m> gleich 0 und <m>A_\nu^{(\nu)} = \pi i</m> ist, so gehen diese Relationen über in <m>B_{\mu'}^{(\mu)}\pi i - B_\mu^{(\mu')}\pi i = 0</m> oder in <m>a_{\mu,\mu'} = a_{\mu',\mu}</m>.
+                </p>
+            </subsubsection>
+
+            <!-- Original: 21. -->
+            <subsubsection xml:id="ch6-art-21">
+                <title>21.</title>
+                <p>
+                    Es bleibt noch zu zeigen, dass die Grössen <m>a</m> die zweite oben nöthig gefundene Eigenschaft besitzen.
+                </p>
+                <p>
+                    Man setze <m>w = \mu + \nu i</m> und den Periodicitätsmodul dieser Function an dem Schnitte <m>a_\nu</m> gleich <m>A^{(\nu)} = \alpha_\nu + \gamma_\nu i</m> und an dem Schnitte <m>b_\nu</m> gleich <m>B^{(\nu)} = \beta_\nu + \delta_\nu i</m>. Es ist dann das Integral
+                    <md>
+                        <mrow>\int\left(\left(\frac{\partial\mu}{\partial x}\right)^2 + \left(\frac{\partial\mu}{\partial y}\right)^2\right)dT</mrow>
+                    </md>
+                    oder
+                    <md>
+                        <mrow>\int\left(\frac{\partial\mu}{\partial x}\frac{\partial\nu}{\partial y} - \frac{\partial\mu}{\partial y}\frac{\partial\nu}{\partial x}\right)dT</mrow>
+                    </md>
+                    <!-- Original: footnote *), its mark printed at the end of the display above --><fn>Dies Integral drückt den Inhalt der Fläche aus, welche die Gesammtheit der Werthe, die <m>w</m> innerhalb <m>T''</m> annimmt, auf der <m>w</m>-Ebene repräsentirt.</fn>
+                    <!-- page 132 (PDF 148) -->
+                    durch die Fläche <m>T''</m> gleich dem Begrenzungsintegral <m>\int\mu\,d\nu</m> um <m>T''</m> positiv herum erstreckt, also gleich der Summe der Integrale <m>\int(\mu^+ - \mu^-)d\nu</m> durch die Linien <m>a</m> und <m>b</m>. Das Integral durch die Linie <m>a_\nu</m> ist <m>= \alpha_\nu\int d\nu = \alpha_\nu\delta_\nu</m>, das Integral durch die Linie <m>b_\nu</m> gleich <m>\beta_\nu\int d\nu = -\beta_\nu\gamma_\nu</m> und folglich
+                    <md>
+                        <mrow>\int\left(\left(\frac{\partial\mu}{\partial x}\right)^2 + \left(\frac{\partial\mu}{\partial y}\right)^2\right)dT = \sum_{\nu=1}^{\nu=p}(\alpha_\nu\delta_\nu - \beta_\nu\gamma_\nu).</mrow>
+                    </md>
+                    Diese Summe ist daher stets positiv.
+                </p>
+                <p>
+                    Hieraus ergiebt sich die zu beweisende Eigenschaft der Grössen <m>a</m>, wenn man für <m>w</m> setzt <m>u_1 m_1 + u_2 m_2 + \cdots + u_p m_p</m>. Denn es ist dann <m>A^{(\nu)} = m_\nu\pi i</m>, <m>B^{(\nu)} = \sum_\mu a_{\mu,\nu} m_\mu</m>, folglich <m>\alpha_\nu</m> stets <m>= 0</m> und
+                    <md>
+                        <mrow>\int\left(\left(\frac{\partial\mu}{\partial x}\right)^2 + \left(\frac{\partial\mu}{\partial y}\right)^2\right)dT = -\sum\beta_\nu\gamma_\nu = -\pi\sum m_\nu\beta_\nu</mrow>
+                    </md>
+                    oder gleich dem reellen Theile von <m>-\pi\sum_{\mu,\nu} a_{\mu,\nu} m_\mu m_\nu</m>, welcher also für alle reellen Werthe der Grössen <m>m</m> positiv ist.
+                </p>
+            </subsubsection>
+
+            <!-- Original: 22. -->
+            <subsubsection xml:id="ch6-art-22">
+                <title>22.</title>
+                <p>
+                    Setzt man nun in der <m>\vartheta</m>-Reihe <xref ref="ch6-eq-1" text="custom">(1)</xref> <xref ref="ch6-art-17" text="custom">§. 17</xref> für <m>a_{\mu,\mu'}</m> den Periodicitätsmodul der Function <m>u_\mu</m> an dem Schnitt <m>b_{\mu'}</m> und, durch <m>e_1, e_2, \ldots, e_p</m> beliebige Constanten bezeichnend, <m>u_\mu - e_\mu</m> für <m>v_\mu</m>, so erhält man eine in jedem Punkte von <m>T</m> eindeutig bestimmte Function von <m>z</m>,
+                    <md>
+                        <mrow>\vartheta(u_1 - e_1, u_2 - e_2, \ldots, u_p - e_p),</mrow>
+                    </md>
+                    welche ausser den Linien <m>b</m> stetig und endlich und auf der positiven Seite der Linie <m>b_\nu</m> <m>\left(e^{-2(u_\nu - e_\nu)}\right)</m> mal so gross als auf der negativen ist, wenn man den Functionen <m>u</m> in den Linien <m>b</m> selbst den Mittelwerth von den Werthen zu beiden Seiten beilegt. Für wie viele Punkte von <m>T'</m> oder Werthenpaare von <m>s</m> und <m>z</m> diese Function unendlich klein von der ersten Ordnung wird, kann durch Betrachtung des Begrenzungsintegrals <m>\int d\log\vartheta</m>, um <m>T'</m> positiv herum erstreckt, gefunden werden; denn dieses Integral ist gleich der Anzahl dieser Punkte multiplicirt mit <m>2\pi i</m>. Andererseits ist dies Integral gleich der Summe der Integrale <m>\int(d\log\vartheta^+ - d\log\vartheta^-)</m> durch sämmtliche Schnittlinien <m>a</m>, <m>b</m> und <m>c</m>. Die Integrale durch die Linien <m>a</m> und <m>c</m> sind <m>= 0</m>, das Integral durch <m>b_\nu</m> aber gleich <m>-2\int du_\nu = 2\pi i</m>, die Summe aller also <m>= p2\pi i</m>. Die Function <m>\vartheta</m> wird daher unendlich klein von der ersten Ordnung in <m>p</m> Punkten der Fläche <m>T'</m>, welche durch <m>\eta_1, \eta_2, \ldots, \eta_p</m> bezeichnet werden mögen.
+                </p>
+                <!-- page 133 (PDF 149) -->
+                <p>
+                    Durch einen positiven Umlauf des Punktes <m>(s, z)</m> um einen dieser Punkte wächst <m>\log\vartheta</m> um <m>2\pi i</m>, durch einen positiven Umlauf um das Schnittepaar <m>a_\nu</m> und <m>b_\nu</m> um <m>-2\pi i</m>. Um daher die Function <m>\log\vartheta</m> allenthalben eindeutig zu bestimmen, führe man von jedem Punkte <m>\eta</m> einen Schnitt durch das Innere nach je einem Linienpaar, von <m>\eta_\nu</m> den Schnitt <m>l_\nu</m> nach <m>a_\nu</m> und <m>b_\nu</m>, und zwar nach ihrem gemeinschaftlichen Anfangs- und Endpunkte, und nehme in der dadurch entstandenen Fläche <m>T^*</m> die Function allenthalben stetig an. Sie ist dann auf der positiven Seite der Linien <m>l</m> um <m>-2\pi i</m>, auf der positiven Seite der Linie <m>a_\nu</m> um <m>g_\nu 2\pi i</m> und auf der positiven Seite der Linie <m>b_\nu</m> um <m>-2(u_\nu - e_\nu) - h_\nu 2\pi i</m> grösser, als auf der negativen, wenn <m>g_\nu</m> und <m>h_\nu</m> ganze Zahlen bezeichnen.
+                </p>
+                <p>
+                    Die Lage der Punkte <m>\eta</m> und die Werthe der Zahlen <m>g</m> und <m>h</m> hängen von den Grössen <m>e</m> ab, und diese Abhängigkeit lässt sich auf folgendem Wege näher bestimmen. Das Integral <m>\int\log\vartheta\,du_\mu</m>, um <m>T^*</m> positiv herum erstreckt, ist <m>= 0</m>, da die Function <m>\log\vartheta</m> in <m>T^*</m> stetig bleibt. Dieses Integral ist aber auch gleich der Summe der Integrale <m>\int(\log\vartheta^+ - \log\vartheta^-)\,du_\mu</m> durch sämmtliche Schnittlinien <m>l</m>, <m>a</m>, <m>b</m> und <m>c</m> und findet sich, wenn man den Werth von <m>u_\mu</m> im Punkte <m>\eta_\nu</m> durch <m>\alpha_\mu^{(\nu)}</m> bezeichnet,
+                    <md>
+                        <mrow>= 2\pi i\left(\sum_\nu\alpha_\mu^{(\nu)} + h_\mu\pi i + \sum_\nu g_\nu a_{\nu,\mu} - e_\mu + k_\mu\right),</mrow>
+                    </md>
+                    worin <m>k_\mu</m> von den Grössen <m>e</m>, <m>g</m>, <m>h</m> und der Lage der Punkte <m>\eta</m> unabhängig ist. Dieser Ausdruck ist also <m>= 0</m>.
+                </p>
+                <p>
+                    Die Grösse <m>k_\mu</m> hängt von der Wahl der Function <m>u_\mu</m> ab, welche durch die Bedingung, an dem Schnitte <m>a_\mu</m> den Periodicitätsmodul <m>\pi i</m>, an den übrigen Schnitten <m>a</m> den Periodicitätsmodul 0 anzunehmen, nur bis auf eine additive Constante bestimmt ist. Nimmt man für <m>u_\mu</m> eine um die Constante <m>c_\mu</m> grössere Function und zugleich <m>e_\mu</m> um <m>c_\mu</m> grösser, so bleiben die Function <m>\vartheta</m> und folglich die Punkte <m>\eta</m> und die Grössen <m>g</m>, <m>h</m> ungeändert, der Werth von <m>u_\mu</m> im Punkte <m>\eta_\nu</m> aber wird <m>\alpha_\mu^{(\nu)} + c_\mu</m>. Es geht daher <m>k_\mu</m> in <m>k_\mu - (p - 1)c_\mu</m> über und verschwindet, wenn <m>c_\mu = \frac{k_\mu}{p - 1}</m><!-- The subscript of the numerator is printed like a u, a μ without its descender; read as μ. --> genommen wird.
+                </p>
+                <p>
+                    Man kann folglich, wie für die Folge geschehen soll, die additiven Constanten in den Functionen <m>u</m> oder die Anfangswerthe in den sie ausdrückenden Integralen so bestimmen, dass man durch die Substitution von <m>u_\mu - \sum\alpha_\mu^{(\nu)}</m> für <m>v_\mu</m> in <m>\log\vartheta(v_1, \ldots, v_p)</m> eine Function erhält, welche in den Punkten <m>\eta</m> logarithmisch unendlich wird und, durch <m>T^*</m> stetig fortgesetzt, auf der positiven Seite der Linien <m>l</m> um <m>-2\pi i</m>,
+                    <!-- page 134 (PDF 150) -->
+                    der Linien <m>a</m> um 0 und der Linie <m>b_\nu</m> um <m>-2\left(u_\nu - \sum_1^p\alpha_\nu^{(\mu)}\right)</m> grösser wird, als auf der negativen. Zur Bestimmung dieser Anfangswerthe werden sich später leichtere Mittel darbieten, als der obige Integralausdruck für <m>k_\mu</m>.
+                </p>
+            </subsubsection>
+
+            <!-- Original: 23. -->
+            <subsubsection xml:id="ch6-art-23">
+                <title>23.</title>
+                <p>
+                    Setzt man <m>(u_1, u_2, \ldots, u_p) \equiv \left(\alpha_1^{(p)}, \alpha_2^{(p)}, \ldots, \alpha_p^{(p)}\right)</m> nach den <m>2p</m> Modulsystemen der Functionen <m>u</m> (<xref ref="ch6-art-15" text="custom">§. 15</xref>), also
+                    <md>
+                        <mrow>(v_1, v_2, \ldots, v_p) \equiv \left(-\sum_1^{p-1}\alpha_1^{(\nu)}, -\sum_1^{p-1}\alpha_2^{(\nu)}, \ldots, -\sum_1^{p-1}\alpha_p^{(\nu)}\right),</mrow>
+                    </md>
+                    so wird <m>\vartheta = 0</m>. Wird umgekehrt <m>\vartheta = 0</m> für <m>v_\mu = r_\mu</m>, so ist <m>(r_1, r_2, \ldots, r_p)</m> einem Grössensysteme von der Form
+                    <md>
+                        <mrow>\left(-\sum_1^{p-1}\alpha_1^{(\nu)}, -\sum_1^{p-1}\alpha_2^{(\nu)}, \ldots, -\sum_1^{p-1}\alpha_p^{(\nu)}\right)</mrow>
+                    </md>
+                    congruent. Denn setzt man <m>v_\mu = u_\mu - \alpha_\mu^{(p)} + r_\mu</m>, indem man <m>\eta_p</m> beliebig wählt, so wird die Function <m>\vartheta</m> ausser in <m>\eta_p</m> noch in <m>p - 1</m> andern Punkten unendlich klein von der ersten Ordnung, und bezeichnet man diese durch <m>\eta_1, \eta_2, \ldots, \eta_{p-1}</m>, so ist
+                    <md>
+                        <mrow>\left(-\sum_1^{p-1}\alpha_1^{(\nu)}, -\sum_1^{p-1}\alpha_2^{(\nu)}, \ldots, -\sum_1^{p-1}\alpha_p^{(\nu)}\right) \equiv (r_1, r_2, \ldots, r_p).</mrow>
+                    </md>
+                    <!-- Original: footnote *), its mark printed at the end of the display above, signed W. --><fn>Vgl. hierzu <xref ref="ch11" text="custom">Abhandlung XI</xref>. W.</fn>
+                </p>
+                <p>
+                    Die Function <m>\vartheta</m> bleibt ungeändert, wenn man sämmtliche Grössen <m>v</m> in's Entgegengesetzte verwandelt; denn verwandelt man in der Reihe für <m>\vartheta(v_1, v_2, \ldots, v_p)</m> sämmtliche Indices <m>m</m> in's Entgegengesetzte, wodurch der Werth der Reihe ungeändert bleibt, da <m>-m_\nu</m> dieselben Werthe wie <m>m_\nu</m> durchläuft, so geht <m>\vartheta(v_1, v_2, \ldots, v_p)</m> über in <m>\vartheta(-v_1, -v_2, \ldots, -v_p)</m>.
+                </p>
+                <p>
+                    Nimmt man nun die Punkte <m>\eta_1, \eta_2, \ldots, \eta_{p-1}</m> beliebig an, so wird <m>\vartheta\left(-\sum_1^{p-1}\alpha_1^{(\nu)}, \ldots, -\sum_1^{p-1}\alpha_p^{(\nu)}\right) = 0</m> und folglich, da die Function <m>\vartheta</m> wie eben bemerkt gerade ist, auch <m>\vartheta\left(\sum_1^{p-1}\alpha_1^{(\nu)}, \ldots, \sum_1^{p-1}\alpha_p^{(\nu)}\right) = 0</m>. Es lassen sich also die <m>p - 1</m> Punkte <m>\eta_p, \eta_{p+1}, \ldots, \eta_{2p-2}</m><fn xml:id="ch6-corrected-5">The original prints <m>\eta_{p-1}</m>, an apparent misprint for <m>\eta_{p+1}</m>. These are the <m>p - 1</m> new points <m>\eta_p</m> to <m>\eta_{2p-2}</m> over which the sums <m>\sum_p^{2p-2}</m> in the next display run; <m>\eta_{p-1}</m> is one of the first <m>p - 1</m> points, chosen arbitrarily.</fn> so bestimmen, dass
+                    <md>
+                        <mrow>\left(\sum_1^{p-1}\alpha_1^{(\nu)}, \ldots, \sum_1^{p-1}\alpha_p^{(\nu)}\right) \equiv \left(-\sum_p^{2p-2}\alpha_1^{(\nu)}, \ldots, -\sum_p^{2p-2}\alpha_p^{(\nu)}\right)</mrow>
+                    </md>
+                    und folglich
+                    <!-- page 135 (PDF 151) -->
+                    <md>
+                        <mrow>\left(\sum_1^{2p-2}\alpha_1^{(\nu)}, \ldots, \sum_1^{2p-2}\alpha_p^{(\nu)}\right) \equiv (0, \ldots\ldots, 0)</mrow>
+                    </md>
+                    ist. Die Lage der <m>p - 1</m> letzten Punkte hängt dann von der Lage der <m>p - 1</m> ersten so ab, dass bei beliebiger stetiger Aenderung derselben <m>\sum_1^{2p-2} d\alpha_\pi^{(\nu)} = 0</m> für <m>\pi = 1, 2, \ldots, p</m>, und folglich sind (<xref ref="ch6-art-16" text="custom">§. 16</xref>) die Punkte <m>\eta</m> solche <m>2p - 2</m> Punkte, für welche ein <m>dw</m> unendlich klein von der zweiten Ordnung wird, oder wenn man den Werth des Grössenpaars <m>(s, z)</m> im Punkte <m>\eta_\nu</m> durch <m>(\sigma_\nu, \xi_\nu)</m> bezeichnet, so sind <m>(\sigma_1, \xi_1), \ldots, (\sigma_{2p-2}, \xi_{2p-2})</m> durch die Gleichung <m>\varphi = 0</m> verknüpfte Werthenpaare (<xref ref="ch6-art-16" text="custom">§. 16</xref>).
+                </p>
+                <!-- Original: unheaded theorem in italic, page 135 -->
+                <theorem xml:id="ch6-theorem-anfangswerthe">
+                    <statement>
+                        <p>
+                            Bei den hier gewählten Anfangswerthen der Integrale <m>u</m> wird also
+                            <md>
+                                <mrow>\left(\sum_1^{2p-2} u_1^{(\nu)}, \ldots, \sum_1^{2p-2} u_p^{(\nu)}\right) \equiv (0, \ldots, 0),</mrow>
+                            </md>
+                            wenn die Summationen über sämmtliche von den Grössenpaaren <m>(\gamma_\varrho, \delta_\varrho)</m> (<xref ref="ch6-art-6" text="custom">§. 6</xref>) verschiedene gemeinschaftliche Wurzeln der Gleichung <m>F = 0</m> und der Gleichung <m>c_1\varphi_1 + c_2\varphi_2 + \cdots + c_p\varphi_p = 0</m> erstreckt werden, wobei die constanten Grössen <m>c</m> beliebig sind.
+                        </p>
+                    </statement>
+                </theorem>
+                <p>
+                    Sind <m>\varepsilon_1, \varepsilon_2, \ldots, \varepsilon_m</m> <m>m</m> Punkte, für welche eine rationale Function <m>\xi</m> von <m>s</m> und <m>z</m>, die <m>m</m>mal unendlich von der ersten Ordnung wird, denselben Werth annimmt, und <m>u_\pi^{(\mu)}</m>, <m>s_\mu</m>, <m>z_\mu</m> die Werthe von <m>u_\pi</m>, <m>s</m>, <m>z</m> im Punkte <m>\varepsilon_\mu</m>, so ist (<xref ref="ch6-art-15" text="custom">§. 15</xref>) <m>\left(\sum_1^m u_1^{(\mu)}, \sum_1^m u_2^{(\mu)}, \ldots, \sum_1^m u_p^{(\mu)}\right)</m> congruent einem constanten, d. h. vom Werthe der Grösse <m>\xi</m> unabhängigen Grössensysteme <m>(b_1, b_2, \ldots, b_p)</m>, und es kann dann für jede beliebige Lage eines Punktes <m>\varepsilon</m> die Lage der übrigen so bestimmt werden, dass
+                    <md>
+                        <mrow>\left(\sum_1^m u_1^{(\mu)}, \ldots, \sum_1^m u_p^{(\mu)}\right) \equiv (b_1, \ldots, b_p).</mrow>
+                    </md>
+                    Man kann daher, wenn <m>m = p</m>, <m>(u_1 - b_1, \ldots, u_p - b_p)</m> und, wenn <m>m \lt p</m>,
+                    <md>
+                        <mrow>\left(u_1 - \sum_1^{p-m}\alpha_1^{(\nu)} - b_1, \ldots, u_p - \sum_1^{p-m}\alpha_p^{(\nu)} - b_p\right)</mrow>
+                    </md>
+                    für jede beliebige Lage des Punktes <m>(s, z)</m> und der <m>p - m</m> Punkte <m>\eta</m> auf die Form <m>\left(-\sum_1^{p-1}\alpha_1^{(\nu)}, \ldots, -\sum_1^{p-1}\alpha_p^{(\nu)}\right)</m> bringen, indem man einen der Punkte <m>\varepsilon</m> mit <m>(s, z)</m> zusammenfallen lässt, und folglich ist
+                    <md>
+                        <mrow>\vartheta\left(u_1 - \sum_1^{p-m}\alpha_1^{(\nu)} - b_1, \ldots, u_p - \sum_1^{p-m}\alpha_p^{(\nu)} - b_p\right)</mrow>
+                    </md>
+                    <!-- page 136 (PDF 152) -->
+                    für jedwede Werthe des Grössenpaars <m>(s, z)</m> und der <m>p - m</m> Grössenpaare <m>(\sigma_\nu, \xi_\nu)</m> gleich 0.
+                </p>
+            </subsubsection>
+
+            <!-- Original: 24. -->
+            <subsubsection xml:id="ch6-art-24">
+                <title>24.</title>
+                <p>
+                    Aus der Untersuchung des <xref ref="ch6-art-22" text="custom">§. 22</xref> folgt als Corollar, dass ein beliebig gegebenes Grössensystem <m>(e_1, \ldots, e_p)</m> immer einem und nur einem Grössensysteme von der Form <m>\left(\sum_1^p\alpha_1^{(\nu)}, \ldots, \sum_1^p\alpha_p^{(\nu)}\right)</m> congruent ist, wenn die Function <m>\vartheta(u_1 - e_1, \ldots, u_p - e_p)</m> nicht identisch verschwindet; denn es müssen dann die Punkte <m>\eta</m> die <m>p</m> Punkte sein, für welche diese Function 0 wird. Wenn aber <m>\vartheta\left(u_1^{(p)} - e_1, \ldots, u_p^{(p)} - e_p\right)</m> für jeden Werth von <m>(s_p, z_p)</m> verschwindet, so lässt sich
+                    <md>
+                        <mrow>\left(u_1^{(p)} - e_1, \ldots, u_p^{(p)} - e_p\right) \equiv \left(-\sum_1^{p-1} u_1^{(\nu)}, \ldots, -\sum_1^{p-1} u_p^{(\nu)}\right)</mrow>
+                    </md>
+                    setzen (<xref ref="ch6-art-23" text="custom">§. 23</xref>), und es lassen sich also für jeden Werth des Grössenpaars <m>(s_p, z_p)</m> die Grössenpaare <m>(s_1, z_1), \ldots, (s_{p-1}, z_{p-1})</m> so bestimmen, dass
+                    <md>
+                        <mrow>\left(\sum_1^p u_1^{(\nu)}, \ldots, \sum_1^p u_p^{(\nu)}\right) \equiv (e_1, \ldots, e_p),</mrow>
+                    </md>
+                    und folglich, bei stetiger Aenderung von <m>(s_p, z_p)</m>, <m>\sum_1^p du_\pi^{(\nu)} = 0</m> ist für <m>\pi = 1, 2, \ldots, p</m>. Die <m>p</m> Grössenpaare <m>(s_\nu, z_\nu)</m> sind daher <m>p</m> von den Grössenpaaren <m>(\gamma_\varrho, \delta_\varrho)</m> verschiedene Wurzeln einer Gleichung <m>\varphi = 0</m>, deren Coefficienten so sich ändern, dass die übrigen <m>p - 2</m> Wurzeln constant bleiben. Bezeichnet man die Werthe von <m>u_\pi</m> für diese <m>p - 2</m> Werthenpaare von <m>s</m> und <m>z</m> durch <m>u_\pi^{(p+1)}, u_\pi^{(p+2)}, \ldots, u_\pi^{(2p-2)}</m>, so ist
+                    <md>
+                        <mrow>\left(\sum_1^{2p-2} u_1^{(\nu)}, \ldots, \sum_1^{2p-2} u_p^{(\nu)}\right) \equiv (0, \ldots\ldots, 0)</mrow>
+                    </md>
+                    und folglich
+                    <md>
+                        <mrow>(e_1, \ldots, e_p) \equiv \left(-\sum_{p+1}^{2p-2} u_1^{(\nu)}, \ldots, -\sum_{p+1}^{2p-2} u_p^{(\nu)}\right).</mrow>
+                    </md>
+                    Umgekehrt ist, wenn diese Congruenz stattfindet,
+                    <md>
+                        <mrow>\vartheta\left(u_1^{(p)} - e_1, \ldots, u_p^{(p)} - e_p\right) = \vartheta\left(\sum_p^{2p-2} u_1^{(\nu)}, \ldots, \sum_p^{2p-2} u_p^{(\nu)}\right) = 0.</mrow>
+                    </md>
+                </p>
+                <!-- Original: unheaded theorem in italic, pages 136-137 -->
+                <theorem xml:id="ch6-theorem-congruenz">
+                    <statement>
+                        <p>
+                            Ein beliebig gegebenes Grössensystem <m>(e_1, \ldots, e_p)</m> ist also nur Einem Grössensystem von der Form <m>\left(\sum_1^p\alpha_1^{(\nu)}, \ldots, \sum_1^p\alpha_p^{(\nu)}\right)</m> congruent, wenn es
+                            <!-- page 137 (PDF 153) -->
+                            <em>nicht</em> einem Grössensysteme von der Form <m>\left(-\sum_1^{p-2}\alpha_1^{(\nu)}, \ldots, -\sum_1^{p-2}\alpha_p^{(\nu)}\right)</m> congruent ist, und unendlich vielen, wenn dieses stattfindet.
+                        </p>
+                    </statement>
+                </theorem>
+                <p>
+                    Da <m>\vartheta\left(u_1 - \sum_1^p\alpha_1^{(\mu)}, \ldots, u_p - \sum_1^p\alpha_p^{(\mu)}\right) = \vartheta\left(\sum_1^p\alpha_1^{(\mu)} - u_1, \ldots, \sum_1^p\alpha_p^{(\mu)} - u_p\right)</m>, so ist <m>\vartheta</m> eine ganz ähnliche Function wie von <m>(s, z)</m> auch von jedem der <m>p</m> Grössenpaare <m>(\sigma_\mu, \xi_\mu)</m>. Diese Function von <m>(\sigma_\mu, \xi_\mu)</m> wird <m>= 0</m> für das Werthenpaar <m>(s, z)</m> und für die den übrigen <m>p - 1</m> Grössenpaaren <m>(\sigma, \xi)</m> durch die Gleichung <m>\varphi = 0</m> verknüpften <m>p - 1</m> Punkte. Denn bezeichnet man den Werth von <m>u_\pi</m> in diesen Punkten mit <m>\beta_\pi^{(1)}, \beta_\pi^{(2)}, \ldots, \beta_\pi^{(p-1)}</m>, so ist
+                    <md>
+                        <mrow>\left(\sum_1^p\alpha_1^{(\mu)}, \ldots, \sum_1^p\alpha_p^{(\mu)}\right) \equiv \left(\alpha_1^{(\mu)} - \sum_1^{p-1}\beta_1^{(\nu)}, \ldots, \alpha_p^{(\mu)} - \sum_1^{p-1}\beta_p^{(\nu)}\right)</mrow>
+                    </md>
+                    und folglich <m>\vartheta = 0</m>, wenn <m>\eta_\mu</m> mit einem dieser Punkte oder mit dem Punkte <m>(s, z)</m> zusammenfällt.
+                </p>
+            </subsubsection>
+
+            <!-- Original: 25. -->
+            <subsubsection xml:id="ch6-art-25">
+                <title>25.</title>
+                <p>
+                    Aus den bisher entwickelten Eigenschaften der Function <m>\vartheta</m> ergiebt sich der Ausdruck von <m>\log\vartheta</m> durch Integrale algebraischer Functionen von <m>(s, z), (\sigma_1, \xi_1), \ldots, (\sigma_p, \xi_p)</m>.
+                </p>
+                <p>
+                    Die Grösse <m>\log\vartheta\left(u_1^{(2)} - \sum_1^p\alpha_1^{(\mu)}, \ldots\right) - \log\vartheta\left(u_1^{(1)} - \sum_1^p\alpha_1^{(\mu)}, \ldots\right)</m> ist, als Function von <m>(\sigma_\mu, \xi_\mu)</m> betrachtet, eine Function von der Lage des Punkts <m>\eta_\mu</m>, welche im Punkte <m>\varepsilon_1</m>, wie <m>-\log(\xi_\mu - z_1)</m>, im Punkte <m>\varepsilon_2</m>, wie <m>\log(\xi_\mu - z_2)</m> unstetig wird und auf der positiven Seite einer von <m>\varepsilon_1</m> nach <m>\varepsilon_2</m> zu ziehenden Linie um <m>2\pi i</m>, auf der positiven Seite der Linie <m>b_\nu</m> um <m>2\left(u_\nu^{(1)} - u_\nu^{(2)}\right)</m> grösser ist, als auf der negativen, ausser den Linien <m>b</m> und der Verbindungslinie von <m>\varepsilon_1</m> und <m>\varepsilon_2</m> aber allenthalben stetig bleibt. Bezeichnet nun <m>\varpi^{(\mu)}(\varepsilon_1, \varepsilon_2)</m> irgend eine Function von <m>(\sigma_\mu, \xi_\mu)</m>, welche ausser den Linien <m>b</m> ebenso unstetig ist und auf der einen Seite einer solchen Linie ebenfalls um eine Constante grösser ist, als auf der andern, so unterscheidet sie sich (<xref ref="ch6-art-3" text="custom">§. 3</xref>) von dieser nur um eine von <m>(\sigma_\mu, \xi_\mu)</m> unabhängige Grösse, und folglich ist sie von <m>\sum_1^p\varpi^{(\mu)}(\varepsilon_1, \varepsilon_2)</m> nur um eine von sämmtlichen Grössen <m>(\sigma, \xi)</m> unabhängige und also bloss von <m>(s_1, z_1)</m> und <m>(s_2, z_2)</m> abhängende Grösse verschieden. <m>\varpi^{(\mu)}(\varepsilon_1, \varepsilon_2)</m> drückt den Werth einer Function <m>\varpi(\varepsilon_1, \varepsilon_2)</m> des <xref ref="ch6-art-4" text="custom">§. 4</xref> für <m>(s, z) = (\sigma_\mu, \xi_\mu)</m> aus, deren Periodicitätsmoduln an den Schnitten <m>a</m> gleich 0 sind. Aendert man diese Function um die Constante <m>c</m>, so ändert sich <m>\sum_1^p\varpi^{(\mu)}(\varepsilon_1, \varepsilon_2)</m> um <m>pc</m>; man kann daher, wie für die Folge
+                    <!-- page 138 (PDF 154) -->
+                    geschehen soll, die additive Constante in der Function <m>\varpi(\varepsilon_1, \varepsilon_2)</m> oder den Anfangswerth in dem sie darstellenden Integrale dritter Gattung so bestimmen, dass <m>\log\vartheta^{(2)} - \log\vartheta^{(1)} = \sum_1^p\varpi^{(\mu)}(\varepsilon_1, \varepsilon_2)</m>. Da <m>\vartheta</m> von jedem der Grössenpaare <m>(\sigma, \xi)</m> auf ähnliche Art, wie von <m>(s, z)</m> abhängt, so kann die Aenderung von <m>\log\vartheta</m>, wenn irgend eins der Grössenpaare <m>(s, z), (\sigma_1, \xi_1), \ldots, (\sigma_p, \xi_p)</m> eine endliche Aenderung erleidet, während die übrigen constant bleiben, durch eine Summe von Functionen <m>\varpi</m> ausgedrückt werden. Offenbar kann man also, indem man nach und nach die einzelnen Grössenpaare <m>(s, z), (\sigma_1, \xi_1), \ldots, (\sigma_p, \xi_p)</m> ändert, <m>\log\vartheta</m> ausdrücken durch eine Summe von Functionen <m>\varpi</m> und
+                    <md>
+                        <mrow>\log\vartheta(0, 0, \ldots, 0)</mrow>
+                    </md>
+                    oder den Werth von <m>\log\vartheta</m> für ein beliebiges anderes Werthensystem. Die Bestimmung von <m>\log\vartheta(0, 0, \ldots, 0)</m> als Function der <m>3p - 3</m> Moduln des Systems rationaler Functionen von <m>s</m> und <m>z</m> (<xref ref="ch6-art-12" text="custom">§. 12</xref>) erfordert ähnliche Betrachtungen, wie sie von Jacobi in seinen Arbeiten über elliptische Functionen zur Bestimmung von <m>\Theta(0)</m> angewandt worden sind. Man kann dazu gelangen, indem man mit Hülfe der Gleichungen
+                    <md>
+                        <mrow>4\frac{\partial\vartheta}{\partial a_{\mu,\mu}} = \frac{\partial^2\vartheta}{\partial v_\mu^2} \text{ und } 2\frac{\partial\vartheta}{\partial a_{\mu,\mu'}} = \frac{\partial^2\vartheta}{\partial v_\mu\,\partial v_{\mu'}},</mrow>
+                    </md>
+                    wenn <m>\mu</m> von <m>\mu'</m> verschieden ist, die Differentialquotienten von <m>\log\vartheta</m> nach den Grössen <m>a</m> in
+                    <md>
+                        <mrow>d\log\vartheta = \sum\frac{\partial\log\vartheta}{\partial a_{\mu,\mu'}}\,da_{\mu,\mu'}</mrow>
+                    </md>
+                    durch Integrale algebraischer Functionen ausdrückt. Für die Ausführung dieser Rechnung scheint jedoch eine ausführlichere Theorie der Functionen, welche einer linearen Differentialgleichung mit algebraischen Coefficienten genügen, nöthig, die ich nach den hier angewandten Principien nächstens zu liefern beabsichtige.
+                </p>
+                <p>
+                    Ist <m>(s_2, z_2)</m> unendlich wenig von <m>(s_1, z_1)</m> verschieden, so geht <m>\varpi(\varepsilon_1, \varepsilon_2)</m> über in <m>dz_1 t(\varepsilon_1)</m>, worin <m>t(\varepsilon_1)</m> ein Integral zweiter Gattung einer rationalen Function von <m>s</m> und <m>z</m> ist, welches in <m>\varepsilon_1</m> wie <m>\frac{1}{z - z_1}</m> unstetig wird und an den Schnitten <m>a</m> den Periodicitätsmodul 0 hat; und es ergiebt sich, dass der Periodicitätsmodul eines solchen Integrals an dem Schnitte <m>b_\nu</m> gleich <m>2\frac{du_\nu^{(1)}}{dz_1}</m> ist und die Integrationsconstante sich so bestimmen lässt, dass die Summe der Werthe von <m>t(\varepsilon_1)</m> für die <m>p</m> Werthenpaare <m>(\sigma_1, \xi_1), \ldots, (\sigma_p, \xi_p)</m> gleich <m>\frac{\partial\log\vartheta^{(1)}}{\partial z_1}</m> wird. Es ist dann
+                    <!-- page 139 (PDF 155) -->
+                    <m>\frac{\partial\log\vartheta^{(1)}}{\partial\xi_\mu}</m> gleich der Summe der Werthe von <m>t(\eta_\mu)</m> für die den <m>p - 1</m> von <m>(\sigma_\mu, \xi_\mu)</m> verschiedenen Grössenpaaren <m>(\sigma, \xi)</m> durch die Gleichung <m>\varphi = 0</m> verknüpften <m>p - 1</m> Werthenpaare und für das Werthenpaar <m>(s, z)</m>, und man erhält für
+                    <md>
+                        <mrow>\frac{\partial\log\vartheta^{(1)}}{\partial z_1}\,dz_1 + \sum_1^p\frac{\partial\log\vartheta^{(1)}}{\partial\xi_\mu}\,d\xi_\mu = d\log\vartheta^{(1)},</mrow>
+                    </md>
+                    einen Ausdruck, welchen Weierstrass für den Fall, wenn <m>s</m> nur eine zweiwerthige Function von <m>z</m> ist, gegeben hat (<pubtitle>Journ. für Mathem.</pubtitle> Bd. 47 S. 300 Form. 35).
+                </p>
+                <p>
+                    Die Eigenschaften von <m>\varpi(\varepsilon_1, \varepsilon_2)</m> und <m>t(\varepsilon_1)</m> als Functionen von <m>(s_1, z_1)</m> und <m>(s_2, z_2)</m> ergeben sich aus den Gleichungen
+                    <md>
+                        <mrow>\varpi(\varepsilon_1, \varepsilon_2) = \frac{1}{p}\left(\log\vartheta\left(u_1^{(2)} - pu_1, \ldots\right) - \log\vartheta\left(u_1^{(1)} - pu_1, \ldots\right)\right)</mrow>
+                    </md>
+                    und
+                    <md>
+                        <mrow>t(\varepsilon_1) = \frac{1}{p}\,\frac{\partial\log\vartheta\left(u_1^{(1)} - pu_1, \ldots\right)}{\partial z_1},</mrow>
+                    </md>
+                    welche in den obigen Ausdrücken für <m>\log\vartheta^{(2)} - \log\vartheta^{(1)}</m> und <m>\frac{\partial\log\vartheta^{(1)}}{\partial z_1}</m> als specielle Fälle enthalten sind. <xref ref="ch6-anm-3" text="custom">(3)</xref>
+                </p>
+            </subsubsection>
+
+            <!-- Original: 26. -->
+            <subsubsection xml:id="ch6-art-26">
+                <title>26.</title>
+                <p>
+                    Es soll jetzt die Aufgabe behandelt werden, algebraische Functionen von <m>z</m> als Quotienten zweier Producte von gleichvielen Functionen <m>\vartheta(u_1 - e_1, \ldots)</m> und Potenzen der Grössen <m>e^u</m> darzustellen.
+                </p>
+                <p>
+                    Ein solcher Ausdruck erlangt bei den Uebergängen von <m>(s, z)</m> über die Querschnitte constante Factoren, und diese müssen Wurzeln der Einheit sein, wenn er algebraisch von <m>z</m> abhängen und also bei stetiger Fortsetzung für dasselbe <m>z</m> nur eine endliche Anzahl von Werthen annehmen soll. Sind alle diese Factoren <m>\mu</m>te Wurzeln der Einheit, so ist die <m>\mu</m>te Potenz des Ausdrucks eine einwerthige und folglich rationale Function von <m>s</m> und <m>z</m>.
+                </p>
+                <p>
+                    Umgekehrt lässt sich leicht zeigen, dass jede algebraische Function <m>r</m> von <m>z</m>, die innerhalb der ganzen Fläche <m>T'</m> stetig fortgesetzt, allenthalben nur <em>einen</em> bestimmten Werth annimmt und beim Ueberschreiten eines Querschnitts einen constanten Factor erlangt, sich auf mannigfaltige Art als Quotient zweier Producte von <m>\vartheta</m>-Functionen und Potenzen der Grössen <m>e^u</m> ausdrücken lässt. Man bezeichne einen Werth von <m>u_\mu</m> für <m>r = \infty</m> durch <m>\beta_\mu</m> und für <m>r = 0</m> durch <m>\gamma_\mu</m> und nehme <m>\log r</m>, indem man von jedem Punkte, wo <m>r</m> unendlich von der ersten Ordnung wird, nach je einem Punkte, wo <m>r</m> unendlich klein
+                    <!-- page 140 (PDF 156) -->
+                    von der ersten Ordnung wird, eine Linie durch das Innere von <m>T'</m> zieht, ausser diesen Linien in <m>T'</m> allenthalben stetig an. Ist dann <m>\log r</m> auf der positiven Seite der Linie <m>b_\nu</m> um <m>g_\nu 2\pi i</m> und auf der positiven Seite der Linie <m>a_\nu</m> um <m>-h_\nu 2\pi i</m> grösser, als auf der negativen, so ergiebt sich durch die Betrachtung des Begrenzungsintegrals <m>\int\log r\,du_\mu</m>
+                    <md>
+                        <mrow>\sum\gamma_\mu - \sum\beta_\mu = g_\mu\pi i + \sum_\nu h_\nu a_{\mu,\nu}</mrow>
+                    </md>
+                    für <m>\mu = 1, 2, \ldots, p</m>, worin <m>g_\nu</m> und <m>h_\nu</m> nach dem oben Bemerkten rationale Zahlen sein müssen und die Summen auf der linken Seite der Gleichung über sämmtliche Punkte, wo <m>r</m> unendlich klein oder unendlich gross von der ersten Ordnung wird, auszudehnen sind, indem man einen Punkt, wo <m>r</m> unendlich klein oder unendlich gross von einer höheren Ordnung wird, als aus mehreren solchen Punkten bestehend betrachtet (<xref ref="ch6-art-2" text="custom">§. 2</xref>). Wenn diese Punkte bis auf <m>p</m> gegeben sind, so lassen sich diese <m>p</m> immer und, allgemein zu reden, nur auf eine Weise so bestimmen, dass die <m>2p</m> Factoren <m>e^{g_\nu 2\pi i}</m>, <m>e^{-h_\nu 2\pi i}</m> gegebene Werthe annehmen (§§. <xref ref="ch6-art-15" text="custom">15</xref>, <xref ref="ch6-art-24" text="custom">24</xref>).
+                </p>
+                <p>
+                    Wenn man nun in dem Ausdrucke
+                    <md>
+                        <mrow>\frac{P}{Q}e^{-2\sum h_\nu u_\nu},</mrow>
+                    </md>
+                    worin <m>P</m> und <m>Q</m> Producte von gleichvielen Functionen <m>\vartheta\left(u_1 - \sum\alpha_1^{(\pi)}, \ldots\right)</m> mit demselben <m>(s, z)</m> und verschiedenen <m>(\sigma, \xi)</m> sind, die Werthenpaare von <m>s</m> und <m>z</m>, für welche <m>r</m> unendlich wird, für Grössenpaare <m>(\sigma, \xi)</m> in den <m>\vartheta</m>-Functionen des Nenners und die Werthenpaare, für welche <m>r</m> verschwindet, für Grössenpaare <m>(\sigma, \xi)</m> in den <m>\vartheta</m>-Functionen des Zählers substituirt und die übrigen Grössenpaare <m>(\sigma, \xi)</m> im Nenner und im Zähler gleich annimmt, so stimmt der Logarithme dieses Ausdrucks in Bezug auf die Unstetigkeiten im Innern von <m>T'</m> mit <m>\log r</m> überein, und ändert sich beim Ueberschreiten der Linien <m>a</m> und <m>b</m>, wie <m>\log r</m>, nur um rein imaginäre längs diesen Linien constante Grössen; er unterscheidet sich also von <m>\log r</m> nach dem Dirichlet'schen Princip nur um eine Constante und der Ausdruck selbst von <m>r</m> nur durch einen constanten Factor. Bei dieser Substitution darf selbstredend keine der <m>\vartheta</m>-Functionen identisch, für jeden Werth von <m>z</m>, verschwinden. Dieses würde geschehen (<xref ref="ch6-art-23" text="custom">§. 23</xref>), wenn sämmtliche Werthenpaare, für welche eine einwerthige Function von <m>(s, z)</m> verschwindet, für Grössenpaare <m>(\sigma, \xi)</m> in einer und derselben <m>\vartheta</m>-Function substituirt würden.
+                </p>
+            </subsubsection>
+
+            <!-- Original: 27. -->
+            <subsubsection xml:id="ch6-art-27">
+                <title>27.</title>
+                <p>
+                    Als Quotient <em>zweier</em> <m>\vartheta</m>-Functionen, multiplicirt mit Potenzen der Grössen <m>e^u</m>, lässt sich demnach eine einwerthige oder rationale Function
+                    <!-- page 141 (PDF 157) -->
+                    von <m>(s, z)</m> nicht darstellen. Alle Functionen <m>r</m> aber, die für dasselbe Werthenpaar von <m>s</m> und <m>z</m> mehrere Werthe annehmen und nur für <m>p</m> oder weniger Werthenpaare unendlich von der ersten Ordnung werden, sind in dieser Form darstellbar und umfassen alle in dieser Form darstellbaren algebraischen Functionen von <m>z</m>. Man erhält, abgesehen von einem constanten Factor, jede und jede nur einmal, wenn man in
+                    <md>
+                        <mrow>\frac{\vartheta\left(v_1 - g_1\pi i - \sum_\nu h_\nu a_{1,\nu}, \ldots\right)}{\vartheta(v_1, \ldots, v_p)}e^{-2\sum_\nu v_\nu h_\nu}</mrow>
+                    </md>
+                    für <m>h_\nu</m> und <m>g_\nu</m> rationale ächte Brüche und <m>u_\nu - \sum_1^p\alpha_\nu^{(\mu)}</m> für <m>v_\nu</m> setzt.
+                </p>
+                <p>
+                    Diese Grösse ist zugleich eine algebraische Function von jeder der Grössen <m>\xi</m> und die (im vor. <xref ref="ch6-art-26" text="custom">§.</xref>) entwickelten Principien reichen völlig hin, um sie durch die Grössen <m>z, \xi_1, \ldots, \xi_p</m> algebraisch auszudrücken.
+                </p>
+                <p>
+                    In der That: Als Function von <m>(s, z)</m> nimmt sie, durch die ganze Fläche <m>T'</m> stetig fortgesetzt, allenthalben <em>einen</em> bestimmten Werth an, wird unendlich von der ersten Ordnung für die Werthenpaare <m>(\sigma_1, \xi_1), \ldots, (\sigma_p, \xi_p)</m> und erlangt an dem Schnitte <m>a_\nu</m> beim Uebergange von der positiven zur negativen Seite den Factor <m>e^{h_\nu 2\pi i}</m>, an dem Schnitte <m>b_\nu</m> den Factor <m>e^{-g_\nu 2\pi i}</m>; und jede andere dieselben Bedingungen erfüllende Function von <m>(s, z)</m> unterscheidet sich von ihr nur durch einen von <m>(s, z)</m> unabhängigen Factor. Als Function von <m>(\sigma_\mu, \xi_\mu)</m> nimmt sie, durch die ganze Fläche <m>T'</m> stetig fortgesetzt, allenthalben <em>einen</em> bestimmten Werth an, wird unendlich von der ersten Ordnung für das Werthenpaar <m>(s, z)</m> und für die den übrigen <m>p - 1</m> Grössenpaaren <m>(\sigma, \xi)</m> durch die Gleichung <m>\varphi = 0</m> verknüpften <m>p - 1</m> Werthenpaare <m>\left(\sigma_1^{(\mu)}, \xi_1^{(\mu)}\right), \ldots, \left(\sigma_{p-1}^{(\mu)}, \xi_{p-1}^{(\mu)}\right)</m> und erlangt an dem Schnitte <m>a_\nu</m> den Factor <m>e^{-h_\nu 2\pi i}</m>, an dem Schnitte <m>b_\nu</m> den Factor <m>e^{g_\nu 2\pi i}</m>; und jede andere dieselben Bedingungen erfüllende Function von <m>(\sigma_\mu, \xi_\mu)</m> unterscheidet sich von ihr nur durch einen von <m>(\sigma_\mu, \xi_\mu)</m> unabhängigen Factor. Bestimmt man also eine algebraische Function von <m>z, \xi_1, \ldots, \xi_p</m>
+                    <md>
+                        <mrow>f\bigl((s, z); (\sigma_1, \xi_1), \ldots, (\sigma_p, \xi_p)\bigr)</mrow>
+                    </md>
+                    so, dass sie als Function von jeder dieser Grössen dieselben Eigenschaften besitzt, so unterscheidet sie sich von dieser nur durch einen von sämmtlichen Grössen <m>z, \xi_1, \ldots, \xi_p</m> unabhängigen Factor und wird also <m>= Af</m>, wenn <m>A</m> diesen Factor bezeichnet. Um diesen Factor zu bestimmen, drücke man in <m>f</m> die von <m>(\sigma_\mu, \xi_\mu)</m> verschiedenen Grössenpaare <m>(\sigma, \xi)</m> durch <m>\left(\sigma_1^{(\mu)}, \xi_1^{(\mu)}\right), \ldots, \left(\sigma_{p-1}^{(\mu)}, \xi_{p-1}^{(\mu)}\right)</m> aus, wodurch er in
+                    <!-- page 142 (PDF 158) -->
+                    <md>
+                        <mrow>g\bigl((\sigma_\mu, \xi_\mu); (s, z), \left(\sigma_1^{(\mu)}, \xi_1^{(\mu)}\right), \ldots, \left(\sigma_{p-1}^{(\mu)}, \xi_{p-1}^{(\mu)}\right)\bigr)</mrow>
+                    </md>
+                    übergehe; offenbar erhält man dann den inversen Werth der darzustellenden Function und also einen Ausdruck, welcher <m>= \frac{1}{Af}</m> sein muss, wenn man in <m>Ag</m> für <m>(\sigma_\mu, \xi_\mu)</m> das Grössenpaar <m>(s, z)</m> und für die Grössenpaare <m>(s, z), \left(\sigma_1^{(\mu)}, \xi_1^{(\mu)}\right), \ldots, \left(\sigma_{p-1}^{(\mu)}, \xi_{p-1}^{(\mu)}\right)</m> die Werthenpaare von <m>(s, z)</m> substituirt, für welche die darzustellende Function und also <m>f = 0</m> wird. Hieraus ergiebt sich <m>A^2</m> und also <m>A</m> bis auf das Vorzeichen, welches durch directe Betrachtung der <m>\vartheta</m>-Reihen in dem darzustellenden Ausdrucke gefunden werden kann. <xref ref="ch6-anm-4" text="custom">(4)</xref>
+                </p>
+            </subsubsection>
+        </subsection>
+    </section>
+
+    <!-- page 143 (PDF 159) -->
+    <!-- Original: Anmerkungen (the editors' notes, set in small type) -->
+    <section xml:id="ch6-anmerkungen">
+        <title>Anmerkungen</title>
+        <!-- Original: (1) -->
+        <paragraphs xml:id="ch6-anm-1">
+            <title>(1)</title>
+            <p>
+                (Zu <xref ref="ch6-teil-2" text="custom">Seite 92</xref>.) Der hier ausgesprochene Satz bedarf einer gewissen Einschränkung und näheren Präcisirung, wie von Tonelli bemerkt ist (<pubtitle>Atti della R. accademia dei Lincei</pubtitle> Ser. II vol. 2 1875. Im Auszug in den <pubtitle>Nachrichten der Gesellschaft der Wissenschaften zu Göttingen</pubtitle> 1875).
+            </p>
+            <p>
+                Wenn das Curvensystem <m>a</m> sowohl mit dem Curvensystem <m>b</m> als mit einem zweiten Curvensystem <m>c</m> einen Theil der Fläche <m>F</m> vollständig begrenzt, so ist, damit die Curvensysteme <m>b</m> und <m>c</m> zusammen genommen gleichfalls einen Theil der Fläche begrenzen, im Allgemeinen erforderlich, dass nicht schon <em>ein Theil</em> der Curven <m>a</m> mit <m>b</m> oder mit <m>c</m> zusammen einen Flächentheil begrenzen.
+            </p>
+            <p>
+                Der von den Curvensystemen <m>b</m>, <m>c</m> begrenzte Flächentheil, der, auch wenn die Flächentheile <m>a</m>, <m>b</m> und <m>a</m>, <m>c</m> einfach sind, aus mehreren getrennten Stücken bestehen kann, wird von Tonelli in folgender Weise beschrieben: Er besteht aus der Gesammtheit der Flächentheile <m>a</m>, <m>b</m> und <m>a</m>, <m>c</m>, wenn von den <em>gemeinsamen</em> Stücken dieser beiden Flächentheile diejenigen weggenommen werden, die durch Curven <m>a</m> begrenzt sind.
+            </p>
+            <p>
+                Das von Tonelli gewählte Beispiel einer geschlossenen und durch einen Punkt begrenzten fünffach zusammenhängenden Doppel-Ringfläche erläutert und veranschaulicht diese Verhältnisse.
+            </p>
+            <p>
+                Auf die von Riemann gemachte Anwendung dieses Satzes auf die Definition des <m>(n + 1)</m>fachen Zusammenhanges, in der das zuvor mit <m>a</m> bezeichnete System immer nur aus <em>einer</em> Curve, nämlich der durch <m>b</m> ersetzten Curve <m>a</m> besteht, sind diese Bemerkungen ohne Einfluss.
+            </p>
+        </paragraphs>
+        <!-- Original: (2) -->
+        <paragraphs xml:id="ch6-anm-2">
+            <title>(2)</title>
+            <p>
+                (Zu <xref ref="ch6-art-7" text="custom">Seite 114</xref>.) Setzt man <m>dz = ds\,e^{i\varphi}</m>, so ist <m>\varphi</m> der Winkel, den die Richtung des Elementes <m>ds</m> der Begrenzungslinie mit der <m>x</m>-Axe bildet, und also das Integral
+                <md>
+                    <mrow>\frac{1}{2\pi i}\int d\log\frac{dz}{ds} = \frac{1}{2\pi}\int d\varphi</mrow>
+                </md>
+                gleich der Anzahl der Umdrehungen, welche die Richtung der Begrenzungslinie beim Durchlaufen in positivem Sinne macht. Dabei wird jeder Querschnitt zweimal in entgegengesetztem Sinne durchlaufen, so dass diese Theile der Drehung sich aufheben, und nur die von den <m>2p - 1</m> Knotenpunkten des Querschnittnetzes (<xref ref="ch6-art-3" text="custom">§. 3</xref>) herrührenden Drehungen, deren jede <m>2\pi</m> beträgt, übrig bleiben. So ergiebt sich die Relation <m>\mathrm{w} - 2n = 2(p - 1)</m>, die der Ausdruck für den am Anfang des <xref ref="ch6-art-7" text="custom">§. 7</xref> ausgesprochenen Lehrsatz ist.
+            </p>
+            <p>
+                Einen Beweis dieses Theorems, der vom Dirichlet'schen Princip keinen Gebrauch macht und überhaupt von Massverhältnissen ganz absieht, hat C. Neumann gegeben (<pubtitle>Vorlesungen über Riemann's Theorie der Abel'schen Integrale</pubtitle> Cap. 7, §. 8, zweite Auflage, Leipzig 1884).
+            </p>
+        </paragraphs>
+        <!-- page 144 (PDF 160) -->
+        <!-- Original: (3) -->
+        <paragraphs xml:id="ch6-anm-3">
+            <title>(3)</title>
+            <p>
+                (Zu <xref ref="ch6-art-25" text="custom">Seite 139</xref>.) Den in <xref ref="ch6-art-25" text="custom">§. 25</xref> angeregten Gedankengang haben J. Thomae (<pubtitle>Journal für Mathematik</pubtitle> Bd. 66, 71, 75), Fuchs (ebenda Bd. 73) und F. Klein (<pubtitle>Mathematische Annalen</pubtitle> Bd. 36) weiter verfolgt.
+            </p>
+        </paragraphs>
+        <!-- Original: (4) -->
+        <paragraphs xml:id="ch6-anm-4">
+            <title>(4)</title>
+            <p>
+                (Zu <xref ref="ch6-art-27" text="custom">Seite 142</xref>.) Ueber die Form der algebraischen Function <m>f</m> mögen noch einige Bemerkungen folgen. Ist <m>n</m> der kleinste gemeinschaftliche Nenner der Grössen <m>h_\nu</m> und <m>g_\nu</m>, so ist die <m>n</m>te Potenz von <m>f</m> eine einwerthige Function sowohl von <m>(s, z)</m> als von sämmtlichen Grössenpaaren <m>(\sigma, \xi)</m> und folglich <m>f</m> die <m>n</m>te Wurzel aus einer rationalen Function. Diese rationale Function muss als Function von <m>(s, z)</m> so bestimmt werden, dass sie für die <m>p</m> Grössenpaare <m>(\sigma, \xi)</m> unendlich von der <m>n</m>ten Ordnung wird, und dass von den <m>np</m> Punkten, für welche sie unendlich klein wird, ebenfalls je <m>n</m> zusammenfallen.
+            </p>
+            <p>
+                Ist <m>l</m> irgend eine Function von <m>(s, z)</m>, welche an den Querschnitten dieselben Factoren erlangt, wie <m>f</m>, und bezeichnet <m>\lambda_\mu</m> den Werth dieser Function für das Werthenpaar <m>(\sigma_\mu, \xi_\mu)</m>, so ist <m>f \cdot l^{-1}\lambda_1\lambda_2\ldots\lambda_p</m> eine rationale Function <m>\varrho</m> von <m>(s, z)</m> und sämmtlichen Grössen <m>(\sigma, \xi)</m>; also:
+                <md>
+                    <mrow>f = \frac{\varrho l}{\lambda_1\lambda_2\ldots\lambda_p}.</mrow>
+                </md>
+            </p>
+            <p>
+                [Bemerkung aus den in Riemann's Nachlass befindlichen Entwürfen zur vorstehenden Abhandlung.]
+            </p>
+        </paragraphs>
+    </section>
+
 </chapter>

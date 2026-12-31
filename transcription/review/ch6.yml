@@ -1,0 +1,73 @@
+entry: ch6
+decisions:
+  - pdf_page: 120
+    where: "§ 3 (part 3), the integral display before 'durch die Fläche T ausgedehnt einen endlichen Werth erhält'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: '\Bigr)^2\Bigr) + \Bigl('
+    corrected: '\Bigr)^2 + \Bigl('
+    prints: 'a closing parenthesis after the first square, $\bigl(\frac{\partial\alpha}{\partial x} - \frac{\partial\beta}{\partial y}\bigr)^2\bigr)$'
+    means: '$\bigl(\frac{\partial\alpha}{\partial x} - \frac{\partial\beta}{\partial y}\bigr)^2$'
+    reason: 'The brackets as printed do not balance; the integrand is the sum of the two squares, as the same integral reads on pages 97 and 99.'
+    note: "zoom at 300 dpi shows ')^2) + (' clearly; removing the stray bracket is the only change that balances the brackets and gives the Dirichlet integral used on pages 97 and 99. The old 'As printed' comment is removed."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 133
+    where: "§ 9, last display 'α_1 w_1 + α_2 w_2 + α_p w_p + const.'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: '\alpha_2 w_2 + \alpha_p w_p + \text{const.}'
+    corrected: '\alpha_2 w_2 + \cdots + \alpha_p w_p + \text{const.}'
+    prints: 'no $+ \cdots$ between $\alpha_2 w_2$ and $\alpha_p w_p$'
+    means: '$\alpha_2 w_2 + \cdots + \alpha_p w_p$'
+    reason: 'The general $w$ is a combination of all $p$ integrals $w_1, \ldots, w_p$, as in the sum of the $\alpha_\pi\varphi_\pi$ just above and on page 105.'
+    note: "zoom shows no '⋯ +' between the second and last terms; the φ-sum above and every other occurrence of this expression in the entry have it. The old 'As printed' comment is removed."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 135
+    where: "§ 11, 'in F(s_1, z_1) = 0 und diese in jene transformirt werden'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: 'F(\overset{n_1}{s_1}, \overset{m_1}{z_1}) = 0'
+    corrected: 'F_1(\overset{n_1}{s_1}, \overset{m_1}{z_1}) = 0'
+    prints: '$F$ before $(s_1, z_1)$'
+    means: '$F_1$'
+    reason: 'The equation between $s_1$ and $z_1$ is the $F_1(s_1, z_1) = 0$ of the display just above, as also in § 12.'
+    note: "zoom shows a plain F with no subscript; F is the equation in (s, z) named in the same sentence, and the display above and § 12 call the transformed equation F_1."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 144
+    where: "§ 17, 'Function von e^{2v_1}, e^{2v_2}, ..., v^{2v_p}'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 4
+    source: page
+    printed: 'v^{2v_p}'
+    corrected: 'e^{2v_p}'
+    prints: '$v^{2v_p}$'
+    means: '$e^{2v_p}$'
+    reason: 'The list runs over the exponentials $e^{2v_\mu}$, in which the series that follows is expanded.'
+    note: "zoom shows a v as the base of the last term; the preceding terms and the series in e^{2Σv_μ m_μ} require e. The old 'As printed' comment is removed."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 150
+    where: "§ 23, 'die p − 1 Punkte η_p, η_{p−1}, ..., η_{2p−2}'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 5
+    source: page
+    printed: '\eta_p, \eta_{p-1}, \ldots, \eta_{2p-2}'
+    corrected: '\eta_p, \eta_{p+1}, \ldots, \eta_{2p-2}'
+    prints: '$\eta_{p-1}$'
+    means: '$\eta_{p+1}$'
+    reason: 'These are the $p - 1$ new points $\eta_p$ to $\eta_{2p-2}$ over which the sums $\sum_p^{2p-2}$ in the next display run; $\eta_{p-1}$ is one of the first $p - 1$ points, chosen arbitrarily.'
+    note: "zoom at 300 dpi shows a clear minus in the subscript; only p + 1 continues the run η_p, ..., η_{2p−2}. The old 'As printed' comment is removed."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+summary: "All five findings are misprints in the original, each confirmed on the zoomed page: a stray bracket (PDF 120), a missing '+ ⋯' (PDF 133), F for F_1 (PDF 135), v for e (PDF 144) and η_{p−1} for η_{p+1} (PDF 150). Each gets a CORRECTED marker in place of its old 'As printed' comment, and the text stays as printed. The three doubtful places in notes.md that no reviewer raised (PDF 128, 131, 139) are left alone, since the page prints them clearly and no one correction is forced."
