@@ -1,0 +1,17 @@
+entry: lebenslauf
+decisions:
+  - pdf_page: 561
+    where: "paragraph 'Ostern 1849 kehrte Riemann ...', at 'Im Herbst 1850 trat er auch ...'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page sets 'Im Herbst 1850' flush left with no indent. 'Ostern 1849' on PDF 560 has the full indent that 'Von dem übrigen Leben' and the book's other paragraphs have, so it is not a case of a lost indent. The line before ends at the right margin, so this text runs on in the same paragraph, as transcribed. notes.md already records the choice, so the source needs no comment."
+  - pdf_page: 562
+    where: "Riemann's letter in the paragraph 'In den Herbstferien 1852 ...': 'zu meiner Habilitationschrift bedurfte'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "The zoom clearly shows 'Habilitationschrift'. It stands inside a quoted letter of Riemann's, and the compound without the linking s is a period variant that Riemann may well have written himself. It is not certain to be a compositor's slip, so the transcription keeps it as printed, with its existing 'As printed' comment, and adds no correction note."
+summary: "Both findings rejected after checking the scan. 'Im Herbst 1850' (PDF 561) is printed flush left and runs on in the same paragraph. 'Habilitationschrift' (PDF 562) in Riemann's quoted letter is kept as printed: it is a variant spelling and may not be a misprint. The entry is unchanged."
