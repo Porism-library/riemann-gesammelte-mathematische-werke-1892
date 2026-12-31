@@ -32,7 +32,7 @@
             Imaginäre in die Theorie anderer transcendenter Functionen einzuführen;
             ich habe dazu in meiner Inauguraldissertation die nothwendigsten allgemeinen
             Vorarbeiten geliefert. (Vgl. diese <xref ref="ch1" text="custom">Dissertation</xref>
-            Art. 20<!-- XREF: ch1, Art. 20 -->.)
+            <xref ref="ch1-art-20" text="custom">Art. 20</xref>.)
         </p>
         <p>
             2. In Verbindung damit stehen neue Methoden zur Integration
