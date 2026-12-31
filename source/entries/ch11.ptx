@@ -103,6 +103,7 @@
             <md xml:id="ch11-art2-eq-1">
                 (e_1, e_2, \ldots, e_p) \equiv \left(\sum_1^p \alpha_1^{(\mu)}, \sum_1^p \alpha_2^{(\mu)}, \ldots, \sum_1^p \alpha_p^{(\mu)}\right). \tag{1}
             </md>
+            <!-- The first letter of the left side is broken on the page (an open loop without crossbar, like a rho); a broken e, read as e_1, as the parallel congruence on PDF 230 and the context require. -->
             Jeder Bestimmungsweise des Systems der Grössen <m>e</m> innerhalb <m>E</m> oder jedem Punkte von <m>E</m> entspricht dann eine Bestimmungsweise der Punkte <m>\eta</m>, deren Gesammtheit ein dem Grössengebiete <m>E</m> entsprechendes Grössengebiet <m>H</m> bildet. In Folge der Gleichung <xref ref="ch11-art2-eq-1" text="custom">(1)</xref> entspricht jedem Punkte von <m>H</m> aber auch nur ein Punkt von <m>E</m>; hätte also <m>H</m> nur <m>2p - 1</m>, oder weniger Dimensionen, so würde <m>E</m> nicht <m>2p</m> Dimensionen haben können. Es hat folglich <m>H</m> <m>2p</m> Dimensionen. Die Schlüsse, auf welche sich unser Satz stützt, bleiben daher anwendbar für beliebige Lagen der Punkte <m>\eta</m> innerhalb endlicher Gebiete, und die Gleichung
             <md>
                 <mrow>\vartheta\left(-\sum_1^{p-1} \alpha_1^{(\mu)}, -\sum_1^{p-1} \alpha_2^{(\mu)}, \ldots, -\sum_1^{p-1} \alpha_p^{(\mu)}\right) = 0</mrow>

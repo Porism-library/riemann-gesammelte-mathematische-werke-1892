@@ -1,0 +1,9 @@
+entry: ch11
+decisions:
+  - pdf_page: 231
+    where: "§ 2, display (1), first element of the left side"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "Zoomed at 300 dpi: a broken e (open loop, no crossbar) that looks like a rho. The reading e_1 was already right; the change only adds a comment recording the damaged glyph, as the file does for the broken e_2 on PDF 230. Neither the mathematics nor the text changed."
+summary: "There was one finding: a broken e_1 on PDF 231. The page confirms the reading, and a comment now records the damaged glyph. The entry has no slips of the original and no open questions."
