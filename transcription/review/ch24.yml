@@ -1,0 +1,24 @@
+entry: ch24
+decisions:
+  - pdf_page: 452
+    where: "§ 3, last paragraph, after the second footnote (\"zweiter Gattung sind**) und\")"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: added
+    note: "The zoom shows \"sind**) und\": the \")\" is part of the footnote mark \"**)\", so nothing follows the mark. The bracket opened at \"(Comm.\" is closed by the \",)\" after \"II*)\", which stays. The extra \")\" after fn-2 has been removed."
+  - pdf_page: 449
+    where: "§ 1, display for a + r + zi, denominator"
+    reviewers: []
+    severity: meaning
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: '1 + \varrho \varepsilon^{\psi i}'
+    corrected: '1 + \varrho e^{\psi i}'
+    prints: '$\varrho \varepsilon^{\psi i}$ in the denominator'
+    means: '$\varrho e^{\psi i}$'
+    reason: 'The display adds $a$ to $r + zi = \frac{\beta + \gamma \varrho e^{\psi i}}{1 + \varrho e^{\psi i}}$, so its denominator must stay $1 + \varrho e^{\psi i}$; $\varepsilon$ is not defined anywhere.'
+    note: "The zoom at 300 dpi (and the worker's at 600 dpi) shows a clear ε. Adding a to the previous fraction leaves its denominator 1 + ϱe^{ψi} unchanged, and the next display uses e. The 'As printed' comment has been replaced by the correction marker after 'denn es wird dann'."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+summary: "The one finding was right: the \")\" after footnote 2 belonged to the printed mark \"**)\" and has been removed. The printed ε for e in the a + r + zi display (PDF 449) is a certain slip and is marked for correction. The \"II*),)\" on PDF 452 is a real closing bracket, not a slip, and stays as printed."

@@ -86,10 +86,9 @@
             <md>
                 <mrow>\beta = -\gamma = \sqrt{aa - cc}</mrow>
             </md>
-            setzt; denn es wird dann
-            <!-- As printed: the denominator has \varrho\varepsilon^{\psi i}, epsilon where e is meant (\varrho e^{\psi i}); confirmed at 600 dpi, PDF 449. -->
+            setzt; denn es wird dann<fn xml:id="ch24-corrected-1">The original prints <m>\varrho \varepsilon^{\psi i}</m> in the denominator, an apparent misprint for <m>\varrho e^{\psi i}</m>. The display adds <m>a</m> to <m>r + zi = \frac{\beta + \gamma \varrho e^{\psi i}}{1 + \varrho e^{\psi i}}</m>, so its denominator must stay <m>1 + \varrho e^{\psi i}</m>; <m>\varepsilon</m> is not defined anywhere.</fn>
             <md>
-                <mrow>a + r + zi = \frac{(a + \beta) + (a + \gamma) \varrho e^{\psi i}}{1 + \varrho \varepsilon^{\psi i}}</mrow>
+                <mrow>a + r + zi = \frac{(a + \beta) + (a + \gamma) \varrho e^{\psi i}}{1 + \varrho e^{\psi i}}</mrow>
             </md>
             <md>
                 <mrow>(a + r + zi)(a + r - zi) = \frac{\dfrac{a + \beta}{(a + \gamma) \varrho} + e^{\psi i}}{1 + \varrho e^{\psi i}}\; \frac{\dfrac{a + \beta}{(a + \gamma) \varrho} + e^{-\psi i}}{1 + \varrho e^{-\psi i}} (a + \gamma)^2 \varrho^2.</mrow>
@@ -223,7 +222,7 @@
             <md>
                 <mrow>P^{n, m} = (1 - \varrho\varrho)^{n + \frac{1}{2}} \varrho^{\pm m} F\left(n \pm m + \tfrac{1}{2},\ n + \tfrac{1}{2},\ 2n + 1,\ 1 - \varrho\varrho\right).</mrow>
             </md>
-            Da sich in den Werthen der <m>P^{n, m}</m> die ersten drei Elemente der hypergeometrischen Reihen nur durch ganze Zahlen unterscheiden, so lassen sich alle <m>P^{n, m}</m> linear in zwei derselben <m>P^{0, 0}</m>, <m>P^{0, 1}</m> ausdrücken (<pubtitle>Comm. Gott. rec.</pubtitle> Vol. II<!-- Original: footnote *) --><fn xml:id="ch24-fn-1"><pubtitle>Gauss' Werke</pubtitle> Bd. III. S. 131. W.<!-- Original: the editor's initial "W." is set flush right on the line. --></fn>,)<!-- As printed: "II*),)", the comma and closing bracket after the footnote mark. --> welche ganze elliptische Integrale erster und zweiter Gattung sind<!-- Original: footnote **) --><fn xml:id="ch24-fn-2">Sämmtliche <m>P^{n, m}</m> lassen sich durch ganze elliptische Integrale im weitern Sinne ausdrücken.</fn>) und vielleicht am bequemsten nach dem Princip des arithmetisch-geometrischen Mittels, d. h. durch wiederholte Transformationen zweiter Ordnung, gefunden werden.
+            Da sich in den Werthen der <m>P^{n, m}</m> die ersten drei Elemente der hypergeometrischen Reihen nur durch ganze Zahlen unterscheiden, so lassen sich alle <m>P^{n, m}</m> linear in zwei derselben <m>P^{0, 0}</m>, <m>P^{0, 1}</m> ausdrücken (<pubtitle>Comm. Gott. rec.</pubtitle> Vol. II<!-- Original: footnote *) --><fn xml:id="ch24-fn-1"><pubtitle>Gauss' Werke</pubtitle> Bd. III. S. 131. W.<!-- Original: the editor's initial "W." is set flush right on the line. --></fn>,)<!-- As printed: "II*),)", the comma and closing bracket after the footnote mark. --> welche ganze elliptische Integrale erster und zweiter Gattung sind<!-- Original: footnote **) --><fn xml:id="ch24-fn-2">Sämmtliche <m>P^{n, m}</m> lassen sich durch ganze elliptische Integrale im weitern Sinne ausdrücken.</fn> und vielleicht am bequemsten nach dem Princip des arithmetisch-geometrischen Mittels, d. h. durch wiederholte Transformationen zweiter Ordnung, gefunden werden.
         </p>
     </section>
 </chapter>
