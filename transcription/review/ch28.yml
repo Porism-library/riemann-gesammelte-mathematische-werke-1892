@@ -1,0 +1,45 @@
+entry: ch28
+decisions:
+  - pdf_page: 474
+    where: "§ I, display (63), second term of the first line"
+    reviewers: []
+    severity: meaning
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: '\tfrac{2}{9}\operatorname{tg}\frac{3x^2}{2}'
+    corrected: '\tfrac{2}{9}\log\operatorname{tg}\frac{3x^2}{2}'
+    prints: '$\frac{2}{9}\operatorname{tg}\frac{3x^2}{2}$'
+    means: '$\frac{2}{9}\log\operatorname{tg}\frac{3x^2}{2}$'
+    reason: 'The other terms of the series have $\log\operatorname{tg}$, and the summed form in the last line of [[ch28-eq-63]] is $-\sum \log\operatorname{tg}\frac{px^2}{2}/p^2$, whose term for $p = 3$ is this one.'
+    note: "recorded by the transcriber as 'As printed' (notes.md item 1); the 278-dpi zoom shows no 'log' before tg in the second term; the summed line of (63) forces it. The 'As printed' comment is replaced by CORRECTED 1."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 492
+    where: "Erläuterungen, display after 'folgt gleichzeitig', first line (log η(2ω))"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: '- C + \frac{\nu}{2}\log 2'
+    corrected: '- C - \frac{\nu}{2}\log 2'
+    prints: '$+ \frac{\nu}{2}\log 2$'
+    means: '$- \frac{\nu}{2}\log 2$'
+    reason: 'For odd $n$, applying [[ch28-erl-eq-25]] to $2\omega$ near $2m/n$ replaces $C$ by $C + \frac{1}{2}\log 2$; and the term $(\mu + 2\nu - 2)(12B - 2\log 2)$ of $\log k$ in [[ch28-erl-eq-35]] follows from this line only with the minus sign.'
+    note: "the zoom shows a clear plus. Checked independently: for ν = 1, nω' − m' = 2(nω − m), so B' = B/2 and C' = C + ½ log 2, giving −B − C − ½ log 2; for ν = 0 the log 2 term vanishes either way. With +ν/2 the log 2 part of log k would be (4 − 2μ) log 2, not −2(μ + 2ν − 2) log 2 as printed in (35). Nothing later relies on the plus."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 493
+    where: "Erläuterungen, display (36), first fraction"
+    reviewers: []
+    severity: meaning
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: '\frac{(m, n)}{u}'
+    corrected: '\frac{(m, n)}{n}'
+    prints: '$\frac{(m, n)}{u}$'
+    means: '$\frac{(m, n)}{n}$'
+    reason: 'By [[ch28-erl-eq-32]], $(m, n) = 6n\sum$ of the same products, so the fraction equal to $6\sum$ must have denominator $n$.'
+    note: "recorded by the transcriber as 'As printed' (notes.md item 2); the 300-dpi zoom shows an italic u, open at the top, unlike the n in s/n beside it; (32) forces n. The 'As printed' comment is replaced by CORRECTED 3."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+summary: "The single reviewer found no transcription error; their one finding, the sign of the log 2 term in log η(2ω) (PDF 492), is a slip of the original and goes to correction. The transcriber's two 'As printed' slips, the missing log in (63) and u for n in (36), were checked on the page and are also put forward for correction. All three are marked with CORRECTED comments; the text still reads as printed."

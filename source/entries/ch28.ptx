@@ -2,7 +2,842 @@
 <!-- Original: XXVIII. Fragmente über die Grenzfälle der elliptischen Modulfunctionen -->
 <chapter xml:id="ch28" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Fragmente über die Grenzfälle der elliptischen Modulfunctionen</title>
-    <p>
-        Not yet transcribed (printed pages 455-478).
-    </p>
+    <!-- No byline is printed; the survey lists no authors. -->
+    <!-- Riemann's formulas are numbered (48) to (68), continuing the numbering of Jacobi's Fundamenta nova; every printed label is therefore written by hand (\tag), with xml:id ch28-eq-LABEL. -->
+    <!-- Integral signs printed in two pieces show the top of the sign as a separate dot where no upper limit is printed (PDF 471-476): typography, not an upper limit. -->
+    <!-- Riemann's notation, kept as printed: an exponent 2 printed on the numerator of the argument of cos, sin, tg (cos x^2/2, cos smπ^2/n, tg((2x+π)/4)^2) stands for the square of the function (in the manner of Gauss, cos φ^2 = (cos φ)^2). The brackets (x) are Riemann's own function, defined on PDF 473; they are written \left( \right). -->
+    <!-- page 455 (PDF 471) -->
+
+    <!-- Original: I. -->
+    <section xml:id="ch28-sec-1">
+        <title>Additamentum ad §<m>{}^{\text{um}}</m> 40</title>
+        <p>
+            [Jacobi, <pubtitle>Fundamenta nova theoriae functionum ellipticarum</pubtitle>.]
+        </p>
+        <p>
+            Formulae in hoc §<m>{}^{\text{o}}</m> propositae in eo casu, ubi modulus ipsius <m>q</m> unitatem aequat, consideratione satis dignae videntur, quippe quae functiones unius variabilis pro quovis argumenti valore discontinuas praebeant.
+        </p>
+        <p>
+            Series quidem propositae magna ex parte pro modulo ipsius <m>q</m> unitati aequali non convergunt, sed integrando series convergentes inde derivari possunt; itaque primo integralia formularum 1<ndash/>7<!-- XREF: Jacobi, Fundamenta nova, § 40, formulae 1-7, not in this book --> proponamus
+            <md>
+                <mrow xml:id="ch28-eq-48">\int_0 (\log k - \log 4\sqrt{q})\frac{dq}{q} \amp = -4\log(1+q) + \tfrac{4}{4}\log(1+q^2) \tag{48}</mrow>
+                <mrow>\amp \quad - \tfrac{4}{9}\log(1+q^3) + \tfrac{4}{16}\log(1+q^4) - \cdots</mrow>
+            </md>
+            <md>
+                <mrow xml:id="ch28-eq-49">\int_0 -\log k' \frac{dq}{q} = 4\log\frac{1+q}{1-q} + \tfrac{4}{9}\log\frac{1+q^3}{1-q^3} + \tfrac{4}{25}\log\frac{1+q^5}{1-q^5} + \cdots \tag{49}</mrow>
+            </md>
+            <md>
+                <mrow xml:id="ch28-eq-50">\int_0 \log\frac{2K}{\pi}\frac{dq}{q} = 4\log(1+q) + \tfrac{4}{9}\log(1+q^3) + \tfrac{4}{25}\log(1+q^5) + \cdots \tag{50}</mrow>
+            </md>
+            <md>
+                <mrow xml:id="ch28-eq-51">\int_0 \left(\frac{2K}{\pi} - 1\right)\frac{dq}{q} \amp = -4\log(1-q) + \tfrac{4}{3}\log(1-q^3) - \tfrac{4}{5}\log(1-q^5) + \cdots \tag{51}</mrow>
+                <mrow>\amp = +2i\log\frac{1-qi}{1+qi} + \frac{2i}{2}\log\frac{1-q^2 i}{1+q^2 i} + \frac{2i}{3}\log\frac{1-q^3 i}{1+q^3 i} + \cdots</mrow>
+            </md>
+            <md>
+                <mrow xml:id="ch28-eq-52">\int_0 \frac{2kK}{\pi}\frac{dq}{q} \amp = 4\log\frac{1+\sqrt{q}}{1-\sqrt{q}} - \tfrac{4}{3}\log\frac{1+\sqrt{q}^3}{1-\sqrt{q}^3} + \tfrac{4}{5}\log\frac{1+\sqrt{q}^5}{1-\sqrt{q}^5} + \cdots \tag{52}</mrow>
+                <mrow>\amp = 4i\log\frac{1-\sqrt{q}\,i}{1+\sqrt{q}\,i} + \frac{4i}{3}\log\frac{1-\sqrt{q}^3 i}{1+\sqrt{q}^3 i} + \frac{4i}{5}\log\frac{1-\sqrt{q}^5 i}{1+\sqrt{q}^5 i} + \cdots</mrow>
+            </md>
+            <!-- The radicals of (52) are printed short, over q alone, with the exponent and the i after them; read so, as the series requires. -->
+            <md>
+                <mrow xml:id="ch28-eq-53">\int_0 \left(\frac{2k'K}{\pi} - 1\right)\frac{dq}{q} \amp = -4\log(1+q) + \tfrac{4}{3}\log(1+q^3) - \tfrac{4}{5}\log(1+q^5) + \cdots \tag{53}</mrow>
+                <mrow>\amp = -2i\log\frac{1-qi}{1+qi} + \frac{2i}{2}\log\frac{1-q^2 i}{1+q^2 i} - \frac{2i}{3}\log\frac{1-q^3 i}{1+q^3 i} + \cdots</mrow>
+            </md>
+            <!-- page 456 (PDF 472) -->
+            <md>
+                <mrow xml:id="ch28-eq-54">\int_0 \left(\frac{2\sqrt{k'}K}{\pi} - 1\right)\frac{dq}{q} \amp = -\tfrac{4}{2}\log(1+q^2) + \tfrac{4}{6}\log(1+q^6) \tag{54}</mrow>
+                <mrow>\amp \quad - \tfrac{4}{10}\log(1+q^{10}) + \tfrac{4}{14}\log(1+q^{14}) - \cdots</mrow>
+                <mrow>\amp = -\frac{2i}{2}\log\frac{1-q^2 i}{1+q^2 i} + \frac{2i}{4}\log\frac{1-q^4 i}{1+q^4 i}</mrow>
+                <mrow>\amp \quad - \frac{2i}{6}\log\frac{1-q^6 i}{1+q^6 i} + \frac{2i}{8}\log\frac{1-q^8 i}{1+q^8 i} - \cdots,</mrow>
+            </md>
+            ubi logarithmos ita sumendos esse manifestum est, ut evanescant posito <m>q = 0</m>.
+        </p>
+        <p>
+            Functiones eaedem ad dignitates ipsius <m>q</m> evolutae adhibitis Cl<m>{}^{\text{i}}</m> Jacobi denotationibus hoc modo repraesentantur
+            <md>
+                <mrow xml:id="ch28-eq-55">\int_0 (\log k - \log 4\sqrt{q})\frac{dq}{q} \amp = -4\sum \frac{\varphi(p)}{p^2}\Bigl(q^p - \tfrac{3}{4}q^{2p} - \tfrac{3}{16}q^{4p} \tag{55}</mrow>
+                <mrow>\amp \qquad - \tfrac{3}{64}q^{8p} - \tfrac{3}{256}q^{16p} - \cdots\Bigr)</mrow>
+            </md>
+            <md>
+                <mrow xml:id="ch28-eq-56">\int_0 -\log k' \frac{dq}{q} = 8\sum \frac{\varphi(p)}{p^2} q^p \tag{56}</mrow>
+            </md>
+            <md>
+                <mrow xml:id="ch28-eq-57">\int_0 \log\frac{2K}{\pi}\frac{dq}{q} = 4\sum \frac{\varphi(p)}{p^2}\left(q^p - \tfrac{1}{2}q^{2p} - \tfrac{1}{4}q^{4p} - \tfrac{1}{8}q^{8p} - \tfrac{1}{16}q^{16p} - \cdots\right) \tag{57}</mrow>
+            </md>
+            <md>
+                <mrow xml:id="ch28-eq-58">\int_0 \left(\frac{2K}{\pi} - 1\right)\frac{dq}{q} = 4\sum \frac{\psi(n) q^{2^l (4m-1)^2 n}}{2^l (4m-1)^2 n} \tag{58}</mrow>
+            </md>
+            <md>
+                <mrow xml:id="ch28-eq-59">\int_0 \frac{2kK}{\pi}\frac{dq}{q} = 8\sum \frac{\psi(n) q^{\frac{(4m-1)^2 n}{2}}}{(4m-1)^2 n} \tag{59}</mrow>
+            </md>
+            <md>
+                <mrow xml:id="ch28-eq-60">\int_0 \left(\frac{2k'K}{\pi} - 1\right)\frac{dq}{q} \amp = -4\sum \frac{\psi(n) q^{(4m-1)^2 n}}{(4m-1)^2 n} \tag{60}</mrow>
+                <mrow>\amp \quad + 4\sum \frac{\psi(n) q^{2^{l+1}(4m-1)^2 n}}{2^{l+1}(4m-1)^2 n}</mrow>
+            </md>
+            <md>
+                <mrow xml:id="ch28-eq-61">\int_0 \left(\frac{2\sqrt{k'}K}{\pi} - 1\right)\frac{dq}{q} \amp = -4\sum \frac{\psi(n) q^{2(4m-1)^2 n}}{2(4m-1)^2 n} \tag{61}</mrow>
+                <mrow>\amp \quad + 4\sum \frac{\psi(n) q^{2^{l+2}(4m-1)^2 n}}{2^{l+2}(4m-1)^2 n}.</mrow>
+            </md>
+        </p>
+        <p>
+            Accuratiori functionum propositarum disquisitioni tanquam lemma antemittimus theorema sequens generale.
+        </p>
+        <lemma xml:id="ch28-lemma-1">
+            <statement>
+                <p>
+                    Si series
+                    <md>
+                        <mrow>a_0 + a_1 + a_2 + \cdots</mrow>
+                    </md>
+                    <!-- page 457 (PDF 473) -->
+                    eo quo scripsimus ordine summata summam habet convergentem, functio ipsius <m>r</m> hac serie
+                    <md>
+                        <mrow>a_0 + a_1 r + a_2 r^2 + \cdots</mrow>
+                    </md>
+                    expressa, convergente <m>r</m> versus limitem 1, convergit versus valorem eundem.
+                </p>
+            </statement>
+        </lemma>
+        <p>
+            Hinc facile deducitur.
+        </p>
+        <corollary xml:id="ch28-corollary-1">
+            <statement>
+                <p>
+                    Si functio <m>f(q)</m> complexae quantitatis <m>q</m> pro modulis ipsius <m>q</m> unitate minoribus exhibeatur per seriem
+                    <md>
+                        <mrow>a_0 + a_1 q + a_2 q^2 + \cdots</mrow>
+                    </md>
+                    hanc seriem pro valore <m>q_0</m> cujus modulus sit unitas, si habeat summam, exprimere valorem eum, quem functio <m>f(q)</m> nanciscatur convergente <m>q</m> versus <m>q_0</m> ita, ut modulus tantum mutetur, i. e. secundum notam repraesentationem geometricam, appropinquante puncto, per quod quantitas <m>q</m> repraesentatur, in linea ad limitem spatii, pro quo functio est data, normali.
+                </p>
+            </statement>
+        </corollary>
+        <p>
+            Quamobrem hos tantum valores functionum propositarum hic respicimus, etiamsi evolutiones <xref ref="ch28-eq-48" text="custom">48</xref><ndash/><xref ref="ch28-eq-54" text="custom">54</xref> latius pateant.
+        </p>
+        <p xml:id="ch28-p-bracket">
+            Sit brevitatis gratia <m>(x)</m> aut absolute minima quantitatum a quantitate <m>x</m> numero integro distantium, aut, si <m>x</m> ex numero integro et fractione <m>\frac{1}{2}</m> composita est, <m>= 0</m>, porro <m>E(x)</m> numerus integer maximus non major quam <m>x</m>: obtinemus e <xref ref="ch28-eq-48" text="custom">48</xref>, attribuendo ipsi <m>q</m> valorem <m>q_0 = e^{xi}</m>
+            <md>
+                <mrow xml:id="ch28-eq-62">\int_0^{e^{xi}} (\log k - \log 4\sqrt{q})\frac{dq}{q} \tag{62}</mrow>
+                <mrow>\amp = -2\log 4\cos\frac{x^2}{2} + \tfrac{2}{4}\log 4\cos\frac{2x^2}{2} - \tfrac{2}{9}\log 4\cos\frac{3x^2}{2}</mrow>
+                <mrow>\amp \qquad + \tfrac{2}{16}\log 4\cos\frac{4x^2}{2} - \cdots</mrow>
+                <mrow>\amp \qquad - 4\pi i\left(\frac{x}{2\pi}\right) + \frac{4\pi i}{4}\left(\frac{2x}{2\pi}\right) - \frac{4\pi i}{9}\left(\frac{3x}{2\pi}\right) + \frac{4\pi i}{16}\left(\frac{4x}{2\pi}\right) - \cdots</mrow>
+                <mrow>\amp = 2\sum \frac{(-1)^n \log 4\cos\frac{nx^2}{2}}{nn} \left[+ 4\pi i\sum \frac{(-1)^n}{nn}\left(\frac{nx}{2\pi}\right)\right].</mrow>
+            </md>
+        </p>
+        <p>
+            Pars imaginaria hujus seriei convergit, quicumque est valor ipsius <m>x</m>, pars realis, si <m>\frac{x}{2\pi}</m> est numerus surdus, non convergit, sin minus, denotando literis <m>m</m>, <m>n</m> numeros integros inter se primos, et ponendo <m>\frac{x}{2\pi} = \frac{m}{n}</m> ita exhiberi potest:
+        </p>
+        <!-- page 458 (PDF 474) -->
+        <p>
+            1<m>{}^{0}</m> si <m>n</m> impar, aequalis fit,
+            <md>
+                <mrow>\frac{\pi^2}{n^2}\sum_{1,n-1}^{s} \frac{(-1)^s \cos\frac{\pi s}{n}}{\sin\frac{\pi s^2}{n}} \log 4\cos\frac{sm\pi^2}{n} - \frac{\pi^2}{6n^2}\log 4,</mrow>
+            </md>
+        </p>
+        <p>
+            2<m>{}^{0}</m> si <m>n</m> est par, designante <m>p</m> numerum imparem
+            <md>
+                <mrow>\amp = \frac{\pi^2}{n^2}\sum_{1,\frac{n}{2}-1}^{s} \frac{2(-1)^s \log 4\cos\frac{sm\pi^2}{n}}{\sin\pi\frac{s^2}{n}} + \frac{\pi^2}{3n^2}\log 4</mrow>
+                <mrow>\amp \qquad + \frac{2\pi^2}{n^2}(-1)^{\frac{n}{2}}\left(\log\frac{q_0 - q}{q_0 + q} + \log n + \frac{8}{\pi^2}\sum \frac{\log p}{p^2}\right),</mrow>
+            </md>
+            quae formula manifesto ita est intelligenda, functionem propositam, subtracta functione
+            <md>
+                <mrow>\frac{2\pi^2}{n^2}(-1)^{\frac{n}{2}}\log\frac{q_0 - q}{q_0 + q},</mrow>
+            </md>
+            si convergat <m>q</m> modo supra stabilito versus limitem <m>q_0</m>, convergere versus limitem finitum, ejusque valorem assignat.
+        </p>
+        <p>
+            Perinde obtinetur<fn xml:id="ch28-corrected-1">The original prints <m>\frac{2}{9}\operatorname{tg}\frac{3x^2}{2}</m>, an apparent misprint for <m>\frac{2}{9}\log\operatorname{tg}\frac{3x^2}{2}</m>. The other terms of the series have <m>\log\operatorname{tg}</m>, and the summed form in the last line of <xref ref="ch28-eq-63" text="custom">(63)</xref> is <m>-\sum \log\operatorname{tg}\frac{px^2}{2}/p^2</m>, whose term for <m>p = 3</m> is this one.</fn>
+            <md>
+                <mrow xml:id="ch28-eq-63">\int_0^{e^{xi}} -\log k' \frac{dq}{q} \amp = -2\log\operatorname{tg}\frac{x^2}{2} - \tfrac{2}{9}\log\operatorname{tg}\frac{3x^2}{2} - \tfrac{2}{25}\log\operatorname{tg}\frac{5x^2}{2} - \cdots \tag{63}</mrow>
+                <mrow>\amp \quad + 4\pi i\left(\left(\frac{x}{2\pi}\right) - \left(\frac{x}{2\pi} + \frac{1}{2}\right)\right) + \frac{4\pi i}{9}\left(\left(\frac{3x}{2\pi}\right) - \left(\frac{3x}{2\pi} + \frac{1}{2}\right)\right)</mrow>
+                <mrow>\amp \qquad + \frac{4\pi i}{25}\left(\left(\frac{5x}{2\pi}\right) - \left(\frac{5x}{2\pi} + \frac{1}{2}\right)\right) + \cdots</mrow>
+                <mrow>\amp = -\sum_{-\infty,\infty} \frac{\log\operatorname{tg}\frac{px^2}{2}}{p^2} + \left[4\pi i\sum_{1,\infty} \frac{1}{p^2}\left(\left(\frac{px}{2\pi}\right) - \left(\frac{px}{2\pi} + \frac{1}{2}\right)\right)\right]</mrow>
+            </md>
+            <md>
+                <mrow xml:id="ch28-eq-64">\int_0^{e^{xi}} \log\frac{2K}{\pi}\frac{dq}{q} \amp = 2\log 4\cos\frac{x^2}{2} + \tfrac{2}{9}\log 4\cos\frac{3x^2}{2} + \cdots \tag{64}</mrow>
+                <mrow>\amp \quad + 4\pi i\left(\frac{x}{2\pi}\right) + \frac{4\pi i}{9}\left(\frac{3x}{2\pi}\right) + \frac{4\pi i}{25}\left(\frac{5x}{2\pi}\right) + \cdots</mrow>
+                <mrow>\amp = \sum_{-\infty,\infty} \frac{\log 4\cos\frac{px^2}{2}}{p^2} \left[+ 4\pi i\sum_{1,\infty} \frac{1}{p^2}\left(\frac{px}{2\pi}\right)\right]</mrow>
+            </md>
+            <md>
+                <mrow xml:id="ch28-eq-65">\int_0^{e^{xi}} \left(\frac{2K}{\pi} - 1\right)\frac{dq}{q} \amp = -2\log 4\sin\frac{x^2}{2} + \tfrac{2}{3}\log 4\sin\frac{3x^2}{2} \tag{65}</mrow>
+                <mrow>\amp \quad - \tfrac{2}{5}\log 4\sin\frac{5x^2}{2} + \cdots</mrow>
+                <!-- page 459 (PDF 475) -->
+                <mrow>\amp \quad - 4\pi i\left(\frac{x}{2\pi} + \frac{1}{2}\right) + \frac{4\pi i}{3}\left(\frac{3x}{2\pi} + \frac{1}{2}\right) - \cdots</mrow>
+                <mrow>\amp = i\log\operatorname{tg}\left(\frac{2x+\pi}{4}\right)^2 + \frac{i}{2}\log\operatorname{tg}\left(\frac{4x+\pi}{4}\right)^2 + \frac{i}{3}\log\operatorname{tg}\left(\frac{6x+\pi}{4}\right)^2 + \cdots</mrow>
+                <mrow>\amp \quad + 2\pi\left(\left(\frac{x}{2\pi} + \frac{1}{4}\right) - \left(\frac{x}{2\pi} + \frac{3}{4}\right)\right) + \frac{2\pi}{2}\left(\left(\frac{2x}{2\pi} + \frac{1}{4}\right) - \left(\frac{2x}{2\pi} + \frac{3}{4}\right)\right)</mrow>
+                <mrow>\amp \qquad + \frac{2\pi}{3}\left(\left(\frac{3x}{2\pi} + \frac{1}{4}\right) - \left(\frac{3x}{2\pi} + \frac{3}{4}\right)\right) + \cdots</mrow>
+            </md>
+            <md>
+                <mrow xml:id="ch28-eq-66">\int_0^{e^{xi}} \frac{2kK}{\pi}\frac{dq}{q} \amp = -2\log\operatorname{tg}\frac{x^2}{4} + \tfrac{2}{3}\log\operatorname{tg}\frac{3x^2}{4} - \tfrac{2}{5}\log\operatorname{tg}\frac{5x^2}{4} + \cdots \tag{66}</mrow>
+                <mrow>\amp \quad + 4\pi i\left(\left(\frac{x}{4\pi}\right) - \left(\frac{x}{4\pi} + \frac{1}{2}\right)\right) - \frac{4\pi i}{3}\left(\left(\frac{3x}{4\pi}\right) - \left(\frac{3x}{4\pi} + \frac{1}{2}\right)\right) + \cdots</mrow>
+                <mrow>\amp = 2i\log\operatorname{tg}\left(\frac{x+\pi}{4}\right)^2 + \frac{2i}{3}\log\operatorname{tg}\left(\frac{3x+\pi}{4}\right)^2</mrow>
+                <mrow>\amp \qquad + \frac{2i}{5}\log\operatorname{tg}\left(\frac{5x+\pi}{4}\right)^2 + \cdots</mrow>
+                <mrow>\amp \quad + 4\pi\left(\left(\frac{x}{4\pi} + \frac{1}{4}\right) - \left(\frac{x}{4\pi} + \frac{3}{4}\right)\right) + \frac{4\pi}{3}\left(\left(\frac{3x}{4\pi} + \frac{1}{4}\right) - \left(\frac{3x}{4\pi} + \frac{3}{4}\right)\right) + \cdots</mrow>
+            </md>
+            <md>
+                <mrow xml:id="ch28-eq-67">\int_0^{e^{xi}} \left(\frac{2k'K}{\pi} - 1\right)\frac{dq}{q} \amp = -2\log 4\cos\frac{x^2}{2} + \tfrac{2}{3}\log 4\cos\frac{3x^2}{2} \tag{67}</mrow>
+                <mrow>\amp \qquad - \tfrac{2}{5}\log 4\cos\frac{5x^2}{2} + \cdots</mrow>
+                <mrow>\amp \quad - 4\pi i\left(\frac{x}{2\pi}\right) + \frac{4\pi i}{3}\left(\frac{3x}{2\pi}\right) - \frac{4\pi i}{5}\left(\frac{5x}{2\pi}\right) + \cdots</mrow>
+                <mrow>\amp = -i\log\operatorname{tg}\left(\frac{2x+\pi}{4}\right)^2 + \frac{i}{2}\log\operatorname{tg}\left(\frac{4x+\pi}{4}\right)^2</mrow>
+                <mrow>\amp \qquad - \frac{i}{3}\log\operatorname{tg}\left(\frac{6x+\pi}{4}\right)^2 + \cdots</mrow>
+                <mrow>\amp \quad - 2\pi\left(\left(\frac{x}{2\pi} + \frac{1}{4}\right) - \left(\frac{x}{2\pi} + \frac{3}{4}\right)\right)</mrow>
+                <mrow>\amp \qquad + \frac{2\pi}{2}\left(\left(\frac{2x}{2\pi} + \frac{1}{4}\right) - \left(\frac{2x}{2\pi} + \frac{3}{4}\right)\right) - \cdots</mrow>
+            </md>
+            <md>
+                <mrow xml:id="ch28-eq-68">\int_0^{e^{xi}} \left(\frac{2\sqrt{k'}K}{\pi} - 1\right)\frac{dq}{q} \amp = -\log 4\cos x^2 + \tfrac{1}{3}\log 4\cos 3x^2 \tag{68}</mrow>
+                <mrow>\amp \qquad - \tfrac{1}{5}\log 4\cos 5x^2 + \cdots</mrow>
+                <mrow>\amp \quad - 2\pi i\left(\frac{x}{\pi}\right) + \frac{2\pi i}{3}\left(\frac{3x}{\pi}\right) - \frac{2\pi i}{5}\left(\frac{5x}{\pi}\right) + \cdots</mrow>
+                <mrow>\amp = -\frac{i}{2}\log\operatorname{tg}\left(x + \frac{\pi}{4}\right)^2 + \frac{i}{4}\log\operatorname{tg}\left(2x + \frac{\pi}{4}\right)^2</mrow>
+                <mrow>\amp \qquad - \frac{i}{6}\log\operatorname{tg}\left(3x + \frac{\pi}{4}\right)^2 + \cdots</mrow>
+                <!-- page 460 (PDF 476) -->
+                <mrow>\amp \quad - \pi\left(\left(\frac{x}{\pi} + \frac{1}{4}\right) - \left(\frac{x}{\pi} + \frac{3}{4}\right)\right) + \frac{\pi}{2}\left(\left(\frac{2x}{\pi} + \frac{1}{4}\right) - \left(\frac{2x}{\pi} + \frac{3}{4}\right)\right)</mrow>
+                <mrow>\amp \qquad - \frac{\pi}{3}\left(\left(\frac{3x}{\pi} + \frac{1}{4}\right) - \left(\frac{3x}{\pi} + \frac{3}{4}\right)\right) + \cdots</mrow>
+            </md>
+        </p>
+        <p>
+            Posito <m>x = \frac{m}{n}2\pi</m> fit pars imaginaria formulae <xref ref="ch28-eq-65" text="custom">65</xref>
+        </p>
+        <p>
+            1<m>{}^{0}</m> si <m>n</m> est numerus par
+            <md>
+                <mrow>= \sum_{0,\infty}^{s} -4\pi i\sum_{1,n-1}^{p} \frac{(-1)^{\frac{p-1}{2}}}{p+ns}\left(\frac{pm}{n} + \frac{1}{2}\right)(-1)^{\frac{ns}{2}},</mrow>
+            </md>
+        </p>
+        <p>
+            2<m>{}^{0}</m> si <m>n</m> est numerus impar
+            <md>
+                <mrow>= \sum_{0,\infty}^{s} -4\pi i\sum_{1,2n-1}^{p} (-1)^{\frac{p-1}{2}} \frac{1}{p+2ns}\left(\frac{pm}{n} + \frac{1}{2}\right)(-1)^{s},</mrow>
+            </md>
+            <!-- The exponent of the last (-1) is faint on PDF 476 and read as s. -->
+            quam patet habere valorem finitum, nisi <m>n</m> est <m>\equiv 0 \bmod 4</m>.
+        </p>
+        <!-- Original: a short horizontal rule separates what follows (the proof of the lemma) from the preceding formulas. -->
+        <p>
+            Convergentia summae
+            <md>
+                <mrow>a_0 + a_1 + a_2 + a_3 \ldots\ldots</mrow>
+            </md>
+            postulat, ut data quantitate quamvis parva <m>\varepsilon</m> assignari possit terminus <m>a_n</m>, a quo summa usque ad terminum quemvis <m>a_m</m> extensa nanciscatur valorem absolutum ipso <m>\varepsilon</m> minorem. Iam posito brevitatis gratia
+            <md>
+                <mrow>\varepsilon_{n+1} \amp = a_{n+1}</mrow>
+                <mrow>\varepsilon_{n+2} \amp = a_{n+1} + a_{n+2}</mrow>
+                <mrow>\varepsilon_{n+3} \amp = a_{n+1} + a_{n+2} + a_{n+3}</mrow>
+                <mrow>\amp \ldots\ldots\ldots\ldots</mrow>
+            </md>
+            functio
+            <md>
+                <mrow>f(r) = a_0 + a_1 r + a_2 r^2 + \cdots</mrow>
+            </md>
+            facile sub hac forma exhibetur
+            <md>
+                <mrow>\amp = a_0 + a_1 r + a_2 r^2 + \cdots + a_n r^n + \varepsilon_{n+1} r^{n+1} + (\varepsilon_{n+2} - \varepsilon_{n+1}) r^{n+2}</mrow>
+                <mrow>\amp \qquad + (\varepsilon_{n+3} - \varepsilon_{n+2}) r^{n+3} + \cdots</mrow>
+                <mrow>\amp = a_0 + a_1 r + a_2 r^2 + \cdots + a_n r^n + \varepsilon_{n+1}(r^{n+1} - r^{n+2})</mrow>
+                <mrow>\amp \qquad + \varepsilon_{n+2}(r^{n+2} - r^{n+3}) + \cdots</mrow>
+            </md>
+        </p>
+        <p>
+            Unde patet convergente <m>r</m> versus limitem 1 functionem <m>f(r)</m> tandem quavis quantitate minus a valore seriei
+            <md>
+                <mrow>a_0 + a_1 + a_2 \ldots</mrow>
+            </md>
+            distare. Summa terminorum altioris gradus quam <m>n</m>, quum sint <m>\varepsilon_{n+1}, \varepsilon_{n+2}, \ldots</m> ex hyp. omnes omisso signo <m>\lt \varepsilon</m>, differentiaeque <m>r^{n+1} - r^{n+2} \ldots</m> omnes positivae, manifesto evadit quantitate absoluta
+            <md>
+                <mrow>\amp \lt \varepsilon(r^{n+1} - r^{n+2}) + \varepsilon(r^{n+2} - r^{n+3}) + \cdots</mrow>
+                <mrow>\amp \lt \varepsilon r^{n+1},</mrow>
+            </md>
+            <!-- page 461 (PDF 477) -->
+            summa autem terminorum non altioris gradus quam <m>n</m> est functio algebraica ipsius <m>r</m>, quam constat appropinquando <m>r</m> unitati summae
+            <md>
+                <mrow>a_0 + a_1 + a_2 + \cdots + a_n</mrow>
+            </md>
+            quantumvis appropinquari posse; unde patet appropinquando <m>r</m> unitati differentiam functionis <m>f(r)</m> a valore seriei
+            <md>
+                <mrow>a_0 + a_1 + \cdots</mrow>
+            </md>
+            infra quantitatem quamvis datam descendere.
+        </p>
+        <p>
+            Ex hoc theoremate, quod Cl<m>{}^{\text{o}}</m> Abel tribuendum esse Cl<m>{}^{\text{us}}</m> Dirichlet modo (1852 Sept. 14) quum antecedentia jam essent scripta monuit, facile deducitur . . . . . . . . . . . . . . . . . . . . .
+        </p>
+    </section>
+
+    <!-- Original: II. -->
+    <section xml:id="ch28-sec-2">
+        <title/>
+        <p>
+            <md>
+                <mrow>\log k = \log 4\sqrt{q} + \sum (-1)^n \frac{4}{n}\frac{q^n}{1+q^n}, \quad q = e^{xi}.</mrow>
+            </md>
+        </p>
+        <p>
+            1) <m>x = \frac{2m}{n}\pi</m>, <m>n</m> ungerade.
+            <md>
+                <mrow>\log k \amp = i\left(\frac{x}{2} + \sum (-1)^s \frac{2}{s}\operatorname{tg} s\frac{x}{2}\right)</mrow>
+                <mrow>\amp = i\left(\frac{x}{2} + \sum_{0,\infty}^{t}\sum_{1,2n}^{s} (-1)^s \frac{2}{2nt+s}\operatorname{tg}\frac{sm}{n}\pi\right)</mrow>
+                <mrow>\amp = i\frac{x}{2} + 2i\int_0^1 \sum_{1,2n}^{s} (-1)^s \operatorname{tg}\frac{sm}{n}\pi \frac{x^{s-1}\,dx}{1-x^{2n}}</mrow>
+                <mrow>\amp = i\frac{x}{2} + 2\int_0^1 \sum_{1,2n}^{s} (-1)^s \frac{\alpha^{2sm}-1}{\alpha^{2sm}+1}\frac{1}{2n}\sum_{1,2n}^{t} \frac{\alpha^{-ts}\alpha^t\,dx}{1-\alpha^t x}, \quad \alpha = e^{\frac{2\pi i}{2n}},</mrow>
+                <mrow>\amp = i\frac{x}{2} + \frac{1}{2n}\int_0^1 \sum_{1,2n}^{t} \frac{\alpha^t\,dx}{1-\alpha^t x} 2\sum_{1,n-1}^{\sigma}\sum_{1,2n}^{s} (-1)^{s+\sigma-1}\alpha^{s(2m\sigma-t)},</mrow>
+            </md>
+            <md>
+                <mrow>\frac{1}{1+r\alpha^{2sm}} \amp = \sum \frac{(-1)^\sigma \alpha^{2s\sigma m} r^\sigma}{1-r^{2n}} = -\frac{1}{2n}\sum_{0,2n-1} (-1)^\sigma \sigma\alpha^{2s\sigma m}</mrow>
+                <mrow>\amp = \frac{1}{2}\sum_{0,n-1} (-1)^\sigma \alpha^{2s\sigma m},</mrow>
+            </md>
+            <md>
+                <mrow>\amp = i\frac{x}{2} + 2\sum_{1,n-1} \log(1-\alpha^{n+2m\sigma})(-1)^\sigma</mrow>
+                <mrow>\amp = i\frac{x}{2} + \sum_{1,n-1} \log\alpha^{2m\sigma}(-1)^\sigma</mrow>
+                <mrow>\amp = i\frac{x}{2} + 2\pi i\left(\sum_{1,n-1} \frac{2m\sigma}{2n}(-1)^\sigma - \sum_{1,n-1} (-1)^\sigma E\left(\frac{2m\sigma}{2n} + \frac{1}{2}\right)\right)</mrow>
+            </md>
+        </p>
+        <!-- Original: a horizontal rule across the page separates case 1) from case 2) (foot of PDF 477). -->
+        <!-- page 462 (PDF 478) -->
+        <p>
+            2) <m>x = \frac{m}{n}\pi</m>, <m>m</m>, <m>n</m> ungerade.
+            <md>
+                <mrow>\log k \amp = -\frac{q+q_0}{q-q_0}\frac{3}{2n^2}\sum_{1,\infty} \frac{1}{s^2} - \frac{1}{n}\log\frac{1+q^n}{1-q^n} \qquad \alpha = e^{\frac{2\pi i}{4n}}</mrow>
+                <mrow>\amp \qquad + \frac{x}{2}i + 2\int_0^1 \sum_{1,4n-1}^{s} (-1)^s \frac{x^{s-1}\,dx}{1-x^{4n}}\frac{\alpha^{2ms}-1}{\alpha^{2ms}+1}</mrow>
+                <mrow>\amp = A + \frac{x}{2}i +</mrow>
+                <mrow>\amp \qquad 2\int_0^1 \sum_{1,4n}^{t} \frac{\alpha^t\,dx}{1-\alpha^t x}\frac{1}{4n}\cdot -\frac{1}{2n}\sum_{1,4n-1}^{s}\sum_{0,2n-1}^{\sigma} (-1)^{s+\sigma}\sigma\alpha^{2s\sigma m}(\alpha^{2ms}-1)\alpha^{-st}</mrow>
+                <mrow>\amp = A + \frac{x}{2}i + 2\cdot 2\pi i\sum_{1,n-1} \frac{s}{n}(-1)^s\left(\frac{ms-n}{2n} - E\left(\frac{ms}{2n}\right)\right), \quad m\mu \equiv 1 \text{ mod. } 2n,</mrow>
+                <mrow>\amp = A + \pi i\left(\frac{m-\mu}{2} + \frac{\mu}{2n} + 2\sum_{1,n-1} E\left(\frac{\mu s}{2n}\right)(-1)^s - 2\sum_{1,n-1} E\left(\frac{ms}{2n}\right)(-1)^s\right)</mrow>
+            </md>
+            <!-- "2 · 2πi": the multiplying point is printed on the line ("2.2πi"); written \cdot. -->
+        </p>
+        <!-- Original: a horizontal rule across the page separates case 2) from case 3). -->
+        <p>
+            3) <m>x = \frac{m}{2n}\pi</m>, <m>m</m> ungerade.
+            <md>
+                <mrow>\log k \amp = \frac{q+q_0}{q-q_0}\frac{3}{8n^2}\sum \frac{1}{s^2} + \frac{1}{2n}\log\left(\frac{1+q^{2n}}{1-q^{2n}}\right)</mrow>
+                <mrow>\amp \qquad + \frac{x}{2}i + i\sum^{t}\sum_{1,8n-1}^{s} (-1)^s \frac{2}{8nt+s}\operatorname{tg} s\frac{m}{4n}\pi</mrow>
+                <mrow>\amp = A + \frac{x}{2}i + 2\int_0^1 \sum_{1,8n-1}^{s} \frac{x^{s-1}\,dx}{1-x^{8n}}\frac{\alpha^{2ms}-1}{\alpha^{2ms}+1}(-1)^s \qquad \alpha = e^{\frac{2\pi i}{8n}}</mrow>
+                <mrow>\amp = A + \frac{x}{2}i +</mrow>
+                <mrow>\amp \qquad 2\int_0^1 \sum_{1,8n}^{t} \frac{\alpha^t\,dx}{1-\alpha^t x}\frac{1}{8n}\cdot -\frac{1}{4n}\sum_{1,8n-1}^{s}\sum_{0,4n-1}^{\sigma} (-1)^{s+\sigma}\sigma\alpha^{2s\sigma m}(\alpha^{2ms}-1)\alpha^{-st}</mrow>
+                <mrow>\amp \qquad\qquad t \equiv 2rm + 4n \text{ mod. } 8n</mrow>
+                <mrow>\amp = A + \frac{x}{2}i + 2\sum_{1,4n-1}^{r} \log(1-\alpha^{4n+2rm})\frac{1}{8n}\cdot</mrow>
+                <mrow>\amp \qquad \cdot\frac{1}{4n}\Bigl(8n\bigl((-1)^{r-1}(r-1) - (-1)^r r\bigr) + 8n(-1)^r(4n-1)\Bigr)</mrow>
+                <mrow>\amp = A + \frac{x}{2}i + 2\sum_{-2n+1,2n-1}^{s} \log(1-\alpha^{2sm})\frac{-s}{2n}(-1)^s</mrow>
+                <!-- page 463 (PDF 479) -->
+                <mrow>\amp = A + \frac{x}{2}i - 4\sum_{0,2n-1}^{s} \log(-\alpha^{2sm})\frac{s}{4n}(-1)^s</mrow>
+                <mrow>\amp = A + \frac{x}{2}i - 4\sum_{0,2n-1}^{s} \left(\frac{sm}{4n} + \frac{1}{2}\right)\left(\frac{s}{4n}\right)(-1)^s 2\pi i</mrow>
+            </md>
+            <m>(x) =</m> absolut kleinster Rest von <m>x</m>.
+        </p>
+        <!-- Original: a horizontal rule across the page separates the formulas for log k from those for log k'. -->
+        <p>
+            <md>
+                <mrow>-\log k' = 8\sum \frac{1}{t}\frac{q^t}{1-q^{2t}} = 4i\sum \frac{1}{t\sin tx}, \quad q = e^{xi}.</mrow>
+            </md>
+        </p>
+        <p>
+            1) <m>x = \frac{m}{2n}\pi</m>, <m>m</m> ungerade.
+            <md>
+                <mrow>-\log k' \amp = 4i\sum_{0,\infty}^{t}\sum_{1,4n-1}^{s} \frac{1}{4nt+s}\frac{1}{\sin\frac{sm\pi}{2n}}</mrow>
+                <mrow>\amp = 8\int_0^1 \sum^{s} \frac{x^{s-1}\,dx}{1-x^{4n}}\frac{\alpha^{sm}}{1-\alpha^{2ms}} \qquad \alpha = e^{\frac{2\pi i}{4n}}</mrow>
+                <mrow>\amp = 8\int_0^1 \sum_{1,4n}^{t} \frac{\alpha^t\,dx}{1-\alpha^t x}\frac{1}{4n}\cdot -\frac{1}{2n}\sum_{1,4n-1}^{s}\sum_{0,2n-1}^{\sigma} \sigma\alpha^{ms(2\sigma+1)}\alpha^{-ts}</mrow>
+            </md>
+            <md>
+                <mrow>\frac{1}{1-r\alpha^{2ms}} \amp = \sum_{0,2n-1}^{\sigma} \frac{r^\sigma \alpha^{2ms\sigma}}{1-r^{2n}}</mrow>
+                <mrow>\frac{1}{1-\alpha^{2ms}} \amp = -\frac{1}{2n}\sum_{0,2n-1}^{\sigma} \sigma\alpha^{2ms\sigma} = \frac{1}{2}\sum_{0,n-1}^{\sigma} \alpha^{2ms\sigma}</mrow>
+            </md>
+            <md>
+                <mrow>\amp = \sum_{0,n-1} [\log(1+\alpha^{m(2r+1)}) - \log(1+\alpha^{-m(2r+1)})]</mrow>
+                <mrow>\amp = -\pi i\left((m-2)n - 4\sum_{0,n-1}^{s} E\left(\frac{m(2s+1)}{4n}\right)\right)</mrow>
+            </md>
+        </p>
+        <!-- Original: a horizontal rule across the page separates case 1) from case 2). -->
+        <p>
+            2) <m>x = \frac{m\pi}{n}</m>, <m>n</m> ungerade.
+            <md>
+                <mrow>\amp \qquad\qquad \alpha = e^{\frac{2\pi i}{2n}}</mrow>
+                <mrow>-\log k' \amp = -\frac{q+q_0}{q-q_0}\frac{\pi^2}{4n^2}q_0^{-n} + 8\int_0^1 \sum_{1,2n-1}^{s} \frac{x^{s-1}\,dx}{1-x^{2n}}\frac{\alpha^{ms}}{1-\alpha^{2ms}}</mrow>
+                <mrow>\amp = A +</mrow>
+                <mrow>\amp \qquad 8\int_0^1 \sum_{1,2n}^{t} \frac{\alpha^t\,dx}{1-\alpha^t x}\cdot -\frac{1}{2n}\sum_{1,2n-1}^{s}\sum_{0,n-1}^{\sigma} \left(\frac{\sigma - \left(\frac{n-1}{2}\right)}{n}\right)\alpha^{ms(2\sigma+1)}\alpha^{-ts}</mrow>
+                <mrow>\amp \qquad\qquad \left.\begin{aligned} \amp 1)\ t \equiv m(2r+1) \\ \amp 2)\ t \equiv m(2r+1) + n \end{aligned}\right. \ \text{mod.}\, 2n</mrow>
+                <!-- page 464 (PDF 480) -->
+                <mrow>\amp = A + 8\sum_{0,n-1} \log(1-\alpha^{m(2r+1)})\frac{1}{2n}\left(\frac{r - \frac{n-1}{2}}{n}\right)n</mrow>
+                <mrow>\amp \qquad - 8\sum \log(1-\alpha^{m(2r+1)+n})\frac{1}{2n}\left(\frac{r - \frac{n-1}{2}}{n}\right)n</mrow>
+                <mrow>\amp = A + 8\sum_{1,\frac{n-1}{2}} \frac{1}{2}\left(\frac{s}{n}\right)\left(\log(1-\alpha^{2ms+mn}) - \log(1-\alpha^{-2ms+mn})\right)</mrow>
+                <mrow>\amp \qquad - 4\sum \left(\frac{s}{n}\right)\left(\log(1-\alpha^{2ms+(m+1)n}) - \log(1-\alpha^{-2ms+(m+1)n})\right)</mrow>
+                <mrow>\amp = A + 8\pi i\sum_{1,\frac{n-1}{2}} \left(\frac{s}{n}\right)\left(\left(\frac{2ms+(m+1)n}{2n}\right) - \left(\frac{2ms+mn}{2n}\right)\right)</mrow>
+                <mrow>\amp = A + 4\pi i\sum \left(\frac{s}{n}\right)(\ldots\ldots)</mrow>
+                <mrow>\amp = A + 4\pi i\sum \left(\frac{\mu s}{n}\right)\left(\left(\frac{2s+(m+1)n}{2n}\right) - \left(\frac{2s+mn}{2n}\right)\right),</mrow>
+                <mrow>\amp \qquad\qquad\qquad m\mu \equiv 1 \text{ mod. } n</mrow>
+                <mrow>\amp = A + 4\pi i(-1)^{m+1}\sum_{1,\frac{n-1}{2}} \left(\frac{\mu s}{n}\right)</mrow>
+                <mrow>\amp = (-1)^{m+1}\left[\frac{\pi^2}{4n^2}\frac{q+q_0}{q-q_0} + \pi i\left(\frac{n^2-1}{2n}\mu - 4\sum_{1,\frac{n-1}{2}} E\left(\frac{\mu s}{n} + \frac{1}{2}\right)\right)\right]</mrow>
+            </md>
+        </p>
+        <!-- Original: a horizontal rule across the page separates the formulas for log k' from those for log 2K/π. -->
+        <p>
+            <md>
+                <mrow>\log\frac{2K}{\pi} \amp = 4\sum \frac{q^t}{t(1+q^t)} = \log\left(\frac{q_0+q}{q_0-q}\right) + 4\sum \frac{1}{t}\left(\frac{q^t}{1+q^t} - \frac{1}{2}\frac{q^t}{q_0^t}\right)</mrow>
+                <mrow>\amp = \log\frac{q_0+q}{q_0-q} + 2i\sum \frac{1}{t}\operatorname{tg} t\frac{x}{2}</mrow>
+            </md>
+        </p>
+        <p>
+            1) <m>x = \frac{2m}{n}\pi</m>, <m>n</m> ungerade.
+            <md>
+                <mrow>\alpha = e^{\frac{2\pi}{2n}i}, \quad \frac{1}{1+r\alpha^{2sm}} = \sum_{0,n-1} \frac{(-1)^\sigma r^\sigma \alpha^{2s\sigma m}}{1+r^n}</mrow>
+            </md>
+            <md>
+                <mrow>\log\frac{2K}{\pi} \amp = \log\frac{q_0+q}{q_0-q} + 2\sum\sum_{1,2n-1}^{s} \frac{1}{2nt+s}\frac{\alpha^{2ms}-1}{\alpha^{2ms}+1}</mrow>
+                <mrow>\amp = \log\frac{q_0+q}{q_0-q} + 2\int_0^1 \sum_{1,2n}^{t} \frac{\alpha^t\,dx}{1-\alpha^t x}\cdot -\frac{1}{2n}\sum^{s} \alpha^{-ts}\sum_{1,n-1}^{\sigma} (-1)^\sigma \alpha^{2s\sigma m}</mrow>
+                <mrow>\amp = \log\frac{q_0+q}{q_0-q} + 2\sum_{1,n-1} \log(1-\alpha^{2rm})(-1)^r\frac{1}{2n}n</mrow>
+                <mrow>\amp \qquad - 2\sum_{1,n-1} \log(1-\alpha^{2rm+n})(-1)^r\frac{1}{2n}n</mrow>
+                <!-- page 465 (PDF 481) -->
+                <mrow>\amp = A + \frac{1}{2}\sum \left(\frac{rm}{n} + \frac{1}{2}\right)(-1)^r 2\pi i - \frac{1}{2}\sum \left(\frac{rm}{n}\right)(-1)^r 2\pi i</mrow>
+                <mrow>\amp = \log\frac{q_0+q}{q_0-q} + 2\pi i\sum_{1,\frac{n-1}{2}}^{s} \left(\left(s\frac{2m}{n} + \frac{1}{2}\right) - \left(s\frac{2m}{n}\right)\right)</mrow>
+            </md>
+        </p>
+        <!-- Original: a horizontal rule across the page separates case 1) from case 2). -->
+        <p>
+            2) <m>x = \frac{m}{n}\pi</m>, <m>n</m> ungerade, <m>m</m> ungerade, <m>\alpha = e^{\frac{2\pi i}{4n}}</m>.
+            <md>
+                <mrow>\log\frac{2K}{\pi} \amp = \frac{q+q_0}{q-q_0}\frac{\pi^2}{4n^2} + \log\frac{q_0+q}{q_0-q} + 2\sum\sum_{1,4n-1}^{s} \frac{1}{4nt+s}\frac{\alpha^{2ms}-1}{\alpha^{2ms}+1}</mrow>
+                <mrow>\amp = A +</mrow>
+                <mrow>\amp \qquad 2\int_0^1 \sum_{1,4n}^{t} \frac{\alpha^t\,dx}{1-\alpha^t x}\frac{1}{4n}\cdot -\frac{1}{2n}\sum_{1,4n-1}^{s}\sum_{0,2n-1}^{\sigma} (-1)^\sigma \sigma\alpha^{2s\sigma m}(\alpha^{2ms}-1)\alpha^{-ts}</mrow>
+                <mrow>\amp = A + 2\int_0^1 \sum_{1,4n}^{t} \frac{\alpha^t\,dx}{1-\alpha^t x}\frac{1}{4n}2\sum_{1,4n-1}^{s}\sum_{1,2n-1}^{\sigma} (-1)^\sigma\left(\frac{\sigma-n}{2n}\right)\alpha^{2ms\sigma}\alpha^{-ts}</mrow>
+                <mrow>\amp \qquad\qquad \left.\begin{aligned} \amp 1)\ t \equiv 2mr \\ \amp 2)\ t \equiv 2mr + 2n \end{aligned}\right. \ \text{mod.}\, 4n</mrow>
+                <mrow>\amp = A - 2\sum_{1,2n-1} \log(1-\alpha^{2mr})\frac{1}{4n}(-1)^r\left(\frac{r-n}{2n}\right)4n</mrow>
+                <mrow>\amp \qquad + 2\sum \log(1-\alpha^{2mr+2n})(-1)^r\left(\frac{r-n}{2n}\right)</mrow>
+                <mrow>\amp = A - 2\pi i\sum_{1,2n-1} (-1)^r\left(\left(\frac{mr+n}{2n}\right) - \left(\frac{mr}{2n}\right)\right)\left(\frac{r-n}{2n}\right)</mrow>
+                <mrow>\amp = A - 2\pi i\sum_{1,2n-1} (-1)^r\left(\left(\frac{r+n}{2n}\right) - \left(\frac{r}{2n}\right)\right)\left(\frac{\mu r-n}{2n}\right),</mrow>
+                <mrow>\amp \qquad\qquad m\mu \equiv 1 \text{ mod. } 2n</mrow>
+                <mrow>\amp = A + 2\pi i\sum_{1,n-1} (-1)^r\left(\frac{\mu r-n}{2n}\right)</mrow>
+            </md>
+        </p>
+        <!-- Original: a horizontal rule across the page separates case 2) from case 3). -->
+        <p>
+            3) <m>x = \frac{m}{2n}\pi</m>, <m>m</m> ungerade.
+            <md>
+                <mrow>\log\frac{2K}{\pi} \amp = \log\frac{q_0+q}{q_0-q} + 2\sum\sum_{1,4n-1}^{s} \frac{1}{4nt+s}\frac{\alpha^{ms}-1}{\alpha^{ms}+1} \qquad \alpha = e^{\frac{2\pi i}{4n}}</mrow>
+                <mrow>\amp = A + 2\int_0^1 \sum_{1,2n}^{t} \frac{\alpha^t\,dx}{1-\alpha^t x}\frac{1}{4n}2\sum_{1,4n-1}^{s}\sum_{1,4n-1}^{\sigma} (-1)^\sigma\left(\frac{\sigma-2n}{4n}\right)\alpha^{ms\sigma}\alpha^{-ts}</mrow>
+                <mrow>\amp = A + 2\pi i\sum_{1,2n-1} (-1)^r\left(\frac{\mu r-2n}{4n}\right), \quad m\mu \equiv 1 \text{ mod. } 4n.</mrow>
+            </md>
+        </p>
+        <!-- Original: a short centred rule ends Riemann's fragments. -->
+    </section>
+
+    <!-- page 466 (PDF 482) -->
+    <!-- Original: Erläuterungen zu den Fragmenten XXVIII. Von R. Dedekind. (unnumbered heading) -->
+    <!-- Dedekind's displays are numbered afresh, (1) to (46); written by hand (\tag), with xml:id ch28-erl-eq-LABEL. -->
+    <section xml:id="ch28-erlaeuterungen">
+        <title>Erläuterungen zu den Fragmenten XXVIII</title>
+        <author>R. Dedekind</author>
+        <p>
+            Die Entstehungszeit (September 1852) des ersten der beiden Fragmente macht es wahrscheinlich, dass Riemann darauf ausging, für die Abhandlung über die trigonometrischen Reihen (<xref ref="ch12" text="custom">XII</xref>) Beispiele von Functionen zu finden, die unendlich oft in jedem Intervall unstetig werden, und vielleicht sollte die zweite Untersuchung, welche sich auf einem kaum leserlichen Blatte findet, demselben Zwecke dienen. Die hier von Riemann benutzte Methode zur Bestimmung des Verhaltens der in der Theorie der elliptischen Functionen auftretenden Modulfunctionen für den Fall, dass das complexe Periodenverhältniss
+            <md>
+                <mrow xml:id="ch28-erl-eq-1">\omega = \frac{K'i}{K} = \frac{\log q}{\pi i} \tag{1}</mrow>
+            </md>
+            sich einem rationalen Werthe nähert, gestattet aber zugleich eine sehr interessante Anwendung auf die sogenannte Theorie der unendlich vielen Formen der <m>\vartheta</m>-Functionen, nämlich auf die Bestimmung der bei der Transformation erster Ordnung auftretenden Constanten, welche bekanntlich von Jacobi und Hermite auf die Gauss'schen Summen, also auf die Theorie der quadratischen Reste zurückgeführt ist. Die Darstellung dieses Zusammenhangs bildet den Gegenstand der folgenden Erläuterungen.
+        </p>
+        <p>
+            Den Mittelpunkt der Theorie dieser Modulfunctionen, welche man auch ganz unabhängig von der der elliptischen Functionen aufstellen kann, und welche seit dem Erscheinen der ersten Auflage von Riemann's Werken der Gegenstand zahlreicher Untersuchungen geworden ist, bildet in gewissem Sinne die Function
+            <md>
+                <mrow xml:id="ch28-erl-eq-2">\eta(\omega) = 1^{\frac{\omega}{24}}\Pi(1-1^{\omega\nu}) = q^{\frac{1}{12}}\Pi(1-q^{2\nu}), \tag{2}</mrow>
+            </md>
+            wo zur Abkürzung
+            <md>
+                <mrow xml:id="ch28-erl-eq-3">e^{2\pi iz} = 1^z, \quad \text{also } q = 1^{\frac{\omega}{2}} \tag{3}</mrow>
+            </md>
+            gesetzt ist, und wo das Productzeichen sich auf alle natürlichen Zahlen <m>\nu</m> erstreckt. Da diese Function der complexen Variablen <m>\omega = x + yi</m>, deren Ordinate <m>y</m> stets positiv ist, im Innern des hier-
+            <!-- page 467 (PDF 483) -->
+            durch begrenzten, einfach zusammenhängenden Gebietes nirgends Null oder unendlich gross wird, so sind auch alle Potenzen von <m>\eta(\omega)</m> mit beliebigen Exponenten, und ebenso <m>\log\eta(\omega)</m> durchaus einwerthige Functionen von <m>\omega</m>, sobald ihr Werth an einer bestimmten Stelle festgesetzt ist. Die Function <m>\log\eta(\omega)</m> soll dadurch definirt werden, dass, wenn <m>y</m> über alle Grenzen wächst, also <m>q</m> verschwindet, die Grösse
+            <md>
+                <mrow xml:id="ch28-erl-eq-4">\log\eta(\omega) - \frac{\omega\pi i}{12} = 0 \tag{4}</mrow>
+            </md>
+            wird; dann ist <m>\log\eta(\omega)</m> conjugirt mit <m>\log\eta(-\omega')</m>, wo <m>\omega'</m>, wie immer im Folgenden, die mit <m>\omega</m> conjugirte Grösse bedeutet. Nun ist bekanntlich (<pubtitle>Fundam. nova</pubtitle> §. 36)
+            <md>
+                <mrow>\eta(2\omega)\,\eta\left(\frac{\omega}{2}\right)\eta\left(\frac{1+\omega}{2}\right) \amp = 1^{\frac{1}{48}}\eta(\omega)^3,</mrow>
+                <mrow>\sqrt[4]{k} \amp = 1^{\frac{1}{48}}\sqrt{2}\frac{\eta(2\omega)}{\eta\left(\frac{1+\omega}{2}\right)},</mrow>
+                <mrow>\sqrt[4]{k'} \amp = 1^{\frac{1}{48}}\frac{\eta\left(\frac{\omega}{2}\right)}{\eta\left(\frac{1+\omega}{2}\right)},</mrow>
+                <mrow>\sqrt{\frac{2K}{\pi}} \amp = 1^{-\frac{1}{24}}\frac{\eta\left(\frac{1+\omega}{2}\right)^2}{\eta(\omega)},</mrow>
+            </md>
+            also nach der obigen Festsetzung:
+            <md>
+                <mrow xml:id="ch28-erl-eq-5">\begin{aligned} \log\eta(2\omega) + \log\eta\left(\frac{\omega}{2}\right) + \log\eta\left(\frac{1+\omega}{2}\right) \amp = \frac{\pi i}{24} + 3\log\eta(\omega) \\ \log k \amp = \log 4 + \frac{\pi i}{6} + 4\log\eta(2\omega) - 4\log\eta\left(\frac{1+\omega}{2}\right) \\ \log k' \amp = \frac{\pi i}{6} + 4\log\eta\left(\frac{\omega}{2}\right) - 4\log\eta\left(\frac{1+\omega}{2}\right) \\ \log\frac{2K}{\pi} \amp = -\frac{\pi i}{6} + 4\log\eta\left(\frac{1+\omega}{2}\right) - 2\log\eta(\omega), \end{aligned} \tag{5}</mrow>
+            </md>
+            wo die Logarithmen linker Hand (wie in den <pubtitle>Fund. nova</pubtitle> §. 40) als einwerthige Functionen von <m>\omega</m> so definirt sind, dass die drei Grössen
+            <md>
+                <mrow>\log k - \log 4 - \frac{\omega\pi i}{2} = \log k - \log 4\sqrt{q},</mrow>
+                <mrow>\log k' \text{ und } \log\frac{2K}{\pi}</mrow>
+            </md>
+            mit <m>q</m> unendlich klein werden.
+        </p>
+        <p>
+            Aus diesem Verhalten der Functionen ergiebt sich nun mit Hülfe der Transformation erster Ordnung der <m>\vartheta</m>-Functionen das von Riemann untersuchte Verhalten bei Annäherung von <m>\omega</m> an einen reellen
+            <!-- page 468 (PDF 484) -->
+            rationalen Werth, wobei <m>q</m> sich zugleich einer bestimmten Einheitswurzel <m>q_0</m> nähert. Setzt man
+            <md>
+                <mrow>\vartheta_1(z, \omega) \amp = \sum 1^{(s+\frac{1}{2})^2\frac{\omega}{2} + (s+\frac{1}{2})(z-\frac{1}{2})}</mrow>
+                <mrow>\amp = 2\eta(\omega)\,1^{\frac{\omega}{12}}\sin z\pi\,\Pi(1-1^{\omega\nu+z})(1-1^{\omega\nu-z}),</mrow>
+            </md>
+            wo die Summation auf alle ganzen Zahlen <m>s</m> auszudehnen ist, so wird, wenn man die nach <m>z</m> genommene Derivirte durch einen Accent bezeichnet,
+            <md>
+                <mrow>\vartheta_1'(0, \omega) = 2\pi\eta(\omega)^3.</mrow>
+            </md>
+            <!-- PDF 484: a speck under the s of "ganzen Zahlen s" makes it look like ş; read as s, the summation letter of the formula above. -->
+        </p>
+        <p>
+            Sind nun <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m>, <m>\delta</m> vier der Bedingung
+            <md>
+                <mrow xml:id="ch28-erl-eq-6">\alpha\delta - \beta\gamma = 1 \tag{6}</mrow>
+            </md>
+            genügende ganze Zahlen, so ist bekanntlich
+            <md>
+                <mrow>\vartheta_1\left(z, \frac{\gamma+\delta\omega}{\alpha+\beta\omega}\right) = c\sqrt{\alpha+\beta\omega}\;1^{\frac{1}{2}\beta(\alpha+\beta\omega)z^2}\,\vartheta_1\bigl((\alpha+\beta\omega)z, \omega\bigr),</mrow>
+            </md>
+            wo <m>c</m> eine von <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m>, <m>\delta</m> und der Wahl der Quadratwurzel abhängige achte Einheitswurzel bedeutet, deren Bestimmung von Hermite auf die Gauss'schen Summen zurückgeführt ist (<pubtitle>Liouville's Journal</pubtitle>, Serie II. T. III. 1858). Für <m>z = 0</m> ergiebt sich hieraus
+            <md>
+                <mrow>\vartheta_1'\left(0, \frac{\gamma+\delta\omega}{\alpha+\beta\omega}\right) = c(\alpha+\beta\omega)^{\frac{3}{2}}\vartheta_1'(0, \omega),</mrow>
+            </md>
+            also
+            <md>
+                <mrow xml:id="ch28-erl-eq-7">\eta\left(\frac{\gamma+\delta\omega}{\alpha+\beta\omega}\right) = c^{\frac{1}{3}}(\alpha+\beta\omega)^{\frac{1}{2}}\eta(\omega), \tag{7}</mrow>
+            </md>
+            und aus dieser Transformation von <m>\eta(\omega)</m> ist diejenige von <m>\log\eta(\omega)</m> abzuleiten.
+        </p>
+        <p>
+            Der Fall <m>\beta = 0</m> erledigt sich unmittelbar durch die Definitionen <xref ref="ch28-erl-eq-2" text="custom">(2)</xref> und <xref ref="ch28-erl-eq-4" text="custom">(4)</xref> von <m>\eta(\omega)</m>, <m>\log\eta(\omega)</m> und giebt
+            <md>
+                <mrow xml:id="ch28-erl-eq-8">\log\eta(1+\omega) = \log\eta(\omega) + \frac{\pi i}{12}, \tag{8}</mrow>
+            </md>
+            oder allgemeiner, wenn <m>n</m> irgend eine ganze Zahl ist,
+            <md>
+                <mrow xml:id="ch28-erl-eq-9">\log\eta(n+\omega) = \log\eta(\omega) + \frac{n\pi i}{12}. \tag{9}</mrow>
+            </md>
+        </p>
+        <p>
+            Ist aber <m>\beta</m> von Null verschieden, so wird die Grösse <m>\mu = -(\alpha+\beta\omega)^2</m> nirgends negativ, und man kann folglich <m>\log\mu</m> eindeutig so definiren, dass der imaginäre Bestandtheil stets zwischen <m>\pm\pi i</m> bleibt, und folglich conjugirten Werthen von <m>\mu</m> auch conjugirte Werthe von <m>\log\mu</m> entsprechen; dann wird zufolge <xref ref="ch28-erl-eq-7" text="custom">(7)</xref>
+            <md>
+                <mrow xml:id="ch28-erl-eq-10">\log\eta\left(\frac{\gamma+\delta\omega}{\alpha+\beta\omega}\right) = \log\eta(\omega) + \frac{1}{4}\log\left\{-(\alpha+\beta\omega)^2\right\} + (\alpha, \beta, \gamma, \delta)\frac{\pi i}{12}, \tag{10}</mrow>
+            </md>
+            <!-- page 469 (PDF 485) -->
+            wo <m>(\alpha, \beta, \gamma, \delta)</m> eine durch <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m>, <m>\delta</m> vollständig bestimmte <em>ganze</em> Zahl bedeutet, welche dieselbe bleibt, wenn diese vier Zahlen mit <m>(-1)</m> multiplicirt werden. Die vollständige Bestimmung dieser Zahl leistet offenbar noch sehr viel mehr, als die der obigen Einheitswurzel <m>c</m>, und bildet den eigentlichen Gegenstand der folgenden Untersuchung.
+            <!-- PDF 485: a speck beside the full stop after "multiplicirt werden" makes it look like a colon; read as a full stop, since a capital follows. -->
+        </p>
+        <p>
+            Zunächst lässt sich <m>(\alpha, \beta, \gamma, \delta)</m> auf eine nur von <m>\alpha</m>, <m>\beta</m> abhängige Zahl zurückführen. Genügen nämlich die Zahlen <m>\gamma'</m>, <m>\delta'</m> ebenfalls der Bedingung <m>\alpha\delta' - \beta\gamma' = 1</m>, so ist bekanntlich <m>\gamma' = \gamma + n\alpha</m>, <m>\delta' = \delta + n\beta</m>, wo <m>n</m> jede ganze Zahl bedeutet; mithin wird nach <xref ref="ch28-erl-eq-9" text="custom">(9)</xref>
+            <md>
+                <mrow>\log\eta\left(\frac{\gamma'+\delta'\omega}{\alpha+\beta\omega}\right) = \log\eta\left(n + \frac{\gamma+\delta\omega}{\alpha+\beta\omega}\right) = \log\eta\left(\frac{\gamma+\delta\omega}{\alpha+\beta\omega}\right) + \frac{n\pi i}{12},</mrow>
+            </md>
+            und hieraus folgt nach <xref ref="ch28-erl-eq-10" text="custom">(10)</xref>, dass
+            <md>
+                <mrow>(\alpha, \beta, \gamma', \delta') - \frac{\delta'}{\beta} = (\alpha, \beta, \gamma, \delta) - \frac{\delta}{\beta}</mrow>
+            </md>
+            nur von den beiden Zahlen <m>\alpha</m>, <m>\beta</m> abhängt; man kann daher
+            <md>
+                <mrow xml:id="ch28-erl-eq-11">\beta(\alpha, \beta, \gamma, \delta) = \alpha + \delta - 2(\alpha, \beta), \tag{11}</mrow>
+            </md>
+            also
+            <md>
+                <mrow xml:id="ch28-erl-eq-12">\log\eta\left(\frac{\gamma+\delta\omega}{\alpha+\beta\omega}\right) = \log\eta(\omega) + \frac{1}{4}\log\left\{-(\alpha+\beta\omega)^2\right\} + \frac{\alpha+\delta-2(\alpha,\beta)}{12\beta}\pi i \tag{12}</mrow>
+            </md>
+            setzen, wo <m>2(\alpha, \beta)</m> und, wie sich später ergiebt, auch <m>(\alpha, \beta)</m> selbst eine <em>ganze</em>, lediglich von den beiden relativen Primzahlen <m>\alpha</m>, <m>\beta</m> abhängende Zahl bedeutet; zugleich ergiebt sich
+            <md>
+                <mrow xml:id="ch28-erl-eq-13">(-\alpha, -\beta) = -(\alpha, \beta). \tag{13}</mrow>
+            </md>
+            Ersetzt man ferner alle Glieder der Gleichung <xref ref="ch28-erl-eq-12" text="custom">(12)</xref> durch die zugehörigen conjugirten Grössen, so erhält man nach den obigen Bemerkungen
+            <md>
+                <mrow>\log\eta\left(-\frac{\gamma+\delta\omega'}{\alpha+\beta\omega'}\right) = \log\eta(-\omega') + \frac{1}{4}\log\left\{-(\alpha+\beta\omega')^2\right\} - \frac{\alpha+\delta-2(\alpha,\beta)}{12\beta}\pi i,</mrow>
+            </md>
+            und da die linke Seite nach <xref ref="ch28-erl-eq-12" text="custom">(12)</xref> auch in der Form
+            <md>
+                <mrow>\log\eta\left(\frac{-\gamma+\delta(-\omega')}{\alpha-\beta(-\omega')}\right) = \log\eta(-\omega') + \frac{1}{4}\log\left\{-(\alpha+\beta\omega')^2\right\} + \frac{\alpha+\delta-2(\alpha,-\beta)}{12(-\beta)}\pi i</mrow>
+            </md>
+            dargestellt werden kann, so ergiebt sich
+            <md>
+                <mrow xml:id="ch28-erl-eq-14">(\alpha, -\beta) = (\alpha, \beta) \tag{14}</mrow>
+            </md>
+            und zufolge <xref ref="ch28-erl-eq-13" text="custom">(13)</xref> auch
+            <md>
+                <mrow xml:id="ch28-erl-eq-15">(-\alpha, \beta) = -(\alpha, \beta). \tag{15}</mrow>
+            </md>
+        </p>
+        <!-- page 470 (PDF 486) -->
+        <p>
+            Soll ferner der Satz <xref ref="ch28-erl-eq-12" text="custom">(12)</xref> auch noch für den Fall <m>\beta = 0</m>, <m>\alpha = \delta = \pm 1</m> gelten, so ist die Definition des Symbols <m>(\alpha, \beta)</m> durch die Festsetzung
+            <md>
+                <mrow xml:id="ch28-erl-eq-16">(\pm 1, 0) = \pm 1 \tag{16}</mrow>
+            </md>
+            zu vervollständigen, welche auch mit <xref ref="ch28-erl-eq-13" text="custom">(13)</xref>, <xref ref="ch28-erl-eq-14" text="custom">(14)</xref>, <xref ref="ch28-erl-eq-15" text="custom">(15)</xref> harmonirt.
+        </p>
+        <p>
+            Aus <xref ref="ch28-erl-eq-15" text="custom">(15)</xref> folgt <m>(0, \pm 1) = 0</m>; setzt man daher <m>\alpha = 0</m>, <m>\beta = 1</m>, <m>\gamma = -1</m>, <m>\delta = 0</m>, so geht der Satz <xref ref="ch28-erl-eq-12" text="custom">(12)</xref> über in den speciellen Fall der complementären Transformation
+            <md>
+                <mrow xml:id="ch28-erl-eq-17">\log\eta\left(\frac{-1}{\omega}\right) = \log\eta(\omega) + \frac{1}{4}\log(-\omega^2). \tag{17}</mrow>
+            </md>
+            Ersetzt man nun in dem Satze <xref ref="ch28-erl-eq-12" text="custom">(12)</xref> die Grösse <m>\omega</m> durch <m>1 + \omega</m> und durch <m>\frac{-1}{\omega}</m>, und drückt die Grössen
+            <md>
+                <mrow>\log\eta\left(\frac{\gamma+\delta+\delta\omega}{\alpha+\beta+\beta\omega}\right) \quad \text{und} \quad \log\eta\left(\frac{\delta-\gamma\omega}{\beta-\alpha\omega}\right)</mrow>
+            </md>
+            wieder nach dem Satze <xref ref="ch28-erl-eq-12" text="custom">(12)</xref> durch <m>\log\eta(\omega)</m> aus, so erhält man mit Rücksicht auf <xref ref="ch28-erl-eq-8" text="custom">(8)</xref> und <xref ref="ch28-erl-eq-17" text="custom">(17)</xref> leicht die beiden folgenden, für <em>jedes</em> Paar von relativen Primzahlen <m>\alpha</m>, <m>\beta</m> geltenden Sätze
+            <md>
+                <mrow xml:id="ch28-erl-eq-18">(\alpha + \beta, \beta) = (\alpha, \beta) \tag{18}</mrow>
+                <mrow xml:id="ch28-erl-eq-19">2\alpha(\alpha, \beta) + 2\beta(\beta, \alpha) = 1 + \alpha^2 + \beta^2 - 3(\alpha\beta), \tag{19}</mrow>
+            </md>
+            wo <m>(\alpha\beta)</m> den absoluten Werth von <m>\alpha\beta</m> bedeutet. Mit Zuziehung des letzteren Satzes, welcher in naher Beziehung zu dem Reciprocitätssatze in der Theorie der quadratischen Reste steht, kann man der Gleichung <xref ref="ch28-erl-eq-11" text="custom">(11)</xref> auch die Form
+            <md>
+                <mrow xml:id="ch28-erl-eq-20">(\alpha, \beta, \gamma, \delta) = 2\gamma(\alpha, \beta) + 2\delta(\beta, \alpha) - (\alpha\gamma + \beta\delta) \pm 3\alpha\delta \tag{20}</mrow>
+            </md>
+            geben, wo das Vorzeichen <m>\pm</m> so zu wählen ist, dass <m>\pm\alpha\beta</m> der absolute Werth von <m>\alpha\beta</m> wird; hierdurch erscheint die zuerst in <xref ref="ch28-erl-eq-10" text="custom">(10)</xref> auftretende Zahl <m>(\alpha, \beta, \gamma, \delta)</m> wieder in Form einer ganzen Zahl.
+        </p>
+        <p>
+            Es leuchtet nun ein, dass die beiden Sätze <xref ref="ch28-erl-eq-18" text="custom">(18)</xref> und <xref ref="ch28-erl-eq-19" text="custom">(19)</xref> nicht nur die früheren Eigenschaften <xref ref="ch28-erl-eq-13" text="custom">(13)</xref> bis <xref ref="ch28-erl-eq-16" text="custom">(16)</xref> in sich schliessen, sondern auch ausreichen, um in jedem Falle den Werth des Symbols <m>(\alpha, \beta)</m> durch eine Kettenbruch-Entwicklung vollständig und zwar als <em>ganze</em> Zahl zu bestimmen. Dies geht schon aus dem Satze
+            <md>
+                <mrow xml:id="ch28-erl-eq-21">(\alpha, \alpha + \beta) = (\alpha, \beta) - (\beta, \alpha) + \beta - \alpha, \quad \text{wenn } \alpha\beta \geqq 0, \tag{21}</mrow>
+            </md>
+            hervor, welcher leicht aus <xref ref="ch28-erl-eq-18" text="custom">(18)</xref> und <xref ref="ch28-erl-eq-19" text="custom">(19)</xref> abgeleitet wird; und umgekehrt leuchtet ein, dass dieser Satz <xref ref="ch28-erl-eq-21" text="custom">(21)</xref> in Verbindung mit <xref ref="ch28-erl-eq-18" text="custom">(18)</xref>, d. h. mit dem Satze
+            <md>
+                <mrow xml:id="ch28-erl-eq-22">(\alpha', \beta) = (\alpha, \beta), \quad \text{wenn } \alpha' \equiv \alpha\,(\text{mod.}\,\beta), \tag{22}</mrow>
+            </md>
+            ebenfalls die vollständige Bestimmung des Symbols <m>(\alpha, \beta)</m> enthält und
+            <!-- page 471 (PDF 487) -->
+            eine sehr bequeme Berechnung einer Tabelle liefert. Es ist endlich sehr zweckmässig, dem Symbol <m>(\alpha, \beta)</m> auch dann eine bestimmte Bedeutung beizulegen, wenn die ganzen Zahlen <m>\alpha</m>, <m>\beta</m> nicht relative Primzahlen sind, sondern einen beliebigen (positiven) grössten gemeinsamen Theiler <m>p</m> haben; in diesem Falle setzen wir
+            <md>
+                <mrow xml:id="ch28-erl-eq-23">(\alpha, \beta) = p\left(\frac{\alpha}{p}, \frac{\beta}{p}\right), \tag{23}</mrow>
+            </md>
+            weil dann offenbar die beiden Sätze <xref ref="ch28-erl-eq-21" text="custom">(21)</xref>, <xref ref="ch28-erl-eq-22" text="custom">(22)</xref> ungeändert bestehen bleiben, während freilich das erste Glied 1 auf der rechten Seite des Satzes <xref ref="ch28-erl-eq-19" text="custom">(19)</xref> durch <m>p^2</m> zu ersetzen ist; aber in den beiden Sätzen <xref ref="ch28-erl-eq-21" text="custom">(21)</xref>, <xref ref="ch28-erl-eq-22" text="custom">(22)</xref> ist jetzt auch ohne Zuziehung von <xref ref="ch28-erl-eq-23" text="custom">(23)</xref> die vollständige Bestimmung von <m>(\alpha, \beta)</m> enthalten, und sie gelten sogar für den Fall <m>\alpha = \beta = 0</m>, wenn
+            <md>
+                <mrow xml:id="ch28-erl-eq-24">(0, 0) = 0 \tag{24}</mrow>
+            </md>
+            gesetzt wird. Durch diese Erweiterung des Symbols <m>(\alpha, \beta)</m> gelingt es oft, solche Sätze, die sonst in verschiedene Fälle zerfallen würden, in einem einzigen Ausspruch zu vereinigen (vergl. die in <xref ref="ch28-erl-eq-28" text="custom">(28)</xref>, <xref ref="ch28-erl-eq-34" text="custom">(34)</xref> enthaltenen Sätze).
+        </p>
+        <p>
+            Obgleich nun das Symbol <m>(\alpha, \beta)</m> durch die Eigenschaften <xref ref="ch28-erl-eq-21" text="custom">(21)</xref>, <xref ref="ch28-erl-eq-22" text="custom">(22)</xref> für jedes Paar von ganzen rationalen Zahlen <m>\alpha</m>, <m>\beta</m> vollständig bestimmt ist, so würde es doch schwer sein, aus ihnen einen allgemeinen Ausdruck für dasselbe abzuleiten. Mit Hülfe der von Riemann in dem zweiten Fragmente angewandten Methode gelingt es aber, einen solchen Ausdruck in Form einer endlichen Summe aufzustellen. Diese Methode besteht in der Untersuchung des Verhaltens der Modulfunctionen, wenn <m>\omega = x + yi</m> sich einem rationalen, in den kleinsten Zahlen ausgedrückten Bruche <m>\frac{-\alpha}{\beta}</m> annähert. Geschieht diese Annäherung in der Weise, dass <m>\alpha + \beta x</m> unendlich klein von höherer Ordnung wird als <m>\sqrt{y}</m>, so wird die Ordinate der in dem Satze <xref ref="ch28-erl-eq-12" text="custom">(12)</xref> auftretenden Grösse
+            <md>
+                <mrow>\omega_1 = \frac{\gamma+\delta\omega}{\alpha+\beta\omega} = \frac{\delta}{\beta} - \frac{1}{\beta(\alpha+\beta\omega)}</mrow>
+            </md>
+            positiv unendlich gross, mithin nach <xref ref="ch28-erl-eq-4" text="custom">(4)</xref>
+            <md>
+                <mrow>\log\eta(\omega_1) - \frac{\omega_1\pi i}{12} = 0,</mrow>
+            </md>
+            also
+            <md>
+                <mrow>\log\eta(\omega) + \frac{\pi i}{12\beta(\alpha+\beta\omega)} + \frac{1}{4}\log\left\{-(\alpha+\beta\omega)^2\right\} = \frac{2(\alpha, \beta) - \alpha}{12\beta}\pi i;</mrow>
+            </md>
+            ersetzt man, um sich der Bezeichnung von Riemann zu nähern, <m>\alpha</m>, <m>\beta</m> durch <m>-m</m>, <m>n</m>, so kann man diesen Satz so aussprechen: nähert sich
+            <!-- page 472 (PDF 488) -->
+            die Variable <m>\omega = x + yi</m> dem <em>irreducibelen</em> Bruche <m>m : n</m> so an, dass <m>nx - m</m> von höherer Ordnung unendlich klein wird als <m>\sqrt{y}</m>, so wird zuletzt
+            <md>
+                <mrow xml:id="ch28-erl-eq-25">\log\eta(\omega) + \frac{\pi i}{12n(n\omega - m)} + \frac{1}{4}\log\left\{-(n\omega - m)^2\right\} = \frac{m - 2(m, n)}{12n}\pi i. \tag{25}</mrow>
+            </md>
+        </p>
+        <p>
+            Unterwirft man aber die Annäherung der schärferen Bedingung, dass <m>nx - m</m> von höherer Ordnung unendlich klein wird als <m>y^2</m>, so verschwinden gleichzeitig die imaginären Bestandtheile des zweiten und dritten Gliedes links, und folglich ergiebt sich durch Subtraction der conjugirten Grössen der <term>Annäherungssatz</term>
+            <md>
+                <mrow xml:id="ch28-erl-eq-26">\log\eta(\omega) - \log\eta(-\omega') = \frac{m - 2(m, n)}{6n}\pi i, \tag{26}</mrow>
+            </md>
+            welcher zufolge der obigen Erweiterung des Symbols <m>(m, n)</m> auch dann gilt, wenn die ganzen Zahlen <m>m</m>, <m>n</m> irgend welchen <em>gemeinsamen Theiler</em> haben.
+        </p>
+        <p>
+            Bevor wir denselben benutzen, um unsere Aufgabe zu lösen, bemerken wir noch Folgendes. Sind <m>a</m>, <m>\partial</m> positive ganze Zahlen und <m>c</m> eine beliebige ganze Zahl, und genügt die Annäherung von <m>\omega</m> an ihren rationalen Grenzwerth der letzten, schärferen Bedingung, so gilt dasselbe offenbar auch für die Annäherung der Grösse
+            <md>
+                <mrow>\frac{c + \partial\omega}{a} \text{ an den Werth } \frac{cn + \partial m}{an},</mrow>
+            </md>
+            und folglich wird gleichzeitig mit <xref ref="ch28-erl-eq-26" text="custom">(26)</xref> auch die Annäherung
+            <md>
+                <mrow>\log\eta\left(\frac{c + \partial\omega}{a}\right) - \log\eta\left(-\frac{c + \partial\omega'}{a}\right) = \frac{cn + \partial m - 2(cn + \partial m, an)}{6an}\pi i</mrow>
+            </md>
+            eintreten. Nun besteht, wenn <m>p</m> eine <em>Primzahl</em> ist, der aus der Transformation <m>p</m>ter Ordnung oder aus <xref ref="ch28-erl-eq-2" text="custom">(2)</xref> leicht abzuleitende Satz
+            <md>
+                <mrow xml:id="ch28-erl-eq-27">\log\eta(p\omega) + \sum \log\eta\left(\frac{s + \omega}{p}\right) = \frac{(p-1)\pi i}{24} + (p+1)\log\eta(\omega), \tag{27}</mrow>
+            </md>
+            wo <m>s</m> in der Summe die <m>p</m> Zahlen <m>0, 1, 2 \ldots (p-1)</m> zu durchlaufen hat; zieht man hiervon die durch den Uebergang zu den conjugirten Grössen entstehende Gleichung ab, so ergiebt sich durch die Grenzannäherung der Satz
+            <md>
+                <mrow xml:id="ch28-erl-eq-28">p(pm, n) + \sum (m + ns, np) = p(p+1)(m, n), \tag{28}</mrow>
+            </md>
+            wo <m>s</m> ein beliebiges vollständiges Restsystem (mod. <m>p</m>) durchlaufen muss. Aus dem Satze <xref ref="ch28-erl-eq-27" text="custom">(27)</xref> lassen sich auf verschiedene Weise allgemeinere Sätze ableiten, die für beliebige zusammengesetzte Zahlen <m>p</m> gelten, und aus jedem dieser Sätze entspringt wieder ein ähnlicher Satz über
+            <!-- page 473 (PDF 489) -->
+            das Symbol <m>(m, n)</m>; doch dürfen wir auf diese, an sich sehr interessanten Eigenschaften der Function <m>\log\eta(\omega)</m> und des Symbols <m>(m, n)</m> hier nicht eingehen.
+        </p>
+        <p>
+            Indem wir uns nun unserer Aufgabe zuwenden, benutzen wir die aus <xref ref="ch28-erl-eq-2" text="custom">(2)</xref> und <xref ref="ch28-erl-eq-4" text="custom">(4)</xref> folgende Darstellung
+            <md>
+                <mrow xml:id="ch28-erl-eq-29">\log\eta(\omega) = \frac{\omega\pi i}{12} + \sum \log(1 - 1^{\omega\nu}), \tag{29}</mrow>
+            </md>
+            wo <m>\nu</m> alle natürlichen Zahlen durchläuft, und die Logarithmen rechts zugleich mit <m>1^\omega</m> verschwinden; es wird daher
+            <md>
+                <mrow>\log(1 - 1^{\omega\nu}) = -\sum \frac{1^{\omega\nu\mu}}{\mu},</mrow>
+            </md>
+            wo auch <m>\mu</m> alle natürlichen Zahlen durchläuft, und wenn man die Summation nach <m>\nu</m> ausführt, so erhält man die Umformung von Jacobi (<pubtitle>Fund. nova</pubtitle> §. 39)
+            <md>
+                <mrow xml:id="ch28-erl-eq-30">\log\eta(\omega) = \frac{\omega\pi i}{12} - \sum \frac{1}{\mu}\cdot\frac{1^{\omega\mu}}{1 - 1^{\omega\mu}}, \tag{30}</mrow>
+            </md>
+            mithin
+            <md>
+                <mrow>\log\eta(\omega) - \log\eta(-\omega') = \frac{(\omega + \omega')\pi i}{12} - \sum \frac{a_\mu}{\mu},</mrow>
+            </md>
+            wo zur Abkürzung
+            <md>
+                <mrow>a_\mu = \frac{1}{1 - 1^{\omega\mu}} - \frac{1}{1 - 1^{-\omega'\mu}}</mrow>
+            </md>
+            gesetzt ist.
+        </p>
+        <p>
+            Jetzt lassen wir die positive Ordinate <m>y</m> der Grösse <m>\omega = x + yi</m> unendlich klein werden, während die Abscisse <m>x</m> von vornherein den <em>constanten rationalen</em> Werth <m>m : n</m> besitzen soll, wodurch die obige, schärfere Bedingung offenbar erfüllt ist. Die ganzen Zahlen <m>m</m>, <m>n</m> dürfen im Folgenden einen beliebigen gemeinsamen Theiler haben, doch nehmen wir den Nenner <m>n</m> als <em>positiv</em> an. Setzen wir zur Abkürzung
+            <md>
+                <mrow>1^x = 1^{\frac{m}{n}} = e^{\frac{2m\pi i}{n}} = \theta; \quad 1^{yi} = e^{-2\pi y} = r,</mrow>
+            </md>
+            so genügt die Constante <m>\theta</m> der Bedingung <m>\theta^n = 1</m>, und <m>r</m> bedeutet einen variablen positiven echten Bruch, der wachsend sich dem Werthe 1 annähert; zugleich ist
+            <md>
+                <mrow>a_\mu = \frac{1}{1 - \theta^\mu r^\mu} - \frac{1}{1 - \theta^{-\mu} r^\mu},</mrow>
+            </md>
+            und es handelt sich um die Bestimmung des Grenzwerthes von
+            <md>
+                <mrow>\log\eta(\omega) - \log\eta(-\omega') = \frac{m\pi i}{6n} - \sum \frac{a_\mu}{\mu}.</mrow>
+            </md>
+        </p>
+        <!-- page 474 (PDF 490) -->
+        <p>
+            Durch Vereinigung von je zwei Zählern <m>a_\mu</m>, welche den Zahlen <m>\mu = sn + \nu</m> und <m>\mu = (s+1)n - \nu</m> entsprechen, wo <m>0 \lt \nu \lt \frac{1}{2}n</m>, ergiebt sich nun leicht, dass der absolute Betrag der Summe
+            <md>
+                <mrow>A_\mu = a_1 + a_2 + \cdots + a_\mu</mrow>
+            </md>
+            für alle Werthe von <m>r</m> einschliesslich <m>r = 1</m> unterhalb einer von <m>r</m> und <m>\mu</m> unabhängigen, endlichen Constanten bleibt, und hieraus folgt nach einem allgemeinen Satze<fn xml:id="ch28-fn-1">Dirichlet, <pubtitle>Vorlesungen über Zahlentheorie</pubtitle>, Aufl. 2. §. 143.</fn>, dass die Reihe
+            <md>
+                <mrow>\sum \frac{a_\mu}{\mu} = \sum A_\mu\left(\frac{1}{\mu} - \frac{1}{\mu+1}\right),</mrow>
+            </md>
+            wenn ihre Glieder nach <em>wachsenden</em> <m>\mu</m> geordnet werden, auch noch für <m>r = 1</m> convergirt und an dieser Stelle stetig ist; mit Rücksicht auf den Satz <xref ref="ch28-erl-eq-26" text="custom">(26)</xref> ergiebt sich daher
+            <md>
+                <mrow>\frac{(m, n)\pi i}{3n} = \sum \frac{b_\mu}{\mu},</mrow>
+            </md>
+            wo
+            <md>
+                <mrow>b_\mu = \lim a_\mu = 0 \text{ oder } = \frac{1}{1 - \theta^\mu} - \frac{1}{1 - \theta^{-\mu}},</mrow>
+            </md>
+            je nachdem <m>\theta^\mu = 1</m> ist oder nicht; durch Anwendung der Transformation
+            <md>
+                <mrow>\frac{1}{1 - \theta^\mu} = -\frac{1}{n}\sum \sigma\theta^{\mu\sigma},</mrow>
+            </md>
+            wo <m>\sigma</m> die Werthe <m>1, 2 \ldots (n-1)</m> durchläuft, erhält man aber die für <em>alle</em> <m>\mu</m> geltende Darstellung
+            <md>
+                <mrow>b_\mu = \frac{1}{n}\sum \sigma(\theta^{-\mu\sigma} - \theta^{\mu\sigma}),</mrow>
+            </md>
+            aus welcher sich die Summe unserer unendlichen Reihe auch ohne Benutzung bestimmter Integrale sehr leicht ergiebt.
+        </p>
+        <p>
+            Ist <m>z</m> irgend ein reeller Werth, so wollen wir den von <m>z</m> um eine ganze Zahl abstehenden, zwischen <m>\pm\frac{1}{2}</m> liegenden Werth der Deutlichkeit halber nicht mit <m>(z)</m>, sondern mit <m>\dpar{z}</m> bezeichnen; für solche Werthe von <m>z</m> aber, welche in der Mitte zwischen zwei ganzen Zahlen liegen, soll nach Riemann (S. 242<!-- XREF: ch12, Art. 6, page 242 (PDF 258), the definition of the function (x) --> und <xref ref="ch28-p-bracket" text="custom">457</xref>) die hier unstetige periodische Function <m>\dpar{z} = 0</m>, also gleich dem arithmetischen Mittel aus den beiden unendlich nahe benachbarten Werthen <m>\dpar{z + 0} = -\frac{1}{2}</m> und <m>\dpar{z - 0} = +\frac{1}{2}</m> gesetzt werden. Nach einem sehr bekannten
+            <!-- page 475 (PDF 491) -->
+            Satze aus der Theorie der trigonometrischen Reihen, der sich auch unmittelbar aus der Logarithmen-Reihe ergiebt, gilt dann stets die Darstellung
+            <md>
+                <mrow>2\pi i\dpar{z} = \sum \frac{(-1)^\mu(1^{-z\mu} - 1^{z\mu})}{\mu},</mrow>
+            </md>
+            wo <m>\mu</m> die natürlichen Zahlen wachsend durchläuft, also auch
+            <md>
+                <mrow xml:id="ch28-erl-eq-31">2\pi i\dpar{z - \frac{1}{2}} = \sum \frac{1^{-z\mu} - 1^{z\mu}}{\mu}. \tag{31}</mrow>
+            </md>
+            Hieraus folgt
+            <md>
+                <mrow>\sum \frac{\theta^{-\mu\sigma} - \theta^{\mu\sigma}}{\mu} = 2\pi i\dpar{\frac{\sigma m}{n} - \frac{1}{2}},</mrow>
+            </md>
+            mithin
+            <md>
+                <mrow>\frac{(m, n)}{6n} = \sum \frac{\sigma}{n}\dpar{\frac{\sigma m}{n} - \frac{1}{2}};</mrow>
+            </md>
+            da aber, wie sich durch Verwandlung von <m>\sigma</m> in <m>n - \sigma</m> ergiebt,
+            <md>
+                <mrow>\frac{1}{2}\sum \dpar{\frac{\sigma m}{n} - \frac{1}{2}} = 0</mrow>
+            </md>
+            ist, so erhält man hieraus leicht durch Subtraction den folgenden Ausdruck
+            <md>
+                <mrow xml:id="ch28-erl-eq-32">(m, n) = 6n\sum \dpar{\frac{s}{n} - \frac{1}{2}}\dpar{\frac{ms}{n} - \frac{1}{2}}, \tag{32}</mrow>
+            </md>
+            wo <m>n</m> positiv angenommen ist, und <m>s</m> ein beliebiges vollständiges Restsystem (mod. <m>n</m>) durchläuft. Dieser Ausdruck für das Symbol <m>(m, n)</m> in Form einer endlichen Summe gestattet noch manche Umformungen und Vereinfachungen, auf welche wir unten noch näher eingehen wollen. Dass derselbe auch dann gilt, wenn die Zahlen <m>m</m>, <m>n</m> einen beliebigen (positiven) gemeinschaftlichen Theiler <m>p</m> haben, lässt sich mit Rücksicht auf <xref ref="ch28-erl-eq-23" text="custom">(23)</xref> nachträglich mit Hülfe des auch sonst wichtigen Satzes
+            <md>
+                <mrow xml:id="ch28-erl-eq-33">\sum \dpar{\frac{x + p'}{p} - \frac{1}{2}} = \dpar{x - \frac{1}{2}} \tag{33}</mrow>
+            </md>
+            leicht bestätigen, in welchem <m>x</m> eine beliebige reelle Zahl bedeutet und <m>p'</m> ein vollständiges Restsystem (mod. <m>p</m>) durchläuft.
+        </p>
+        <p>
+            Machen wir jetzt die Voraussetzung, dass <m>m</m>, <m>n</m> <em>relative Primzahlen</em> sind, und setzen wir zur Abkürzung
+            <md>
+                <mrow>B = \frac{\pi i}{24n(n\omega - m)}, \quad C = \frac{1}{4}\log\left\{-(n\omega - m)^2\right\},</mrow>
+                <mrow>\mu = \frac{1 - (-1)^m}{2}, \quad \nu = \frac{1 - (-1)^n}{2},</mrow>
+            </md>
+            so ist <m>(1 - \mu)(1 - \nu) = 0</m>, <m>m \equiv \mu</m>, <m>n \equiv \nu</m> (mod. 2), und aus dem Annäherungs-Satze <xref ref="ch28-erl-eq-25" text="custom">(25)</xref>
+            <md>
+                <mrow>\log\eta(\omega) = \frac{m - 2(m, n)}{12n}\pi i - 2B - C</mrow>
+            </md>
+            <!-- page 476 (PDF 492) -->
+            folgt gleichzeitig<fn xml:id="ch28-corrected-2">The original prints <m>+ \frac{\nu}{2}\log 2</m>, an apparent misprint for <m>- \frac{\nu}{2}\log 2</m>. For odd <m>n</m>, applying <xref ref="ch28-erl-eq-25" text="custom">(25)</xref> to <m>2\omega</m> near <m>2m/n</m> replaces <m>C</m> by <m>C + \frac{1}{2}\log 2</m>; and the term <m>(\mu + 2\nu - 2)(12B - 2\log 2)</m> of <m>\log k</m> in <xref ref="ch28-erl-eq-35" text="custom">(35)</xref> follows from this line only with the minus sign.</fn>
+            <md>
+                <mrow>\log\eta(2\omega) \amp = \frac{m - (2m, n)}{6n}\pi i - (4 - 3\nu)B - C - \frac{\nu}{2}\log 2</mrow>
+                <mrow>\log\eta\left(\frac{\omega}{2}\right) \amp = \frac{m - 2(m, 2n)}{24n}\pi i - (4 - 3\mu)B - C + \frac{1 - \mu}{2}\log 2</mrow>
+                <mrow>\log\eta\left(\frac{1+\omega}{2}\right) \amp = \frac{m + n - 2(m + n, 2n)}{24n}\pi i + (2 - 3\mu - 3\nu)B - C + \frac{\mu + \nu - 1}{2}\log 2;</mrow>
+            </md>
+            die hier auftretenden Symbole sind zufolge <xref ref="ch28-erl-eq-28" text="custom">(28)</xref> durch die stets geltende Relation
+            <md>
+                <mrow xml:id="ch28-erl-eq-34">2(2m, n) + (m, 2n) + (m + n, 2n) = 6(m, n) \tag{34}</mrow>
+            </md>
+            mit einander verbunden. Gleichzeitig ergeben sich hieraus zufolge <xref ref="ch28-erl-eq-5" text="custom">(5)</xref> die Annäherungen
+            <md>
+                <mrow xml:id="ch28-erl-eq-35">\begin{aligned} \log k \amp = \frac{3m + 2(m + n, 2n) - 4(2m, n)}{6n}\pi i + (\mu + 2\nu - 2)(12B - 2\log 2) \\ \log k' \amp = \frac{(m + n, 2n) - (m, 2n)}{3n}\pi i + (2\mu + \nu - 2)(12B - 2\log 2) \\ \log\frac{2K}{\pi} \amp = \frac{(m, n) - (m + n, 2n)}{3n}\pi i + (1 - \mu - \nu)(12B - 2\log 2) - 2C. \end{aligned} \tag{35}</mrow>
+            </md>
+        </p>
+        <p>
+            Die Vergleichung dieser Sätze mit den acht Formeln des zweiten Fragmentes ergiebt, dass Riemann auf die Bestimmung der unendlich grossen <em>reellen</em> Bestandtheile, welche in den Gliedern mit <m>B</m>, <m>C</m> enthalten sind, weniger Werth gelegt hat; sie sind zum Theil ungenau dargestellt, zum Theil ganz weggelassen. Auch in den <em>imaginären</em> Bestandtheilen fanden sich (bei der dritten, vierten und fünften Formel) einige kleine Versehen, die sich aber ohne Zwang schon in der ersten Auflage berichtigen liessen, während die reellen Theile auch jetzt ungeändert abgedruckt werden. Dass die Riemann'schen Formeln in den imaginären Bestandtheilen mit den vorstehenden Sätzen <xref ref="ch28-erl-eq-35" text="custom">(35)</xref> übereinstimmen, ist nicht überall auf den ersten Blick zu erkennen, und es würde zu weit führen, diese Uebereinstimmung hier vollständig nachzuweisen; doch wollen wir, weil der Gegenstand wichtig genug ist, zur Erleichterung noch folgende Bemerkungen hinzufügen.
+        </p>
+        <p>
+            Unter dem <term>Nenner</term> einer rationalen Zahl <m>x</m> verstehen wir immer die kleinste positive ganze Zahl <m>n</m>, für welche das Product <m>nx</m> ebenfalls eine ganze Zahl <m>m</m> wird, und diese nennen wir den <term>Zähler</term> von <m>x</m>. Es giebt dann immer unendlich viele Zahlen <m>x'</m>, welche denselben Nenner <m>n</m> haben, und deren Zähler <m>m'</m> der Congruenz <m>mm' \equiv 1</m> (mod. <m>n</m>) genügen, und jede solche Zahl <m>x'</m> soll ein <term>Gefährte</term> (<term>socius</term>) von <m>x</m> heissen (vergl. Art. 77 der <pubtitle>Disqu. Arithm.</pubtitle>). Nennt man zwei Zahlen <m>x</m>, <m>y</m> schlechthin <term>congruent</term>, wenn ihre Differenz eine ganze Zahl ist,
+            <!-- page 477 (PDF 493) -->
+            und bezeichnet dies durch <m>x \equiv y</m>, so entspricht jeder Classe von congruenten Zahlen <m>x</m> eine und nur eine Classe von Zahlen <m>x'</m>, und wenn <m>p</m> eine ganze Zahl und zwar relative Primzahl zu <m>n</m> bedeutet, so ist <m>p(px')' \equiv x</m>. Setzen wir nun zur Abkürzung<fn xml:id="ch28-corrected-3">The original prints <m>\frac{(m, n)}{u}</m>, an apparent misprint for <m>\frac{(m, n)}{n}</m>. By <xref ref="ch28-erl-eq-32" text="custom">(32)</xref>, <m>(m, n) = 6n\sum</m> of the same products, so the fraction equal to <m>6\sum</m> must have denominator <m>n</m>.</fn>
+            <md>
+                <mrow xml:id="ch28-erl-eq-36">D(x) = \frac{(m, n)}{n} = 6\sum \dpar{\frac{s}{n} - \frac{1}{2}}\dpar{\frac{ms}{n} - \frac{1}{2}}, \tag{36}</mrow>
+            </md>
+            so hat diese Function, wie sich aus dem vorstehenden Ausdrucke, oder auch aus <xref ref="ch28-erl-eq-18" text="custom">(18)</xref>, <xref ref="ch28-erl-eq-15" text="custom">(15)</xref>, <xref ref="ch28-erl-eq-12" text="custom">(12)</xref>, <xref ref="ch28-erl-eq-34" text="custom">(34)</xref> leicht ergiebt, die Eigenschaften
+            <md>
+                <mrow xml:id="ch28-erl-eq-37">\begin{aligned} \amp D(x) = D(x + 1) = -D(-x) = D(x'), \\ \amp D(2x) + D\left(\frac{x}{2}\right) + D\left(\frac{x + 1}{2}\right) = 3D(x). \end{aligned} \tag{37}</mrow>
+            </md>
+        </p>
+        <p>
+            Ersetzt man die in den Riemann'schen Formeln bisweilen benutzte Function <m>E(x)</m>, welche die grösste in <m>x</m> enthaltene ganze Zahl bedeutet, durch den Ausdruck
+            <md>
+                <mrow xml:id="ch28-erl-eq-38">E(x) = x - \frac{1}{2} - \dpar{x - \frac{1}{2}}, \tag{38}</mrow>
+            </md>
+            in welchem nur, wenn <m>x</m> selbst eine ganze Zahl ist, statt <m>E(x)</m> wieder das arithmetische Mittel <m>x - \frac{1}{2}</m> aus <m>E(x + 0)</m> und <m>E(x - 0)</m> zu nehmen ist, so treten in den meisten dieser Formeln zuletzt nur noch Functionen von der Form
+            <md>
+                <mrow xml:id="ch28-erl-eq-39">R(x) = \sum \dpar{\nu x}, \quad S(x) = \sum \dpar{\nu x - \frac{1}{2}} \tag{39}</mrow>
+            </md>
+            auf, wo die Summationen sich auf alle diejenigen, nicht negativen ganzen Zahlen <m>\nu</m> beziehen, welche kleiner als der halbe Nenner von <m>x</m> sind; diese Functionen haben die Eigenschaften
+            <md>
+                <mrow xml:id="ch28-erl-eq-40">\begin{aligned} R(x) \amp = R(x + 1) = -R(-x) \\ S(x) \amp = S(x + 1) = -S(-x) \\ R(x) - S(x) \amp = R(x') - S(x') = \frac{1}{2}h, \end{aligned} \tag{40}</mrow>
+            </md>
+            wo <m>h</m> den Ueberschuss der Anzahl der positiven Glieder <m>\dpar{\nu x}</m> über die der negativen bedeutet, und stehen in folgenden Beziehungen zu der Function <m>D(x)</m>. Allgemein ist nach <xref ref="ch28-erl-eq-36" text="custom">(36)</xref>
+            <md>
+                <mrow xml:id="ch28-erl-eq-41">6S(x') = D(2x) - 2D(x). \tag{41}</mrow>
+            </md>
+        </p>
+        <p>
+            Hat die Zahl <m>x</m> einen <em>geraden</em> Nenner <m>n</m>, so ist
+            <md>
+                <mrow xml:id="ch28-erl-eq-42">\begin{aligned} \amp R(x) = -S(x) = \frac{1}{4}h = \frac{1}{3}D(x) - \frac{1}{6}D(2x), \\ \amp R\left(\frac{x}{2}\right) + R\left(\frac{x + 1}{2}\right) = 2R(x). \end{aligned} \tag{42}</mrow>
+            </md>
+        </p>
+        <!-- page 478 (PDF 494) -->
+        <p>
+            Hat aber die Zahl <m>x</m> einen <em>ungeraden</em> Nenner <m>n</m>, so zerfallen die Zahlen <m>y</m>, welche der Bedingung <m>2y \equiv x</m> genügen, also <m>\equiv \frac{1}{2}x</m> oder <m>\equiv \frac{1}{2}(x + 1)</m> sind, in zwei Classen von Zahlen, von denen diejenigen, welche denselben Nenner <m>n</m> haben, mit <m>x_1</m>, die übrigen mit <m>x_2</m> bezeichnet werden sollen; die letzteren haben den Nenner <m>2n</m>. Dann ist
+            <md>
+                <mrow xml:id="ch28-erl-eq-43">R(x_2) = R(x) - S(x) = 2R(x) - S(2x) \tag{43}</mrow>
+            </md>
+            und
+            <md>
+                <mrow xml:id="ch28-erl-eq-44">\begin{aligned} D(x) \amp = 6R(x_2) - 4R(x) - 4R(x') \\ D(2x) \amp = 6R(x_2) - 8R(x) - 2R(x') \\ D(x_1) \amp = 6R(x_2) - 2R(x) - 8R(x') \\ D(x_2) \amp = 6R(x_2) - 2R(x) - 2R(x'), \end{aligned} \tag{44}</mrow>
+            </md>
+            wodurch wieder die obige Bedingung
+            <md>
+                <mrow xml:id="ch28-erl-eq-45">D(2x) + D(x_1) + D(x_2) = 3D(x) \tag{45}</mrow>
+            </md>
+            erfüllt wird. Die Uebereinstimmung der drei ersten Darstellungen in <xref ref="ch28-erl-eq-44" text="custom">(44)</xref> ergiebt sich aus den früheren Eigenschaften von <m>R(x)</m> mit Rücksicht auf die Beziehungen
+            <md>
+                <mrow>x_1 \equiv x_2 + \frac{1}{2} \equiv (2x')'; \quad \left(x + \frac{1}{2}\right)' \equiv (4x)' + \frac{1}{2}; \quad (x_2)' \equiv (x')_2;</mrow>
+            </md>
+            und umgekehrt ist
+            <md>
+                <mrow xml:id="ch28-erl-eq-46">\begin{aligned} 6R(x) \amp = 3D(x) - 2D(2x) - D(x_1) \amp \amp = D(x_2) - D(2x) \\ 6R(x') \amp = 3D(x) - D(2x) - 2D(x_1) \amp \amp = D(x_2) - D(x_1) \\ 6R(x_2) \amp = 5D(x) - 2D(2x) - 2D(x_1) \amp \amp = 2D(x_2) - D(x). \end{aligned} \tag{46}</mrow>
+            </md>
+            Die Herleitung dieser und zahlreicher anderer Relationen, welche alle in naher Beziehung zu der Theorie der quadratischen Reste stehen, müssen wir uns aber für eine andere Gelegenheit versparen.
+        </p>
+        <!-- Original: a short centred rule ends the entry. -->
+    </section>
 </chapter>

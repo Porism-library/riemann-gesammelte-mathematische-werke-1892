@@ -10,6 +10,7 @@
         <macros>
             \newcommand{\Rseq}[3]{\overset{#1}{\underset{#2}{#3}}}
             \newcommand{\conjeq}{\mathrel{=\mkern-9.5mu\vert\mkern4.5mu}}
+            \newcommand{\dpar}[1]{\left(\mkern-4mu\left(#1\right)\mkern-4mu\right)}
         </macros>
     </docinfo>
 
