@@ -15,3 +15,12 @@ The places in the scan these rules were read from are pictured in the catalog: `
 - **ϑ / θ**: The theta function is always set with the script form ϑ (open loop, with a tail curling to the right); no upright θ was seen in the 1892 volume. Write \vartheta. Write: `\vartheta`. (see PDF 229)
 - **ε (lunate)**: Epsilon is the rounded, open form ε (as in ε_ν π i on PDF 229); write \varepsilon. The set-membership sign ∈ does not occur. Write: `\varepsilon`. (see PDF 229)
 - **Π (Gamma function)**: Π(s) is Gauss's factorial function, Π(s) = Γ(s+1), not a product; keep Π as printed (\Pi) and do not convert to Γ. Write: `\Pi(s)`. (see PDF 161, 162)
+- **Non-strict inequalities in other printed forms**: The sign also appears as "<" with one or two bars *above* it (PDF 27, 42, 47, 48) and as ">" with a single bar *below* (PDF 48, "π_1 > p_1 ≥ 0", next to a double-barred-above "<" in the same line). All of them mean "not greater / not less than". Whatever the number or position of the bars, write `\leqq` and `\geqq`; never `\leq`, `\geq`. (see PDF 48)
+- **Variant Greek letters**: Write them as printed: ϱ `\varrho`, ϰ `\varkappa`, φ `\varphi` (and ε `\varepsilon`, ϑ `\vartheta` above). (see PDF 42, 48)
+- **Lower primes**: A letter with one to three commas set as a subscript (O_, X_, ds_, ξ_) is a lower prime. Write `X_{\prime}`, `X_{\prime\prime}`, `X_{\prime\prime\prime}`. (see PDF 29)
+
+## Text
+
+- **Spaced type (Sperrsatz)**: A spaced personal name (Gauss, Riemann, ...) is plain text. A spaced common word, set for stress, is `em`. A spaced block head ("Lehrsatz", "Anm.") is absorbed into the theorem-like block. (see PDF 22, 24)
+- **Editors' Anmerkungen**: Each editors' note at the end of an entry is a `paragraphs` titled "(n)", with `xml:id` `chN-anm-n`, inside a section for the Anmerkungen. The mark in the text is `<xref ref="chN-anm-n" text="custom">(n)</xref>`; a mark on a heading moves to the start of the block's first paragraph. The note's "(zu Seite N.)" is an `xref` to the article printed on that page, with custom text "Seite N". (see PDF 62-64)
+- **Rows of asterisks** between groups of articles: an XML comment only (`<!-- Original: three asterisks ... -->`, saying what they separate), until the book chooses a visible mark. (see PDF 23, 45)
