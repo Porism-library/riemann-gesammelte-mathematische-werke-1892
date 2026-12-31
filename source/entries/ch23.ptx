@@ -34,7 +34,7 @@
             ove si faccia uso delle proprietà caratteristiche esposte nella memoria [<xref ref="ch4" text="custom">Beiträge zur Theorie der durch die Gauss'sche Reihe <m>F(\alpha, \beta, \gamma, x)</m> darstellbaren Functionen</xref>].
         </p>
         <p>
-            Infatti, poichè per <m>x</m> infinitesimo <m>\frac{P}{Q} - \frac{p_m}{q_m}</m> divieni<!-- As printed: "divieni"; "diviene" is meant. --> infinitesimo dell' ordine <m>m</m> e <m>Qq_m</m> dell' ordine <m>\alpha</m>, l'espressione <m>q_m P - p_m Q</m> diviene infinitesima dell' ordine <m>m + \alpha</m>, e si dimostra facilmente, che questa espressione ha tutte le proprietà caratteristiche di una funzione sviluppabile in serie ipergeometrica in modo che si abbia
+            Infatti, poichè per <m>x</m> infinitesimo <m>\frac{P}{Q} - \frac{p_m}{q_m}</m> diviene<fn xml:id="ch23-corrected-1">The original prints <q>divieni</q>, an apparent typo for <q>diviene</q>.</fn>infinitesimo dell' ordine <m>m</m> e <m>Qq_m</m> dell' ordine <m>\alpha</m>, l'espressione <m>q_m P - p_m Q</m> diviene infinitesima dell' ordine <m>m + \alpha</m>, e si dimostra facilmente, che questa espressione ha tutte le proprietà caratteristiche di una funzione sviluppabile in serie ipergeometrica in modo che si abbia
             <!-- Original: (1), one label for the three lines -->
             <md xml:id="ch23-eq-1" number="yes">
                 \begin{aligned}
@@ -199,9 +199,7 @@
                 <mrow>-\frac{f''(\sigma)}{2} = \frac{1}{\sigma(1 - \sigma)} = \frac{1}{\sigma^2 \sqrt{1 - x}}</mrow>
                 <mrow>\varphi(\sigma) = \sigma^{a + b} (1 - x)^{\frac{b + c}{2}}.</mrow>
             </md>
-        </p>
-        <!-- page 430 (PDF 446) -->
-        <p>
+            <!-- page 430 (PDF 446) -->
             Es ist demnach der asymptotische Werth von <m>\int\limits_0^1 e^{nf(s)} \varphi(s)\, ds</m> gleich
             <md>
                 <mrow>\frac{\sqrt{\pi}}{\sqrt{n}} \left(\frac{1}{1 + \sqrt{1 - x}}\right)^{2n + a + b + 1} (1 - x)^{\frac{b + c}{2} + \frac{1}{4}}.</mrow>
