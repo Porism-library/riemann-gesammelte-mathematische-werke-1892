@@ -1,0 +1,31 @@
+entry: ch26
+decisions:
+  - pdf_page: 457
+    where: "paragraph 'dass sie jeden beliebigen ...', sentence 'Da die Flächen S und F gleich vielfach zusammenhängend ...'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: '<m>F</m>'
+    corrected: '<m>T</m>'
+    prints: '$F$'
+    means: '$T$'
+    reason: 'The surface conformally mapped from $S$ is called $T$ in the sentence before, and the same sentence goes on with "so hat $T$ in seinem Innern"; no surface $F$ occurs in the entry.'
+    note: "the page clearly prints F; the only surface compared with S here is T, named just before and in the same sentence, and nothing else depends on F"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 459
+    where: "display (6), last denominator"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: '\frac{d^2 y''_1}{d\zeta''^2_1}'
+    corrected: '\frac{d^2 y''_1}{d\zeta''^2}'
+    prints: '$d\zeta''^2_1$ in the last denominator'
+    means: '$d\zeta''^2$'
+    reason: 'The last member of (6) is the right side of [[ch26-eq-5]], where $y''_1$ is differentiated twice with respect to $\zeta''$; no variable $\zeta''_1$ is defined anywhere.'
+    note: "the page prints a subscript 1 under ζ′ in the last denominator (seen at 150 dpi here; the transcriber confirmed it at 600 dpi). (6) repeats (5) on its right, and (5) has dζ′²; nothing later uses ζ′₁"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+summary: "The reviewer's two findings are both real slips in the original (F for T on p. 441, dζ′₁² for dζ′² in (6) on p. 443). Both are marked CORRECTED in the text and the old 'As printed' comments are gone. Nothing else needed changing."
