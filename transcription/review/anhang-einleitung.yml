@@ -1,0 +1,15 @@
+entry: anhang-einleitung
+decisions:
+  - pdf_page: 524
+    where: "last paragraph, second-to-last line: 'kühne Hypothe des Verschwindens der Materie'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'Hypothe'
+    corrected: 'Hypothese'
+    prints: '"Hypothe"'
+    means: '"Hypothese"'
+    note: "The page image clearly prints 'Hypothe' at the start of the line, and the line before ends on 'kühne' with no hyphen. The sentence needs the noun 'Hypothese', and no other word fits. The 'As printed' comment is replaced by <!-- CORRECTED 1 -->."
+summary: "The single finding is a real slip on the page: 'Hypothe' for 'Hypothese'. It is marked for correction with a note. The reviewer found the rest of the transcription matched the scan, and a look at PDF 524 shows nothing different."
