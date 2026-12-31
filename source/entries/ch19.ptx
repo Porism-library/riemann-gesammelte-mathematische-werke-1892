@@ -2,7 +2,387 @@
 <!-- Original: XIX. Versuch einer allgemeinen Auffassung der Integration und Differentiation -->
 <chapter xml:id="ch19" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Versuch einer allgemeinen Auffassung der Integration und Differentiation</title>
+    <!-- page 353 (PDF 369) -->
+    <!-- No byline: Riemann's posthumous paper; the survey lists no authors. -->
+    <!-- The displays are hand-labelled as printed: (1) to (7), (α), (β) in one run, and 1. to 14. in a second run. -->
     <p>
-        Not yet transcribed (printed pages 353-366).
+        In dem folgenden Aufsatze<!-- Original: footnote *) on the chapter title, moved to the first words, since a title holds no footnote --><fn xml:id="ch19-fn-title">Diese Abhandlung trägt im Manuscript das Datum 14. Jan. 1847 und stammt also aus Riemann's Studienzeit. Riemann dachte ohne Zweifel nicht an ihre Veröffentlichung, auch stützt sich die Betrachtung auf Grundlagen, deren Haltbarkeit er in späteren Jahren nicht mehr anerkannt haben würde. Immerhin ist die Arbeit für Riemann's Entwicklungsgang charakteristisch, und die Resultate sind bemerkenswerth genug, um die Aufnahme in diese Sammlung zu rechtfertigen. Nachträglich hat die Aufnahme noch eine Rechtfertigung gefunden durch das Interesse, das Cayley dieser Arbeit Riemann's schenkte. (Vgl. <articletitle>Note on Riemann's paper <q>Versuch <ellipsis/></q></articletitle>. <pubtitle>Mathematische Annalen</pubtitle> Bd. 16, wo Cayley auf eine verwandte Untersuchung von sich selbst hinweist: <q>On a doubly infinite Series</q>, <pubtitle>Quart. Journ.</pubtitle> 1. VI. p. 45<ndash/>47.)<!-- As printed: "1. VI." (a digit 1 with a flag, read on a 600-dpi zoom); "t. VI." (tome) may be meant. --></fn> ist der Versuch gemacht, ein Verfahren aufzustellen, mittelst dessen man aus einer gegebenen Function einer Veränderlichen eine andere Function derselben Veränderlichen ableiten könne, deren Abhängigkeit von jener ursprünglichen sich durch eine Zahl ausdrücken lässt und die für den Fall, dass diese Zahl eine ganze positive, negative oder null ist, bezüglich mit den Differentialquotienten, Integralen und der ursprünglichen Function übereinstimmt. Die Resultate der Differential- und Integral-Rechnung werden zwar als Grundlage hier vorausgesetzt, aber nicht in der Weise, dass diejenigen derselben, die für alle Differentiale und Integrale, deren Ordnung durch eine ganze Zahl ausgedrückt wird, gelten, auch auf die gebrochenen Ordnungen ausgedehnt würden; sondern sie sollen nur einerseits zur Begründung des oben angedeuteten Verfahrens benutzt werden und andrerseits als Wegweiser dienen dasselbe zu finden.
+    </p>
+    <p>
+        Zu diesem letzteren Zwecke wollen wir einmal die Reihe der Differentialquotienten etwas näher betrachten. Es ist klar, dass man hierbei nicht von der gewöhnlichen Definition derselben ausgehen kann, die sich auf ihr recurrentes Bildungsgesetz gründet, da man ja durch dasselbe unmöglich auf andere Glieder der Reihe, als auf solche, die ganzen Indices entsprechen, gelangen kann; man muss sich also nach
+        <!-- page 354 (PDF 370) -->
+        einer independenten Bestimmung derselben umsehen. Ein Mittel dazu bietet uns die Entwicklung der Function, welche aus der ursprünglichen durch Vermehrung der Veränderlichen um einen beliebigen Zuwachs entsteht, nach ganzen positiven Potenzen dieses Zuwachses dar. Denn da die bekannte Entwicklung
+        <md>
+            <mrow xml:id="ch19-eq-1">z_{(x+h)} = \sum_{p=0}^{p=\infty} \frac{1}{1\,.\,2\ldots p}\,\frac{d^p z}{dx^p}\,h^p \tag{1}</mrow>
+        </md>
+        (wo <m>z_{(x+h)}</m> das bedeutet, was aus <m>z_{(x)}</m> wird, wenn man darin statt <m>x</m> <m>x + h</m> setzt) für jeden beliebigen Werth von <m>h</m> gültig ist, so müssen die Coefficienten in derselben einen ganz bestimmten Werth haben; man kann dieselben also zur Definition der Differentialquotienten verwenden. Demgemäss stellen wir folgende Definition auf: der <m>n</m>te Differentialquotient der Function <m>z_{(x)}</m> ist gleich dem Coefficienten von <m>h^n</m> in der Entwicklung von <m>z_{(x+h)}</m> nach ganzen positiven Potenzen von <m>h</m>, multiplicirt in einen nach <m>x</m> constanten, nur von <m>n</m> abhängigen Factor, nämlich in <m>1\,.\,2\ldots n</m>. Diese Betrachtungsweise der Differentialquotienten führt sehr leicht zur Feststellung einer allgemeinen Operation, in welcher die Differentiation und Integration enthalten ist und welche wir (da die Bezeichnung und Benennung derselben als die Grenze des Quotienten verschwindender Grössen bei dieser Betrachtungsweise keinen Sinn hat) durch <m>\partial_x^\nu</m> bezeichnen und nach dem Vorgange von Lagrange in der Benennung <q>fonctions dérivées</q> <term>Ableitung</term> benennen wollen.
+    </p>
+    <p>
+        Wir verstehen nämlich<!-- The h of "nämlich" is broken on the page. --> unter <m>\partial_x^\nu z</m> oder unter dem Ausdruck <q><m>\nu</m>te Ableitung von <m>z_{(x)}</m> nach <m>x</m></q> den Coefficienten von <m>h^\nu</m> in einer nach Potenzen von <m>h</m>, deren Exponenten um eine ganze Zahl von einander abstehen, rückwärts und vorwärts ins Unendliche fortlaufenden Entwicklung von <m>z_{(x+h)}</m>, multiplicirt in einen nach <m>x</m> constanten, nur von <m>\nu</m> abhängigen Factor, d. h. wir definiren <m>\partial_x^\nu z</m> durch die Gleichung
+        <md>
+            <mrow xml:id="ch19-eq-2">z_{(x+h)} = \sum_{\nu=-\infty}^{\nu=+\infty} k_\nu\, \partial_x^\nu z\, h^\nu. \tag{2}</mrow>
+        </md>
+    </p>
+    <p>
+        In dieser Definition muss nun natürlich der von <m>\nu</m> allein abhängige Factor <m>k_\nu</m> so bestimmt werden, dass für den Fall, dass die Exponenten von <m>h</m> ganze Zahlen sind, die Reihe <xref ref="ch19-eq-2" text="custom">(2)</xref> in die <xref ref="ch19-eq-1" text="custom">(1)</xref> übergeht, weil nur dann die Differentialquotienten wirklich als besondere Fälle in den Ableitungen enthalten sind; sollte dies nicht möglich sein, so wäre diese Definition unserm Zwecke, eine Operation, welche die Differentiation als besondern Fall in sich schliesst, festzustellen, nicht entsprechend, und wir müssten uns also nach einem anderen Wege, ihn zu erreichen, umsehen.
+    </p>
+    <!-- page 355 (PDF 371) -->
+    <p>
+        Bevor wir aber diesen Factor zu bestimmen suchen, wollen wir erst Einiges über die Reihen von der angegebenen Form vorausschicken, da sie, wie man sieht, die Grundlagen dieses ganzen Versuchs einer Theorie der Ableitungen bilden.
+    </p>
+    <p>
+        Man hat wohl die Behauptung aufgestellt, man könne auf die Reihen im Allgemeinen gar keine sicheren Schlüsse gründen, sondern nur unter der Bedingung, dass man den darin vorkommenden Grössen solche Zahlenwerthe beilege, dass die Reihe convergire, d. h. dass sich ihr (wenigstens genäherter) Werth durch eine wirkliche Ziffernaddition finden lasse. Nun können wir aber, wenn, wie hier immer vorausgesetzt wird, die Coefficienten einem bestimmten Gesetze gehorchen, jeden einzelnen Theil derselben genau angeben; sie ist folglich eine in allen ihren Theilen genau begrenzte, also bestimmte Grösse; und ich sehe darin, dass der Mechanismus der Ziffernaddition nicht ausreicht, diesen ihren bestimmten Werth zu finden, keinen Grund, warum wir nicht die Gesetze, die für die Zahlengrössen als solche erwiesen sind, auf sie anwenden und die Resultate, die wir dadurch erhalten, als richtig ansehen sollten.
+    </p>
+    <p>
+        Um an einem Beispiele zu zeigen, dass man für eine Reihe von der Form <xref ref="ch19-eq-2" text="custom">(2)</xref> wirklich einen Werth finden kann, wollen wir durch ein Verfahren, das in vielen Fällen für diesen Zweck anwendbar ist, die Function <m>x^\mu</m> in eine nach gebrochnen Potenzen von <m>(x - b)</m> fortlaufende Reihe entwickeln, eine Entwicklung, deren wir ohnehin im Lauf der Untersuchung bedürfen.
+    </p>
+    <p>
+        Die Reihe, die <m>x^\mu</m> gleich sein soll und die wir der Kürze wegen durch <m>z</m> bezeichnen, sei
+        <md>
+            <mrow>\sum_{\alpha=-\infty}^{\alpha=\infty} c_\alpha\, (x - b)^\alpha.</mrow>
+        </md>
+        Wenn <m>z = x^\mu</m>, so ist
+        <md>
+            <mrow>\frac{dz}{dx} = \mu x^{\mu-1},</mrow>
+        </md>
+        <!-- The superscript μ on this page and later often shows without its tail (worn type); read as μ throughout, as the coefficient μ beside it and the text require. -->
+        folglich
+        <md>
+            <mrow>\mu z - x\,\frac{dz}{dx} = 0;</mrow>
+        </md>
+        es muss also auch
+        <md>
+            <mrow>\sum \Big[(\mu - \alpha)\, c_\alpha - b\, (\alpha + 1)\, c_{\alpha+1}\Big] (x - b)^\alpha = 0</mrow>
+        </md>
+        sein. Dieser Bedingung ist offenbar Genüge geleistet, sobald
+        <md>
+            <mrow>(\mu - \alpha)\, c_\alpha - b\, (\alpha + 1)\, c_{\alpha+1} = 0.</mrow>
+        </md>
+        Nun sind aber <em>alle</em> Ausdrücke, welche dieser Differentialgleichung genügen, in den verschiedenen Werthen von <m>kx^\mu</m> enthalten, es muss
+        <!-- page 356 (PDF 372) -->
+        also die Reihe <m>z</m>, in der das Gesetz
+        <md>
+            <mrow>(\mu - \alpha)\, c_\alpha - b\, (\alpha + 1)\, c_{\alpha+1} = 0</mrow>
+        </md>
+        stattfindet, nothwendig einem derselben gleich sein; um diesen zu finden, machen wir
+        <md>
+            <mrow>\ldots\ldots\, c_{\alpha-1}\, (x - b)^{\alpha-1} + c_\alpha\, (x - b)^\alpha = p,</mrow>
+            <mrow>p' = c_{\alpha+1}\, (x - b)^{\alpha+1} + c_{\alpha+2}\, (x - b)^{\alpha+2} \ldots\ldots,</mrow>
+        </md>
+        also
+        <md>
+            <mrow>p + p' = z = kx^\mu;</mrow>
+        </md>
+        folglich
+        <md>
+            <mrow>\mu p - x\,\frac{dp}{dx} = (\mu - \alpha)\, c_\alpha\, (x - b)^\alpha = X, \quad \mu p' - x\,\frac{dp'}{dx} = -\, X.</mrow>
+        </md>
+        Diese Differentialgleichungen haben zum allgemeinen Integral
+        <md>
+            <mrow>-\int X x^{-\mu-1}\, dx + k_1 \amp = p x^{-\mu} = c_\alpha\, (x - b)^\alpha\, x^{-\mu};</mrow>
+            <mrow>\amp \phantom{{}= p x^{-\mu}} + c_{\alpha-1}\, (x - b)^{\alpha-1}\, x^{-\mu} \ldots\ldots\ldots</mrow>
+            <mrow>\int X x^{-\mu-1}\, dx + k_2 \amp = p' x^{-\mu} = c_{\alpha+1}\, (x - b)^{\alpha+1}\, x^{-\mu}</mrow>
+            <mrow>\amp \phantom{{}= p' x^{-\mu}} + c_{\alpha+2}\, (x - b)^{\alpha+2}\, x^{-\mu} \ldots\ldots\ldots</mrow>
+        </md>
+        Substituirt man hierin für <m>X</m> seinen Werth und <m>\frac{b}{y}</m> für <m>x</m>, so erhält man
+        <md>
+            <mrow>p x^{-\mu} \amp = c_\alpha (\mu - \alpha)\, b^{\alpha-\mu} \int y^{\mu-\alpha-1}\, (1 - y)^\alpha\, dy + k_1</mrow>
+            <mrow>\amp = c_\alpha b^{\alpha-\mu}\, (1 - y)^\alpha y^{\mu-\alpha} + c_{\alpha-1}\, b^{\alpha-1-\mu}\, (1 - y)^{\alpha-1}\, y^{\mu-\alpha+1} + \cdot\cdot,</mrow>
+            <mrow>p' x^{-\mu} \amp = -\, c_\alpha\, (\mu - \alpha)\, b^{\alpha-\mu} \int y^{\mu-\alpha-1} (1 - y)^\alpha\, dy + k_2</mrow>
+            <mrow>\amp = c_{\alpha+1}\, b^{\alpha+1-\mu}\, (1 - y)^{\alpha+1}\, y^{\mu-\alpha-1}</mrow>
+            <mrow>\amp \phantom{{}=} + c_{\alpha+2}\, b^{\alpha+2-\mu}\, (1 - y)^{\alpha+2}\, y^{\mu-\alpha-2} + \cdots</mrow>
+        </md>
+        In dem Falle, dass <m>\mu > \alpha > -\, 1</m>, verschwinden nun offenbar die Ausdrücke rechts bezüglich für <m>y = 0</m> und <m>y = 1</m>, und die beiden Integrale werden ihnen also, das erste von 0 bis <m>y</m>, das zweite von 1 bis <m>y</m> genommen, genau gleich sein, wenn dieselben zwischen diesen Grenzen continuirlich sind. Es könnte scheinen, als ob diese Bedingung verletzt wäre, so bald einige oder alle Glieder einer Reihe ins Positive oder Negative über alle Grenzen hinaus wachsen; daraus würde aber, da sich dieselben gegenseitig aufheben können, nur folgen, dass sich durch eine wirkliche Addition ein bestimmter Werth für die Reihe nicht finden lässt. Da wir nun den Schluss, als ob die Reihe in einem solchen Falle überhaupt keinen bestimmten Werth habe, nach dem Obigen nicht zugeben, so können wir die Continuität oder Discontinuität der Reihen <m>p x^{-\mu}</m> und <m>p' x^{-\mu}</m> nur durch die Betrachtung der
+        <!-- page 357 (PDF 373) -->
+        ihnen gleichen Integrale erfahren<!-- Original: footnote *) --><fn xml:id="ch19-fn-1">Behandelt man die Integrale vor der Substitution von <m>\frac{b}{y}</m> statt <m>x</m>, so werden sie für <m>x = 0</m> discontinuirlich. Man erkennt aber auch unter dieser Form leicht, dass die ihnen zugehörigen Constanten für positive und negative Werthe von <m>x</m> dieselben Werthe haben müssen, da der Werth der Integrale bei dem Uebergange des <m>x</m> von <m>+\infty</m> zu <m>-\infty</m> sich stetig ändert.</fn>. Bekanntlich kann nun aber ein Ausdruck nur discontinuirlich werden, wenn sein Differential unendlich wird; der Ausdruck <m>(1 - y)^{\mu-\alpha-1} y^\alpha</m> hat aber für alle endlichen Werthe von <m>y</m> einen endlichen Werth, wenn die Exponenten <m>\mu - \alpha - 1</m> und <m>\alpha</m> positiv sind; die Integrale ändern sich also dann stetig, und aus der Betrachtung der singulären Integrale für <m>y = 1</m> und <m>y = 0</m> ersieht man, dass dies auch noch stattfindet, so lange beide Exponenten grösser als <m>-\, 1</m> bleiben. Es ist demnach für den Fall, dass <m>\mu > \alpha > -\, 1</m> und <m>y</m> endlich ist<!-- Original: footnote **) --><fn xml:id="ch19-fn-2">Für den Fall, dass <m>y = \pm\infty</m>, also <m>x = 0</m>, ist der Werth beider Integrale <m>\infty</m>; folglich <m>k = \infty - \infty</m>, d. h. beliebig, was offenbar aus der blossen Betrachtung dieses Falles hervorgeht.</fn>,
+        <md>
+            <mrow>k = z x^{-\mu} = p x^{-\mu} + p' x^{-\mu} \amp = (\mu - \alpha)\, c_\alpha b^{\alpha-\mu} \int_0^1 (1 - y)^{\mu-\alpha-1} y^\alpha\, dy</mrow>
+            <mrow>\amp = c_\alpha\, b^{\alpha-\mu}\, \frac{\Pi(\alpha)\, \Pi(\mu - \alpha)}{\Pi(\mu)}</mrow>
+        </md>
+        (wo <m>\Pi</m> das bekannte bestimmte Integral bezeichnet). Dies Resultat gilt, wie bemerkt, nur, wenn <m>\mu > \alpha > -\, 1</m>; es lässt sich aber auf alle Werthe von <m>\mu</m> und <m>\alpha</m> ausdehnen, wenn man das <m>\Pi</m> einer negativen Zahl (wie im Lauf dieser Untersuchung immer angenommen werden soll) als durch das Gesetz <m>\Pi(n) = \frac{1}{n + 1}\, \Pi(n + 1)</m> aus den positiven abgeleitet definirt. Denn erstens muss es nach dem Gesetz, welches angenommener Massen zwischen den Coefficienten der Reihe stattfindet, für jeden Werth von <m>\alpha</m> gelten, wenn nur einer derselben <m>\lessgtr \substack{\mu \\ -\,1}</m><!-- The page prints a less-than sign over a greater-than sign, followed by μ set above -1 (less than μ, greater than -1). --> ist; es ist also, wenn <m>\mu</m> positiv ist,
+        <md>
+            <mrow>kx^\mu = \sum_{\alpha=-\infty}^{\alpha=\infty} k\, \frac{\Pi(\mu)}{\Pi(\alpha)\, \Pi(\mu - \alpha)}\, b^{\mu-\alpha}\, (x - b)^\alpha</mrow>
+        </md>
+        oder
+        <md>
+            <mrow>\frac{x^\mu}{\Pi(\mu)} = \sum_{\alpha=-\infty}^{\alpha=\infty} \frac{b^{\mu-\alpha}}{\Pi(\mu - \alpha)}\, \frac{(x - b)^\alpha}{\Pi(\alpha)};</mrow>
+        </md>
+        daraus aber erhält man durch <m>n</m>malige Differentiation nach <m>x</m>
+        <md>
+            <mrow>\frac{x^{\mu-n}}{\Pi(\mu - n)} = \sum \frac{b^{\mu-\alpha}}{\Pi(\mu - \alpha)}\, \frac{(x - b)^{\alpha-n}}{\Pi(\alpha - n)},</mrow>
+        </md>
+        wodurch das Gesetz auch für negative Werthe von <m>\mu</m> erwiesen ist.
+    </p>
+    <!-- page 358 (PDF 374) -->
+    <p>
+        Es ist also ganz allgemein
+        <md>
+            <mrow xml:id="ch19-eq-3">\frac{x^\mu}{\Pi(\mu)} = \sum_{\alpha=-\infty}^{\alpha=\infty} \frac{b^{\mu-\alpha}}{\Pi(\mu - \alpha)}\, \frac{(x - b)^\alpha}{\Pi(\alpha)}. \tag{3}</mrow>
+        </md>
+        Bemerkenswerth ist es, dass man durch diese Formel eine Reihe für <m>x^\mu</m> nicht erhält, wenn <m>\mu</m> eine negative ganze Zahl ist, da der Ausdruck links dann 0 wird, worauf wir später zurückkommen werden. Man sieht auch, dass es Reihen von dieser Form giebt, die der Null oder einer Constanten, für jeden Werth von <m>x</m>, gleich sind.
+    </p>
+    <p>
+        Nach dieser Protestation gegen das Verdammungsurtheil, welches man den divergirenden Reihen gesprochen hat, wollen wir jetzt den eingeschlagenen Weg zur Feststellung des Begriffs der Ableitungen weiter verfolgen. Man sieht, dass der Zweck, den wir uns gesetzt haben, dass nämlich die Differentiation als besonderer Fall in der Ableitung enthalten sein soll, erfüllt ist, so bald nur die Function <m>k_\nu</m> für alle ganzen positiven Werthe von <m>\nu = \frac{1}{1\,.\,2\ldots\nu}</m> und für alle ganzen negativen Werthe <m>= 0</m> ist; denn dann geht die Reihe <xref ref="ch19-eq-2" text="custom">(2)</xref> in die Reihe <xref ref="ch19-eq-1" text="custom">(1)</xref> über; dieser Bedingung kann aber offenbar durch unendlich viele verschiedene Functionen von <m>\nu</m> genügt werden; man kann ferner durchaus nicht annehmen, dass es nur Eine Entwicklung derselben Function nach denselben Potenzen von <m>h</m> gebe, d. h. dass nur Ein System von Coefficienten einer Reihe von einer bestimmten Form einen bestimmten Werth gebe; man muss vielmehr unendlich viele verschiedene Systeme als möglich voraussetzen; wir haben also, unbeschadet unseres Zweckes, sowohl unter den verschiedenen möglichen Functionen von <m>\nu</m> für <m>k_\nu</m> als unter verschiedenen möglichen Systemen von Coefficienten die Wahl, und es ist offenbar am zweckmässigsten, diese Wahl womöglich so zu treffen, dass die Ableitungen noch mehreren Gesetzen gehorchen, die bei einer andern Wahl nur für Ableitungen mit ganzen Indices gültig sein würden.
+    </p>
+    <p>
+        Hierzu dienen folgende Betrachtungen.
+    </p>
+    <p>
+        Da der Ausdruck <m>\Sigma k_\nu \partial_x^\nu z\, h^\nu</m> <em>alle</em> in dieser Form möglichen Entwicklungen <m>z_{(x+h)}</m> umfassen <em>soll</em>, so muss
+        <md>
+            <mrow>\frac{d\, \Sigma k_\nu\, \partial_x^\nu z h^\nu}{dh} = \Sigma k_\nu\, \nu\, \partial_x^\nu z\, h^{\nu-1}</mrow>
+        </md>
+        alle in dieser Form möglichen Entwicklungen von <m>\frac{dz_{(x+h)}}{dh}</m> umfassen, und ebenso
+        <md>
+            <mrow>\frac{d\, \Sigma k_\nu\, \partial_x^\nu z\, h^\nu}{dx} = \Sigma k_\nu\, \frac{d\partial_x^\nu z}{dx}\, h^\nu</mrow>
+        </md>
+        <!-- page 359 (PDF 375) -->
+        alle Entwicklungen dieser Form von <m>\frac{dz_{(x+h)}}{dx}</m>. Bekanntlich sind nun <m>\frac{dz_{(x+h)}}{dh}</m> und <m>\frac{dz_{(x+h)}}{dx}</m> identisch; beide Ausdrücke umfassen also genau dieselben Reihen; es müssen also auch <m>k_{\nu+1}\, (\nu + 1)\, \partial_x^{\nu+1} z</m> und <m>k_\nu\, \frac{d\partial_x^\nu z}{dx}</m> genau dieselben Werthe haben, d. h. sie sind einander gleich; setzt man nun <m>k_{\nu+1}\, (\nu + 1) = k_\nu</m>, was der obigen Hauptbedingung offenbar nicht widerspricht, da für ganze Werthe von <m>\nu</m> vermöge derselben dies Gesetz stattfinden muss, so erreicht man dadurch, dass auch für die Ableitungen mit gebrochenen Indices
+        <md>
+            <mrow>\partial_x^{\nu+1} z = \frac{d\partial_x^\nu z}{dx}</mrow>
+        </md>
+        ist und folglich allgemein, wenn <m>n</m> eine ganze Zahl ist,
+        <md>
+            <mrow xml:id="ch19-eq-4">\partial_x^{\nu+n} z = \frac{d^n \partial_x^\nu z}{dx^n}. \tag{4}</mrow>
+        </md>
+    </p>
+    <p>
+        Aus dem angenommenen Gesetze für <m>k_\nu</m> folgt, dass
+        <md>
+            <mrow>\Pi(\nu)\, k_\nu = \Pi(\nu + 1)\, k_{(\nu+1)}</mrow>
+        </md>
+        ist, es hat also die Function <m>\Pi(\nu) k_\nu</m>, die wir durch <m>l_\nu</m> bezeichnen wollen, für alle Werthe von <m>\nu</m>, die um ganze Zahlen von einander abstehen, stets denselben Werth. Wir können daher für die zweckmässigste Wahl der Function <m>l_\nu</m> nicht mehr aus der Betrachtung einer einzelnen Entwicklungsform, sondern nur aus der Combination verschiedener Schlüsse ziehen; demgemäss wollen wir versuchen, ob wir sie so wählen können, dass <m>\partial_x^\nu \partial_x^\mu z = \partial_x^{\nu+\mu} z</m> ist.
+    </p>
+    <p>
+        Lässt man zu diesem Zwecke <m>x</m> in der Formel <xref ref="ch19-eq-2" text="custom">(2)</xref> noch einmal wachsen, und bezeichnet man diesen Zuwachs durch <m>k</m>, so ist
+        <md>
+            <mrow xml:id="ch19-eq-alpha">z_{(x+h+k)} = \sum_{\mu=-\infty}^{\mu=\infty}\ \sum_{\nu=-\infty}^{\nu=\infty} l_\mu\, l_\nu\, \partial_x^\mu \partial_x^\nu z\, \frac{k^\mu}{\Pi(\mu)}\, \frac{h^\nu}{\Pi(\nu)} \tag{$\alpha$}</mrow>
+        </md>
+        <!-- The labels (α) and (β) stand at the left of their displays, followed by two leader dots. -->
+        und dieser Ausdruck bezeichnet alle nach denselben Potenzen von <m>h</m> und <m>k</m> möglichen Entwicklungen von <m>z_{(x+h+k)}</m>. Es ist aber auch
+        <md>
+            <mrow xml:id="ch19-eq-beta">z_{(x+h+k)} \amp = \sum_{\mu+\nu=-\infty}^{\mu+\nu=\infty} l_{(\mu+\nu)}\, \partial_x^{\mu+\nu} z\, \frac{(h + k)^{\mu+\nu}}{\Pi(\mu + \nu)} \tag{$\beta$}</mrow>
+            <mrow>\amp = \sum_{\mu=-\infty}^{\mu=\infty}\ \sum_{\nu=-\infty}^{\nu=\infty} l_{(\mu+\nu)}\, \partial_x^{\mu+\nu} z\, \frac{h^\nu k^\mu}{\Pi(\nu)\, \Pi(\mu)}\ \text{[vermöge (3)]}.</mrow>
+        </md>
+        <!-- "(3)" inside the display's bracket refers to display (3), ch19-eq-3; it cannot be an xref inside mathematics. -->
+        Nun bezeichnet der letzte Ausdruck <xref ref="ch19-eq-beta" text="custom">(<m>\beta</m>)</xref> zwar nicht alle möglichen Entwicklungen dieser Form von <m>z_{(x+h+k)}</m>, da die Gleichung <xref ref="ch19-eq-3" text="custom">(3)</xref> nur
+        <!-- page 360 (PDF 376) -->
+        Eine Entwicklung von <m>\frac{(h + k)^{\mu+\nu}}{\Pi(\mu + \nu)}</m> giebt, ohne dass dies die einzig mögliche zu sein brauchte; es müssen aber alle in ihm enthaltenen Entwicklungen auch in <xref ref="ch19-eq-alpha" text="custom">(<m>\alpha</m>)</xref> enthalten sein; stellt man also für die Function <m>l</m> das Gesetz <m>l_{(\mu+\nu)} = l_\mu\, l_\nu</m> auf, so werden alle Werthe von <m>\partial_x^{\mu+\nu} z</m> auch Werthe von <m>\partial_x^\mu \partial_x^\nu z</m> sein, obgleich der letzte Ausdruck auch noch andere Werthe haben kann.
+    </p>
+    <p>
+        Es ist also
+        <md>
+            <mrow xml:id="ch19-eq-5">\partial_x^\mu \partial_x^\nu z = \partial_x^{\mu+\nu} z \tag{5}</mrow>
+        </md>
+        unter der ausgesprochenen Beschränkung.
+    </p>
+    <p>
+        Aus <m>l_{(\mu+\nu)} = l_{(\mu)}\, l_{(\nu)}</m> folgt aber
+        <md>
+            <mrow>l_{(\mu+\nu+\pi)} = l_{(\mu+\nu)}\, l_\pi = l_\mu\, l_\nu\, l_\pi</mrow>
+        </md>
+        und allgemein, dass das Product der <m>l</m> verschiedener Zahlen gleich ist dem <m>l</m> ihrer Summe, oder wenn man die einzelnen Factoren einander gleich setzt <m>l_{(m\nu)} = l_{(\nu)}^m</m>, so oft <m>m</m> eine ganze Zahl ist; bezeichnet man nun <m>\frac{m\nu}{n}</m> durch <m>\pi</m>, so ist
+        <md>
+            <mrow>l_{m\nu} = l_{n\pi} = l_\nu^m = l_\pi^n \text{ oder } l_{\left(\frac{m}{n}\nu\right)} = l_\nu^{\frac{m}{n}}.</mrow>
+        </md>
+        Das Gesetz <m>l_{\mu\nu} = l_\nu^\mu</m> ist also für alle rationalen Werthe von <m>\mu</m>, und folglich (nach dem bekannten Gesetz der Interpolation) allgemein gültig. Da nun für ganze Werthe von <m>\nu</m> <m>l_\nu = 1</m> sein muss, so ist <m>l_\nu = 1^\nu</m>.
+    </p>
+    <p>
+        Sollen demnach die Gesetze <xref ref="ch19-eq-4" text="custom">(4)</xref> und <xref ref="ch19-eq-5" text="custom">(5)</xref> für die Ableitungen im Allgemeinen gelten, und die Differentiation in der Ableitung als besonderer Fall enthalten sein, so müssen wir die Ableitungen unter denjenigen Functionen von <m>x</m> wählen, die der Gleichung
+        <md>
+            <mrow>z_{(x+h)} = \sum \frac{1^\nu h^\nu}{\Pi(\nu)}\, \partial_x^\nu z = \sum \frac{h^\nu}{\Pi(\nu)}\, \partial_x^\nu z</mrow>
+        </md>
+        genügen. Diese Wahl wird am zweckmässigsten auf diejenigen unter ihnen fallen, welche am geschmeidigsten für die Rechnung sind; versucht man aber die Entwicklung einiger Functionen von <m>x + h</m> in Reihen, die nach gebrochenen Potenzen von <m>h</m> fortlaufen, so wird man sehen, dass am leichstesten<!-- As printed: "leichstesten"; "leichtesten" is meant. --> und einfachsten Entwicklungen in solche Reihen sind, in denen der Coefficient von <m>\frac{h^{\nu+1}}{\Pi(\nu + 1)}</m> das Differential des Coefficienten von <m>\frac{h^\nu}{\Pi(\nu)}</m> ist: wir wollen also obige Begrenzung der Ableitungen dahin beschränken, dass das Zeichen <m>\partial_x^\nu z</m> den Coefficienten von <m>\frac{h^\nu}{\Pi(\nu)}</m> nicht in allen möglichen Entwicklungen von <m>z_{(x+h)}</m> bezeichnen
+        <!-- page 361 (PDF 377) -->
+        soll, sondern nur in solchen, in denen der Coefficient von <m>\frac{h^{\nu+1}}{\Pi(\nu + 1)}</m> das Differential des Coefficienten von <m>\frac{h^\nu}{\Pi(\nu)}</m> ist<!-- Original: footnote *) --><fn xml:id="ch19-fn-3">Aus <xref ref="ch19-eq-4" text="custom">(4)</xref> folgt zwar, dass wenn <m>\sum \partial_x^\nu z\, \frac{h^\nu}{\Pi(\nu)}</m> eine Entwicklung von <m>z_{(x+h)}</m> ist, <m>\sum \frac{d\, \partial_x^\nu z}{dx}\, \frac{h^{\nu+1}}{\Pi(\nu + 1)}</m> ebenfalls eine Entwicklung von <m>z_{(x+h)}</m> ist, aber nicht dass diese beiden Entwicklungen identisch sind. Durch die gemachte Annahme erreicht man auch, dass die Ableitungen mit ganzen negativen Indices, die nach dem Bisherigen noch gar keinen Sinn hatten, mit den Integralen zusammenfallen, wie weiter unten bewiesen werden wird.</fn>.
+    </p>
+    <p>
+        Hieraus folgt zunächst, dass <em>Ein</em> Werth von <m>\partial_x^\nu z</m> nur einer Entwicklung angehören kann; denn gesetzt, ein Werth von <m>\partial_x^\nu z</m>, <m>p_\nu</m>, gehörte zwei Entwicklungen, <m>a</m> und <m>b</m>, an, so müssten diese beiden Entwicklungen in allen folgenden Gliedern übereinstimmen, da diese durch Differentiation aus <m>p_\nu</m> entstehen. Bezeichnen wir nun die vorhergehenden Glieder in <m>a</m> durch <m>p_{\nu-1}</m>, <m>p_{\nu-2} \ldots</m>, in <m>b</m> durch <m>q_{\nu-1}</m>, <m>q_{\nu-2} \ldots</m>, so müssen <m>p_{\nu-1}</m> und <m>q_{\nu-1}</m> beide zum Differential <m>p_\nu</m> haben; sie können also nur um eine Constante verschieden sein, d. h.
+        <md>
+            <mrow>q_{\nu-1} = p_{\nu-1} + K_1,</mrow>
+        </md>
+        ebenso muss
+        <md>
+            <mrow>q_{\nu-2} = p_{\nu-2} + K_1 x + K_2, \quad q_{\nu-3} = p_{\nu-3} + K_1\, \frac{x^2}{\Pi(2)} + K_2 x + K_3</mrow>
+        </md>
+        sein. Die Entwicklung <m>b</m> ist also
+        <md>
+            <mrow>= a + \sum_{m=\infty}^{m=1} K_m \sum_{n=0}^{n=\infty} \frac{x^n}{\Pi(n)}\, \frac{h^{\nu-n-m}}{\Pi(\nu - n - m)} = a + \sum_{m=\infty}^{m=1} K_m\, \frac{(x + h)^{\nu-m}}{\Pi(\nu - m)};</mrow>
+        </md>
+        nun soll aber für alle Werthe von <m>(x + h)</m> <m>a = b</m> sein, was bekanntlich nur stattfinden kann, wenn alle Constanten null sind; dann aber sind beide Entwicklungen identisch.
+    </p>
+    <p>
+        Ist <m>p_\nu</m> ein Werth von <m>\partial_x^\nu z</m>, so ist <m>p_\nu + K\, \frac{x^{-\nu-n}}{\Pi(-\nu - n)}</m> (wo <m>n</m> positiv und ganz und <m>K</m> eine endliche Constante ist) ebenfalls ein Werth desselben; denn die Reihe
+        <md>
+            <mrow>\sum \Big(p_\nu + K\, \frac{x^{-\nu-n}}{\Pi(-\nu - n)}\Big)\, \frac{h^\nu}{\Pi(\nu)} \amp = \sum p_\nu\, \frac{h^\nu}{\Pi(\nu)} + K\, \frac{(x + h)^{-n}}{\Pi(-n)}</mrow>
+            <mrow>\amp = \sum p_\nu\, \frac{h^\nu}{\Pi(\nu)} = z_{(x+h)},</mrow>
+        </md>
+        und es findet in ihr das Gesetz statt
+        <md>
+            <mrow>\frac{d\Big(p_\nu + K\, \frac{x^{-\nu-n}}{\Pi(\nu - n)}\Big)}{dx} = p_{\nu+1} + K\, \frac{x^{-\nu-n-1}}{\Pi(-\nu - n - 1)}.</mrow>
+        </md>
+        <!-- As printed: Π(ν - n) on the left, where Π(-ν - n) is expected (read on a 600-dpi zoom: no minus sign before ν). The bar of the small fraction is too faint to see; read as a fraction. -->
+    </p>
+    <!-- page 362 (PDF 378) -->
+    <p>
+        Den Inbegriff aller Werthe von <m>\partial_x^\nu z</m>, die sich durch Addition von Ausdrücken von der Form <m>K\, \frac{x^{-\nu-n}}{\Pi(-\nu - n)}</m> aus einander ableiten lassen, wollen wir ein <term>System von Werthen</term> nennen; es sind also alle Werthe von <m>\partial_x^\nu z</m>, die demselben Systeme angehören, in dem Ausdruck
+        <md>
+            <mrow xml:id="ch19-eq-6">p_\nu + \sum_{n=\infty}^{n=1} K_n\, \frac{x^{-\nu-n}}{\Pi(-\nu - n)} \tag{6}</mrow>
+        </md>
+        enthalten (wo <m>K_n</m> endliche Constanten bedeuten).
+    </p>
+    <p>
+        Wir wollen nun einen Werth von <m>\partial_x^\nu z</m> zu bestimmen suchen.
+    </p>
+    <p>
+        Bekanntlich ist
+        <md>
+            <mrow>z_{(x)} = z_{(k)} + \left(\frac{dz}{dx}\right)_{(k)} (x - k) + \left(\frac{d^2 z}{dx^2}\right)_{(k)} \frac{(x - k)^2}{1\,.\,2} + \cdots,</mrow>
+        </md>
+        sobald <m>z_{(x)}</m> zwischen den Grenzen <m>x</m> und <m>k</m> continuirlich ist; setzt man hierin <m>x + h</m> für <m>x</m> und entwickelt die Glieder der Reihe mittels <xref ref="ch19-eq-3" text="custom">(3)</xref> nach Potenzen von <m>h</m>, so erhält man
+        <md>
+            <mrow>z_{(x+h)} = \sum_{\mu=-\infty}^{\mu=\infty} \frac{h^\mu}{\Pi(\mu)}\, \Bigg(z_{(k)}\, \frac{(x - k)^{-\mu}}{\Pi(-\mu)} \amp + \left(\frac{dz}{dx}\right)_{(k)} \frac{(x - k)^{-\mu+1}}{\Pi(-\mu + 1)}</mrow>
+            <mrow>\amp + \left(\frac{d^2 z}{dx^2}\right)_{(k)} \frac{(x - k)^{-\mu+2}}{\Pi(-\mu + 2)} + \cdots\Bigg)</mrow>
+        </md>
+        und in dieser Reihe ist der Coefficient von <m>\frac{h^\mu}{\Pi(\mu)}</m> das Differential des Coefficienten von <m>\frac{h^{\mu-1}}{\Pi(\mu - 1)}</m>; er ist folglich ein Werth von <m>\partial_x^\mu z</m>, den wir durch <m>p_\mu</m> bezeichnen<!-- A speck stands over the final n of "bezeichnen". --> wollen. Differentiirt man nach <m>k</m>, so erhält man
+        <md>
+            <mrow>\frac{dp_\mu}{dk} = -\, z_{(k)}\, \frac{(x - k)^{-\mu-1}}{\Pi(-\mu - 1)}, \text{ folglich } p_\mu = \int -\, z_{(k)}\, \frac{(x - k)^{-\mu-1}}{\Pi(-\mu - 1)}\, dk.</mrow>
+        </md>
+        Nun verschwinden alle Glieder der obigen Reihe für <m>k = x</m>; das Integral wird also von <m>k</m> bis <m>x</m> genommen <m>= p_\mu</m> sein, wenn es zwischen den Grenzen continuirlich ist; dies ist aber, da <m>z</m> zwischen den Grenzen <m>x</m> und <m>k</m> continuirlich sein soll und <m>-\, \mu - 1 > -\, 1</m>, offenbar der Fall und es ist also
+        <md>
+            <mrow xml:id="ch19-eq-7">\int_x^k -\, z_{(k)}\, \frac{(x - k)^{-\mu-1}}{\Pi(-\mu - 1)}\, dk = \frac{1}{\Pi(-\mu - 1)} \int_k^x (x - t)^{-\mu-1}\, z_{(t)}\, dt \tag{7}</mrow>
+        </md>
+        ein Werth von <m>\partial_x^\mu z</m>, sobald <m>z</m> zwischen den Grenzen <m>x</m> und <m>k</m> continuirlich und <m>\mu</m> negativ ist. Der derselben Entwicklnng<!-- As printed: "Entwicklnng" (the u turned, read on a 600-dpi zoom); "Entwicklung" is meant. --> angehörige Werth von <m>\partial_x^{\mu-n} z</m> ist gleich
+        <md>
+            <mrow>\frac{1}{\Pi(-\mu + n - 1)} \int_k^x (x - t)^{-\mu+n-1}\, z_{(t)}\, dt.</mrow>
+        </md>
+        <!-- page 363 (PDF 379) -->
+        Man sieht leicht, dass, je nachdem man dem <m>k</m> verschiedene Werthe giebt, verschiedene Entwicklungen von <m>z_{(x+h)}</m> daraus hervorgehen, aber alle diese Entwicklungen gehören demselben Systeme an. Denn aus dem Werth
+        <md>
+            <mrow>\frac{1}{\Pi(-\mu - 1)} \int_k^x (x - t)^{-\mu-1}\, z_{(t)}\, dt</mrow>
+        </md>
+        geht offenbar
+        <md>
+            <mrow>\frac{1}{\Pi(-\mu - 1)} \int_{k_1}^x (x - t)^{-\mu-1}\, z_{(t)}\, dt</mrow>
+        </md>
+        hervor durch Addition von
+        <md>
+            <mrow>\frac{1}{\Pi(-\mu - 1)} \int_{k_1}^k (x - t)^{-\mu-1}\, z_{(t)}\, dt = \sum_{n=0}^{n=\infty} \frac{x^{-\mu-1-n}}{\Pi(-\mu - 1 - n)} \int_{k_1}^k \frac{(-t)^n}{\Pi(n)}\, z_{(t)}\, dt;</mrow>
+        </md>
+        da nun <m>z</m> zwischen <m>x</m> und <m>k_1</m> und also auch zwischen <m>k</m> und <m>k_1</m> continuirlich ist, so sind alle jene Integrale endliche und zwar nach <m>x</m> constante Grössen. Man wird demnach durch das angewandte Verfahren stets auf dasselbe System von Werthen gelangen: beschränken wir also den Begriff der Ableitungen auf dies System von Werthen, so haben wir die Bestimmung derselben auf bekannte Werthe zurückgeführt und werden mittels dieser Definition die Eigenschaften derselben und ihre Werthe für bestimmte Functionen ableiten können.
+    </p>
+    <p>
+        Es ist demnach
+        <md>
+            <mrow xml:id="ch19-f-1">\partial_x^\nu z = \frac{1}{\Pi(-\nu - 1)} \int_k^x (x - t)^{-\nu-1} z_{(t)}\, dt + \sum_{n=\infty}^{n=1} K_n\, \frac{x^{-\nu-n}}{\Pi(-n - \nu)}, \tag*{1.}</mrow>
+        </md>
+        wenn <m>K_n</m> endliche willkürliche Constanten sind<!-- Original: footnote *) --><fn xml:id="ch19-fn-4">Alle diese willkürlichen Functionen wollen wir durch <m>\varphi_\nu</m> bezeichnen; wir machen zugleich darauf aufmerksam, dass (wenn <m>n</m> positiv und ganz) jede Function <m>\varphi_\nu</m> auch eine Function <m>\varphi_{\nu-n}</m> ist.</fn>, <m>\nu</m> negativ, und <m>z</m> zwischen den Grenzen <m>x</m> und <m>k</m> continuirlich ist; für einen Werth von <m>\nu</m> aber, der <m>> 0</m> ist, bezeichnet <m>\partial_x^\nu z</m> dasjenige, was aus <m>\partial_x^{\nu-m} z</m> (wo <m>m > \nu</m>) durch <m>m</m>malige Differentiation nach <m>x</m> hervorgeht<!-- Original: footnote **) --><fn xml:id="ch19-fn-5">Die Definition <m>\displaystyle \partial_x^\nu z = \sum_{n=0}^{n=\infty} \left(\frac{d^n z_{(x)}}{dx^n}\right)_k \frac{(x - k)^{n-\nu}}{\Pi(n - \nu)} + \varphi_\nu,</m><!-- The page sets this formula as a centred display inside the footnote; PreTeXt allows no display in a footnote, so it is an inline formula in display style. --> welche mit der gegebenen identisch ist, würde zwar für alle Werthe von <m>\nu</m> gelten; wir haben ihr aber die gewählte ihrer grösseren Geschmeidigkeit wegen vorgezogen.</fn>, ein Werth, welcher stets auch der Gleichung
+        <!-- page 364 (PDF 380) -->
+        <md>
+            <mrow xml:id="ch19-f-2">z_{(x+h)} = \sum_{n=\infty}^{n=1} \frac{h^{\nu-n}}{\Pi(\nu - n)} \int^{(n)} \partial_x^\nu z\, dx^n + \frac{h^\nu}{\Pi(n)}\, \partial_x^\nu z + \sum_{n=1}^{n=\infty} \frac{h^{\nu+n}}{\Pi(\nu + n)}\, \frac{d^n \partial_x^\nu z}{dx^n} \tag*{2.}</mrow>
+        </md>
+        genügen muss<!-- Original: footnote *) --><fn xml:id="ch19-fn-6">Ob die obige Formel <xref ref="ch19-f-1" text="custom">1.</xref> alle Werthe enthält, die dieser Gleichung genügen, hängt offenbar davon ab, ob die Functionen <m>\varphi_\nu</m> die einzigen sind, welche, statt <m>\partial_x^\nu z</m> substituirt, die Reihe <xref ref="ch19-f-2" text="custom">2.</xref> zu Null machen. Nun lässt sich zwar ohne Schwierigkeit zeigen, dass keine algebraische Function von <m>x</m>, die nicht in <m>\varphi_\nu</m> enthalten ist, dies leistet; ob aber überhaupt keine Function dieser Bedingung genügt, darüber konnte ich bis jetzt zu keinem Resultat gelangen.</fn>. Hieraus folgt
+        <md>
+            <mrow xml:id="ch19-f-3">\partial_x^{-m} z = \int_k^{x\,(m)} z_{(t)}\, dt^m + \sum_{n=m}^{n=1} K_n\, \frac{x^{-n+m}}{\Pi(-n + m)} \tag*{3.}</mrow>
+        </md>
+        und
+        <md>
+            <mrow xml:id="ch19-f-4">\partial_x^0 z = z \tag*{4.}</mrow>
+            <mrow xml:id="ch19-f-5">\partial_x^m z = \frac{d^m z}{dx^m}, \tag*{5.}</mrow>
+        </md>
+        ferner
+        <md>
+            <mrow xml:id="ch19-f-6">\partial_x^\mu \partial_x^\nu z = \partial_x^{\nu+\mu} z + \varphi_\mu. \tag*{6.}</mrow>
+        </md>
+        Jeder Werth von <m>\partial_x^{\nu+\mu} z</m> ist also auch ein Werth von <m>\partial_x^\mu \partial_x^\nu z</m>.
+    </p>
+    <p>
+        Das Umgekehrte findet aber nur statt, wenn <m>\mu</m> eine ganze positive oder <m>\nu</m> eine ganze negative Zahl ist. In diesem Falle sind also beide Ausdrücke identisch. Aus der Definition folgt noch (wenn <m>c</m> eine Constante bedeutet)
+        <md>
+            <mrow xml:id="ch19-f-7">\partial_x^\nu (p + q) = \partial_x^\nu p + \partial_x^\nu q \tag*{7.}</mrow>
+            <mrow xml:id="ch19-f-8">\partial_x^\nu (cp) = c\, \partial_x^\nu p \tag*{8.}</mrow>
+            <mrow xml:id="ch19-f-9">\partial_{x+c}^\nu z = \partial_x^\nu z \tag*{9.}</mrow>
+            <mrow xml:id="ch19-f-10">\partial_{cx}^\nu z = \partial_x^\nu z\, c^{-\nu}. \tag*{10.}</mrow>
+        </md>
+        Zwei Werthe von <m>\partial_x^\nu z</m> und <m>\partial_x^\mu z</m>, in denen die Constanten <m>K</m>, <m>K_1</m>, etc. sämmtlich einander gleich sind, sollen <term>correspondirende Werthe</term> heissen. Alle derselben Entwicklung von <m>z_{(x+h)}</m> angehörigen Werthe sind correspondirende.
+    </p>
+    <p>
+        Wir wollen nun zu der Bestimmung der Ableitungen bestimmter Functionen von <m>x</m> übergehen. Dabei kann es natürlich nur darauf ankommen, einen Werth <em>Einer</em> Ableitung zu finden, da sich aus diesem ihr allgemeiner Werth durch Addition der Function <m>\varphi</m> sofort ergiebt, und zwar wird dieser Werth, wenn die Umformung des Ausdrucks <xref ref="ch19-f-1" text="custom">1.</xref> überhaupt etwas nützen soll, ein einfacherer, als dieser Ausdruck, also eine explicite Function von <m>x</m> in endlicher Form sein
+        <!-- page 365 (PDF 381) -->
+        müssen. Diese Umformung wird also im Allgemeinen darin bestehen, dass man das <m>x</m> aus dem Integralzeichen herauszuschaffen sucht.
+    </p>
+    <p>
+        Betrachten wir nun zuerst die Function <m>x^\mu</m>.
+    </p>
+    <p>
+        Ist <m>\mu</m> positiv, so ist <m>x^\mu</m> für alle Werthe von <m>x</m> continuirlich; es wird also
+        <md>
+            <mrow>\frac{1}{\Pi(-\nu - 1)} \int_0^x (x - t)^{-\nu-1}\, t^\mu\, dt</mrow>
+        </md>
+        immer ein Werth von <m>\partial_x^\nu (x^\mu)</m> sein; dies Integral ist aber
+        <md>
+            <mrow>= \frac{1}{\Pi(-\nu - 1)} \int_0^1 x^{\mu-\nu}\, (1 - y)^{-\nu-1}\, y^\mu\, dy = \frac{\Pi(\mu)}{\Pi(\mu - \varrho)}\, x^{\mu-\nu}.</mrow>
+        </md>
+        <!-- As printed: Π(μ - ϱ) in the last denominator (the glyph has the closed bowl and descender of ϱ on a 600-dpi zoom); Π(μ - ν) is meant, as in the next formulas. -->
+        Da das <m>m</m>te Differential hiervon <m>\frac{\Pi(\mu)}{\Pi(\mu - \nu - m)}\, x^{\mu-\nu-m} = \partial_x^{\nu+m} (x^\mu)</m> ist, <xref ref="ch19-eq-4" text="custom">(4)</xref>, so ist für jeden Werth von <m>\nu</m>
+        <md>
+            <mrow>\partial_x^\nu (x^\mu) = \frac{\Pi(\mu)}{\Pi(\mu - \nu)}\, x^{\mu-\nu} + \varphi_\nu.</mrow>
+        </md>
+        Ist <m>\mu</m> negativ, so ist <m>x^\mu</m> für <m>x = 0</m> discontinuirlich, für alle andern Werthe aber continuirlich; in dem Ausdrucke <xref ref="ch19-f-1" text="custom">1.</xref> müssen also <m>x</m> und <m>k</m> stets gleiches Zeichen haben. Nun erhält man aber durch <m>m</m>malige partielle Integration
+        <md>
+            <mrow>\amp \frac{1}{\Pi(-\nu - 1)} \int_k^x (x - t)^{-\nu-1}\, t^\mu\, dt</mrow>
+            <mrow>\amp = \frac{\Pi(\mu)}{\Pi(-\nu - 1 - m)\, \Pi(\mu + m)} \int_k^x (x - t)^{-\nu-1-m}\, t^{\mu+m}\, dt + \varphi_\nu,</mrow>
+        </md>
+        so lange <m>-\, \nu - m > 0</m> ist, wodurch sich also, wenn <m>-\, \nu > -\, \mu</m> ist, diejenigen Integrale, worin <m>\mu \lt -\, 1</m> ist, auf solche zurückführen lassen, in denen der Exponent von <m>t > -\, 1</m> ist; ist er <m>> -\, 1</m>, so gehört
+        <md>
+            <mrow>\int_0^k (x - t)^{-\nu-1-m}\, t^{\mu+m}\, dt</mrow>
+        </md>
+        zu den Functionen <m>\varphi_\nu</m>, und es ist also
+        <md>
+            <mrow>\frac{\Pi(\mu)}{\Pi(-\nu - 1 - m)\, \Pi(\mu + m)} \int_0^x (x - t)^{-\nu-1-m}\, t^{\mu+m}\, dt = \frac{\Pi(\mu)}{\Pi(\mu - \nu)}\, x^{\mu-\nu}</mrow>
+        </md>
+        ein Werth von <m>\partial_x^\nu (x^\mu)</m>, wenn <m>-\, \nu > -\, \mu</m>, welches Resultat nach dem Gesetze <m>\partial_x^{\nu+1} z = \frac{d\partial_x^\nu z}{dx}</m> für jedes <m>\nu</m> gelten muss.
+    </p>
+    <p>
+        Ist aber <m>\mu + m = -\, 1</m>, so ist
+        <!-- page 366 (PDF 382) -->
+        <md>
+            <mrow>\int_k^x (x - t)^{-\nu-1-m}\, t^{\mu+m}\, dt \amp = \log x\, x^{\mu-\nu} - \log k\, x^{\mu-\nu} + \int_k^x \frac{(x - t)^{\mu-\nu} - x^{\mu-\nu}}{t}\, dt</mrow>
+            <mrow>\amp = \log x\, x^{\mu-\nu} + \int_0^x \frac{(x - t)^{\mu-\nu} - x^{\mu-\nu}}{t}\, dt + \varphi_\nu</mrow>
+            <mrow>\amp = \log x\, x^{\mu-\nu} + x^{\mu-\nu} \int_0^1 \frac{y^{\mu-\nu} - y}{1 - y}\, dt</mrow>
+            <mrow>\amp = \log x\, x^{\mu-\nu} - (\Psi(\mu - \nu) - \Psi(0))\, x^{\mu-\nu}.</mrow>
+        </md>
+        <!-- As printed: "dt" in the third line, where the variable of integration is y. -->
+        Verallgemeinert man auch das hieraus erhaltene Resultat durch Differentiation, so hat man folgende Werthe für <m>\partial_x^\nu (x^\mu)</m>,
+        <md>
+            <mrow xml:id="ch19-f-11">\partial_x^\nu (x^\mu) = \frac{\Pi(\mu)}{\Pi(\mu - \nu)}\, x^{\mu-\nu}, \tag*{11.}</mrow>
+        </md>
+        wenn <m>\mu</m> nicht eine negative ganze Zahl ist;
+        <md>
+            <mrow xml:id="ch19-f-12">\partial_x^\nu (x^\mu) = \frac{\Pi(\mu)}{\Pi(-1)}\, \frac{1}{\Pi(\mu - \nu)} \Big[\log x\, x^{\mu-\nu} - (\Psi(\mu - \nu) - \Psi(0))\, x^{\mu-\nu}\Big], \tag*{12.}</mrow>
+        </md>
+        wennn<!-- As printed: "wennn"; "wenn" is meant. --> <m>\mu</m> eine ganze negative Zahl ist.
+    </p>
+    <p>
+        Es ist zu bemerken, dass aus der Formel <xref ref="ch19-f-12" text="custom">12.</xref> die Formel <xref ref="ch19-f-11" text="custom">11.</xref> hervorgeht, sobald man nur die Constanten, die für diesen Fall <m>\frac{\infty}{\infty}</m> werden, einer geeigneten Behandlung unterwirft, was auch in dem Fall geschehen muss, wo <m>(\mu - \nu)</m> und <m>\mu</m> beide ganze negative Zahlen sind. Man übersieht leicht, dass die aus diesen Formeln für verschiedene Werthe von <m>\nu</m> hervorgehenden Werthe correspondirende sind; dies ist auch der Grund, warum wir in <xref ref="ch19-f-12" text="custom">12.</xref> nicht, wie wir es für den Fall <m>\mu =</m> einer negativen ganzen Zahl konnten, den blos <m>x^{\mu-\nu}</m> enthaltenden Theil in die Function <m>\varphi_\nu</m> einschlossen.
+    </p>
+    <p>
+        Wendet man ein ähnliches Verfahren auf <m>e^x</m> an, so erhält man
+        <md>
+            <mrow xml:id="ch19-f-13">\partial_x^\nu (e^x) = \frac{1}{\Pi(-\nu - 1)} \int_{-\infty}^x e^t (x - t)^{-\nu-1} dt = \frac{1}{\Pi(-\nu - 1)}\, e^x \int_0^\infty e^{-y} y^{-\nu-1} dy = e^x. \tag*{13.}</mrow>
+        </md>
+        <!-- The label 13. stands on a line of its own above the formula. -->
+    </p>
+    <p>
+        Die Ableitungen von <m>\log x</m> ergeben sich durch dieselbe Methode, noch leichter aber und zwar sogleich für alle Werthe von <m>\nu</m> aus <xref ref="ch19-f-6" text="custom">6.</xref> und <xref ref="ch19-f-12" text="custom">12.</xref>
+        <md>
+            <mrow xml:id="ch19-f-14">\partial_x^\nu (\log x) = \partial_x^\nu \partial_x^{-1} x^{-1} = \frac{1}{\Pi(-\nu)} \Big(\log x\, x^{-\nu} - [\Psi(-\nu) - \Psi(0)]\, x^{-\nu}\Big). \tag*{14.}</mrow>
+        </md>
+    </p>
+    <p>
+        Durch Anwendung der Regeln <xref ref="ch19-f-7" text="custom">7</xref> bis <xref ref="ch19-f-10" text="custom">10</xref> findet man aus <xref ref="ch19-f-13" text="custom">13.</xref> und <xref ref="ch19-f-14" text="custom">14.</xref> mit der grössten Leichtigkeit auch die Ableitungen von <m>\sin x</m>, <m>\cos x</m>, <m>\operatorname{tg} x</m> und <m>\operatorname{arc} (\operatorname{tg} = x)</m>.
+    </p>
+    <p>
+        Schliesslich bemerken wir noch, dass sich die aufgestellte Theorie mit derselben Sicherheit auch auf den Fall ausdehnen lässt, wo man den in Rede stehenden Grössen imaginäre Werthe beilegt.
     </p>
 </chapter>
