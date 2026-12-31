@@ -1,0 +1,15 @@
+figure: nachtraege-3-figure-2
+findings:
+  - kind: annotation
+    severity: minor
+    where: "annotations 'points' and 'eight'"
+    scan_shows: "n/a (source structure)"
+    redraw_shows: "The annotation refs 'points' and 'eight' have no element with that at= in diagram.xml (A and B are separate points; eight-a and eight-b sit directly in group 'curve'). A listener can still reach them in the tree, but nothing lights up when they are selected. Wrapping A,B in <group at=\"points\"> and eight-a, eight-b in <group at=\"eight\"> would fix this."
+    confidence: medium
+  - kind: annotation
+    severity: minor
+    where: "top-level and 'points' annotation text"
+    scan_shows: "The double loop curve goes round each point twice, once in each sense (its winding number about each point is 0)"
+    redraw_shows: "'die beide Punkte zweimal umläuft' could be heard as going round twice in the same sense; 'je einmal in jedem Sinne' would be more exact. Also 'Die beiden Punkte, je ein Punkt nebeneinander' reads awkwardly (e.g. 'Zwei Punkte nebeneinander')."
+    confidence: low
+summary: "Geometry matches the scan within a line's width throughout: both ovals, the figure eight, the three crossings (left at about (36,97), middle at (162,93), right at (279,88)), both dots and the ink blot on the upper arc. The traversal in the annotations agrees with how the strands join. The red in the overlay is the grey halo of the scan's strokes, not a misplaced line. The only findings are two minor ones about the annotations."

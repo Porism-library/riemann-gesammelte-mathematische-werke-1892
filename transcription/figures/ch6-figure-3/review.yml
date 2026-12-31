@@ -1,0 +1,21 @@
+figure: ch6-figure-3
+findings:
+  - kind: style
+    severity: minor
+    where: "both grounds and all five holes"
+    scan_shows: "The ground around each surface and the inside of each hole are filled with close horizontal hatching (wood-engraving shading)."
+    redraw_shows: "A flat mid-grey fill (#666666). It still reads as 'shaded', and the annotations call it 'schraffiert', but it is not hatching."
+    confidence: medium
+  - kind: style
+    severity: minor
+    where: "outer edges and hole outlines in both drawings"
+    scan_shows: "Every outline (outer edge, hole edges) is a thin line about as heavy as the curves a and the cross-cuts q. The edges are really just where the hatching meets the white."
+    redraw_shows: "Outer edges and holes are drawn at thickness 2, against 1.5 for a1, a2, q1 and q2, so the outlines look a little heavier than in the print."
+    confidence: low
+  - kind: place
+    severity: minor
+    where: "upper drawing, curve a1, left and upper-left side between about (137,773) and (212,848), and its right side near (305,853)-(323,825)"
+    scan_shows: "a1 is a smooth rounded oval all the way round. Its upper-left side bows evenly where q1 crosses it near (172,816)."
+    redraw_shows: "The spline flattens to an almost straight stretch from about (151,790) to (212,848), with a slight corner at each end, and has a slight wobble on the upper right. The crossing with q1 is in the right place. Only a side-by-side look shows the difference."
+    confidence: medium
+summary: "The redraw matches the print closely. Every line, hole, cross-cut, label and crossing is there and lies within a line's width of the scan's. That includes the quadrilateral αβγδ, with solid sides αβ and δγ and dotted sides αδ and βγ, the dotted stretch of a1 under the other arm, and the crossing of a1 and a2 below the lower hole. The annotations are accurate and complete. The only differences are cosmetic: a grey fill instead of hatching, slightly heavier outlines, and a slightly flattened stretch of the upper a1."

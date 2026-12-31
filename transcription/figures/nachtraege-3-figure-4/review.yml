@@ -1,0 +1,9 @@
+figure: nachtraege-3-figure-4
+findings:
+  - kind: place
+    severity: minor
+    where: "arcs C A and C B just above E and F, about y = 650 to 720 (around the upper one-half marks)"
+    scan_shows: "Each upper side is one smooth convex arc from C down through E (and F) to A (and B). Its slope steepens evenly, with no change in direction at E or F."
+    redraw_shows: "The spline control points at (70.2,700) and (345.8,700) put a slight bend or wobble in each upper arc just above E and F. Seen alone, the arc looks like it turns a little at the foot point instead of running on smoothly. Its position is within about a line's width of the scan."
+    confidence: medium
+summary: "The redraw is faithful. Every line, arc, crossing (K and L on the vertical line, E, F, G and H on the sides), point label and angle mark matches the scan, and the annotations are correct and complete. The only difference is a slight wobble in the upper arcs near E and F."

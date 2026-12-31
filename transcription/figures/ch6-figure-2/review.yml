@@ -1,0 +1,15 @@
+figure: ch6-figure-2
+findings:
+  - kind: style
+    severity: minor
+    where: "outer edge of the surface and edge of the hole"
+    scan_shows: "The outer edge is a thin engraved line, about as thin as curve a (zoom at x 60-180, y 40-160). The hole has no outline at all: its edge is simply where the horizontal hatching stops (zoom at x 260-380, y 130-230)."
+    redraw_shows: "Both edges are stroked at thickness 2, visibly heavier than a (1.5). This puts a firm black outline round the hole that the scan does not have, and makes the outer edge read heavier than a when in the scan they weigh about the same."
+    confidence: medium
+  - kind: place
+    severity: minor
+    where: "curve a where q crosses it, near (599, 288)"
+    scan_shows: "a turns sharply at the crossing. Above q it runs down-right at about 45 degrees; below q it drops at about 70 degrees, so it looks almost like a corner at the crossing point."
+    redraw_shows: "The spline goes through X, which is right, but it rounds the bend off smoothly there. The crossing is in the right place and the topology is the same."
+    confidence: low
+summary: "Faithful in parts, places, topology and labels. The ground, ring, hole, curve a, cross-cut q (hole edge to outer edge, crossing a once at about (599,288)) and the labels a and q all match the scan within a line's width, and the annotations are correct. The only differences are minor: the edges are stroked heavier than the scan's, the hole gets an outline the scan lacks, and the bend in a at the crossing is rounded off. A one-pixel speck in the scan near (233,202) looks like a printing flaw, and leaving it out is correct."

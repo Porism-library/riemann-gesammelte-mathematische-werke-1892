@@ -1,0 +1,21 @@
+figure: ch1-figure-1
+findings:
+  - kind: place
+    severity: minor
+    where: "the outer rim of T, the lower-left arc (x about 130-160, y about 130-200) and the lower-right arc (x about 380-470, y about 130-200)"
+    scan_shows: "The rim's lower-left arc runs a few units further out to the left (about x = 134 at y = 160, x = 154 at y = 130). The lower-right arc runs a bit further out to the right (zoom reading about x = 436 at y = 167, x = 467 at y = 200)."
+    redraw_shows: "The rim's control points sit a few units further in (140 at y = 160; 420 at y = 167; 452 at y = 197). The overlay shows thin blue slivers along these arcs. The rendered curve seems closer to the scan than the control points suggest, so the gap may be only a line width or two."
+    confidence: low
+  - kind: place
+    severity: minor
+    where: "the end a of q1 at the left hole, about (281, 239)"
+    scan_shows: "Where the line ab meets the left hole's edge, it ends in a small hook or notch at the rim."
+    redraw_shows: "The line ends plainly at the hole's edge. Nothing else differs, and a reader would not read it differently."
+    confidence: low
+  - kind: annotation
+    severity: minor
+    where: "the opening annotation and the surface group"
+    scan_shows: "The text speaks of a threefold connected surface with three value differences, A, B and C."
+    redraw_shows: "The opening text ends with 'Three parts.' A listener could take this for the three value differences or the threefold connectivity, not the three groups below it. The shaded rectangle (ground) is listed as a child of the surface, even though it is described as outside the surface. I would put it beside the surface instead."
+    confidence: medium
+summary: "The redraw is faithful. The oval, both holes, both cross-cuts, the junction c on ab, d on the outer rim, and the labels T, a, b, c, d all lie where the scan's do, and the annotations state every incidence the text uses (a and b on the holes, c on ab, d on the rim, A, B and C on ac, cb and cd). The only findings are small rim offsets, a tiny hook at a, and some annotation wording."

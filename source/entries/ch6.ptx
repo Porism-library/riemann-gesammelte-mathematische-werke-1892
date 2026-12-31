@@ -165,10 +165,26 @@
         <!-- Original: unnumbered drawing under the heading "Einfach zusammenhängende Fläche.", with the text beside it at the left -->
         <figure xml:id="ch6-figure-einfach">
             <caption>Einfach zusammenhängende Fläche.</caption>
-            <image source="ch6-figure-1" width="57%">
+            <image width="57%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch6-figure-1.pdf, which stays beside it. -->
                 <description>
                     <p>A shaded rectangle with an oval cut out of it, left white: the oval is the surface, bounded by one closed curve, with no holes and no lines drawn in it.</p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch6-figure-1-diagram">
+                    <diagram dimensions="(733,429)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,733,429)">
+                        <rectangle at="ground" lower-left="(8,8)" dimensions="(705.5,416)" stroke="none" fill="#6e6e6e"/>
+                        <spline at="surface" closed="yes" stroke="black" thickness="2" fill="white"
+                          points="((99,210),(104,254),(120,287),(156,323),(221,351),(306,369),(390,377.5),(475,369),(559,345),(613,306),(638,245),(636,200),(624,175),(601,149),(571,122.5),(536,101.5),(501,84),(457.5,70),(414,59),(370,50),(324,45),(277.5,44),(240,47),(202.5,56),(171,71),(146,90),(127.5,110.6),(112.5,135),(100,167),(99,210))"/>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Einfach zusammenhängende Fläche: a simply connected surface, drawn as a white oval on a shaded rectangular ground. The oval has no holes and no lines drawn in it; its whole boundary is one closed curve. Two parts.">
+                          <annotation ref="surface" text="The surface, the white oval, bounded by a single closed curve, with nothing drawn inside it."/>
+                          <annotation ref="ground" text="The shaded ground around the oval, outside the surface."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
         <p>
@@ -178,10 +194,39 @@
         <!-- Original: unnumbered drawing under the heading "Zweifach zusammenhängende Fläche.", with the text beside it at the right -->
         <figure xml:id="ch6-figure-zweifach">
             <caption>Zweifach zusammenhängende Fläche.</caption>
-            <image source="ch6-figure-2" width="58%">
+            <image width="58%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch6-figure-2.pdf, which stays beside it. -->
                 <description>
                     <p>A white ring-shaped surface on a shaded ground: an oval with a shaded oval hole in the middle. A closed curve labelled <m>a</m> runs round the hole inside the ring, and a straight cross-cut labelled <m>q</m> runs from the edge of the hole to the outer edge, crossing <m>a</m>.</p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch6-figure-2-diagram">
+                    <diagram dimensions="(738,433)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,738,433)">
+                        <definition>Q1=(480.3,255.6)</definition>
+                        <definition>Q2=(674.2,307.7)</definition>
+                        <definition>X=(599.4,287.6)</definition>
+                        <rectangle at="ground" lower-left="(16,9.2)" dimensions="(707.5,402.8)" stroke="black" fill="#707070" thickness="1"/>
+                        <spline at="surface" closed="yes" N="1000" stroke="black" fill="white" thickness="2" points="((66,190),(75,235),(90,272.5),(112.5,302.5),(142.5,325),(180,344.5),(225,362.5),(270,373),(300,379.4),(329,385.4),(370,388.3),(410,390),(450,389.6),(491,388),(526,384),(556,375.6),(594,362.5),(631,347.5),(672.5,312),(687.5,268.8),(687.5,231),(669,184.4),(640.6,147),(612.5,122.5),(575,100),(540,84.4),(502,70),(465,56),(428,46.5),(390,37.5),(352,30),(315,23.4),(280,22.5),(245,23),(197.5,28.8),(166,36),(129,56.5),(100,85),(78.7,118),(68.5,150),(66,190))"/>
+                        <spline at="hole" closed="yes" N="600" stroke="black" fill="#707070" thickness="2" points="((272.7,216),(280,248),(305,275),(350,288),(395,289.5),(440,282),(473,262),(488,225),(478,193),(447.5,165),(410,147),(365,136),(320,142.5),(288,166),(277,190),(272.7,216))"/>
+                        <spline at="a" closed="yes" N="800" stroke="black" thickness="1.5" points="((166,212.5),(173.8,257.5),(202.5,300),(240,328),(280,344),(312.5,350.5),(345,355.3),(378,357.3),(410,358),(443,356.2),(475,353),(508,345),(540,334),(574,312),X,(612.5,250),(605,212.5),(575,178.8),(537.5,148.8),(500,126),(473,114),(446,103),(418,96.8),(390,91.9),(357,87),(324,83.4),(287,84.4),(240,96.6),(197.5,130),(177.5,163.8),(166,212.5))"/>
+                        <line at="q" endpoints="(Q1,Q2)" thickness="1.5"/>
+                        <label at="lab-a" anchor="(147,194)" alignment="c"><m>a</m></label>
+                        <label at="lab-q" anchor="(539,249.5)" alignment="c"><m>q</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="A twofold connected surface: a white oval ring on a shaded ground, with a shaded oval hole in the middle. In the ring, a closed curve a runs round the hole and a cross-cut q runs from the hole to the outer edge. Four parts.">
+                          <annotation ref="surface" text="The surface: the white oval, wider to the right as drawn, bounded outside by its outer edge and inside by the edge of the hole."/>
+                          <annotation ref="hole" text="The hole: a shaded oval in the middle of the surface, a little left of centre as drawn. Its edge is the inner boundary of the surface."/>
+                          <annotation ref="q" text="The cross-cut q, a straight line from the edge of the hole up and to the right to the outer edge of the surface, crossing the curve a once. It does not cut the surface into pieces.">
+                            <annotation ref="lab-q"/>
+                          </annotation>
+                          <annotation ref="a" text="The closed curve a, running once round the hole inside the ring, crossed by q on its right side.">
+                            <annotation ref="lab-a"/>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
         <p>
@@ -190,12 +235,147 @@
         <!-- Original: two unnumbered drawings, one above the other, under the heading "Dreifach zusammenhängende Fläche.", with the text beside them at the right -->
         <figure xml:id="ch6-figure-dreifach">
             <caption>Dreifach zusammenhängende Fläche.</caption>
-            <image source="ch6-figure-3" width="58%">
+            <image width="58%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch6-figure-3.pdf, which stays beside it. -->
                 <description>
                     <p>Two drawings, one above the other, each a white surface on a shaded ground with two shaded holes.</p>
                     <p>Upper drawing: an oval surface with two holes side by side. A closed curve <m>a_1</m> goes round the left hole and a closed curve <m>a_2</m> round the right one; cross-cuts <m>q_1</m> and <m>q_2</m> run from each hole to the outer edge, each crossing its curve.</p>
                     <p>Lower drawing: a surface shaped like a figure eight whose two arms overlap in the middle, where a small quadrilateral with corners <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m>, <m>\delta</m> marks the part of the plane covered twice; a third hole lies below the crossing. The curves <m>a_1</m> and <m>a_2</m> run round the arms, and cross-cuts <m>q_1</m>, <m>q_2</m> run from the holes to the outer edge. Where the arm containing <m>a_1</m> passes under the other arm, its lines are dotted.</p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch6-figure-3-diagram">
+                    <diagram dimensions="(738,958)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,738,958)">
+                        <!-- Upper drawing: doubly holed oval -->
+                        <group at="upper">
+                          <polygon at="upper-ground" points="((14,542),(722,542),(722,947),(14,947))" closed="yes" fill="#666666" stroke="#666666" thickness="1"/>
+                          <spline at="upper-edge" closed="yes" fill="white" stroke="black" thickness="2"
+                            points="((66,723),(78,775),(104,819),(141,855),(183,880),(248,902),(300,914),(370,924),(450,926),(540,915),(605,898),(655,867),(680,830),(687,795),(684,755),(675,724),(658,690),(618,658),(553,618),(488,592),(422,577),(370,571),(300,566),(261,566),(183,574),(131,595),(99,618),(76,658),(66,723))"/>
+                          <spline at="upper-hole-1" closed="yes" fill="#666666" stroke="black" thickness="2"
+                            points="((204,779),(226,767),(232,746),(224,716),(207,692),(183,678),(162,686),(153,712),(160,742),(180,769),(204,779))"/>
+                          <spline at="upper-hole-2" closed="yes" fill="#666666" stroke="black" thickness="2"
+                            points="((417,760),(429,787),(454,807),(482,816),(512,815),(539,803),(549,778),(542,750),(522,732),(494,718),(464,712),(437,721),(421,739),(417,760))"/>
+                          <spline at="upper-a1" closed="yes" stroke="black" thickness="1.5"
+                            points="((114.5,705),(117,730),(125,752),(137,773),(151,790),(175,817),(212,848),(250,863),(277,865),(305,853),(323,825),(328,795),(325,760),(316,720),(302,690),(284,660),(262,636),(232,621),(204,618),(170,624),(142,640),(127,660),(118,682),(114.5,705))"/>
+                          <spline at="upper-a2" closed="yes" stroke="black" thickness="1.5"
+                            points="((394,770),(406,803),(428,834),(464,855),(500,862),(539,864),(586,860),(621,846),(636,813),(640,786),(632,758),(614,736),(586,715),(556,699),(520,684),(488,677),(458,679),(428,694),(408,714),(398,737),(394,770))"/>
+                          <line at="upper-q1" endpoints="((200,782),(141,855))" thickness="1.5"/>
+                          <line at="upper-q2" endpoints="((546,797),(654,867))" thickness="1.5"/>
+                          <label at="lab-upper-q1" anchor="(212,814)" alignment="c"><m>q_1</m></label>
+                          <label at="lab-upper-q2" anchor="(575,800)" alignment="c"><m>q_2</m></label>
+                          <label at="lab-upper-a1" anchor="(283,612)" alignment="c"><m>a_1</m></label>
+                          <label at="lab-upper-a2" anchor="(455,655)" alignment="c"><m>a_2</m></label>
+                        </group>
+
+                        <!-- Lower drawing: overlapping arms -->
+                        <definition>Al=(329,250)</definition>
+                        <definition>Be=(406,321)</definition>
+                        <definition>Ga=(467,270)</definition>
+                        <definition>De=(392,208)</definition>
+                        <group at="lower">
+                          <polygon at="lower-ground" points="((14,19),(714,19),(714,428),(14,428))" closed="yes" fill="#666666" stroke="#666666" thickness="1"/>
+                          <spline at="lower-edge" fill="white" stroke="black" thickness="2"
+                            points="(Be,(370,352),(316,385),(248,412),(198,419),(118,401),(63,357),(36,275),(33,225),(48,165),(91,110),(165,60),(248,36),(345,25),(398,29),(480,49),(562,82),(617,118),(659,165),(686,220),(692,275),(678,324),(645,363),(604,381),(562,381),(480,360),Be)"/>
+                          <group at="lower-holes">
+                            <spline at="lower-hole-1" fill="#666666" stroke="black" thickness="2"
+                              points="(Al,(275,278),(234,293),(198,286),(176,264),(172,242),(181,214),(206,198),(234,198),(275,217),Al)"/>
+                            <spline at="lower-hole-2" fill="#666666" stroke="black" thickness="2"
+                              points="(Ga,(507,294),(549,305),(590,304),(617,286),(628,261),(623,234),(604,217),(576,213),(535,223),(494,247),Ga)"/>
+                            <spline at="lower-hole-3" fill="#666666" stroke="black" thickness="2"
+                              points="(De,(416,188),(431,170),(436,150),(429,128),(412,116),(395,113),(377,120),(364,138),(363,160),(372,182),De)"/>
+                          </group>
+                          <!-- quadrilateral alpha beta gamma delta -->
+                          <group at="quad">
+                            <spline at="edge-ab" points="(Al,(370,292),Be)" stroke="black" thickness="1.5"/>
+                            <spline at="edge-dg" points="(De,(430,243),Ga)" stroke="black" thickness="1.5"/>
+                            <line at="edge-ad" endpoints="(Al,De)" thickness="1.5" dash="6 4"/>
+                            <line at="edge-bg" endpoints="(Be,Ga)" thickness="1.5" dash="6 4"/>
+                            <group at="corner-alpha">
+                              <point p="Al" size="1" fill="none" stroke="none"/>
+                              <label at="lab-alpha" anchor="(348,251)" alignment="c"><m>\alpha</m></label>
+                            </group>
+                            <group at="corner-beta">
+                              <point p="Be" size="1" fill="none" stroke="none"/>
+                              <label at="lab-beta" anchor="(401,300)" alignment="c"><m>\beta</m></label>
+                            </group>
+                            <group at="corner-gamma">
+                              <point p="Ga" size="1" fill="none" stroke="none"/>
+                              <label at="lab-gamma" anchor="(440,262)" alignment="c"><m>\gamma</m></label>
+                            </group>
+                            <group at="corner-delta">
+                              <point p="De" size="1" fill="none" stroke="none"/>
+                              <label at="lab-delta" anchor="(395,227)" alignment="c"><m>\delta</m></label>
+                            </group>
+                          </group>
+                          <!-- a1: solid outside the crossing, dotted where its arm passes under -->
+                          <group at="lower-a1">
+                            <spline points="((368,292),(314,332),(275,352),(243,367),(211,373),(164,366),(116,330),(100,295),(98,270),(102,245),(110,225),(120,210),(136,191),(175,160),(207.5,140),(244,120),(278,105),(330,88.5),(362.5,82),(394,80),(425,83.8),(443.8,92.5),(460,105),(472,122),(481,155),(475,180),(460,205),(445,225),(431,243))" stroke="black" thickness="1.5"/>
+                            <line endpoints="((368,292),(431,243))" thickness="1.5" dash="6 4"/>
+                          </group>
+                          <spline at="lower-a2" closed="yes" stroke="black" thickness="1.5"
+                            points="((322,128),(326,150),(336,178),(350,205),(364,227),(383,248),(404,266),(428,288),(450,306),(480,323),(508,335),(547,345),(586,343),(615,331),(644,308),(659,273),(661,244),(653,205),(636,176),(620,158),(595,137),(566,118),(537,100),(508,85),(469,72),(420,59),(392,58),(360,65),(344,74),(331,89),(324,108),(322,128))"/>
+                          <line at="lower-q1" endpoints="((228,296),(249,412))" thickness="1.5"/>
+                          <line at="lower-q2" endpoints="((584,305),(607,379))" thickness="1.5"/>
+                          <label at="lab-lower-q1" anchor="(262,315)" alignment="c"><m>q_1</m></label>
+                          <label at="lab-lower-q2" anchor="(625,308)" alignment="c"><m>q_2</m></label>
+                          <label at="lab-lower-a1" anchor="(145,158)" alignment="c"><m>a_1</m></label>
+                          <label at="lab-lower-a2" anchor="(545,88)" alignment="c"><m>a_2</m></label>
+                        </group>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Zwei Zeichnungen einer dreifach zusammenhängenden Fläche, jede weiß auf schraffiertem Grund. Oben ein Oval mit zwei Löchern, unten eine Fläche, deren zwei Arme sich überkreuzen. Zwei Teile.">
+                          <annotation ref="upper" text="Obere Zeichnung: ein Oval mit zwei schraffierten Löchern nebeneinander, mit den Curven a eins, a zwei und den Querschnitten q eins, q zwei.">
+                            <annotation ref="upper-ground" text="Der schraffierte Grund, ein Rechteck um die Fläche."/>
+                            <annotation ref="upper-edge" text="Der äußere Rand der Fläche, ein schräg liegendes Oval."/>
+                            <annotation ref="upper-hole-1" text="Das linke Loch, ein schräg stehendes Oval."/>
+                            <annotation ref="upper-hole-2" text="Das rechte Loch, ein querliegendes Oval."/>
+                            <annotation ref="upper-a1" text="Die geschlossene Curve a eins, um das linke Loch herum.">
+                              <annotation ref="lab-upper-a1"/>
+                            </annotation>
+                            <annotation ref="upper-a2" text="Die geschlossene Curve a zwei, um das rechte Loch herum.">
+                              <annotation ref="lab-upper-a2"/>
+                            </annotation>
+                            <annotation ref="upper-q1" text="Der Querschnitt q eins, eine gerade Linie vom linken Loch nach links oben zum äußeren Rand; er kreuzt a eins.">
+                              <annotation ref="lab-upper-q1"/>
+                            </annotation>
+                            <annotation ref="upper-q2" text="Der Querschnitt q zwei, eine gerade Linie vom rechten Loch nach rechts oben zum äußeren Rand; er kreuzt a zwei.">
+                              <annotation ref="lab-upper-q2"/>
+                            </annotation>
+                          </annotation>
+                          <annotation ref="lower" text="Untere Zeichnung: eine Fläche mit drei Löchern, deren zwei Arme sich in der Mitte überkreuzen; dort, im Viereck alpha beta gamma delta, ist die Fläche doppelt.">
+                            <annotation ref="lower-ground" text="Der schraffierte Grund, ein Rechteck um die Fläche."/>
+                            <annotation ref="lower-edge" text="Der äußere Rand der Fläche, eine Schleife mit einer Spitze oben in der Mitte, bei beta."/>
+                            <annotation ref="lower-holes" text="Die drei Löcher, jedes tropfenförmig mit einer Spitze an einer Ecke des Vierecks.">
+                              <annotation ref="lower-hole-1" text="Das linke Loch, mit der Spitze bei alpha."/>
+                              <annotation ref="lower-hole-2" text="Das rechte Loch, mit der Spitze bei gamma."/>
+                              <annotation ref="lower-hole-3" text="Das untere Loch, unter der Kreuzung, mit der Spitze bei delta."/>
+                            </annotation>
+                            <annotation ref="quad" text="Das Viereck alpha beta gamma delta, der Theil der Ebene, in dem die Fläche doppelt ist. Die Seiten alpha beta und delta gamma sind ausgezogen, die Seiten alpha delta und beta gamma punktirt.">
+                              <annotation ref="corner-alpha" text="Die Ecke alpha, links, an der Spitze des linken Lochs."><annotation ref="lab-alpha"/></annotation>
+                              <annotation ref="corner-beta" text="Die Ecke beta, oben, an der Spitze des äußeren Randes."><annotation ref="lab-beta"/></annotation>
+                              <annotation ref="corner-gamma" text="Die Ecke gamma, rechts, an der Spitze des rechten Lochs."><annotation ref="lab-gamma"/></annotation>
+                              <annotation ref="corner-delta" text="Die Ecke delta, unten, an der Spitze des unteren Lochs."><annotation ref="lab-delta"/></annotation>
+                              <annotation ref="edge-ab" text="Die Seite alpha beta, ausgezogen: Rand des oberen Arms."/>
+                              <annotation ref="edge-dg" text="Die Seite delta gamma, ausgezogen: Rand des oberen Arms."/>
+                              <annotation ref="edge-ad" text="Die Seite alpha delta, punktirt: Rand des a eins enthaltenden Arms, der unter dem andern fortgeht."/>
+                              <annotation ref="edge-bg" text="Die Seite beta gamma, punktirt: Rand des a eins enthaltenden Arms, der unter dem andern fortgeht."/>
+                            </annotation>
+                            <annotation ref="lower-a1" text="Die geschlossene Curve a eins, um das linke Loch und durch die Kreuzung, dann rechts um das untere Loch zurück. In der Kreuzung ist sie punktirt, da ihr Arm unter dem andern fortgeht.">
+                              <annotation ref="lab-lower-a1"/>
+                            </annotation>
+                            <annotation ref="lower-a2" text="Die geschlossene Curve a zwei, um das rechte Loch und, ausgezogen, durch die Kreuzung, dann links um das untere Loch zurück; unten kreuzt sie a eins.">
+                              <annotation ref="lab-lower-a2"/>
+                            </annotation>
+                            <annotation ref="lower-q1" text="Der Querschnitt q eins, vom linken Loch nach oben zum äußeren Rand; er kreuzt a eins.">
+                              <annotation ref="lab-lower-q1"/>
+                            </annotation>
+                            <annotation ref="lower-q2" text="Der Querschnitt q zwei, vom rechten Loch nach oben zum äußeren Rand; er kreuzt a zwei.">
+                              <annotation ref="lab-lower-q2"/>
+                            </annotation>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
         <p>

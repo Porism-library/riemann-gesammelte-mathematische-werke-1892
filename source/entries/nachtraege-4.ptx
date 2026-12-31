@@ -411,10 +411,161 @@
         <figure xml:id="nachtraege-4-figure-7">
             <!-- Original: Fig. 7. -->
             <caption/>
-            <image source="nachtraege-4-figure-7" width="95%">
+            <image width="95%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/nachtraege-4-figure-7.pdf, which stays beside it. -->
                 <description>
                     <p>Five horizontal rows of paths on the doubly covered plane. The top row is a straight line marked, from left to right, <m>\infty</m>, <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m>, <m>\delta</m>, <m>x</m>, with the branch cuts <m>\alpha\beta</m>, <m>\gamma\delta</m> and the part beyond <m>x</m> drawn doubled and small arcs where the line passes each point. The four rows below are labelled <m>(\delta)</m>, <m>(\gamma)</m>, <m>(\beta)</m>, <m>(\alpha)</m> at the left, each beginning at <m>\infty</m>. In row <m>(\delta)</m> the line from <m>\gamma</m> runs past <m>\delta</m> and loops round to <m>x</m>, part of the loop dashed. In row <m>(\gamma)</m> a long loop starts near <m>\gamma</m>, encloses <m>\delta</m>, and returns round <m>x</m>, with dashed parallel strands. In row <m>(\beta)</m> the loop starts at <m>\alpha</m>, passes round <m>\beta</m>, runs under the cut <m>\gamma\delta</m> and bends round <m>x</m>, with dashed strands. In row <m>(\alpha)</m> the line from <m>\infty</m> dips down and runs in a long loop from round <m>\alpha</m> under <m>\beta</m>, <m>\gamma</m>, <m>\delta</m> to round <m>x</m>, small dashed circles at <m>\alpha</m> and <m>x</m>. Dashed lines are the parts running in the second sheet.</p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="nachtraege-4-figure-7-diagram">
+                    <diagram dimensions="(1550,1121)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1550,1121)">
+
+                        <!-- Top row: the line from infinity through alpha, beta, gamma, delta, x, with small arcs at each point; the cuts drawn doubled -->
+                        <group at="top-row">
+                          <path at="top-line" start="(48.5,1062)" stroke="black" thickness="3">
+                            <lineto point="(378,1069)"/>
+                            <cubic-bezier controls="((379,1080),(399,1080),(400,1069))"/>
+                            <lineto point="(567,1071)"/>
+                            <cubic-bezier controls="((568,1082),(589,1082),(590,1071))"/>
+                            <lineto point="(802,1072)"/>
+                            <cubic-bezier controls="((803,1084),(824,1084),(825,1072))"/>
+                            <lineto point="(997,1075)"/>
+                            <cubic-bezier controls="((998,1085),(1021,1085),(1022,1074))"/>
+                            <lineto point="(1164,1074)"/>
+                            <cubic-bezier controls="((1165,1085),(1186,1085),(1187,1074))"/>
+                            <lineto point="(1510,1078)"/>
+                          </path>
+                          <line at="top-cut-ab" endpoints="((391,1060),(579,1061))" thickness="4"/>
+                          <line at="top-cut-gd" endpoints="((811,1064.5),(1010,1065))" thickness="4"/>
+                          <line at="top-cut-x" endpoints="((1170,1067),(1480,1071))" thickness="4"/>
+                        </group>
+                        <label at="lab-top-inf" anchor="(142,1081)" alignment="c" scale="2.5"><m>\infty</m></label>
+                        <label at="lab-top-a" anchor="(407,1086)" alignment="c" scale="2.5"><m>\alpha</m></label>
+                        <label at="lab-top-b" anchor="(602,1093)" alignment="c" scale="2.5"><m>\beta</m></label>
+                        <label at="lab-top-g" anchor="(835,1093)" alignment="c" scale="2.5"><m>\gamma</m></label>
+                        <label at="lab-top-d" anchor="(1020,1097)" alignment="c" scale="2.5"><m>\delta</m></label>
+                        <label at="lab-top-x" anchor="(1200,1091)" alignment="c" scale="2.5"><m>x</m></label>
+
+                        <!-- Row (delta) -->
+                        <label at="lab-row-d" anchor="(42,835)" alignment="c" scale="2.5"><m>(\delta)</m></label>
+                        <label at="lab-d-inf" anchor="(152,827)" alignment="c" scale="2.5"><m>\infty</m></label>
+                        <label at="lab-d-a" anchor="(390,832)" alignment="c" scale="2.5"><m>\alpha</m></label>
+                        <label at="lab-d-b" anchor="(592,835)" alignment="c" scale="2.5"><m>\beta</m></label>
+                        <label at="lab-d-g" anchor="(821,851)" alignment="c" scale="2.5"><m>\gamma</m></label>
+                        <label at="lab-d-d" anchor="(1024,843)" alignment="c" scale="2.5"><m>\delta</m></label>
+                        <label at="lab-d-x" anchor="(1209,846)" alignment="c" scale="2.5"><m>x</m></label>
+                        <line at="d-cut-ab" endpoints="((389,816.5),(579,818.5))" thickness="4"/>
+                        <group at="d-path">
+                          <line endpoints="((805,820.5),(990,822.5))" thickness="3"/>
+                          <spline points="((805,820.5),(850,837),(902,844),(950,838),(990,822.5))" stroke="black" thickness="3"/>
+                          <spline points="((990,822.5),(1040,812),(1092,808),(1140,812),(1172,823))" stroke="black" thickness="3"/>
+                          <line endpoints="((1172,823),(1511,828))" thickness="3"/>
+                          <spline points="((995,821),(1040,840),(1131,855),(1180,848),(1194,831),(1192,814))" stroke="black" thickness="3"/>
+                          <spline points="((1192,814),(1170,797),(1102,786),(1043,795),(992,822))" stroke="black" thickness="3" dash="12 6"/>
+                        </group>
+
+                        <!-- Row (gamma) -->
+                        <label at="lab-row-g" anchor="(45,582)" alignment="c" scale="2.5"><m>(\gamma)</m></label>
+                        <label at="lab-g-inf" anchor="(155,582)" alignment="c" scale="2.5"><m>\infty</m></label>
+                        <label at="lab-g-a" anchor="(400,592)" alignment="c" scale="2.5"><m>\alpha</m></label>
+                        <label at="lab-g-b" anchor="(595,597)" alignment="c" scale="2.5"><m>\beta</m></label>
+                        <label at="lab-g-g" anchor="(807,590)" alignment="c" scale="2.5"><m>\gamma</m></label>
+                        <label at="lab-g-d" anchor="(1033,588)" alignment="c" scale="2.5"><m>\delta</m></label>
+                        <label at="lab-g-x" anchor="(1212,602)" alignment="c" scale="2.5"><m>x</m></label>
+                        <line at="g-cut-ab" endpoints="((391,572.5),(580,575))" thickness="4"/>
+                        <group at="g-path">
+                          <line endpoints="((813,579),(1018,582))" thickness="3"/>
+                          <spline points="((843,579),(885,561),(922,554),(960,554),(995,563),(1018,582))" stroke="black" thickness="3"/>
+                          <spline points="((1018,582),(940,614),(870,622),(800,611),(774,580),(795,546),(860,522),(960,505),(1060,507),(1140,526),(1181,550),(1194,585))" stroke="black" thickness="3"/>
+                          <spline points="((1194,585),(1186,601),(1172,602),(1160,590),(1150,570),(1124,554),(1072,540),(954,534),(880,545),(840,561),(813,579))" stroke="black" thickness="3" dash="12 6"/>
+                          <line endpoints="((1177,584.4),(1511,590))" thickness="3"/>
+                          <spline points="((1177,584.4),(1172,567),(1150,546),(1110,530),(1040,518),(975,515),(900,524),(830,543),(800,558),(791,580),(803,599),(825,601),(841,587))" stroke="black" thickness="3" dash="12 6"/>
+                        </group>
+
+                        <!-- Row (beta) -->
+                        <label at="lab-row-b" anchor="(53,341)" alignment="c" scale="2.5"><m>(\beta)</m></label>
+                        <label at="lab-b-inf" anchor="(160,338)" alignment="c" scale="2.5"><m>\infty</m></label>
+                        <label at="lab-b-a" anchor="(402,359)" alignment="c" scale="2.5"><m>\alpha</m></label>
+                        <label at="lab-b-b" anchor="(598,348)" alignment="c" scale="2.5"><m>\beta</m></label>
+                        <label at="lab-b-g" anchor="(822,359)" alignment="c" scale="2.5"><m>\gamma</m></label>
+                        <label at="lab-b-d" anchor="(1020,364)" alignment="c" scale="2.5"><m>\delta</m></label>
+                        <label at="lab-b-x" anchor="(1221,372)" alignment="c" scale="2.5"><m>x</m></label>
+                        <line at="b-cut-gd" endpoints="((814,342.5),(1011,347))" thickness="4"/>
+                        <group at="b-path">
+                          <line endpoints="((393,335),(579,337.6))" thickness="3"/>
+                          <spline points="((393,335),(420,350),(455,355),(495,350),(530,335))" stroke="black" thickness="3"/>
+                          <spline points="((530,335),(560,308),(600,280),(717,260),(830,256),(1000,268),(1102,284),(1165,304),(1196,327),(1201.6,345))" stroke="black" thickness="3" dash="12 6"/>
+                          <spline points="((1201.6,345),(1196,367),(1179,375),(1160,369),(1140,353),(1064,320),(950,305),(820,301),(680,311),(579,337.6))" stroke="black" thickness="3"/>
+                          <spline points="((556,337),(560,356),(590,364),(660,356),(780,324),(900,312),(970,325),(1011,347))" stroke="black" thickness="3"/>
+                          <spline points="((556,337),(568,315),(610,295),(755,279),(900,280),(1026,293.7),(1110,312),(1178.75,350))" stroke="black" thickness="3" dash="12 6"/>
+                          <line endpoints="((1178.75,350),(1510,356.6))" thickness="3"/>
+                        </group>
+
+                        <!-- Row (alpha) -->
+                        <label at="lab-row-a" anchor="(57,103)" alignment="c" scale="2.5"><m>(\alpha)</m></label>
+                        <label at="lab-a-inf" anchor="(160,105)" alignment="c" scale="2.5"><m>\infty</m></label>
+                        <label at="lab-a-a" anchor="(391,107)" alignment="c" scale="2.5"><m>\alpha</m></label>
+                        <label at="lab-a-b" anchor="(599,119)" alignment="c" scale="2.5"><m>\beta</m></label>
+                        <label at="lab-a-g" anchor="(825,119)" alignment="c" scale="2.5"><m>\gamma</m></label>
+                        <label at="lab-a-d" anchor="(1017,122)" alignment="c" scale="2.5"><m>\delta</m></label>
+                        <label at="lab-a-x" anchor="(1179,118)" alignment="c" scale="2.5"><m>x</m></label>
+                        <group at="a-path">
+                          <spline points="((128,89.6),(175,85),(235,91),(270,89),(320,73),(447,25.8),(600,9),(875,1.5),(1050,7),(1130,22),(1175,45),(1198,72),(1206,105))" stroke="black" thickness="3"/>
+                          <spline points="((1206,105),(1201,126),(1184,137),(1166,130),(1152,110),(1130,86),(1090,68),(969,46),(828,41.5),(640,46),(528,62),(440,78),(396,96))" stroke="black" thickness="3" dash="12 6"/>
+                          <line endpoints="((396,96),(583,99))" thickness="3"/>
+                          <spline points="((437,95.5),(500,82),(650,66.4),(840,65),(960,74),(1011,105))" stroke="black" thickness="3"/>
+                          <spline points="((1182.5,107),(1172,85),(1145,66),(1100,44),(969,24),(781,18),(560,32),(462,47.5),(400,65),(372,80),(366,98),(378,117),(395,122.5),(418,113),(432.5,99))" stroke="black" thickness="3" dash="12 6"/>
+                          <line endpoints="((1182.5,107),(1509,114))" thickness="3"/>
+                        </group>
+                        <line at="a-cut-gd" endpoints="((816,102),(1011,105))" thickness="3"/>
+
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Integration paths on the doubly covered z-plane for the periods. A top row shows the points and branch cuts; four rows below, labelled delta, gamma, beta, alpha, show the altered paths when x circles each point. Dashed lines run in the second sheet. Five parts.">
+                          <annotation ref="top-row" text="The original line from infinity through alpha, beta, gamma, delta and x, with a small arc over each point. The cuts alpha beta, gamma delta and the part beyond x are drawn doubled.">
+                            <annotation ref="lab-top-inf"/>
+                            <annotation ref="lab-top-a"/>
+                            <annotation ref="lab-top-b"/>
+                            <annotation ref="lab-top-g"/>
+                            <annotation ref="lab-top-d"/>
+                            <annotation ref="lab-top-x"/>
+                          </annotation>
+                          <annotation ref="row-d" text="Row delta: the path after x circles delta.">
+                            <annotation ref="lab-row-d"/>
+                            <annotation ref="lab-d-inf"/>
+                            <annotation ref="d-cut-ab" text="The cut from alpha to beta."><annotation ref="lab-d-a"/><annotation ref="lab-d-b"/></annotation>
+                            <annotation ref="d-path" text="From gamma a straight line and an arc over it meet at delta; from delta a lower solid curve runs to x, and a loop goes above it round x and back to delta, its lower half dashed. The line continues right from x.">
+                              <annotation ref="lab-d-g"/><annotation ref="lab-d-d"/><annotation ref="lab-d-x"/>
+                            </annotation>
+                          </annotation>
+                          <annotation ref="row-g" text="Row gamma: the path after x circles gamma.">
+                            <annotation ref="lab-row-g"/>
+                            <annotation ref="lab-g-inf"/>
+                            <annotation ref="g-cut-ab" text="The cut from alpha to beta."><annotation ref="lab-g-a"/><annotation ref="lab-g-b"/></annotation>
+                            <annotation ref="g-path" text="A straight line from gamma to delta with a solid lens below it. A long solid loop from delta goes round gamma on the left and under everything to x. Two dashed strands run parallel inside it: one from a small dashed circle round gamma to x, one from gamma to a dashed hook round x. The line continues right from x.">
+                              <annotation ref="lab-g-g"/><annotation ref="lab-g-d"/><annotation ref="lab-g-x"/>
+                            </annotation>
+                          </annotation>
+                          <annotation ref="row-b" text="Row beta: the path after x circles beta.">
+                            <annotation ref="lab-row-b"/>
+                            <annotation ref="lab-b-inf"/>
+                            <annotation ref="b-cut-gd" text="The cut from gamma to delta."><annotation ref="lab-b-g"/><annotation ref="lab-b-d"/></annotation>
+                            <annotation ref="b-path" text="A line from alpha to beta with an arc over it that crosses the line and goes on dashed. A solid loop rises over beta and runs under the cut gamma delta to delta. From beta a solid curve runs under it round x, and two dashed strands run below to x. The line continues right from x.">
+                              <annotation ref="lab-b-a"/><annotation ref="lab-b-b"/><annotation ref="lab-b-x"/>
+                            </annotation>
+                          </annotation>
+                          <annotation ref="row-a" text="Row alpha: the path after x circles alpha.">
+                            <annotation ref="lab-row-a"/>
+                            <annotation ref="lab-a-inf"/>
+                            <annotation ref="a-cut-gd" text="The cut from gamma to delta."><annotation ref="lab-a-g"/><annotation ref="lab-a-d"/></annotation>
+                            <annotation ref="a-path" text="A solid line from infinity dips down and runs under everything round x into a small dashed circle there, then back dashed to alpha. A second dashed strand runs from a small dashed circle round alpha to x. A line from alpha to beta, and a solid curve below it from near alpha to delta. The line continues right from x.">
+                              <annotation ref="lab-a-a"/><annotation ref="lab-a-b"/><annotation ref="lab-a-x"/>
+                            </annotation>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
         <p>
@@ -679,10 +830,82 @@
         <figure xml:id="nachtraege-4-figure-8">
             <!-- Original: Fig. 8. -->
             <caption/>
-            <image source="nachtraege-4-figure-8" width="60%">
+            <image width="60%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/nachtraege-4-figure-8.pdf, which stays beside it. -->
                 <description>
                     <p>Overlapping parallelograms. A large parallelogram drawn in solid lines, labelled <m>S</m> inside at the left, is overlapped towards the lower right by a congruent parallelogram drawn in dash-dotted lines. Where the two overlap lies a smaller tilted parallelogram drawn in dashed lines, crossed by a solid line, and inside it a looping path: an oval drawn in solid, dashed and dash-dotted strands winding round, with a short doubled cut at its upper left and another at its lower right. The kinds of line stand for the colours of the manuscript figure: dashed for blue, dash-dotted for red.</p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="nachtraege-4-figure-8-diagram">
+                    <diagram dimensions="(1125,1271)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1125,1271)">
+                        <definition>A1=(69.5,850)</definition>
+                        <definition>A2=(823,1227.5)</definition>
+                        <definition>A3=(829,520)</definition>
+                        <definition>A4=(68,138)</definition>
+                        <definition>B1=(284,748)</definition>
+                        <definition>B2=(1041,1116)</definition>
+                        <definition>B3=(1044,408)</definition>
+                        <definition>B4=(277,27)</definition>
+                        <definition>C1=(420,853)</definition>
+                        <definition>C2=(845.5,632)</definition>
+                        <definition>C3=(755,362)</definition>
+                        <definition>C4=(329,575)</definition>
+                        <definition>D1=(629,743.5)</definition>
+                        <definition>D2=(541,469)</definition>
+
+                        <polygon at="surface-S" points="(A1,A2,A3,A4)" closed="yes" stroke="black" thickness="5"/>
+                        <label at="lab-S" anchor="(189,516)" alignment="c" scale="2.2"><m>S</m></label>
+
+                        <polygon at="surface-neighbour" points="(B1,B2,B3,B4)" closed="yes" stroke="black" thickness="5" dash="27 4 5 4"/>
+
+                        <group at="blue-sheet">
+                          <polygon at="small-parallelogram" points="(C1,C2,C3,C4)" closed="yes" stroke="black" thickness="5" dash="16 5"/>
+                          <line at="join-line" endpoints="(D1,D2)" thickness="5" dash="16 5"/>
+                        </group>
+
+                        <group at="loop">
+                          <spline at="loop-dashdot" stroke="black" thickness="2" dash="12 4 2 4"
+                            points="((689,561),(680,598),(665,635),(645,680),(617.5,717.5),(580,748),(540,758.5),(500,750),(478,728),(470,705),(468.5,680),(470,662),(482.5,625),(500,592.5),(520,560),(540,535),(560,510),(580,495),(607.5,490),(630,500),(640,509))"/>
+                          <spline at="loop-dashed" stroke="black" thickness="2" dash="10 5"
+                            points="((498,680),(505,655),(520,625),(540,590),(560,560),(580,540),(600,522.5),(625,511),(640,509),(650,515),(670,525),(682.5,540),(690,557))"/>
+                          <spline at="loop-solid" stroke="black" thickness="2"
+                            points="((497.5,680),(500,700),(510,722),(530,732.5),(550,732),(575,722),(600,700),(625,664),(645,625),(659,590),(665,565),(664,545),(656,533),(642.5,527.5),(625,532.5),(600,547.5),(575,575),(555,610),(540,640),(532,665),(530,675))"/>
+                          <spline at="loop-inner" stroke="black" thickness="2" dash="10 5"
+                            points="((527.5,680.5),(530,700),(540,708),(555,706),(580,682),(603,652),(625,617.5),(635,592),(638,572),(638,562.5))"/>
+                          <line at="loop-link" endpoints="((642,557),(640,509))" thickness="2" dash="12 4 2 4"/>
+                          <group at="cut-left">
+                            <line endpoints="((420,680.5),(550,680.5))" thickness="2" dash="10 5"/>
+                            <line endpoints="((421,674.5),(551,674.5))" thickness="2"/>
+                          </group>
+                          <group at="cut-right">
+                            <line endpoints="((619.5,562.5),(768,562.5))" thickness="2" dash="10 5"/>
+                            <line endpoints="((619.5,558.5),(769,558.5))" thickness="2" dash="12 4 2 4"/>
+                          </group>
+                        </group>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Two congruent neighbouring parallelograms, the surface S drawn solid and a neighbour drawn dash-dotted, overlapping. In the overlap a smaller dashed parallelogram, split in two by a dashed line, and inside it a loop winding round between two short doubled cuts. Four parts.">
+                          <annotation ref="surface-S" text="The surface S, a large parallelogram in solid lines, at the upper left.">
+                            <annotation ref="lab-S"/>
+                          </annotation>
+                          <annotation ref="surface-neighbour" text="The congruent neighbouring surface, a parallelogram of the same shape drawn dash-dotted, shifted to the lower right so that it overlaps S. Dash-dotted stands for red."/>
+                          <annotation ref="blue-sheet" text="The two smaller parallelograms, drawn dashed, which stands for blue. They are the two halves of a tilted dashed quadrilateral, on either side of a dashed join line; joined along that side, they form one blue sheet.">
+                            <annotation ref="small-parallelogram" text="The tilted dashed quadrilateral lying across the overlap of the two surfaces, made up of the two smaller parallelograms side by side."/>
+                            <annotation ref="join-line" text="The dashed join line across it, from its upper side to its lower side: the common side along which the two smaller parallelograms are joined, one on each side of it."/>
+                          </annotation>
+                          <annotation ref="loop" text="Two branch points, one belonging to S and one to the neighbouring surface, each at the inner end of a short doubled cut, and one closed path going round both of them three times before it is back at its start. The left cut is dashed and solid, the right cut dashed and dash-dotted. Where the path meets a cut in one of that cut's two kinds of line, it leaves in the other, passing to another sheet; a strand of the third kind goes straight across the cut unchanged. Followed from the left cut, the path is solid, then dashed, then dash-dotted, then dashed again.">
+                            <annotation ref="cut-left" text="The upper left cut, ending at the first branch point: two short parallel horizontal lines running in from the left, the upper dashed, the lower solid. Its right-hand, inner end, inside the loop, is the branch point."/>
+                            <annotation ref="cut-right" text="The lower right cut, ending at the second branch point: two short parallel horizontal lines running in from the right, the upper dashed, the lower dash-dotted. Its left-hand, inner end, inside the loop, is the branch point."/>
+                            <annotation ref="loop-solid" text="First, the solid strand, for black, the middle oval: it leaves the left cut, goes over the top and down the right side, crosses the right cut straight through without changing, goes round the bottom and up the left, and comes back to the left cut nearer the branch point."/>
+                            <annotation ref="loop-inner" text="There the path turns dashed: the innermost strand, from the left cut round close to both branch points down to the right cut."/>
+                            <annotation ref="loop-link" text="At the right cut it turns dash-dotted: a short straight stroke down from the cut to the bottom of the loop, where it meets the outer strands."/>
+                            <annotation ref="loop-dashdot" text="Still dash-dotted, for red, the outermost lap: round the bottom and up the left side, straight across the left cut without changing, over the top and down the right side to the outer end of the right cut."/>
+                            <annotation ref="loop-dashed" text="There the path turns dashed, for blue: down to the bottom of the loop, past the foot of the dash-dotted stroke, and up the lower left to the left cut, just beside where the solid strand began. The path is closed."/>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
         <p>
@@ -776,10 +999,131 @@
         <figure xml:id="nachtraege-4-figure-9">
             <!-- Original: Fig. 9. -->
             <caption/>
-            <image source="nachtraege-4-figure-9" width="95%">
+            <image width="95%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/nachtraege-4-figure-9.pdf, which stays beside it. -->
                 <description>
                     <p>A long rectangle divided by vertical lines into three equal parallelograms (drawn as rectangles), each with base <m>b_p</m> below it. The left edge is labelled <m>a_p^{(0)}</m>, the dividing edges <m>a_p^{(1)}</m> and <m>a_p^{(2)}</m>, the right edge <m>a_p^{(3)}</m>. Inside each of the three parts are two smaller upright rectangles, each with a short vertical cut in its middle: in the first part their sides are labelled <m>a_1^{(1)}</m>, <m>b_1^{(1)}</m> and <m>a_2^{(1)}</m>, <m>b_2^{(1)}</m>, in the second <m>a_1^{(2)}</m>, <m>b_1^{(2)}</m> and <m>a_2^{(2)}</m>, <m>b_2^{(2)}</m>, in the third <m>a_1^{(3)}</m>, <m>b_1^{(3)}</m> and <m>a_1^{(3)}</m>, <m>b_2^{(3)}</m>. The letter <m>P</m> stands in the first part. Some superscripts are blurred in the print.</p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="nachtraege-4-figure-9-diagram">
+                    <diagram dimensions="(1417,442)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1417,442)">
+                        <definition>TL=(64,417)</definition>
+                        <definition>T1=(483.4,417.2)</definition>
+                        <definition>T2=(898.4,417.6)</definition>
+                        <definition>TR=(1315.4,418.2)</definition>
+                        <definition>BL=(66,62.5)</definition>
+                        <definition>B1=(487.5,63.2)</definition>
+                        <definition>B2=(903.7,64)</definition>
+                        <definition>BR=(1318,65.2)</definition>
+
+                        <line at="ap0" endpoints="(TL,BL)" thickness="3"/>
+                        <line at="ap1" endpoints="(T1,B1)" thickness="3"/>
+                        <line at="ap2" endpoints="(T2,B2)" thickness="3"/>
+                        <line at="ap3" endpoints="(TR,BR)" thickness="3"/>
+                        <line at="top1" endpoints="(TL,T1)" thickness="3"/>
+                        <line at="top2" endpoints="(T1,T2)" thickness="3"/>
+                        <line at="top3" endpoints="(T2,TR)" thickness="3"/>
+                        <line at="bp1" endpoints="(BL,B1)" thickness="3"/>
+                        <line at="bp2" endpoints="(B1,B2)" thickness="3"/>
+                        <line at="bp3" endpoints="(B2,BR)" thickness="3"/>
+
+                        <!-- part 1 -->
+                        <polygon at="r11" points="((127.5,310),(225.6,310),(225.6,113),(127.5,113))" closed="yes" stroke="black" thickness="2"/>
+                        <line at="c11" endpoints="((171,262),(171,159))" thickness="1.5"/>
+                        <polygon at="r12" points="((340,339.7),(419.7,339.7),(419.7,184),(340,184))" closed="yes" stroke="black" thickness="2"/>
+                        <line at="c12" endpoints="((380,280),(380,220.6))" thickness="1.5"/>
+                        <!-- part 2 -->
+                        <polygon at="r21" points="((552,312.8),(647,312.8),(647,116.9),(552,116.9))" closed="yes" stroke="black" thickness="2"/>
+                        <line at="c21" endpoints="((589,257.5),(589,164.4))" thickness="1.5"/>
+                        <polygon at="r22" points="((757,338.8),(841,338.8),(841,183.4),(757,183.4))" closed="yes" stroke="black" thickness="2"/>
+                        <line at="c22" endpoints="((800.6,284),(800.6,223))" thickness="1.5"/>
+                        <!-- part 3 -->
+                        <polygon at="r31" points="((963,313.8),(1059.8,313.8),(1059.8,119),(963,119))" closed="yes" stroke="black" thickness="2"/>
+                        <line at="c31" endpoints="((1005,248),(1005,165))" thickness="1.5"/>
+                        <polygon at="r32" points="((1174,340),(1255,340),(1255,185.6),(1174,185.6))" closed="yes" stroke="black" thickness="2"/>
+                        <line at="c32" endpoints="((1214,282),(1214,225.6))" thickness="1.5"/>
+
+                        <!-- labels -->
+                        <label at="lab-ap0" anchor="(43,234)" alignment="c"><m>a_p^{(0)}</m></label>
+                        <label at="lab-ap1" anchor="(476,233)" alignment="c"><m>a_p^{(1)}</m></label>
+                        <label at="lab-ap2" anchor="(895,230)" alignment="c"><m>a_p^{(2)}</m></label>
+                        <label at="lab-ap3" anchor="(1349,240)" alignment="c"><m>a_p^{(3)}</m></label>
+                        <label at="lab-bp1" anchor="(309,36)" alignment="c"><m>b_p</m></label>
+                        <label at="lab-bp2" anchor="(652,38)" alignment="c"><m>b_p</m></label>
+                        <label at="lab-bp3" anchor="(1029,38)" alignment="c"><m>b_p</m></label>
+                        <label at="lab-P" anchor="(305,101)" alignment="c"><m>P</m></label>
+
+                        <label at="lab-a11" anchor="(248,218)" alignment="c"><m>a_1^{(1)}</m></label>
+                        <label at="lab-b11" anchor="(191,94)" alignment="c"><m>b_1^{(1)}</m></label>
+                        <label at="lab-a12" anchor="(441,276)" alignment="c"><m>a_2^{(1)}</m></label>
+                        <label at="lab-b12" anchor="(383,165)" alignment="c"><m>b_2^{(1)}</m></label>
+
+                        <label at="lab-a21" anchor="(677,190)" alignment="c"><m>a_1^{(2)}</m></label>
+                        <label at="lab-b21" anchor="(599,99)" alignment="c"><m>b_1^{(2)}</m></label>
+                        <label at="lab-a22" anchor="(868,272)" alignment="c"><m>a_2^{(2)}</m></label>
+                        <label at="lab-b22" anchor="(807,167)" alignment="c"><m>b_2^{(2)}</m></label>
+
+                        <label at="lab-a31" anchor="(1089,207)" alignment="c"><m>a_1^{(3)}</m></label>
+                        <label at="lab-b31" anchor="(1012,102)" alignment="c"><m>b_1^{(3)}</m></label>
+                        <label at="lab-a32" anchor="(1279,247)" alignment="c"><m>a_1^{(3)}</m></label>
+                        <label at="lab-b32" anchor="(1224,169)" alignment="c"><m>b_2^{(3)}</m></label>
+                      </coordinates>
+
+                      <annotations>
+                        <annotation ref="figure" text="The system P prime: a long rectangle cut by two vertical lines into three equal parallelograms, drawn as rectangles, side by side. Each holds two small rectangles with a short vertical cut inside. Four parts follow: the three parallelograms and the vertical edges a p.">
+                          <annotation ref="part1" text="The first parallelogram, on the left, with the letter P in it.">
+                            <annotation ref="lab-P"/>
+                            <annotation ref="r11" text="The left small rectangle, taller, with a vertical cut in its middle. a one sup 1 is printed at its right side, b one sup 1 under its bottom side.">
+                              <annotation ref="c11" text="The short vertical cut inside it."/>
+                              <annotation ref="lab-a11"/>
+                              <annotation ref="lab-b11"/>
+                            </annotation>
+                            <annotation ref="r12" text="The right small rectangle, shorter and set higher, with a vertical cut in its middle. a two sup 1 is printed at its right side, b two sup 1 under its bottom side.">
+                              <annotation ref="c12" text="The short vertical cut inside it."/>
+                              <annotation ref="lab-a12"/>
+                              <annotation ref="lab-b12"/>
+                            </annotation>
+                            <annotation ref="bp1" text="The bottom side of the first parallelogram, with b p printed below it."><annotation ref="lab-bp1"/></annotation>
+                            <annotation ref="top1" text="The top side of the first parallelogram."/>
+                          </annotation>
+                          <annotation ref="part2" text="The second parallelogram, in the middle, drawn like the first.">
+                            <annotation ref="r21" text="The left small rectangle, with a vertical cut. a one sup 2 is printed at its right side, b one sup 2 under its bottom side.">
+                              <annotation ref="c21" text="The short vertical cut inside it."/>
+                              <annotation ref="lab-a21"/>
+                              <annotation ref="lab-b21"/>
+                            </annotation>
+                            <annotation ref="r22" text="The right small rectangle, shorter and set higher, with a vertical cut. a two sup 2 is printed at its right side, b two sup 2 under its bottom side.">
+                              <annotation ref="c22" text="The short vertical cut inside it."/>
+                              <annotation ref="lab-a22"/>
+                              <annotation ref="lab-b22"/>
+                            </annotation>
+                            <annotation ref="bp2" text="The bottom side of the second parallelogram, with b p printed below it."><annotation ref="lab-bp2"/></annotation>
+                            <annotation ref="top2" text="The top side of the second parallelogram."/>
+                          </annotation>
+                          <annotation ref="part3" text="The third parallelogram, on the right, drawn like the first.">
+                            <annotation ref="r31" text="The left small rectangle, with a vertical cut. a one sup 3 is printed at its right side, b one sup 3 under its bottom side.">
+                              <annotation ref="c31" text="The short vertical cut inside it."/>
+                              <annotation ref="lab-a31"/>
+                              <annotation ref="lab-b31"/>
+                            </annotation>
+                            <annotation ref="r32" text="The right small rectangle, shorter and set higher, with a vertical cut. Its right side is printed a one sup 3 again, as the print reads, and b two sup 3 stands under its bottom side.">
+                              <annotation ref="c32" text="The short vertical cut inside it."/>
+                              <annotation ref="lab-a32"/>
+                              <annotation ref="lab-b32"/>
+                            </annotation>
+                            <annotation ref="bp3" text="The bottom side of the third parallelogram, with b p printed below it."><annotation ref="lab-bp3"/></annotation>
+                            <annotation ref="top3" text="The top side of the third parallelogram."/>
+                          </annotation>
+                          <annotation ref="edges" text="The four vertical edges a p sup 0 to a p sup 3, from left to right. The system is to be thought closed along the outer two.">
+                            <annotation ref="ap0" text="a p sup 0, the left edge of the whole rectangle and of the first parallelogram."><annotation ref="lab-ap0"/></annotation>
+                            <annotation ref="ap1" text="a p sup 1, the line between the first and second parallelograms."><annotation ref="lab-ap1"/></annotation>
+                            <annotation ref="ap2" text="a p sup 2, the line between the second and third parallelograms."><annotation ref="lab-ap2"/></annotation>
+                            <annotation ref="ap3" text="a p sup 3, the right edge of the whole rectangle and of the third parallelogram."><annotation ref="lab-ap3"/></annotation>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
         <p>

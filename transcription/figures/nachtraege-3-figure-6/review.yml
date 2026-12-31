@@ -1,0 +1,9 @@
+figure: nachtraege-3-figure-6
+findings:
+  - kind: missing
+    severity: minor
+    where: "a small round dot at about (152, 716), inside the large upper semicircle, just right of the semicircle over 0 to one third i"
+    scan_shows: "A small, well-formed round dot about 7 units across. It sits on no curve and has no label, and the text never mentions a point there. Most likely a speck of ink or paper (a second, irregular speck at about (895, 1035) is clearly dirt)."
+    redraw_shows: "No dot. That is probably correct. I flag it only because the dot is round and might be read as a mark; if it is judged to be a speck, drop this finding."
+    confidence: low
+summary: "The redraw is faithful. The axis, the three horizontal lines and all eight semicircles are where the scan has them, within a few units, with the same ends and the same meetings at i, one half i, one third i, 0 and the negative points. The labels and annotations match the text. The only doubt is an unlabeled round dot near (152, 716), most likely a print speck, which the redraw rightly leaves out."

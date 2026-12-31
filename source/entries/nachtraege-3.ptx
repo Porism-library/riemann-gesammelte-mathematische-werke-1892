@@ -48,10 +48,35 @@
         <figure xml:id="nachtraege-3-figure-1">
             <!-- Original: Fig. 1. -->
             <caption/>
-            <image source="nachtraege-3-figure-1" width="30%">
+            <image width="30%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/nachtraege-3-figure-1.pdf, which stays beside it. -->
                 <description>
                     <p>A path of integration. A line starts at the point marked <m>0</m> on the left, runs to the right in a shallow wave, then bends upward and round in a loop that encloses the point marked <m>x^{-1}</m>, and comes back down to end at the point marked <m>1</m>, which lies above the line and to the left of <m>x^{-1}</m>.</p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="nachtraege-3-figure-1-diagram">
+                    <diagram dimensions="(483,192)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,483,192)">
+                        <definition>S0=(24,42)</definition>
+                        <definition>S1=(253,60.5)</definition>
+                        <definition>X=(415.6,121.9)</definition>
+                        <spline at="path" stroke="black" thickness="2.5" points="(S0,(62,48),(100,49.5),(160,42.5),(230,26.5),(300,13.8),(360,24),(412,46.2),(451.4,90.5),(465.6,125),(456,162),(419.8,177.8),(372.3,163.5),(332.8,122.4),(301,83),(272,65.5),S1)"/>
+                        <point at="pt-x" p="X" size="1.3" fill="black"/>
+                        <point at="pt-one" p="(253,60)" size="2.4" fill="black"/>
+                        <label at="lab-zero" anchor="(27,22)" alignment="c"><m>0</m></label>
+                        <label at="lab-one" anchor="(236,61)" alignment="c"><m>1</m></label>
+                        <label at="lab-x" anchor="(441,131)" alignment="c"><m>x^{-1}</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="A path of integration that starts at 0, runs round the point x to the minus one, and only then returns to end at 1. Two parts: the path, and the point x to the minus one.">
+                          <annotation ref="path" text="The path of integration. From 0 it runs to the right in a shallow wave, swings up and round the point x to the minus one in a loop, and comes back down to the left to end at 1. Its two ends follow.">
+                            <annotation ref="start-zero" text="0, the left end of the path, where it starts."><annotation ref="lab-zero"/></annotation>
+                            <annotation ref="pt-one" text="1, the other end of the path, a heavy dot where it comes back after the loop. It lies above the first part of the path and to the left of x to the minus one, as drawn."><annotation ref="lab-one"/></annotation>
+                          </annotation>
+                          <annotation ref="pt-x" text="The point x to the minus one, a dot inside the loop of the path."><annotation ref="lab-x"/></annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
         <p>
@@ -316,10 +341,49 @@
             <figure xml:id="nachtraege-3-figure-2">
                 <!-- Original: Fig. 2. -->
                 <caption/>
-                <image source="nachtraege-3-figure-2" width="20%">
+                <image width="20%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/nachtraege-3-figure-2.pdf, which stays beside it. -->
                     <description>
                         <p>The double loop curve. Two points, side by side, each marked with a dot. A figure-eight curve winds round both points, crossing itself between them; a larger oval passes above both points and a second oval passes below them, the two ovals crossing the figure eight and each other near its ends, so that the whole drawing looks like two overlapping ovals with a figure eight between them.</p>
                     </description>
+                    <prefigure xmlns="https://prefigure.org" label="nachtraege-3-figure-2-diagram">
+                        <diagram dimensions="(296,208)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,296,208)">
+                            <definition>L=(36.2,96.9)</definition>
+                            <definition>C=(162.5,92.5)</definition>
+                            <definition>R=(278.8,88.5)</definition>
+                            <definition>A=(94.3,94.3)</definition>
+                            <definition>B=(222.5,92.3)</definition>
+                            <group at="curve">
+                              <spline at="upper-arc" stroke="black" thickness="4" points="(L,(28.7,105),(23.7,112.5),(20.8,125),(21.5,138),(25.5,146),(35.5,156),(54,168),(86,180),(144,186.3),(200,181.5),(240,171.5),(272,156.5),(287.5,144),(294.5,124),(293.5,106),R)"/>
+                              <spline at="eight-a" stroke="black" thickness="4" points="(L,(52.5,110),(71,115),(91,117.5),(109,117),(127.5,111),(146,102.5),C,(172.5,86),(191,78.7),(212.5,72.5),(230,73),(247.5,77),(266,82.5),R)"/>
+                              <spline at="eight-b" stroke="black" thickness="4" points="(L,(52.5,87.5),(71,78.7),(92.5,72.5),(109,72),(127.5,77.5),(146,85),C,(172.5,98.7),(187.5,106),(204,110.6),(220,112),(237.5,108.7),(257.5,101),(272.5,93.7),R)"/>
+                              <spline at="lower-arc" stroke="black" thickness="4" points="(L,(22.5,85),(18.7,75),(18.7,62.5),(22.5,52.5),(31,40),(42.5,31.2),(60,21),(80,14),(100,8),(120,4),(144,2.5),(176,2.5),(208,3),(232,7.8),(256,16.2),(273.8,24),(287.5,36),(293.2,48),(294,60),(292,72),R)"/>
+                            </group>
+                            <point at="blot" p="(288,149)" size="4" fill="black"/>
+                            <point at="A" p="A" size="3.3" fill="black"/>
+                            <point at="B" p="B" size="3.5" fill="black"/>
+                          </coordinates>
+                          <annotations>
+                            <annotation ref="figure" text="Die Doppelumlaufkurve: zwei Punkte nebeneinander und eine geschlossene Kurve, die beide Punkte zweimal umläuft und sich dreimal selbst kreuzt. Zwei Teile: die Punkte und die Kurve.">
+                              <annotation ref="points" text="Die beiden Punkte, je ein Punkt nebeneinander; Buchstaben sind nicht gedruckt.">
+                                <annotation ref="A" text="Der linke Punkt, in der linken Schleife der Acht."/>
+                                <annotation ref="B" text="Der rechte Punkt, in der rechten Schleife der Acht."/>
+                              </annotation>
+                              <annotation ref="curve" text="Die Doppelumlaufkurve, eine geschlossene Kurve. Gezeichnet als großer Bogen über beiden Punkten, eine Acht um sie und ein großer Bogen unter ihnen, verbunden im linken und rechten Kreuzungspunkt. Einmal herum: der obere Bogen geht links in den Zug der Acht über, der unter dem linken Punkt läuft; dieser kreuzt in der Mitte und führt über den rechten Punkt zum rechten Kreuzungspunkt, wo er in den unteren Bogen übergeht; der untere Bogen führt links zurück in den anderen Zug der Acht, über den linken Punkt, durch die Mitte und unter dem rechten Punkt hindurch, und dieser geht rechts wieder in den oberen Bogen über.">
+                                <annotation ref="upper-arc" text="Der obere Bogen, vom linken Kreuzungspunkt über beide Punkte hinweg zum rechten Kreuzungspunkt.">
+                                  <annotation ref="blot" text="Ein kleiner Tintenfleck auf dem oberen Bogen nahe seinem rechten Ende, wie gedruckt."/>
+                                </annotation>
+                                <annotation ref="eight" text="Die Acht zwischen den Bögen, eine Schleife um jeden Punkt; sie kreuzt sich zwischen den Punkten.">
+                                  <annotation ref="eight-a" text="Ein Zug der Acht: vom linken Kreuzungspunkt über den linken Punkt, durch die mittlere Kreuzung, unter dem rechten Punkt zum rechten Kreuzungspunkt."/>
+                                  <annotation ref="eight-b" text="Der andere Zug: vom linken Kreuzungspunkt unter dem linken Punkt, durch die mittlere Kreuzung, über den rechten Punkt zum rechten Kreuzungspunkt."/>
+                                </annotation>
+                                <annotation ref="lower-arc" text="Der untere Bogen, vom linken Kreuzungspunkt unter beiden Punkten hindurch zum rechten Kreuzungspunkt."/>
+                              </annotation>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
             <p>
@@ -878,10 +942,166 @@
             <figure xml:id="nachtraege-3-figure-4">
                 <!-- Original: Fig. 4. -->
                 <caption/>
-                <image source="nachtraege-3-figure-4" width="25%">
+                <image width="25%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/nachtraege-3-figure-4.pdf, which stays beside it. -->
                     <description>
                         <p>A tall pointed oval made of two curved arcs meeting at <m>C</m> at the top and <m>D</m> at the bottom, with a vertical line from <m>C</m> to <m>D</m>. A horizontal line joins <m>A</m> on the left arc to <m>B</m> on the right arc, crossing the vertical line at <m>M</m>. Above it, arcs from <m>A</m> to <m>F</m> (on the right arc) and from <m>B</m> to <m>E</m> (on the left arc) cross on the vertical line at <m>K</m>; below it, arcs from <m>A</m> to <m>G</m> (on the right arc) and from <m>B</m> to <m>H</m> (on the left arc) cross on the vertical line at <m>L</m>. Angles are marked: <m>\nu/2</m> on each side of the vertical line at <m>C</m> and at <m>D</m>; <m>\nu/2</m> twice at <m>A</m> and at <m>B</m>, above the horizontal line; one half twice at <m>E</m> and at <m>F</m>; one third six times round <m>K</m>; one half on each side of the vertical line at <m>M</m>; one third twice at <m>L</m>, above the crossing.</p>
                     </description>
+                    <prefigure xmlns="https://prefigure.org" label="nachtraege-3-figure-4-diagram">
+                        <diagram dimensions="(412,979)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,412,979)">
+                            <definition>C=(210.2,918.4)</definition>
+                            <definition>D=(209,39)</definition>
+                            <definition>A=(57,480)</definition>
+                            <definition>B=(361,481)</definition>
+                            <definition>M=(207.8,479.6)</definition>
+                            <definition>K=(208.5,602.5)</definition>
+                            <definition>L=(207.5,362)</definition>
+                            <definition>E=(61,657)</definition>
+                            <definition>F=(360,653)</definition>
+                            <definition>G=(360,308)</definition>
+                            <definition>H=(59.4,308)</definition>
+
+                            <!-- triangle ABC -->
+                            <spline at="arc-CA" stroke="black" thickness="4" points="(C,(149.3,853.5),(107.4,787.2),(70.2,700),E,(50.5,590),(51,525),A)"/>
+                            <spline at="arc-CB" stroke="black" thickness="4" points="(C,(269.7,853.5),(311.6,787.2),(345.8,700),F,(367.5,590),(367,525),B)"/>
+                            <line at="AB" endpoints="(A,B)" thickness="4"/>
+                            <!-- bisectors in ABC -->
+                            <polygon at="CM" stroke="black" thickness="4" points="(C,K,M)"/>
+                            <spline at="AF" stroke="black" thickness="4" points="(A,(130,549.5),K,(300,638.8),F)"/>
+                            <spline at="BE" stroke="black" thickness="4" points="(B,(300,540),K,(140,633),(100,646),E)"/>
+
+                            <!-- triangle ABD -->
+                            <spline at="arc-AD" stroke="black" thickness="4" points="(A,(49,425),(49,370),H,(75.8,240),(112.5,160),(161.5,90),D)"/>
+                            <spline at="arc-BD" stroke="black" thickness="4" points="(B,(368.5,425),(367,370),G,(342.8,240),(306.5,160),(258.5,90),D)"/>
+                            <polygon at="MD" stroke="black" thickness="4" points="(M,L,D)"/>
+                            <spline at="AG" stroke="black" thickness="4" points="(A,(130,412),L,(285,327.5),G)"/>
+                            <spline at="BH" stroke="black" thickness="4" points="(B,(285,409),L,(130,327),H)"/>
+
+                            <!-- point letters -->
+                            <label at="lab-C" anchor="(216,936.5)" alignment="c"><m>C</m></label>
+                            <label at="lab-D" anchor="(217.5,23)" alignment="c"><m>D</m></label>
+                            <label at="lab-A" anchor="(31,480)" alignment="c"><m>A</m></label>
+                            <label at="lab-B" anchor="(383,480.6)" alignment="c"><m>B</m></label>
+                            <label at="lab-E" anchor="(38,660.6)" alignment="c"><m>E</m></label>
+                            <label at="lab-F" anchor="(378,662)" alignment="c"><m>F</m></label>
+                            <label at="lab-G" anchor="(381,312)" alignment="c"><m>G</m></label>
+                            <label at="lab-H" anchor="(32.5,312)" alignment="c"><m>H</m></label>
+                            <label at="lab-K" anchor="(225,629.4)" alignment="c"><m>K</m></label>
+                            <label at="lab-L" anchor="(187.5,335)" alignment="c"><m>L</m></label>
+                            <label at="lab-M" anchor="(190,463)" alignment="c"><m>M</m></label>
+
+                            <!-- angle marks -->
+                            <label at="ang-C1" anchor="(192.5,873)" alignment="c"><m>{}^{\nu}\!/\!{}_{2}</m></label>
+                            <label at="ang-C2" anchor="(230,873)" alignment="c"><m>{}^{\nu}\!/\!{}_{2}</m></label>
+                            <label at="ang-D1" anchor="(192.5,90)" alignment="c"><m>{}^{\nu}\!/\!{}_{2}</m></label>
+                            <label at="ang-D2" anchor="(231,90)" alignment="c"><m>{}^{\nu}\!/\!{}_{2}</m></label>
+                            <label at="ang-A1" anchor="(68,519)" alignment="c"><m>{}^{\nu}\!/\!{}_{2}</m></label>
+                            <label at="ang-A2" anchor="(99,497.5)" alignment="c"><m>{}^{\nu}\!/\!{}_{2}</m></label>
+                            <label at="ang-B1" anchor="(352.5,522.5)" alignment="c"><m>{}^{\nu}\!/\!{}_{2}</m></label>
+                            <label at="ang-B2" anchor="(330,496)" alignment="c"><m>{}^{\nu}\!/\!{}_{2}</m></label>
+                            <label at="ang-E1" anchor="(83.8,680)" alignment="c"><m>{}^{1}\!/\!{}_{2}</m></label>
+                            <label at="ang-E2" anchor="(74.4,635)" alignment="c"><m>{}^{1}\!/\!{}_{2}</m></label>
+                            <label at="ang-F1" anchor="(340,671)" alignment="c"><m>{}^{1}\!/\!{}_{2}</m></label>
+                            <label at="ang-F2" anchor="(348,635)" alignment="c"><m>{}^{1}\!/\!{}_{2}</m></label>
+                            <label at="ang-K1" anchor="(193.8,635.6)" alignment="c"><m>{}^{1}\!/\!{}_{3}</m></label>
+                            <label at="ang-K2" anchor="(254.4,641)" alignment="c"><m>{}^{1}\!/\!{}_{3}</m></label>
+                            <label at="ang-K3" anchor="(175,601)" alignment="c"><m>{}^{1}\!/\!{}_{3}</m></label>
+                            <label at="ang-K4" anchor="(246.9,599.4)" alignment="c"><m>{}^{1}\!/\!{}_{3}</m></label>
+                            <label at="ang-K5" anchor="(190,571)" alignment="c"><m>{}^{1}\!/\!{}_{3}</m></label>
+                            <label at="ang-K6" anchor="(223.8,572.5)" alignment="c"><m>{}^{1}\!/\!{}_{3}</m></label>
+                            <label at="ang-M1" anchor="(194,497)" alignment="c"><m>{}^{1}\!/\!{}_{2}</m></label>
+                            <label at="ang-M2" anchor="(230,497.5)" alignment="c"><m>{}^{1}\!/\!{}_{2}</m></label>
+                            <label at="ang-L1" anchor="(198.8,386)" alignment="c"><m>{}^{1}\!/\!{}_{3}</m></label>
+                            <label at="ang-L2" anchor="(221.9,385)" alignment="c"><m>{}^{1}\!/\!{}_{3}</m></label>
+                          </coordinates>
+                          <annotations>
+                            <annotation ref="figure" text="Figure 4. The equilateral spherical triangle A B C with angles nu pi, cut by its angle bisectors, which meet at K; below A B its mirror triangle A B D, cut the same way, with the arcs meeting at L. Two parts.">
+                              <annotation ref="tri-ABC" text="The equilateral triangle A B C, angles nu pi, and its three angle bisectors through K. It falls into three pairs of symmetric congruent triangles with angles pi over 2, pi over 3, nu pi over 2.">
+                                <annotation ref="sides-ABC" text="The sides: arcs C A and C B, bulging outward, and the straight side A B as drawn.">
+                                  <annotation ref="arc-CA" text="Side C A, the upper left arc, from C down through E to A.">
+                                    <annotation ref="C" text="C, the top vertex. The bisector C M divides its angle into nu over 2 and nu over 2.">
+                                      <annotation ref="lab-C"/>
+                                      <annotation ref="ang-C1"/>
+                                      <annotation ref="ang-C2"/>
+                                    </annotation>
+                                  </annotation>
+                                  <annotation ref="arc-CB" text="Side C B, the upper right arc, from C down through F to B."/>
+                                  <annotation ref="AB" text="Side A B, horizontal, through M.">
+                                    <annotation ref="A" text="A, the left vertex. Its angle in A B C is split by the bisector A F into nu over 2 and nu over 2.">
+                                      <annotation ref="lab-A"/>
+                                      <annotation ref="ang-A1"/>
+                                      <annotation ref="ang-A2"/>
+                                    </annotation>
+                                    <annotation ref="M" text="M, where the bisector from C meets A B; right angles, one half and one half, marked above A B.">
+                                      <annotation ref="lab-M"/>
+                                      <annotation ref="ang-M1"/>
+                                      <annotation ref="ang-M2"/>
+                                    </annotation>
+                                    <annotation ref="B" text="B, the right vertex. Its angle in A B C is split by the bisector B E into nu over 2 and nu over 2.">
+                                      <annotation ref="lab-B"/>
+                                      <annotation ref="ang-B1"/>
+                                      <annotation ref="ang-B2"/>
+                                    </annotation>
+                                  </annotation>
+                                </annotation>
+                                <annotation ref="bisectors-ABC" text="The three angle bisectors, meeting at K.">
+                                  <annotation ref="CM" text="The bisector from C, vertical, down through K to M on A B."/>
+                                  <annotation ref="AF" text="The bisector from A, an arc up through K to F on side C B.">
+                                    <annotation ref="F" text="F, on side C B, foot of the bisector from A; right angles, one half and one half, marked on either side.">
+                                      <annotation ref="lab-F"/>
+                                      <annotation ref="ang-F1"/>
+                                      <annotation ref="ang-F2"/>
+                                    </annotation>
+                                  </annotation>
+                                  <annotation ref="BE" text="The bisector from B, an arc up through K to E on side C A.">
+                                    <annotation ref="E" text="E, on side C A, foot of the bisector from B; right angles, one half and one half, marked on either side.">
+                                      <annotation ref="lab-E"/>
+                                      <annotation ref="ang-E1"/>
+                                      <annotation ref="ang-E2"/>
+                                    </annotation>
+                                  </annotation>
+                                  <annotation ref="K" text="K, where the three bisectors cross, on C M. The six angles round it are each marked one third.">
+                                    <annotation ref="lab-K"/>
+                                    <annotation ref="ang-K1"/>
+                                    <annotation ref="ang-K2"/>
+                                    <annotation ref="ang-K3"/>
+                                    <annotation ref="ang-K4"/>
+                                    <annotation ref="ang-K5"/>
+                                    <annotation ref="ang-K6"/>
+                                  </annotation>
+                                </annotation>
+                              </annotation>
+                              <annotation ref="tri-ABD" text="Below A B, the triangle A B D, the mirror image of A B C in A B as drawn, with the vertical line M D and arcs from A and B crossing at L.">
+                                <annotation ref="arc-AD" text="Side A D, the lower left arc, from A down through H to D."/>
+                                <annotation ref="arc-BD" text="Side B D, the lower right arc, from B down through G to D.">
+                                  <annotation ref="D" text="D, the bottom vertex. The line M D divides its angle into nu over 2 and nu over 2.">
+                                    <annotation ref="lab-D"/>
+                                    <annotation ref="ang-D1"/>
+                                    <annotation ref="ang-D2"/>
+                                  </annotation>
+                                </annotation>
+                                <annotation ref="MD" text="The vertical line from M down through L to D, continuing C M."/>
+                                <annotation ref="AG" text="The arc from A down through L to G on side B D.">
+                                  <annotation ref="G" text="G, on side B D, end of the arc from A.">
+                                    <annotation ref="lab-G"/>
+                                  </annotation>
+                                </annotation>
+                                <annotation ref="BH" text="The arc from B down through L to H on side A D.">
+                                  <annotation ref="H" text="H, on side A D, end of the arc from B.">
+                                    <annotation ref="lab-H"/>
+                                  </annotation>
+                                </annotation>
+                                <annotation ref="L" text="L, where the arcs A G and B H cross on M D. The two angles above it, either side of M D, are marked one third.">
+                                  <annotation ref="lab-L"/>
+                                  <annotation ref="ang-L1"/>
+                                  <annotation ref="ang-L2"/>
+                                </annotation>
+                              </annotation>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
             <p>
@@ -909,10 +1129,138 @@
             <figure xml:id="nachtraege-3-figure-5">
                 <!-- Original: Fig. 5. -->
                 <caption/>
-                <image source="nachtraege-3-figure-5" width="27%">
+                <image width="27%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/nachtraege-3-figure-5.pdf, which stays beside it. -->
                     <description>
                         <p>A figure bounded on the left by a vertical line from <m>C</m> at the top through <m>A</m> to <m>E</m> at the bottom, and on the right by curved arcs: an arc from <m>C</m> over to <m>D</m> at the upper right, an arc from <m>D</m> down to <m>B</m>, an arc from <m>B</m> down to <m>H</m> at the lower right, and an arc from <m>H</m> back to <m>E</m>. A horizontal line joins <m>A</m> to <m>B</m>. Straight lines run from <m>A</m> to <m>D</m> and from <m>A</m> to <m>H</m>; an arc from <m>C</m> to <m>B</m> crosses <m>AD</m> at <m>F</m>, and an arc from <m>B</m> to <m>E</m> crosses <m>AH</m> at <m>G</m>. Angles are marked: <m>\nu</m> at <m>C</m> and at <m>E</m> (twice each), <m>\nu</m> four times round <m>B</m>; one quarter four times at <m>A</m> and twice each at <m>D</m> and at <m>H</m>; one half at <m>F</m> and at <m>G</m> (three times each).</p>
                     </description>
+                    <prefigure xmlns="https://prefigure.org" label="nachtraege-3-figure-5-diagram">
+                        <diagram dimensions="(446,808)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,446,808)">
+                            <definition>C=(44,613)</definition>
+                            <definition>A=(44,347)</definition>
+                            <definition>E=(44,90)</definition>
+                            <definition>B=(306,347)</definition>
+                            <definition>D=(392,699)</definition>
+                            <definition>H=(392,-6)</definition>
+                            <definition>F=(195,500)</definition>
+                            <definition>G=(194,195)</definition>
+
+                            <line at="CE" endpoints="(C,E)" thickness="4"/>
+                            <line at="AB" endpoints="(A,B)" thickness="4"/>
+                            <line at="AD" endpoints="(A,D)" thickness="4"/>
+                            <line at="AH" endpoints="(A,H)" thickness="4"/>
+                            <spline at="CD" points="(C,(80,645),(140,682),(200,705),(260,714.2),(320,714.2),(360,708),D)" stroke="black" thickness="4"/>
+                            <spline at="DB" points="(D,(401.8,670),(409.2,620),(410,590),(408.2,560),(402,520),(390.5,480),(373.2,440),(349.5,400),(333.8,380),B)" stroke="black" thickness="4"/>
+                            <spline at="BH" points="(B,(339.8,310),(360.8,280),(382.5,240),(396.8,200),(406.8,160),(411.2,120),(411,90),(408.2,60),(403.2,30),(398.2,10),H)" stroke="black" thickness="4"/>
+                            <spline at="CB" points="(C,(100,578),(140,548.8),F,(240,448.5),(280,391.2),B)" stroke="black" thickness="4"/>
+                            <spline at="BE" points="(B,(275,295),(250,258.7),(227.5,228.7),G,(140,146.2),(90,111.5),E)" stroke="black" thickness="4"/>
+                            <spline at="EH" points="(E,(60,69.5),(80,52.2),(100,37.8),(120,25),(140,14.5),(160,5),(176,0),(188,-6))" stroke="black" thickness="4"/>
+
+                            <label at="lab-C" anchor="(32,625)" alignment="c"><m>C</m></label>
+                            <label at="lab-A" anchor="(22,348)" alignment="c"><m>A</m></label>
+                            <label at="lab-E" anchor="(15,93)" alignment="c"><m>E</m></label>
+                            <label at="lab-D" anchor="(402,716)" alignment="c"><m>D</m></label>
+                            <label at="lab-B" anchor="(332,350)" alignment="c"><m>B</m></label>
+                            <label at="lab-F" anchor="(191,530)" alignment="c"><m>F</m></label>
+                            <label at="lab-G" anchor="(192,228)" alignment="c"><m>G</m></label>
+                            <label at="lab-H" anchor="(416,2)" alignment="c"><m>H</m></label>
+
+                            <label at="nu-C1" anchor="(76,621)" alignment="c"><m>\nu</m></label>
+                            <label at="nu-C2" anchor="(60,583)" alignment="c"><m>\nu</m></label>
+                            <label at="nu-E1" anchor="(60,121)" alignment="c"><m>\nu</m></label>
+                            <label at="nu-E2" anchor="(76,91)" alignment="c"><m>\nu</m></label>
+                            <label at="nu-B1" anchor="(280,364)" alignment="c"><m>\nu</m></label>
+                            <label at="nu-B2" anchor="(312,379)" alignment="c"><m>\nu</m></label>
+                            <label at="nu-B3" anchor="(280,331)" alignment="c"><m>\nu</m></label>
+                            <label at="nu-B4" anchor="(312,319)" alignment="c"><m>\nu</m></label>
+
+                            <label at="q-A1" anchor="(63,394)" alignment="c"><m>{}^1\!/\!{}_4</m></label>
+                            <label at="q-A2" anchor="(83,370)" alignment="c"><m>{}^1\!/\!{}_4</m></label>
+                            <label at="q-A3" anchor="(83,333)" alignment="c"><m>{}^1\!/\!{}_4</m></label>
+                            <label at="q-A4" anchor="(56,316)" alignment="c"><m>{}^1\!/\!{}_4</m></label>
+                            <label at="q-D1" anchor="(351,692)" alignment="c"><m>{}^1\!/\!{}_4</m></label>
+                            <label at="q-D2" anchor="(385,664)" alignment="c"><m>{}^1\!/\!{}_4</m></label>
+                            <label at="q-H1" anchor="(385,40)" alignment="c"><m>{}^1\!/\!{}_4</m></label>
+                            <label at="q-H2" anchor="(351,20)" alignment="c"><m>{}^1\!/\!{}_4</m></label>
+
+                            <label at="h-F1" anchor="(164,503)" alignment="c"><m>{}^1\!/\!{}_2</m></label>
+                            <label at="h-F2" anchor="(224,503)" alignment="c"><m>{}^1\!/\!{}_2</m></label>
+                            <label at="h-F3" anchor="(193,475)" alignment="c"><m>{}^1\!/\!{}_2</m></label>
+                            <label at="h-G1" anchor="(177,247)" alignment="c"><m>{}^1\!/\!{}_2</m></label>
+                            <label at="h-G2" anchor="(161,197)" alignment="c"><m>{}^1\!/\!{}_2</m></label>
+                            <label at="h-G3" anchor="(222,194)" alignment="c"><m>{}^1\!/\!{}_2</m></label>
+                            <label at="h-G4" anchor="(192,167)" alignment="c"><m>{}^1\!/\!{}_2</m></label>
+                          </coordinates>
+                          <annotations>
+                            <annotation ref="figure" text="Fig. 5: das rechtwinklig gleichschenklige sphärische Dreieck A B C und seine Zusammensetzung zu einer größeren Figur, unten vom Rand abgeschnitten. Die Winkel sind als Bruchteile von pi beziehungsweise mit nü bezeichnet. Drei Teile.">
+                              <annotation ref="triangle" text="Das Dreieck A B C: Gerade C A senkrecht, Gerade A B waagerecht, Bogen von C nach B. Winkel ein Halb bei A, nü bei B und bei C.">
+                                <annotation ref="A" text="A, auf der senkrechten Linie, rechter Winkel C A B des Dreiecks, von der Geraden A D in zwei Viertel geteilt; darunter der Winkel B A E, von der Geraden A H in zwei weitere Viertel geteilt. Zusammen vier Viertel, die den gestreckten Winkel C A E füllen.">
+                                  <annotation ref="lab-A"/>
+                                  <annotation ref="q-A1"/>
+                                  <annotation ref="q-A2"/>
+                                  <annotation ref="q-A3"/>
+                                  <annotation ref="q-A4"/>
+                                </annotation>
+                                <annotation ref="B" text="B, rechts von A auf derselben Waagerechten. Hier treffen sich vier Bögen; viermal nü eingetragen.">
+                                  <annotation ref="lab-B"/>
+                                  <annotation ref="nu-B1"/>
+                                  <annotation ref="nu-B2"/>
+                                  <annotation ref="nu-B3"/>
+                                  <annotation ref="nu-B4"/>
+                                </annotation>
+                                <annotation ref="C" text="C, oberes Ende der senkrechten Linie; zweimal nü, oberhalb und unterhalb des Bogens C B.">
+                                  <annotation ref="lab-C"/>
+                                  <annotation ref="nu-C1"/>
+                                  <annotation ref="nu-C2"/>
+                                </annotation>
+                                <annotation ref="AB" text="Die waagerechte Gerade A B."/>
+                                <annotation ref="CB" text="Der Bogen von C nach B, durch F."/>
+                              </annotation>
+                              <annotation ref="outline" text="Der Umriss: die senkrechte Linie von C über A nach E, der Bogen C D oben, der Bogen D B, der Bogen von B nach H und der Bogen von E nach H, beide unten abgeschnitten.">
+                                <annotation ref="CE" text="Die senkrechte Linie von C über A nach E."/>
+                                <annotation ref="CD" text="Der Bogen von C nach D, oben."/>
+                                <annotation ref="D" text="D, oben rechts; zweimal ein Viertel eingetragen, zu beiden Seiten der Geraden A D.">
+                                  <annotation ref="lab-D"/>
+                                  <annotation ref="q-D1"/>
+                                  <annotation ref="q-D2"/>
+                                </annotation>
+                                <annotation ref="DB" text="Der Bogen von D nach B."/>
+                                <annotation ref="BH" text="Der Bogen von B nach H, unten abgeschnitten."/>
+                                <annotation ref="H" text="H, unten rechts, vom Rand abgeschnitten; zweimal ein Viertel eingetragen.">
+                                  <annotation ref="lab-H"/>
+                                  <annotation ref="q-H1"/>
+                                  <annotation ref="q-H2"/>
+                                </annotation>
+                                <annotation ref="E" text="E, unteres Ende der senkrechten Linie; zweimal nü, oberhalb und unterhalb des Bogens B E.">
+                                  <annotation ref="lab-E"/>
+                                  <annotation ref="nu-E1"/>
+                                  <annotation ref="nu-E2"/>
+                                </annotation>
+                                <annotation ref="EH" text="Der Bogen von E nach H, unten abgeschnitten."/>
+                              </annotation>
+                              <annotation ref="diagonals" text="Die Geraden A D und A H und der Bogen B E, mit den Schnittpunkten F und G.">
+                                <annotation ref="AD" text="Die Gerade von A nach D, durch F."/>
+                                <annotation ref="F" text="F, wo der Bogen C B die Gerade A D schneidet; dreimal ein Halb eingetragen, links, rechts und unten.">
+                                  <annotation ref="lab-F"/>
+                                  <annotation ref="h-F1"/>
+                                  <annotation ref="h-F2"/>
+                                  <annotation ref="h-F3"/>
+                                </annotation>
+                                <annotation ref="AH" text="Die Gerade von A nach H, durch G, unten abgeschnitten."/>
+                                <annotation ref="BE" text="Der Bogen von B nach E, durch G."/>
+                                <annotation ref="G" text="G, wo der Bogen B E die Gerade A H schneidet; viermal ein Halb eingetragen, oben, links, rechts und unten.">
+                                  <annotation ref="lab-G"/>
+                                  <annotation ref="h-G1"/>
+                                  <annotation ref="h-G2"/>
+                                  <annotation ref="h-G3"/>
+                                  <annotation ref="h-G4"/>
+                                </annotation>
+                              </annotation>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
             <p>
@@ -1368,10 +1716,78 @@
             <figure xml:id="nachtraege-3-figure-6">
                 <!-- Original: Fig. 6. -->
                 <caption/>
-                <image source="nachtraege-3-figure-6" width="62%">
+                <image width="62%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/nachtraege-3-figure-6.pdf, which stays beside it. -->
                     <description>
                         <p>A vertical axis with the points <m>i</m>, <m>\frac{1}{2}i</m>, <m>\frac{1}{3}i</m>, <m>0</m>, <m>-\frac{1}{3}i</m>, <m>-\frac{1}{2}i</m>, <m>-i</m> marked on it from top to bottom. Three horizontal lines run to the right from <m>i</m>, from <m>0</m> and from <m>-i</m>. Between <m>i</m> and <m>0</m>, semicircles stand on the axis, bulging to the right: a large one over the segment from <m>0</m> to <m>i</m>, and smaller ones over the segments from <m>\frac{1}{2}i</m> to <m>i</m>, from <m>\frac{1}{3}i</m> to <m>\frac{1}{2}i</m>, and from <m>0</m> to <m>\frac{1}{3}i</m>. The same pattern of semicircles is mirrored between <m>0</m> and <m>-i</m>.</p>
                     </description>
+                    <prefigure xmlns="https://prefigure.org" label="nachtraege-3-figure-6-diagram">
+                        <diagram dimensions="(1029,1196)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,1029,1196)">
+                            <definition>I=(65.5,1111)</definition>
+                            <definition>H=(65,855)</definition>
+                            <definition>T=(65,759)</definition>
+                            <definition>O=(64.5,601)</definition>
+                            <definition>mT=(64,447)</definition>
+                            <definition>mH=(64,351)</definition>
+                            <definition>mI=(64,92.5)</definition>
+
+                            <line at="axis" endpoints="((64,12),(66.5,1177))" thickness="4"/>
+                            <line at="line-i" endpoints="(I,(1007,1108.5))" thickness="4"/>
+                            <line at="line-0" endpoints="(O,(1013,600))" thickness="4"/>
+                            <line at="line-mi" endpoints="(mI,(1013,90))" thickness="4"/>
+
+                            <arc at="big-up" center="(65,856)" radius="255" range="(-90,90)" degrees="yes" stroke="black" thickness="3.5"/>
+                            <arc at="s1-up" center="(65.2,983)" radius="128" range="(-90,90)" degrees="yes" stroke="black" thickness="3.5"/>
+                            <arc at="s2-up" center="(65,807)" radius="47" range="(-90,90)" degrees="yes" stroke="black" thickness="3.5"/>
+                            <arc at="s3-up" center="(64.7,680)" radius="79" range="(-90,90)" degrees="yes" stroke="black" thickness="3.5"/>
+
+                            <arc at="big-down" center="(64.2,346.7)" radius="254" range="(-90,90)" degrees="yes" stroke="black" thickness="3.5"/>
+                            <arc at="s1-down" center="(64,221.7)" radius="128" range="(-90,90)" degrees="yes" stroke="black" thickness="3.5"/>
+                            <arc at="s2-down" center="(64,399)" radius="47" range="(-90,90)" degrees="yes" stroke="black" thickness="3.5"/>
+                            <arc at="s3-down" center="(64.2,524)" radius="77" range="(-90,90)" degrees="yes" stroke="black" thickness="3.5"/>
+
+                            <label at="lab-i" anchor="(58,1115)" alignment="w"><m>i</m></label>
+                            <label at="lab-h" anchor="(58,862)" alignment="w"><m>\frac{1}{2}i</m></label>
+                            <label at="lab-t" anchor="(58,765)" alignment="w"><m>\frac{1}{3}i</m></label>
+                            <label at="lab-0" anchor="(57,603)" alignment="w"><m>0</m></label>
+                            <label at="lab-mt" anchor="(58,452)" alignment="w"><m>-\frac{1}{3}i</m></label>
+                            <label at="lab-mh" anchor="(58,355)" alignment="w"><m>-\frac{1}{2}i</m></label>
+                            <label at="lab-mi" anchor="(58,95)" alignment="w"><m>-i</m></label>
+                          </coordinates>
+
+                          <annotations>
+                            <annotation ref="figure" text="A vertical axis with the points i, one half i, one third i, 0, minus one third i, minus one half i and minus i; three horizontal lines to the right; and semicircles on the axis, bulging right, the same above and below 0. Four parts.">
+                              <annotation ref="axis" text="The vertical axis, carrying from top to bottom i, one half i, one third i, 0, minus one third i, minus one half i, minus i.">
+                                <annotation ref="pt-i" text="i, at the top, where the upper horizontal line starts."><annotation ref="lab-i"/></annotation>
+                                <annotation ref="pt-h" text="One half i, the value corresponding to k squared equals 0."><annotation ref="lab-h"/></annotation>
+                                <annotation ref="pt-t" text="One third i, the value corresponding to k squared equals 1."><annotation ref="lab-t"/></annotation>
+                                <annotation ref="pt-0" text="0, where the middle horizontal line starts."><annotation ref="lab-0"/></annotation>
+                                <annotation ref="pt-mt" text="Minus one third i."><annotation ref="lab-mt"/></annotation>
+                                <annotation ref="pt-mh" text="Minus one half i."><annotation ref="lab-mh"/></annotation>
+                                <annotation ref="pt-mi" text="Minus i, where the lower horizontal line starts."><annotation ref="lab-mi"/></annotation>
+                              </annotation>
+                              <annotation ref="lines" text="Three horizontal lines running right from i, from 0 and from minus i, to the right edge.">
+                                <annotation ref="line-i" text="The line from i."/>
+                                <annotation ref="line-0" text="The line from 0."/>
+                                <annotation ref="line-mi" text="The line from minus i."/>
+                              </annotation>
+                              <annotation ref="upper" text="The semicircles between 0 and i, bulging right: a large one over 0 to i, and three smaller ones inside it, standing on one half i to i, one third i to one half i, and 0 to one third i.">
+                                <annotation ref="big-up" text="The large semicircle over 0 to i."/>
+                                <annotation ref="s1-up" text="The semicircle over one half i to i."/>
+                                <annotation ref="s2-up" text="The small semicircle over one third i to one half i."/>
+                                <annotation ref="s3-up" text="The semicircle over 0 to one third i."/>
+                              </annotation>
+                              <annotation ref="lower" text="The mirror image below 0: semicircles between 0 and minus i, bulging right.">
+                                <annotation ref="big-down" text="The large semicircle over minus i to 0."/>
+                                <annotation ref="s3-down" text="The semicircle over minus one third i to 0."/>
+                                <annotation ref="s2-down" text="The small semicircle over minus one half i to minus one third i."/>
+                                <annotation ref="s1-down" text="The semicircle over minus i to minus one half i."/>
+                              </annotation>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
             <!-- Original: a short rule ends the text (PDF 675). -->

@@ -1,0 +1,9 @@
+figure: nachtraege-3-figure-5
+findings:
+  - kind: missing
+    severity: minor
+    where: "right of G, near x = 237, y = 183, between line AH and arc BH"
+    scan_shows: "a short, thin, near-vertical stroke about 10 units tall, standing alone and not touching any line or label; it looks like a stray type fragment or speck, not part of the drawing"
+    redraw_shows: "nothing there"
+    confidence: low
+summary: "The redraw is faithful: all lines, arcs, crossings at F, G and B, the eight point labels and all angle marks (nu at C, E and four at B; 1/4 four at A and two each at D and H; 1/2 three at F and four at G, as the scan prints them, though the transcription's description says three at G) match the scan in place and side, and the annotations are correct. The only difference is an isolated stray stroke right of G, probably a printing artifact."

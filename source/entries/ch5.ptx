@@ -93,10 +93,74 @@
             <!-- Original: the figure is set to the right of the paragraph above, unnumbered and without caption. -->
             <figure xml:id="ch5-figure-1">
                 <caption/>
-                <image source="ch5-figure-1" width="35%">
+                <image width="35%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/ch5-figure-1.pdf, which stays beside it. -->
                     <description>
                         <p>A quadrilateral shaped like a diamond, with vertices <m>1</m> at the top, <m>0</m> at the bottom, <m>\infty</m> at the left and <m>\frac{1}{x}</m> at the right. A vertical segment joins <m>0</m> and <m>1</m>, and a horizontal segment joins <m>\infty</m> and <m>\frac{1}{x}</m>; they cross in the middle. Arrows mark the integrations: <m>\beta'</m> on the upper left side, pointing from <m>1</m> towards <m>\infty</m>; <m>\gamma'</m> on the upper right side, pointing from <m>1</m> towards <m>\frac{1}{x}</m>; <m>\alpha'</m> on the right half of the horizontal segment, pointing from <m>\frac{1}{x}</m> towards the centre; <m>\gamma</m> on the lower left side, pointing from <m>\infty</m> towards <m>0</m>; <m>\alpha</m> on the lower half of the vertical segment, pointing up from <m>0</m>; <m>\beta</m> on the lower right side, pointing from <m>0</m> towards <m>\frac{1}{x}</m>.</p>
                     </description>
+                    <prefigure xmlns="https://prefigure.org" label="ch5-figure-1-diagram">
+                        <diagram dimensions="(550,408)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,550,408)">
+                            <definition>P1=(272.5,372)</definition>
+                            <definition>P0=(272.5,51)</definition>
+                            <definition>Pinf=(52,228.5)</definition>
+                            <definition>Px=(502,228.5)</definition>
+
+                            <line at="side-1-inf" endpoints="(P1,Pinf)" thickness="2.8"/>
+                            <line at="side-1-x" endpoints="(P1,Px)" thickness="2.8"/>
+                            <line at="side-inf-0" endpoints="(Pinf,P0)" thickness="2.8"/>
+                            <line at="side-0-x" endpoints="(P0,Px)" thickness="2.8"/>
+                            <line at="diag-0-1" endpoints="(P0,P1)" thickness="3.2"/>
+                            <line at="diag-inf-x" endpoints="(Pinf,Px)" thickness="2.6"/>
+
+                            <line at="arrow-beta-prime" endpoints="((223.8,324.4),(163,285.6))" thickness="2.6" arrows="1"/>
+                            <line at="arrow-gamma-prime" endpoints="((330,320.6),(391.9,281.9))" thickness="2.6" arrows="1"/>
+                            <line at="arrow-alpha-prime" endpoints="((396,237.5),(322,237.5))" thickness="2.6" arrows="1"/>
+                            <line at="arrow-gamma" endpoints="((133.8,180.6),(192.5,131.9))" thickness="2.6" arrows="1"/>
+                            <line at="arrow-alpha" endpoints="((283.8,106),(283.8,172.5))" thickness="2.6" arrows="1"/>
+                            <line at="arrow-beta" endpoints="((351.9,127.5),(414.4,176.9))" thickness="2.6" arrows="1"/>
+
+                            <label at="lab-1" anchor="(267,382.5)" alignment="c"><m>1</m></label>
+                            <label at="lab-0" anchor="(268.8,39)" alignment="c"><m>0</m></label>
+                            <label at="lab-inf" anchor="(29.4,227)" alignment="c"><m>\infty</m></label>
+                            <label at="lab-x" anchor="(514,221)" alignment="c"><m>\frac{1}{x}</m></label>
+
+                            <label at="lab-beta-prime" anchor="(148,308.8)" alignment="c"><m>\beta'</m></label>
+                            <label at="lab-gamma-prime" anchor="(410,306)" alignment="c"><m>\gamma'</m></label>
+                            <label at="lab-alpha-prime" anchor="(366,210)" alignment="c"><m>\alpha'</m></label>
+                            <label at="lab-gamma" anchor="(141,132.5)" alignment="c"><m>\gamma</m></label>
+                            <label at="lab-alpha" anchor="(255,142)" alignment="c"><m>\alpha</m></label>
+                            <label at="lab-beta" anchor="(412,137.5)" alignment="c"><m>\beta</m></label>
+                          </coordinates>
+
+                          <annotations>
+                            <annotation ref="figure" text="The quadrilateral with corners 0, infinity, 1 and 1 over x, in which the function S is taken, with its two diagonals and six arrows marking the integrations that define the branches P alpha, P alpha prime, P beta, P beta prime, P gamma, P gamma prime. Three parts.">
+                              <annotation ref="corners" text="The four corners, as a diamond: 1 at the top, 0 at the bottom, infinity at the left, 1 over x at the right.">
+                                <annotation ref="P1" text="Corner 1, at the top."><annotation ref="lab-1"/></annotation>
+                                <annotation ref="Pinf" text="Corner infinity, at the left."><annotation ref="lab-inf"/></annotation>
+                                <annotation ref="P0" text="Corner 0, at the bottom."><annotation ref="lab-0"/></annotation>
+                                <annotation ref="Px" text="Corner 1 over x, at the right."><annotation ref="lab-x"/></annotation>
+                              </annotation>
+                              <annotation ref="lines" text="The four sides and the two diagonals.">
+                                <annotation ref="side-1-inf" text="Side from 1 to infinity, upper left."/>
+                                <annotation ref="side-1-x" text="Side from 1 to 1 over x, upper right."/>
+                                <annotation ref="side-inf-0" text="Side from infinity to 0, lower left."/>
+                                <annotation ref="side-0-x" text="Side from 0 to 1 over x, lower right."/>
+                                <annotation ref="diag-0-1" text="Vertical diagonal from 0 to 1."/>
+                                <annotation ref="diag-inf-x" text="Horizontal diagonal from infinity to 1 over x, crossing the vertical one in the middle."/>
+                              </annotation>
+                              <annotation ref="arrows" text="Six arrows marking the integrations, each drawn beside a line and labelled.">
+                                <annotation ref="arrow-alpha" text="Arrow alpha, beside the lower half of the vertical diagonal, pointing up from 0."><annotation ref="lab-alpha"/></annotation>
+                                <annotation ref="arrow-alpha-prime" text="Arrow alpha prime, beside the right half of the horizontal diagonal, pointing from 1 over x towards the middle."><annotation ref="lab-alpha-prime"/></annotation>
+                                <annotation ref="arrow-beta" text="Arrow beta, beside the lower right side, pointing from 0 towards 1 over x."><annotation ref="lab-beta"/></annotation>
+                                <annotation ref="arrow-beta-prime" text="Arrow beta prime, beside the upper left side, pointing from 1 towards infinity."><annotation ref="lab-beta-prime"/></annotation>
+                                <annotation ref="arrow-gamma" text="Arrow gamma, beside the lower left side, pointing from infinity towards 0."><annotation ref="lab-gamma"/></annotation>
+                                <annotation ref="arrow-gamma-prime" text="Arrow gamma prime, beside the upper right side, pointing from 1 towards 1 over x."><annotation ref="lab-gamma-prime"/></annotation>
+                              </annotation>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
         </paragraphs>
@@ -112,10 +176,68 @@
             <!-- Original: the figure is set to the right of the paragraph above, unnumbered and without caption. -->
             <figure xml:id="ch5-figure-2">
                 <caption/>
-                <image source="ch5-figure-2" width="30%">
+                <image width="30%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/ch5-figure-2.pdf, which stays beside it. -->
                     <description>
                         <p>Pochhammer's double loop. Two points <m>a</m> (left) and <m>b</m> (right), each marked with a small cross, are joined by a dashed line. A closed curve shaped like a figure eight winds once round <m>a</m> and once round <m>b</m>, crossing itself between them; a larger closed curve, crossing the figure eight near the same place, goes round both points. Arrows on the curves give the direction of the path: along the top of the outer curve to the right, along the bottom of the figure eight to the right, and two arrows at the crossing.</p>
                     </description>
+                    <prefigure xmlns="https://prefigure.org" label="ch5-figure-2-diagram">
+                        <diagram dimensions="(498,258)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,498,258)">
+                            <definition>A=(88,123.5)</definition>
+                            <definition>B=(371,121)</definition>
+                            <definition>X=(229,122)</definition>
+                            <definition>C1=(153,68)</definition>
+                            <definition>C2=(302,66)</definition>
+
+                            <spline at="path" closed="yes" N="600" stroke="black" thickness="2.5"
+                                    points="((210,255.6),(248,254.8),(312.5,243.5),(361,227),(401,201.5),(425,174),(440,129),(436.7,96.7),(417,68),(385,50),(357.7,45.9),(333.5,50),C2,(280,84),X,(193.5,148.3),(161,167.7),(113,183),(72.6,167.7),(59.7,137),(64.5,112.8),(88.7,87),(121,75.7),C1,(201.6,64.5),(250,62),C2,(344.8,75.7),(377,92),(391.5,113),(394,125.7),(386.7,146.7),(369,161),(336.7,170.9),(304.5,166),(264,148.3),X,(193.5,96.7),(169,77.4),C1,(129,58),(97,52.4),(56,58),(24,80),(7.3,129),(17,170),(48,206),(97,231),(161,249),(210,255.6))"/>
+
+                            <line at="cut" endpoints="((97,124),(359,121))" dash="8 11" thickness="2.5"/>
+
+                            <group at="point-a">
+                              <line endpoints="((83,118.5),(94,129))" thickness="2.5"/>
+                              <line endpoints="((82,128),(94,118))" thickness="2.5"/>
+                            </group>
+                            <label at="lab-a" anchor="(90.5,142.5)" alignment="c"><m>a</m></label>
+                            <group at="point-b">
+                              <line endpoints="((366,115.5),(377,126.5))" thickness="2.5"/>
+                              <line endpoints="((366,126.5),(377,115.5))" thickness="2.5"/>
+                            </group>
+                            <label at="lab-b" anchor="(364,141)" alignment="c"><m>b</m></label>
+
+                            <group at="arrow-top">
+                              <spline points="((172,242.5),(200,245.3),(232,245))" stroke="black" thickness="3" arrows="1"/>
+                              <spline points="((232,245),(240,244.5),(247.5,243.7))" stroke="black" thickness="2.5"/>
+                            </group>
+                            <line at="arrow-bottom" endpoints="((188.5,75),(252,71))" thickness="3" arrows="1"/>
+                            <group at="arrow-nw">
+                              <line endpoints="((267,102),(214,145))" thickness="3" arrows="1"/>
+                              <line endpoints="((214,145),(203,154))" thickness="2.5"/>
+                            </group>
+                            <group at="arrow-sw">
+                              <line endpoints="((267,142.5),(212,102))" thickness="3" arrows="1"/>
+                              <line endpoints="((212,102),(206,97.5))" thickness="2.5"/>
+                            </group>
+                          </coordinates>
+
+                          <annotations>
+                            <annotation ref="figure" text="Pochhammers Doppelumlauf um zwei Verzweigungspunkte a und b, links und rechts, die eine gestrichelte Linie verbindet. Ein einziger geschlossener Weg mit Pfeilen. Drei Teile: die beiden Punkte, die gestrichelte Linie, der Integrationsweg.">
+                              <annotation ref="points" text="Die beiden Verzweigungspunkte, jeder durch ein kleines Kreuz bezeichnet.">
+                                <annotation ref="point-a" text="Der Punkt a, links, in der linken Schleife des Weges."><annotation ref="lab-a"/></annotation>
+                                <annotation ref="point-b" text="Der Punkt b, rechts, in der rechten Schleife des Weges."><annotation ref="lab-b"/></annotation>
+                              </annotation>
+                              <annotation ref="cut" text="Eine gestrichelte gerade Linie von a nach b. Sie geht durch die mittlere Kreuzung des Weges."/>
+                              <annotation ref="path" text="Der Doppelumlauf, ein einziger geschlossener Weg: eine Acht mit einer Schleife um a und einer um b, und ein großer Bogen um beide Punkte. Der Weg kreuzt sich dreimal: in der Mitte auf der gestrichelten Linie und unten links und unten rechts. Vier Pfeile geben die Richtung an, hier in der Reihenfolge des Weges.">
+                                <annotation ref="arrow-top" text="Pfeil innen, knapp unter dem oberen Rand des großen Bogens und ihm folgend, nach rechts: oben läuft der Weg von links nach rechts."/>
+                                <annotation ref="arrow-nw" text="Pfeil an der mittleren Kreuzung, neben dem Strang von rechts unten nach links oben, nach links oben gerichtet, zur Schleife um a hin."/>
+                                <annotation ref="arrow-bottom" text="Pfeil über dem unteren Rand der Acht, nach rechts: unten läuft der Weg von unterhalb a nach unterhalb b."/>
+                                <annotation ref="arrow-sw" text="Pfeil an der mittleren Kreuzung, neben dem Strang von rechts oben nach links unten, nach links unten gerichtet, von der Schleife um b fort."/>
+                              </annotation>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
             <p>

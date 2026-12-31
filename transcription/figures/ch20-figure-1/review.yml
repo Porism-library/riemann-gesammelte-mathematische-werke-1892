@@ -1,0 +1,27 @@
+figure: ch20-figure-1
+findings:
+  - kind: style
+    severity: minor
+    where: "panel A, the two level stubs: left at y = 56 (x 43-72), right at y = 322 (x 210-240)"
+    scan_shows: "Both stubs are hairlines, the same weight as the thin inner wall lines and clearly lighter than the slanting line (zoom A)."
+    redraw_shows: "Both stubs are drawn in the same polygon as the slant at thickness 2.5, so they are as heavy as the slanting line."
+    confidence: high
+  - kind: place
+    severity: minor
+    where: "panel C, lower end of the dashed line at the left inner wall, near (712, 30)"
+    scan_shows: "The dashed line runs down to meet the thin left inner wall at about y = 30 (zoom Cbot)."
+    redraw_shows: "The dashed line starts at (712.5, 36.2), about 6 units higher, so it stops a little short of where the scan's ends."
+    confidence: medium
+  - kind: label
+    severity: minor
+    where: "panel C, label b at about (868, 272)"
+    scan_shows: "The b carries a dark hook-like mark above it (it looks like a '7' or γ stroke over the b). Most likely damaged or doubled type; the transcription's description and the text read it as plain b."
+    redraw_shows: "A plain italic b."
+    confidence: low
+  - kind: annotation
+    severity: minor
+    where: "figure / panel A annotations"
+    scan_shows: "The text reads panel A as the destroyed tension: u_a and u_{-a} at the two coatings, u_0 at the middle, linear between (u_0 + x/a (u_a - u_0)). Panel C has three curves, not one."
+    redraw_shows: "The opening says 'Four tension curves A, B, C and D', though panel C holds three curves and a dotted line. Panel A's annotation does not say that its line takes the coating values u_a, u_{-a} at the two surfaces and passes through the middle at u_0, which is how the text uses it. Nothing is stated wrongly; adding these would help a listener."
+    confidence: medium
+summary: "Every line, curve, dashed or dotted line and label of all four panels is present, in the right place, and crosses and meets the same things as in the scan (the three curves of C meet at the centre and at b, a and c lie on the right surface, curve 3 dips and rises in the right halves). The only differences are small: panel A's stubs are too heavy, the dashed line in C ends slightly short at the bottom, a doubtful mark on the b, and some annotation wording."

@@ -1,0 +1,10 @@
+# nachtraege-3-figure-2 (Doppelumlaufkurve)
+
+- 296 x 208 units. A single closed curve plus two dots; there are no labels.
+- I read the topology from close-ups of the three crossings. At the left crossing (36.2, 96.9) and the right crossing (278.8, 88.5), each big arc runs straight on into the strand of the figure eight on the far side. So the drawing is one closed curve (the Pochhammer-type double loop), not two ovals plus a separate eight, as the transcription's description suggests. It is drawn as four splines that meet at the crossings: upper arc, lower arc and two strands of the eight. The middle crossing is at (162.5, 92.5), measured in a close-up. The coarse column sample suggested about 89 there, because the runs merge near the crossing.
+- Dots: left (94.3, 94.3), right (222.5, 92.3), each about 3.3 to 3.5 units in radius.
+- A small round blob of ink is fused to the outer side of the upper arc, centred at about (288.5, 151). It may be a pen blot rather than an intended dot. Following review, it is now drawn as a dot of radius 4 at (288, 149), so it overlaps the stroke with no gap between them, as in the scan. It is annotated as a blot "as printed". A reviewer may prefer to drop it.
+- The curve annotation now traces the path once round: from the upper arc, at the left crossing, into the strand of the eight below the left point; that strand runs over the right point into the lower arc; the lower arc runs, at the left crossing, into the strand above the left point; that strand runs under the right point and back into the upper arc. This matches the spline tangents at the crossings.
+- Stroke about 4 units wide (dark core); the scan's grey halo is wider.
+- The overlay leaves blotchy red patches under the lower strands of the eight, on the left between the arcs, and along the lower-left part of the lower arc. In close-ups these areas are toned paper and halo around strokes that the redraw does cover, not displaced lines. But that is my reading, not checked independently.
+- The text says only that the curve is drawn "in der vorstehenden Gestalt"; it fixes no points. The annotations are in German, as the surrounding text is.

@@ -1,0 +1,27 @@
+figure: nachtraege-4-figure-7
+findings:
+  - kind: style
+    severity: minor
+    where: "row (beta), where the paths cross the line alpha beta (x = 530 and x = 556), and the hook at x (x = 1202, y = 345)"
+    scan_shows: "At each crossing the solid stroke goes on past the line for a short way, about 15 to 35 units, before it turns dashed. At x the solid hook goes down to about y = 310 before the outer dashed strand begins."
+    redraw_shows: "The stroke turns dashed exactly where it meets the line, so there is no short solid stretch past the crossing."
+    confidence: medium
+  - kind: style
+    severity: minor
+    where: "row (delta), the right end of the upper lobe at x (x = 1192, y = 814)"
+    scan_shows: "The solid lobe curves smoothly round x, crosses the line, goes on to about y = 800 and runs into the dashed lower curve with no kink."
+    redraw_shows: "Where the solid lobe ends and the dashed spline begins there is a small visible kink or wiggle."
+    confidence: medium
+  - kind: place
+    severity: minor
+    where: "row (delta), the label delta at (1024, 843)"
+    scan_shows: "The delta sits clear above the point where the upper lobe leaves the line."
+    redraw_shows: "The upper lobe rises through the bottom of the delta label, so the two touch or overlap."
+    confidence: medium
+  - kind: annotation
+    severity: minor
+    where: "the annotation groups row-d, row-g, row-b, row-a"
+    scan_shows: "Not applicable."
+    redraw_shows: "The annotations refer to handles row-d, row-g, row-b and row-a, but no element in diagram.xml has these at= values (the paths are d-path and so on, and the row labels are separate). The tree still walks, but these stops have no graphic to highlight. Wrapping each row's elements in a group with that handle would fix it."
+    confidence: medium
+summary: "The redraw matches the scan closely. All five rows have the same lines, loops, dashed strands, cuts and labels in the right places. The order of strands at alpha, gamma and x, and which strand ends in a small dashed circle, match the print. The annotations are accurate. The findings are small stroke and label-contact details and four annotation handles that point to no element."
