@@ -1,7 +1,148 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <preface xml:id="vorrede-1" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Vorrede zur ersten Auflage</title>
+    <!-- page III (PDF 9) -->
+    <!-- Original: a short rule under the title -->
     <p>
-        Not yet transcribed (printed pages III-V).
+        Das Werk, welches hiermit in die Oeffentlichkeit tritt, ist die
+        endliche Ausführung eines seit lange geplanten Unternehmens. Bei
+        der Bedeutung, welche die grossen Schöpfungen Riemann's für die
+        Entwicklung der neueren Mathematik haben, gehören die meisten der
+        Riemann'schen Abhandlungen zu den unentbehrlichsten Hülfsmitteln
+        des Mathematikers, und eine Sammlung seiner Werke dürfte daher
+        einem allgemein gehegten Wunsche um so mehr entgegen kommen,
+        als die meisten derselben im Buchhandel nicht oder nur schwer zu<!-- The page shows a small stray speck at the line end after "zu"; not a mark of the text. -->
+        erhalten sind. Es kommt dazu die dringende Pflicht gegen die
+        Wissenschaft, die im handschriftlichen Nachlass noch verborgenen
+        Untersuchungen und Gedanken der Oeffentlichkeit nicht länger vorzuenthalten.
+    </p>
+    <p>
+        Schon im Frühjahr 1872 war daher unter mehreren Freunden
+        Riemann's der Plan zu einer solchen Sammlung entstanden und Clebsch
+        hatte mit seiner ganzen Thatkraft die Leitung des Unternehmens in
+        die Hand genommen und sich mit Dedekind vereinigt, in dessen
+        Besitz nach Riemann's Wunsch der handschriftliche Nachlass nach
+        des Verfassers Tod gekommen war, und der bereits mehrere
+        Abhandlungen aus demselben herausgegeben hatte.
+    </p>
+    <p>
+        Durch den beklagenswerthen und unerwarteten Tod von Clebsch
+        gerieth leider das Vorhaben ins Stocken und blieb längere Zeit
+        gänzlich liegen. Als mir im November 1874 Dedekind im Namen der
+        Frau Professorin Riemann den Vorschlag machte, die Leitung der
+        Herausgabe zu übernehmen, bin ich nicht ohne schwere Bedenken
+        darauf eingegangen. Denn obwohl ich von dem Umfang der damit
+        verbundenen Arbeit damals noch keine richtige Vorstellung hatte, war
+        ich mir der zu übernehmenden Verantwortung wohl bewusst. Nur
+        die Erwägung, dass im Falle meiner Weigerung die Ausführung
+        abermals auf lange Zeit hinausgeschoben zu werden, wenn nicht gänzlich
+        zu scheitern drohte, half mir meine Bedenken überwinden, und so
+        entschloss ich mich, was an mir läge, zu thun, um das Unternehmen zu
+        einem befriedigenden Abschluss zu bringen, da Dedekind mir die
+        Versicherung gab, mich bei der Arbeit nach Kräften zu unterstützen,
+        ein Versprechen, welches er treulich gehalten hat.
+    </p>
+    <!-- page IV (PDF 10) -->
+    <p>
+        Die von Riemann selbst oder nach seinem Tode bereits
+        veröffentlichten Arbeiten wurden revidirt, hin und wieder durch einen im
+        Nachlass aufgefundenen Zusatz bereichert, und in kleinen Ungenauigkeiten
+        verbessert, sonst aber in unveränderter Form aufgenommen. Nur die
+        <xref ref="ch17" text="custom">Abhandlung über die Flächen vom kleinsten Inhalt</xref> hat in Folge einer
+        von K. Hattendorff auf meinen Wunsch ausgeführten Ueberarbeitung
+        einige wesentlichere Aenderungen erfahren.
+    </p>
+    <p>
+        Von den im Nachlass enthaltenen Entwürfen fanden sich einige
+        in fast druckfertiger Form vor, andere aber in einem so
+        fragmentarischen Zustande, dass die Verknüpfung und Darstellung erhebliche
+        Schwierigkeiten machte. Von der grossen Menge nur Formeln ohne
+        Text enthaltender Papiere war wenig für den Druck zu verwerthen.
+        Besonders hervorzuheben ist unter den ersteren die <xref ref="ch20" text="custom">Arbeit über den
+        Rückstand in der Leidener Flasche</xref>, welche Riemann schon im
+        Anschluss an die Mittheilung in der Göttinger Naturforscher-Versammlung
+        zur Publication vorbereitet hatte, ferner die in lateinischer Sprache
+        geschriebene <xref ref="ch22" text="custom">Beantwortung einer Preisfrage der Pariser Akademie über
+        isotherme Curven</xref>, welche besonders deshalb von hohem Interesse ist,
+        weil darin Riemann's Untersuchungen über die allgemeinen
+        Eigenschaften der mehrfach ausgedehnten Mannigfaltigkeiten in den
+        Grundzügen niedergelegt sind und eine merkwürdige Verwendung finden.
+        Die Darstellung in dieser Abhandlung ist eine äusserst knappe, und
+        die Wege, auf denen die endlichen Resultate erhalten wurden, finden
+        sich darin nur im Allgemeinen angedeutet. Von der Ausführung einer
+        beabsichtigten zweiten eingehenderen Darstellung des Gegenstandes
+        wurde Riemann durch seinen Gesundheitszustand abgehalten. Dass ich
+        im Stande bin, diese schöne Untersuchung in der letzten von Riemann
+        herrührenden Redaction zum Abdruck zu bringen, verdanke ich der
+        Güte des beständigen Secretärs der Pariser Akademie, Herrn Dumas,
+        welcher auf ein Namens der Göttinger Gesellschaft der Wissenschaften
+        von Herrn Wöhler an ihn gerichtetes Ansuchen mit der
+        dankenswerthesten Bereitwilligkeit mir das Originalmanuscript zur Verfügung
+        stellte.
+    </p>
+    <p>
+        Von Riemann's <xref ref="ch21" text="custom">Untersuchungen über lineare Differentialgleichungen
+        mit algebraischen Coefficienten</xref> liegt der erste Theil in ziemlich
+        druckfertiger Form von Riemann's Hand vor und war vermuthlich zu der
+        Publication bestimmt, die in der <xref ref="ch6" text="custom">Abhandlung über Abel'sche Functionen</xref>
+        angekündigt ist, aber nicht zur Ausführung kam. Ein zweiter Theil,
+        der die wahre Verallgemeinerung der Theorie der hypergeometrischen
+        Reihen enthält, fand sich nur im ersten Entwurfe vor, jedoch so, dass
+        der Gedankengang vollständig hergestellt werden konnte.
+    </p>
+    <!-- page V (PDF 11) -->
+    <p>
+        Ferner ist hier noch der in italienischer Sprache geschriebene
+        <xref ref="ch23" text="custom">Anfang zu einer Untersuchung über die Darstellbarkeit des Quotienten
+        zweier hypergeometrischer Reihen durch einen Kettenbruch</xref> zu erwähnen,
+        deren Bearbeitung H. A. Schwarz in Göttingen übernommen hat,
+        dem ich hierfür sowie für manchen Rath an anderen Stellen hier
+        meinen Dank ausspreche.
+    </p>
+    <p>
+        Obwohl die Vorlesungen Riemann's dem ursprünglichen Plane nach
+        von dieser Sammlung ausgeschlossen sind, so habe ich mich doch zur
+        Aufnahme zweier kleinerer, in sich abgeschlossener Untersuchungen
+        <!-- Original: "über die ... p = 3" in spaced type. -->
+        <em>über die <xref ref="ch30" text="custom">Convergenz der <m>p</m>-fach unendlichen Theta-Reihe</xref>
+        und über die <xref ref="ch31" text="custom">Abel'schen Functionen für den Fall <m>p = 3</m></xref></em> entschlossen, bei deren
+        Bearbeitung ein von G. Roch geführtes Vorlesungsheft zu Grunde
+        gelegt werden konnte, theils wegen des grossen Interesses, welches die
+        Gegenstände haben, theils weil eine zusammenhängende Veröffentlichung
+        dieser Vorlesungen, wie es scheint, vorläufig nicht in Aussicht steht.
+    </p>
+    <p>
+        Ich erwähne hier noch die den <xref ref="anhang" text="custom">Anhang</xref> bildenden
+        naturphilosophischen Fragmente, welche wenigstens eine ungefähre Vorstellung
+        von dem Inhalt der Speculationen geben können, denen Riemann
+        einen grossen Theil seiner Gedankenarbeit widmete und die ihn viele
+        Jahre seines Lebens hindurch begleitet haben. Diese Bruchstücke
+        dürften trotz ihrer Lückenhaftigkeit und Unvollständigkeit geeignet
+        sein, auch in weiteren Kreisen Aufmerksamkeit zu erregen, wenn sie
+        auch nicht viel mehr als die Anfänge und die allgemeinsten Grundzüge
+        einer eigenthümlichen und tiefsinnigen Weltanschauung enthalten.
+    </p>
+    <p>
+        Eine willkommene Beigabe für die Freunde und Verehrer
+        Riemann's wird endlich die <xref ref="lebenslauf" text="custom">biographische Skizze</xref> sein, welche Dedekind
+        auf meinen Wunsch auf der Grundlage von Briefen und anderen
+        Mittheilungen der Riemann'schen Familie, unterstützt durch seine eigenen
+        Erinnerungen verfasst hat.
+    </p>
+    <p>
+        Was die Anordnung des Stoffes betrifft, so ist in den beiden
+        ersten Abtheilungen die chronologische Reihenfolge streng inne
+        gehalten worden; in der dritten Abtheilung, welche den Nachlass enthält,
+        konnte diese Anordnung nicht ganz consequent durchgeführt werden,
+        theils weil sich die Entstehungszeit hier nicht immer vollständig
+        feststellen liess, theils weil die mehr ausgeführten Untersuchungen dem
+        Fragmentarischen vorangestellt werden sollten.
+    </p>
+    <!-- Original: place and date indented as a paragraph, in spaced type (Königsberg); the signature set flush right, in bold. -->
+    <p>
+        Königsberg, im<!-- The page shows an ink blot touching the end of "im"; not a mark of the text. --> März 1876.
+    </p>
+    <p>
+        H. Weber.
     </p>
 </preface>
