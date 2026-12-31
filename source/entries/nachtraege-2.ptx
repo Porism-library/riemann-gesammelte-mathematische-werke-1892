@@ -103,7 +103,7 @@
             z_1 (x - a)^{-\alpha} - \frac{k}{2\pi i} (x - a)^{-\alpha} (z_1 + \varepsilon z_2) \, l (x - a)
         </md>
         bei einem Umlauf von <m>x</m> um <m>a</m> ungeändert bleiben, also sich in der Form
-        <m>\displaystyle\sum_{-\infty}^{+\infty} b_n (x - a)^n</m> darstellen lassen, daher ist
+        <m>\displaystyle\sum_{-\infty}^{+\infty} b_n (x - a)^n</m> darstellen lassen, daher ist<fn xml:id="nachtraege-2-reading-1">In this display the logarithmic term is printed without the factor <m>\frac{k}{2\pi i}</m>. With <m>a_n</m> defined by the following line, the preceding argument gives <m>z_1 = \frac{k}{2\pi i}(x-a)^\alpha l(x-a)\sum a_n (x-a)^n + (x-a)^\alpha \sum b_n (x-a)^n</m>. Alternatively, the <m>a_n</m> here may stand loosely for the rescaled coefficients. <url href="https://github.com/Porism-library/riemann-gesammelte-mathematische-werke-1892/issues/12" visual="the question on GitHub">See the question on GitHub</url></fn>
         <md>
             z_1 = (x - a)^\alpha \, l (x - a) \sum_{-\infty}^{+\infty} a_n (x - a)^n + (x - a)^\alpha \sum_{-\infty}^{+\infty} b_n (x - a)^n,
         </md>
