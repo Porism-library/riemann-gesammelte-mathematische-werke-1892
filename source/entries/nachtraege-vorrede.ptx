@@ -1,7 +1,177 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="nachtraege-vorrede" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Vorrede</title>
+    <!-- No byline: the preface is signed at its end, M. Noether and W. Wirtinger. -->
+    <!-- page III (PDF 577) -->
     <p>
-        Not yet transcribed (printed pages III-VI).
+        In den seit dem Erscheinen der zweiten Auflage von Riemanns
+        Werken nunmehr verflossenen zehn Jahren ist für die Hauptgebiete
+        seiner Tätigkeit, die Theorien der Abelschen Funktionen und der
+        linearen Differentialgleichungen, neues Material, und zwar vorwiegend
+        in der Form von Nachschriften seiner <em>Vorlesungen</em>, zum Vorschein
+        gekommen<!-- Original: footnote *) --><fn xml:id="nachtraege-vorrede-fn-1">Vgl. für einen Teil desselben: F. Klein, in den <pubtitle>Göttinger Nachrichten</pubtitle>, math.-phys. Klasse, 1897, Heft 2 und <pubtitle>Geschäftl. Mitt.</pubtitle> 1898, Heft 1.</fn>,
+        welches zeigt oder bestätigt, daß Riemann in seinen
+        Vorlesungen erheblich weiter gegangen ist als in seinen Veröffentlichungen.
+        Dieses Material allgemein zugänglich zu machen, ist der Zweck unserer
+        Publikation der <q><pubtitle>Nachträge zu Riemanns Ges. Math. Werken</pubtitle></q>.
+    </p>
+    <p>
+        Für die <em>Abelschen Funktionen</em> ist hierbei zunächst an die
+        Wintervorlesung von 1861/62 gedacht. Diese war als Fortsetzung der
+        Sommervorlesung <q>Über die Funktionen einer veränderlichen komplexen Größe,
+        insbesondere elliptische und Abelsche</q><!-- Original: footnote **) --><fn xml:id="nachtraege-vorrede-fn-2">Aus dieser Vorlesung ist der Teil über elliptische Funktionen von Herrn H. Stahl, Teubner 1899, herausgegeben (irrtümlich dabei dem W.-S. 1861/62 zugeschrieben). Das in Göttingen liegende Hattendorffsche Heft bezieht sich wesentlich auf diese Sommervorlesung 1861.</fn> angekündigt und sollte
+        dreistündig insbesondere<!-- Original: footnote ***) --><fn xml:id="nachtraege-vorrede-fn-3">Nach dem in Akt <m>19_5</m> der Göttinger Riemann-Manuskripte im Entwurf enthaltenen Vorlesungsanschlag.</fn> <q>die allgemeine Theorie der Integrale
+        algebraischer Differentialien</q> entwickeln. Auf sie führen eine ganze
+        Reihe neuer und wichtiger Begriffe und Betrachtungsweisen in der
+        Theorie der Theta- und der algebraischen Funktionen zurück, und sind
+        als solche zerstreut in Abhandlungen, besonders von Roch und Prym,
+        eingeführt und seitdem viel benutzt worden, ohne in den Werken
+        Riemanns selbst bisher eine Stelle gefunden zu haben. Nur die
+        Untersuchung über die Konvergenz der Thetareihe ist aus einem Rochschen
+        Hefte in die Werke (<xref ref="ch30" text="custom">XXX</xref> der 2., XXIX der 1. Aufl.)<!-- XREF: XXIX of the first edition (1876), not in this book; the same paper is ch30 here --> aufgenommen;
+        und ebenso die Ausführungen, welche Riemann über die Funktionen
+        im Fall <m>p = 3</m> im Februar 1862 vorgetragen hat (<xref ref="ch31" text="custom">XXXI</xref>, bezw. XXX),<!-- XREF: XXX of the first edition (1876), not in this book; the same paper is ch31 here -->
+        <!-- page IV (PDF 578) -->
+        nach demselben Heft, das aber für diesen Teil eine Bearbeitung einer
+        anderen Nachschrift, wohl eines Stückes der Prymschen, darstellt. Der
+        letzte Teil der Vorlesung hat sich hauptsächlich auf die algebraische
+        Darstellung von Thetaquotienten für <m>p = 3</m> und für den allgemeinen
+        hyperelliptischen Fall bezogen und wurde, täglich gehalten und in die
+        Zeit vom 3. bis 11. März zusammengedrängt, zuletzt nur noch in
+        großen Zügen und ohne Ausführung der Rechnungen vorgetragen.
+    </p>
+    <p>
+        Eine Herausgabe auch dieses interessanten Schlußteils wird durch
+        die Nachschrift des Herrn F. Prym, die bis zum 8. März reicht, und
+        durch ein auch die beiden letzten Tage umfassendes Heft von
+        B. Minnigerode ermöglicht. Letzteres Heft ist eine mit Bleistift
+        ausgeführte, fast wörtliche Nachschrift der Vorlesung, die sogar das
+        Datum jedes Vortrags enthält<!-- Original: footnote *) --><fn xml:id="nachtraege-vorrede-fn-4">Durch die mitangegebenen Wochentage konnten die meist irrig bezeichneten Datumszahlen richtig gestellt werden. Hiermit, und nach einer gef. Angabe von Herrn Prym, ist auch die Festlegung der ganzen Vorlesung auf W.-S. 1861/62 gesichert. Die Verlegung dieser Vorträge auf Sommer 1862 <mdash/> Prym im Vorwort zu seinen <q><pubtitle>Untersuchungen über die Riemannsche Thetaformel und die Riemannsche Charakteristiken-Theorie</pubtitle></q> (Teubner 1882); Stahl im Vorwort zu seinem oben zitierten Buche, und bei anderen <mdash/> beruht auf einem Verwechseln der Zeit der Ausarbeitung einiger Bogen des Prymschen Heftes mit der der Nachschrift. Das Minnigerodesche Heft ist nun bei den Göttinger Papieren deponiert worden.</fn>; es konnte noch genügend entziffert
+        werden und bildet die Grundlage der Herausgabe, während das
+        Prymsche zur Kontrolle verglichen wurde. Diese Märzvorträge<!-- Original: footnote **) --><fn xml:id="nachtraege-vorrede-fn-5">Auf einige der in denselben gemachten Fortschritte Riemanns hat schon Herr H. Stahl im Vorwort zu seiner <q><pubtitle>Theorie der Abelschen Funktionen</pubtitle></q> (Teubner 1896) hingewiesen, sowie der Bearbeiter dieser Herausgabe in Bd. 8, Heft 1 des <pubtitle>Jahresber. der Deutschen Math.-Vereinigung</pubtitle>.</fn> werden
+        hier (unter <xref ref="nachtraege-1" text="custom">I</xref>) möglichst im Wortlaut veröffentlicht; zur Vollständigkeit
+        wird zugleich eine Übersicht über die Wintervorlesung überhaupt, sowie
+        eine authentische Darstellung der bisher nur zitatweise bekannten
+        originalen Kapitel gegeben, endlich sind auch einige kurze Zusätze zu
+        dem von Weber veröffentlichten Teil aufgenommen.
+    </p>
+    <p>
+        Die Anmerkungen zu dieser Bearbeitung, zu welchen auch die
+        Göttinger Manuskripte herangezogen worden sind, haben besonders den
+        Zweck, auf den Zusammenhang der Vorlesung mit der späteren
+        Litteratur, sei es daß diese an die Vorlesung anschließt, sei es daß sie
+        einzelne Resultate selbständig wiederfindet, hinzuweisen.
+    </p>
+    <p>
+        Daß Herr Prof. Prym und Frau Professor Minnigerode, letztere
+        durch gütige Vermittlung der Herren Prym und Stahl, bereitwilligst die
+        Freundlichkeit hatten, die Hefte dem Herausgeber zur Veröffentlichung
+        zu überlassen, verpflichtet denselben zum wärmsten Danke.
+    </p>
+    <!-- page V (PDF 579) -->
+    <p>
+        Die <em>Theorie der linearen Differentialgleichungen und der
+        hypergeometrischen Reihe</em> hat Riemann in zwei Vorlesungen, beide unter dem Titel:
+        <q>Die Funktionen einer veränderlichen komplexen Größe, insbesondere
+        hypergeometrische Reihen und verwandte Transcendenten</q>, behandelt,
+        das erstemal dreistündig im Wintersemester 1856/57, das zweitemal
+        vierstündig im Wintersemester 1858/59.
+    </p>
+    <p>
+        Von der Vorlesung von 1856/57 liegt eine etwa bis zu den
+        Entwicklungen des Fragmentes <xref ref="ch23" text="custom">XXIII</xref> der Gesammelten Werke reichende
+        Nachschrift von E. Schering vor, aus welcher jedoch nur ein kurzer
+        Abschnitt, der sich in der späteren Vorlesung nicht findet, aufgenommen
+        wurde. Diese Nachschrift befindet sich als Akt Nr. 37 der
+        Riemann-Papiere <mdash/> zusammen mit derjenigen der Vorlesung über Abelsche
+        Funktionen 1855/56 <mdash/> auf der Göttinger Universitätsbibliothek.
+    </p>
+    <p>
+        Von der zweiten im Wintersemester 1858/59 gehaltenen Vorlesung
+        existiert eine von Herrn Professor W. v. Bezold angefertigte,
+        unmittelbare stenographische Nachschrift, welche als Akt Nr. 29 der
+        Riemann-Papiere ebendort liegt. Das Heft trägt die spätere Aufschrift: <q>B.
+        Riemanns Vorlesungen über die hypergeometrische Reihe, S.-S. 1859</q>,
+        wobei aber die Datierung wohl irrtümlich ist<!-- Original: footnote *) --><fn xml:id="nachtraege-vorrede-fn-6">Vgl. das <xref ref="nachtraege-5-verzeichnis" text="custom">Vorlesungsverzeichnis</xref> am Schlusse dieser <q>Nachträge</q>.</fn>.
+    </p>
+    <p>
+        Dieses Heft läßt zwar überall die Gedanken Riemanns und mit
+        Ausnahme einiger Stellen auch den Gang der Rechnung unzweideutig
+        erkennen, bedurfte aber für den Druck natürlich einer redaktionellen
+        Überarbeitung. Die Herausgabe beschränkte sich auf zwei Teile der
+        Vorlesung, in welchen die neuen Gedanken Riemanns besonders
+        hervortreten, zumal da der übrige Inhalt, soweit er Riemann eigentümlich
+        ist, von ihm selbst oder aus seinem Nachlaß bereits publiziert ist.
+    </p>
+    <p>
+        Der erste der hier mitgeteilten Abschnitte handelt von der
+        Herleitung der Eigenschaften der <m>P</m>-Funktion aus ihrem Ausdruck durch
+        ein bestimmtes Integral, sowie von ihrem Verhalten im Falle des
+        Auftretens einer ganzzahligen Exponentendifferenz und bildet so eine
+        Ergänzung zu Abhandlung <xref ref="ch4" text="custom">IV</xref> der Ges. Werke.
+    </p>
+    <p>
+        Der zweite Teil jedoch hat durchaus selbständige Bedeutung und
+        behandelt die Transcendenten, welche aus der Umkehrung des
+        Integralquotienten einer linearen Differentialgleichung zweiter Ordnung,
+        insbesondere derjenigen der hypergeometrischen Reihe entstehen. Er bringt
+        ferner allgemeine Bemerkungen zur Integration nicht homogener
+        Gleichungen und der dabei auftretenden Transcendenten, endlich die
+        Durchführung dieser Gedanken an dem elliptischen Integral erster Gattung
+        und seinen Perioden.
+    </p>
+    <!-- page VI (PDF 580) -->
+    <p>
+        Bei der erneuten Durchsicht der auf diese beiden Gebiete sich
+        beziehenden Papiere Riemanns haben wir noch Einiges von allgemeinem
+        Interesse vorgefunden, das wir in mehreren Zusätzen ebenfalls hier
+        mitteilen. Als Schluß geben wir einen kurzen Bericht über die von
+        uns benutzten Göttinger Manuskripte und eine Übersicht über die von
+        Riemann angekündigten Vorlesungen.<!-- The page shows a second, smaller dot after this full stop, probably a speck. -->
+    </p>
+    <p>
+        Es ist selbstverständlich, daß durch die Feststellung einer Reihe
+        von Gedanken, welche Riemann für sich oder vor einem kleinen Kreis
+        von Zuhörern entwickelte, die Verdienste derjenigen nicht beeinträchtigt
+        werden, ja eher in höherem Lichte erscheinen, welche später dieselben
+        Probleme unabhängig erfaßt und ihnen durch eingehende Bearbeitung
+        die gebührende Stellung in der heutigen Mathematik verschafft haben.
+        Aber die Tatsache, daß diese Fragestellungen und Methoden dem
+        ursprünglichen Riemannschen Gedankenkreis angehören, beansprucht
+        ein ähnliches historisches Interesse, wie die andere, daß Gauß lange
+        vor Abel und Jacobi im Besitz wesentlicher Teile der Theorie der
+        elliptischen Funktionen war. Riemann selbst hatte <mdash/> nach dem Entwurf<!-- Original: footnote *) --><fn xml:id="nachtraege-vorrede-fn-7">Akt <q>Varia 25</q> der Göttinger Papiere.</fn>
+        eines Begleitbriefes von November 1865 zur Sendung seiner Abhandlung
+        <q><articletitle>Über das Verschwinden der Thetafunktionen</articletitle></q> (Werke <xref ref="ch11" text="custom">XI</xref>) <mdash/> den Plan
+        gefaßt, während seines Aufenthaltes in Italien seine Untersuchungen über
+        Abelsche Funktionen als Fortsetzung der ersten Abhandlung (Werke <xref ref="ch6" text="custom">VI</xref>)
+        im Zusammenhang auszuarbeiten, denselben aber aufgeben müssen:
+        meist zu schwach zum Arbeiten, sei es ihm nur bei größter Hitze im
+        Juli 1864 zu Pisa gelungen, jene Abhandlung niederzuschreiben. Unsere
+        jetzige Veröffentlichung kann wohl, soweit sie die Abelschen Funktionen
+        berührt, die Absichten Riemanns aufklären.
+    </p>
+    <p>
+        Die Anregung zur Herausgabe dieser <q>Nachträge</q> ging von Noether
+        aus, der auch die Stücke <xref ref="nachtraege-1" text="custom">I</xref>, <xref ref="nachtraege-4" text="custom">IV</xref> A<mdash/>D<!-- XREF: nachtraege-4, A—D --> bearbeitete und mit N. zeichnet.
+        Die Stücke <xref ref="nachtraege-2" text="custom">II</xref>, <xref ref="nachtraege-3" text="custom">III</xref>, <xref ref="nachtraege-4" text="custom">IV</xref> E, F<!-- XREF: nachtraege-4, E, F --> sind von Wirtinger bearbeitet, der mit W.
+        zeichnet. Das von den Bearbeitern im Text Hinzugefügte ist, von
+        Unwesentlichem abgesehen, durch eckige Klammern und kleineren Druck
+        kenntlich gemacht. Vor dem Druck ist das Manuskript durch die
+        Hände der Herren Weber und Prym gegangen.
+    </p>
+    <p>
+        Der kgl. Gesellschaft der Wissenschaften zu Göttingen und dem
+        Kuratorium des Riemannschen Nachlasses, Herrn Direktor Schilling in
+        Bremen und Herrn Professor Weber in Straßburg, haben wir unseren
+        besten Dank auszusprechen für ihr Interesse an der Herausgabe und
+        für die Bereitwilligkeit, mit der sie unseren Zweck förderten.
+    </p>
+    <!-- Original: place and date indented as a paragraph, in spaced type; the signatures set flush right, in bold. -->
+    <p>
+        Erlangen und Innsbruck, im Mai 1902.
+    </p>
+    <p>
+        M. Noether. W. Wirtinger.
     </p>
 </chapter>
