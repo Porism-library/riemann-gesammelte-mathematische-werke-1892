@@ -2,7 +2,264 @@
 <!-- Original: XXVII. Beispiele von Flächen kleinsten Inhalts bei gegebener Begrenzung -->
 <chapter xml:id="ch27" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Beispiele von Flächen kleinsten Inhalts bei gegebener Begrenzung</title>
-    <p>
-        Not yet transcribed (printed pages 445-454).
-    </p>
+    <!-- No byline is printed; the survey lists no authors. -->
+    <!-- Several integral signs in this entry are printed in two pieces, so that the top of the sign stands as a separate dot (PDF 464, 465, 467, 469): typography, not an upper limit. -->
+    <!-- page 445 (PDF 461) -->
+
+    <!-- Original: I. -->
+    <section xml:id="ch27-sec-1">
+        <title/>
+        <p>
+            Es soll<!-- Original: footnote *) on the title; PreTeXt allows no footnote in a title, so it hangs on the first words of the text. --><fn xml:id="ch27-fn-1">Für das erste dieser Beispiele findet sich auf einem einzelnen Blatt in Riemann's Nachlass das Resultat kurz aber vollständig angegeben. Bezüglich des zweiten liegt nur eine Bemerkung vor, in der nicht mehr als die Möglichkeit der Lösung ausgesprochen ist. Für die Ausführung ist daher der Herausgeber verantwortlich. Einige besondere Fälle des letzteren Problems sind von H. A. Schwarz behandelt. (<pubtitle>Bestimmung einer speciellen Minimalfläche</pubtitle>. Berlin 1871.)</fn> die Fläche vom kleinsten Inhalt bestimmt werden, welche begrenzt ist von drei Geraden, die sich in zwei Punkten schneiden, so dass die Fläche zwei Ecken in ihrer Begrenzung und einen ins Unendliche verlaufenden Sector besitzt.
+        </p>
+        <p>
+            Die Winkel, welche die drei geraden Linien mit einander bilden, seien <m>\alpha\pi</m>, <m>\beta\pi</m>, <m>\gamma\pi</m>. Auf der Kugel wird die gesuchte Fläche abgebildet durch ein sphärisches Dreieck, dessen Winkel <m>\alpha\pi</m>, <m>\beta\pi</m>, <m>\gamma\pi</m> sind, so dass <m>\alpha + \beta + \gamma \gt 1</m> ist.
+        </p>
+        <p>
+            Es mögen mit <m>a</m>, <m>b</m>, <m>c</m> die Punkte bezeichnet werden, welche in der Ebene der complexen Variablen <m>t</m> den beiden Ecken und dem ins Unendliche verlaufenden Sector entsprechen. (<xref ref="ch17" text="custom">Ueber die Fläche vom kleinsten Inhalt</xref>, <xref ref="ch17-art-13" text="custom">Art. 13</xref>, <xref ref="ch17-art-13" text="custom">S. 314</xref>.) Dann hat man:
+            <md>
+                <mrow>u = \int \frac{\text{const.}\, dt}{(t - c)\sqrt{(t - a)(t - b)}}</mrow>
+            </md>
+            oder
+            <md>
+                <mrow>u = \text{const.} \log \frac{\sqrt{\frac{t - a}{c - a}} - \sqrt{\frac{t - b}{c - b}}}{\sqrt{\frac{t - a}{c - a}} + \sqrt{\frac{t - b}{c - b}}}.</mrow>
+            </md>
+            Nimmt man, was freisteht, <m>a = 0</m>, <m>b = \infty</m>, <m>c = 1</m> an, so folgt hieraus:
+            <md>
+                <mrow>du = \text{const.} \frac{dt}{(1 - t)\sqrt{t}}; \quad u = \text{const.} \log \frac{1 - \sqrt{t}}{1 + \sqrt{t}}</mrow>
+            </md>
+            <!-- page 446 (PDF 462) -->
+            und die letztere Constante hat den Werth <m>\sqrt{\frac{\gamma C}{2\pi}}</m>, wenn <m>C</m> den kürzesten Abstand der beiden einander nicht schneidenden Linien bedeutet.
+        </p>
+        <p>
+            Setzt man nun nach <xref ref="ch17-art-14" text="custom">Art. 14</xref> der genannten Abhandlung (<xref ref="ch17-art-14" text="custom">S. 316</xref>)
+            <md>
+                <mrow>k_1 = \sqrt{\frac{du}{d\eta}}, \quad k_2 = \eta\sqrt{\frac{du}{d\eta}},</mrow>
+            </md>
+            so sind diese Functionen in allen Punkten der <m>t</m>-Ebene, ausser <m>0</m>, <m>\infty</m>, <m>1</m> endlich und einändrig, und wenn man das Verhalten dieser Functionen in der Umgebung der singulären Punkte nach der an erwähnter Stelle (S. 317<!-- XREF: ch17, Art. 14, page 317 (PDF 333), the method for the behaviour near the singular points -->) angegebenen Methode untersucht, so erkennt man, dass <m>k_1</m>, <m>k_2</m> zwei Zweige der Function
+            <md>
+                <mrow>P\left\{\begin{matrix} \frac{1}{4} - \frac{\alpha}{2} \amp \frac{1}{4} - \frac{\beta}{2} \amp -\frac{\gamma}{2} \\ \frac{1}{4} + \frac{\alpha}{2} \amp \frac{1}{4} + \frac{\beta}{2} \amp +\frac{\gamma}{2} \end{matrix} \; t\right\}</mrow>
+            </md>
+            sind, und für <m>\eta</m> hat man den Quotienten zweier Zweige dieser Function zu setzen.
+        </p>
+    </section>
+
+    <!-- Original: II. -->
+    <section xml:id="ch27-sec-2">
+        <title/>
+        <p>
+            Die gesuchte Fläche vom kleinsten Inhalt sei begrenzt von zwei in parallelen Ebenen gelegenen geradlinigen Polygonen ohne einspringende Ecken und mit je einem Umlauf. In diesem Falle wird die Fläche zweifach zusammenhängend sein, und kann erst durch einen Querschnitt in eine einfach zusammenhängende verwandelt werden.
+        </p>
+        <p>
+            Die Abbildung der Minimalfläche auf der Kugel wird begrenzt sein durch zwei Systeme von Bögen grösster Kreise, deren Ebenen senkrecht stehen auf den Ebenen der Grenzpolygone, und welche demnach in zwei diametral entgegengesetzten Punkten der Kugelfläche zusammenlaufen. Jeder dieser beiden Punkte entspricht den sämmtlichen Ecken der beiden Grenzpolygone. An jeder Polygonseite findet sich Ein Umkehrpunkt der Normale, welcher dem Endpunkt des betreffenden Kreisbogens entspricht. Das Bild der Minimalfläche wird also die Kugelfläche vollständig und einfach bedecken.
+        </p>
+        <p>
+            Projiciren wir die Kugelfläche auf ihre Tangentialebene in einem der Punkte, in welchem die Begrenzungsbögen zusammenlaufen, so erhalten wir als Bild der Minimalfläche ein Flächenstück <m>H</m>, welches die Ebene der complexen Variablen <m>\eta</m> völlig ausfüllt, und begrenzt ist einerseits durch ein System geradliniger Strecken, welche sternförmig vom Nullpunkt auslaufen, bis zu gewissen Punkten <m>C_1, C_2, \ldots, C_n</m>, andererseits von einem zweiten System geradliniger Strecken, die von gewissen anderen Punkten <m>C_1', C_2', .., C_m'</m> nach dem unendlichen fernen
+            <!-- page 447 (PDF 463) -->
+            Punkt verlaufen, und deren Verlängerungen daher im 0-Punkt zusammentreffen (wenn <m>n</m> und <m>m</m> die Anzahlen der Ecken der beiden gegebenen Polygone bedeuten).
+        </p>
+        <p>
+            Diese zweifach zusammenhängende Fläche soll nun in der Ebene einer complexen Variablen <m>t</m> auf eine die obere Halbebene <em>doppelt</em> bedeckende Fläche <m>T_1</m> abgebildet werden, so dass den beiden Begrenzungen die reellen Werthe von <m>t</m> entsprechen. Diese Fläche muss, damit sie zweifach zusammenhängend sei, zwei Verzweigungspunkte enthalten. Fügen wir zur Fläche <m>T_1</m> ihr Spiegelbild in Bezug auf die reelle Axe hinzu, so erhalten wir eine die ganze <m>t</m>-Ebene doppelt bedeckende Fläche <m>T</m>, deren vier Verzweigungspunkte conjugirt imaginären Werthen von <m>t</m> entsprechen. Durch Einführung einer neuen Variablen <m>t'</m> an Stelle von <m>t</m>, die mit <m>t</m> durch eine in Bezug auf beide Variable quadratische Gleichung zusammenhängt, lässt sich erreichen, dass die Verzweigungspunkte den Werthen <m>t' = \pm i, \pm \frac{i}{k}</m> entsprechen, worin <m>k</m> reell und <m>\lt 1</m> ist, und dass ausserdem einem beliebigen reellen Werth von <m>t</m> ein gegebener reeller Werth von <m>t'</m> in einem der beiden Blätter entspricht.
+        </p>
+        <p>
+            Wir haben also <m>t</m> als Function der complexen Variablen <m>\eta</m> so zu bestimmen, dass sie in jedem Punkt der Fläche <m>H</m> einen bestimmten, stetig mit dem Ort veränderlichen, Werth hat, in den beiden Begrenzungen von <m>H</m> reell ist, und in je einem Punkt der beiden Begrenzungslinien unendlich von der ersten Ordnung wird. Setzen wir diese Function über die Begrenzung hinaus dadurch stetig fort, dass wir derselben an symmetrisch zu beiden Seiten einer jeden Begrenzungsstrecke gelegenen Punkten conjugirt imaginäre Werthe ertheilen, so hat, wie man leicht erkennt, die Function <m>\frac{d\log\eta}{dt}</m> für conjugirt imaginäre Werthe von <m>t</m> selbst conjugirt imaginäre Werthe. Sie ist also in der ganzen Fläche <m>T</m> einwerthig und, einzelne Punkte ausgenommen, stetig, muss mithin eine rationale Function von <m>t</m> und
+            <md>
+                <mrow>\Delta(t) = \sqrt{(1 + t^2)(1 + k^2 t^2)}</mrow>
+            </md>
+            sein.
+        </p>
+        <p>
+            Bezeichnen wir die reellen Werthe von <m>t</m>, welche den Punkten <m>C_1, C_2, \ldots, C_n, C_1', C_2', \ldots, C_m'</m> entsprechen, mit <m>c_1, c_2, .., c_n, c_1', c_2', .., c_m'</m>, die gleichfalls reellen Werthe, welche den mit dem Nullpunkte, bezw. unendlich fernen Punkte zusammenfallenden Ecken der Fläche <m>H</m> entsprechen, mit <m>b_1, b_2, .., b_n, b_1', b_2', .., b_m'</m>, so muss <m>\frac{d\log\eta}{dt}</m> unendlich klein in der ersten Ordnung werden für
+            <md>
+                <mrow>t = c_1, c_2, .., c_n, c_1', c_2', .., c_m',</mrow>
+            </md>
+            <!-- page 448 (PDF 464) -->
+            unendlich gross in der ersten Ordnung für
+            <md>
+                <mrow>t = b_1, b_2, .., b_n, b_1', b_2', .., b_m'</mrow>
+            </md>
+            und in den Verzweigungspunkten
+            <md>
+                <mrow>t = \pm i, \quad \pm \frac{i}{k}.</mrow>
+            </md>
+        </p>
+        <p>
+            Wir können demnach setzen:
+            <md>
+                <mrow>\frac{d\log\eta}{dt} = \frac{\varphi(t, \Delta(t))}{\sqrt{(1 + t^2)(1 + k^2 t^2)}},</mrow>
+            </md>
+            worin <m>\varphi</m> eine rationale Function von <m>t</m> und <m>\Delta(t)</m> bedeutet, welche unendlich klein wird in den Punkten <m>c</m>, <m>c'</m>, unendlich gross in den Punkten <m>b</m>, <m>b'</m>, und welche dadurch bis auf einen constanten reellen Factor bestimmt ist. Damit übrigens eine solche Function <m>\varphi</m> existire, muss eine Bedingungsgleichung zwischen den Punkten <m>c</m>, <m>c'</m>, <m>b</m>, <m>b'</m> bestehen, vermöge deren einer dieser Punkte durch die übrigen bestimmt ist. (<xref ref="ch6" text="custom">Theorie der Abel'schen Functionen</xref> Art. 8<!-- XREF: ch6, Art. 8 -->, S. 114<!-- XREF: ch6, Art. 8, page 114 (PDF 130), the place cited -->.) Ueberdies kann nach dem oben Bemerkten von den Punkten <m>c</m>, <m>c'</m>, <m>b</m>, <m>b'</m> einer beliebig angenommen werden. Die zu <m>\log\eta</m> hinzutretende additive Constante ist bestimmt, wenn der zu einem der Punkte <m>c</m> gehörige Werth von <m>\eta</m>, <m>\eta_0</m> gegeben ist, wonach sich ergiebt:
+            <md>
+                <mrow>\log\eta - \log\eta_0 = \int_c^t \frac{\varphi(t, \Delta(t))\, dt}{\sqrt{(1 + t^2)(1 + k^2 t^2)}}.</mrow>
+            </md>
+        </p>
+        <p>
+            In diesem Ausdruck bleiben, nachdem <m>\eta_0</m> und <m>c</m> festgesetzt sind, noch <m>2n + 2m</m> unbestimmte Constanten, nämlich <m>2n + 2m - 2</m> von den Werthen <m>c</m>, <m>c'</m>, <m>b</m>, <m>b'</m>, der Modul <m>k</m> und ein reeller constanter Factor in <m>\varphi</m>.
+        </p>
+        <p>
+            Für diese Constanten ergeben sich zunächst zwei Bedingungen, welche besagen, dass der reelle Theil des Integrals
+            <md>
+                <mrow>\int \frac{\varphi(t, \Delta(t))\, dt}{\sqrt{(1 + t^2)(1 + k^2 t^2)}}</mrow>
+            </md>
+            über eine geschlossene, beide Verzweigungspunkte <m>i, \frac{i}{k}</m> einschliessende Linie verschwinden soll und dass der imaginäre Theil desselben Integrals den Werth <m>2\pi i</m> haben soll. Für die <m>2n + 2m - 2</m> übrig bleibenden Constanten erhält man eine ebenso grosse Zahl von Bedingungen aus der Forderung, dass den Punkten <m>c</m>, <m>c'</m> die gegebenen Punkte <m>C</m>, <m>C'</m> in der <m>\eta</m>-Ebene entsprechen sollen.
+        </p>
+        <p>
+            Wir denken uns nun die <m>x</m>-Axe senkrecht gegen die Ebenen der beiden Grenzpolygone gelegt, und untersuchen die Abbildung der Minimalfläche in der Ebene der complexen Variablen <m>X</m>, nachdem dieselbe durch einen von einer Begrenzung zur andern gelegten Schnitt
+            <!-- page 449 (PDF 465) -->
+            in eine einfach zusammenhängende verwandelt ist. Der reelle Theil von <m>X</m> ist dann in den beiden Begrenzungen und in jedem zu denselben parallelen Schnitt der Fläche constant. Der imaginäre Theil wächst, während man auf einem solchen Schnitt herumgeht, beständig, und zwar im Ganzen um eine constante Grösse. Daraus folgt, dass das Bild unserer Fläche in der <m>X</m>-Ebene von einem Parallelogramm begrenzt ist, welches die Ebene einfach bedeckt, von dem zwei Seiten, welche der Begrenzung der Fläche entsprechen, der imaginären Axe parallel sind. Die beiden andern Seiten, die den Rändern des Querschnitts entsprechen, können zwar krummlinig sein, kommen aber durch eine Verschiebung parallel der imaginären Axe mit einander zur Deckung.
+        </p>
+        <p>
+            Dieses Parallelogramm muss sich auf die obere Hälfte <m>T_1</m> der Fläche <m>T</m> so abbilden lassen, dass die beiden der imaginären Axe parallelen Seiten desselben den beiden Rändern von <m>T_1</m>, die beiden anderen Seiten den beiden Ufern eines Querschnitts von <m>T_1</m> entsprechen. Eine solche Abbildung wird daher vermittelt<!-- A small speck like a full stop follows "vermittelt" on the page: noise. --> durch die Function
+            <md>
+                <mrow>X = iC\int \frac{dt}{\sqrt{(1 + t^2)(1 + k^2 t^2)}} + C',</mrow>
+            </md>
+            worin die Constante <m>C</m> reell ist, <m>C'</m> beliebig angenommen werden kann, wenn über die Lage des Anfangspunkts auf der <m>x</m>-Axe verfügt wird. Ist <m>h</m> der senkrechte Abstand der beiden parallelen Grenzebenen, so ergiebt sich:
+            <md>
+                <mrow>h = 4C\int_0^i \frac{i\, dt}{\sqrt{(1 + t^2)(1 + k^2 t^2)}},</mrow>
+            </md>
+            wodurch die Constante <m>C</m> bestimmt ist.
+        </p>
+        <p>
+            Hiernach ist die Aufgabe, abgesehen von der Bestimmung der Constanten, gelöst, denn man hat nach den Formeln <xref ref="ch17-art-9" text="custom">S. 310</xref><!-- The formulas (8)-(10) of Ueber die Fläche vom kleinsten Inhalt, Art. 9, printed on page 310 (PDF 326). -->
+            <md>
+                <mrow>Y \amp = \frac{1}{2}\int dX \left(\eta - \frac{1}{\eta}\right)</mrow>
+                <mrow>Z \amp = -\frac{i}{2}\int dX \left(\eta + \frac{1}{\eta}\right),</mrow>
+            </md>
+            wodurch die Coordinaten <m>x</m>, <m>y</m>, <m>z</m> der Minimalfläche als Functionen zweier unabhängiger Variablen dargestellt sind.
+        </p>
+        <p>
+            Für die in <m>\eta</m> vorkommenden Constanten ergeben sich noch zwei Bedingungen, welche besagen, dass die reellen Theile der Integrale, durch welche <m>Y</m> und <m>Z</m> ausgedrückt sind, über eine den Nullpunkt einschliessende geschlossene Curve in der <m>\eta</m>-Ebene erstreckt, den Werth <m>0</m> haben müssen.
+        </p>
+        <!-- page 450 (PDF 466) -->
+        <p>
+            Nimmt man <m>h</m> und die Richtungen der begrenzenden Geraden als gegeben an, so hängen unsere Ausdrücke, abgesehen von den additiven Constanten in <m>X</m>, <m>Y</m>, <m>Z</m>, von <m>n + m - 2</m> unbestimmten Constanten ab, für welche man die Entfernungen der Punkte <m>C</m>, <m>C'</m> vom Nullpunkt in der <m>\eta</m>-Ebene annehmen kann, zwischen denen nach dem soeben Bemerkten zwei Relationen bestehen müssen. Ebenso gross ist aber auch die Anzahl der Constanten, welche die gegenseitige Lage der Grenzpolygone bestimmen. Man kann nämlich, indem man zwei Polygonseiten zur Fixirung des Coordinaten-Anfangspunkts festhält, jeder der <m>n + m - 2</m> übrigen noch eine Parallelverschiebung in ihrer Ebene ertheilen.
+        </p>
+        <!-- Original: a short centred rule separates the general case from the special case that follows. -->
+        <p>
+            Einfachere Gestalten nehmen die Resultate an, wenn wir gewisse Symmetrieen in den Verhältnissen der begrenzenden Vielecke voraussetzen. Es möge im Folgenden der Fall betrachtet werden, dass die beiden Vielecke regulär seien und die beiden Endflächen einer gerade abgestumpften geraden Pyramide mit regulär-vieleckiger Basis bilden.
+        </p>
+        <p>
+            Die Umkehrpunkte der Normalen liegen in diesem Fall sämmtlich in den Mittelpunkten der begrenzenden Geraden, und fallen daher paarweise in dieselbe durch die Axe der Pyramide gehende Ebene.
+        </p>
+        <p>
+            Legen wir die <m>y</m>-Axe senkrecht gegen eine der begrenzenden Geraden, so wird in der <m>\eta</m>-Ebene ein Punkt <m>C</m> und ein Punkt <m>C'</m> in der reellen Axe liegen, auf welcher sie die Abstände <m>\eta_0</m>, <m>\eta_0'</m> vom Nullpunkt haben mögen. Die Punkte <m>C</m>, bezw. <m>C'</m> liegen auf zwei concentrischen Kreisen, auf welchen sie die Ecken je eines regulären Polygons bilden, und zwar so, dass immer ein Punkt <m>C</m> und ein Punkt <m>C'</m> auf demselben Radius-Vector liegt.
+        </p>
+        <p>
+            Da nun in der Begrenzung der Fläche <m>T</m> ein Punkt beliebig angenommen werden kann, so mag festgesetzt sein, dass dem auf der reellen Axe gelegenen Punkt <m>C</m> der Punkt <m>t = 0</m> in einem der beiden Blätter von <m>T</m> entspreche. Es folgt dann aus der Symmetrie, dass das zwischen <m>C</m> und <m>C'</m> liegende Stück der reellen Axe in der <m>\eta</m>-Ebene in der Fläche <m>T</m> einer Linie entspricht, welche vom Punkte <m>t = 0</m> im ersten Blatt nach dem Verzweigungspunkt <m>t = i</m>, und von da zurück zum Punkte <m>t = 0</m> im zweiten Blatt längs der imaginären Axe verläuft. Demnach hat die Function <m>\varphi(t, \Delta(t))</m> für rein imaginäre Werthe von <m>t</m> selbst rein imaginäre Werthe, und dem Punkte <m>C'</m> entspricht der Werth <m>t = 0</m> im zweiten Blatt.
+        </p>
+        <p>
+            Nun wird die Fläche <m>H</m> durch die Substitution <m>\eta\eta' = \eta_0\eta_0'</m> auf eine mit <m>H</m> congruente Fläche <m>H'</m> abgebildet in der Weise, dass die Punkte <m>C</m> in die Punkte <m>C'</m> übergehen und umgekehrt (nur in vertauschter Ordnung).
+            <!-- page 451 (PDF 467) -->
+            Hieraus ergiebt sich, dass den beiden in der Fläche <m>H</m> gelegenen Punkten <m>\eta</m> und <m>\eta' = \frac{\eta_0\eta_0'}{\eta}</m> über einander liegende Punkte in beiden Blättern der Fläche <m>T</m> entsprechen. Und da <m>d\log\eta + d\log\eta' = 0</m> ist, so muss <m>\varphi(t, \Delta(t))</m> in übereinander liegenden Punkten beider Blätter denselben Werth haben, ist also rational in <m>t</m> ausdrückbar und hat zufolge der oben gemachten Bemerkung die Form <m>t\psi(t^2)</m>, wenn <m>\psi</m> eine rationale Function bedeutet.
+        </p>
+        <p>
+            Dies veranlasst uns, die Fläche <m>T</m> auf eine Fläche <m>S</m> abzubilden durch die Substitution:
+            <md>
+                <mrow>\frac{1 + t^2}{1 + k^2 t^2} = s^2,</mrow>
+            </md>
+            wonach der oberen Hälfte der Fläche <m>T</m> ein die <m>s</m>-Ebene einfach bedeckendes Blatt entspricht, welches längs der reellen Axe zwischen den Punkten <m>s = 1</m> und <m>s = \frac{1}{k}</m> und zwischen den Punkten <m>s = -1</m>, <m>s = -\frac{1}{k}</m> aufgeschlitzt ist. Die Ränder dieser beiden Schlitze entsprechen den Grenzen der Fläche <m>H</m>. Für <m>X</m> ergiebt sich hiernach der Ausdruck
+            <md>
+                <mrow>X = \frac{h}{4K}\int \frac{ds}{\sqrt{(1 - s^2)(1 - k^2 s^2)}},</mrow>
+            </md>
+            wenn
+            <md>
+                <mrow>K = \int_0^1 \frac{ds}{\sqrt{(1 - s^2)(1 - k^2 s^2)}}</mrow>
+            </md>
+            ist, während sich <m>\eta</m> als algebraische Function von <m>s</m> darstellen lässt.
+        </p>
+        <p>
+            Für eine Begrenzung durch Quadrate findet man
+            <md>
+                <mrow>\eta = c\sqrt{\frac{(1 - ms)(1 - m's)}{(1 + ms)(1 + m's)}},</mrow>
+            </md>
+            den Ecken des Quadrats in der einen Begrenzung entsprechen die Punkte <m>s = \frac{1}{m}</m>, <m>s = \frac{1}{m'}</m> an beiden Rändern des Schlitzes, den Umkehrpunkten der Normalen die Punkte <m>s = 1</m>, <m>s = \frac{1}{k}</m> und ein an beiden Rändern des Schlitzes gelegener Punkt <m>s = \frac{1}{n}</m>, der aus der Gleichung <m>\frac{d\log\eta}{ds} = 0</m> zu bestimmen ist, und man hat:
+            <md>
+                <mrow>1 \gt m \gt n \gt m' \gt k.</mrow>
+            </md>
+            <!-- Original: the footnote mark *) stands inside the display, after its final period; PreTeXt allows no footnote in a display, so the note follows it. --><fn xml:id="ch27-fn-2">Es lässt sich die vorstehende Betrachtung auf viele Fälle ausdehnen, in denen die beiden Polygone nicht regulär sind. So behält der obige Ausdruck für <m>\eta</m> seine Gültigkeit für die Begrenzung durch zwei Rechtecke, deren Mittelpunkte <!-- The footnote continues at the foot of page 452 (PDF 468). --> in einer zu ihrer Ebene senkrechten Linie liegen, vorausgesetzt, dass der Modul von <m>\eta\eta'</m> für die Umkehrpunkte der Normalen denselben Werth hat. Dies findet z. B. statt, wenn beide Rechtecke congruent sind.</fn>
+        </p>
+        <!-- page 452 (PDF 468) -->
+        <p>
+            Für die Begrenzung durch gleichseitige Dreiecke ergiebt sich:
+            <md>
+                <mrow>\eta = c\left(\frac{1 - ms}{1 + ms}\right)^{\frac{2}{3}} \left(\frac{1 - ks}{1 + ks}\right)^{\frac{1}{3}}.</mrow>
+            </md>
+        </p>
+        <p>
+            Um für diesen letzteren Fall die Möglichkeit der Constantenbestimmung zu untersuchen, setze man zunächst <m>s = \pm 1</m>, wodurch sich ergiebt:
+            <md>
+                <mrow>\eta_0 = c\left(\frac{1 - m}{1 + m}\right)^{\frac{2}{3}} \left(\frac{1 - k}{1 + k}\right)^{\frac{1}{3}}; \quad \eta_0' = c\left(\frac{1 + m}{1 - m}\right)^{\frac{2}{3}} \left(\frac{1 + k}{1 - k}\right)^{\frac{1}{3}},</mrow>
+            </md>
+            also:
+            <md>
+                <mrow>c = \sqrt{\eta_0\eta_0'}, \quad \sqrt{\frac{\eta_0}{\eta_0'}} = \left(\frac{1 - m}{1 + m}\right)^{\frac{2}{3}} \left(\frac{1 - k}{1 + k}\right)^{\frac{1}{3}}</mrow>
+            </md>
+            und für den besonderen Fall, dass beide Dreiecke congruent sind,
+            <md>
+                <mrow>\eta_0\eta_0' = 1, \quad c = 1.</mrow>
+            </md>
+        </p>
+        <p>
+            Den Ecken des Dreiecks in der einen Begrenzung entsprechen die Punkte <m>s = \frac{1}{m}</m> an beiden Rändern des Schlitzes und der Punkt <m>\frac{1}{k}</m>, so dass <m>k \lt m \lt 1</m> sein muss. Der erste Umkehrpunkt der Normalen findet statt für <m>s = 1</m>, die beiden andern entsprechen einem Punkte <m>s = \frac{1}{n}</m> an beiden Rändern des Schlitzes, so dass
+            <md>
+                <mrow>k \lt n \lt m</mrow>
+            </md>
+            sein muss. Für <m>n</m> erhält man zunächst aus der Gleichung <m>\frac{d\log\eta}{ds} = 0</m> die Bestimmung:
+            <md>
+                <mrow>n^2 = \frac{km(m + 2k)}{2m + k},</mrow>
+            </md>
+            woraus für jedes Werthsystem von <m>k</m>, <m>m</m>, welches der Bedingung
+            <md>
+                <mrow>0 \lt k \lt m \lt 1</mrow>
+            </md>
+            genügt, ein Werth von <m>n</m> hervorgeht, welcher zwischen <m>k</m> und <m>m</m> liegt.
+        </p>
+        <p>
+            Man erhält aber zwischen <m>m</m>, <m>n</m>, <m>k</m> noch eine zweite Gleichung, welche ausdrückt, dass für <m>s = \frac{1}{n}</m> <m>\eta^3 = \eta_0^3</m> werden soll. Diese Gleichung ist:
+            <md>
+                <mrow>\left(\frac{1 - m}{1 + m}\right)^2 \frac{1 - k}{1 + k} = \left(\frac{n - m}{n + m}\right)^2 \frac{n - k}{n + k},</mrow>
+            </md>
+            und wenn man aus diesen beiden Gleichungen <m>n</m> eliminirt, so erhält man folgende Relation zwischen <m>k</m> und <m>m</m>:
+            <md>
+                <mrow>k\left(\frac{1 + m^2 + 2mk}{k(1 + m^2) + 2m}\right)^2 = m\left(\frac{2k + m}{k + 2m}\right)^3,</mrow>
+            </md>
+            aus welcher <m>k</m> durch <m>m</m> zu bestimmen ist.
+        </p>
+        <!-- page 453 (PDF 469) -->
+        <p>
+            Für <m>k = 0</m> ist die linke Seite dieser Gleichung Null, die rechte <m>\frac{m}{8}</m>, für <m>k = m</m> ist der Unterschied zwischen linker und rechter Seite
+            <md>
+                <mrow>\frac{(1 - m^2)^3}{m(3 + m^2)^2}</mrow>
+            </md>
+            also positiv für <m>m \lt 1</m>. Es existirt daher zu jedem Werth von <m>m</m>, der kleiner als 1 ist, eine ungerade Anzahl von Werthen von <m>k \lt m</m>. Da sich nun ferner leicht ergiebt, dass die Function
+            <md>
+                <mrow>\log k \frac{(1 + m^2 + 2mk)^2 (k + 2m)^3}{(k(1 + m^2) + 2m)^2 (2k + m)^3}</mrow>
+            </md>
+            zwischen <m>k = 0</m> und <m>k = m</m> nur Ein Maximum hat, so folgt, dass für jedes <m>m \lt 1</m> Ein und nur Ein unseren Bedingungen genügender Werth von <m>k</m> gefunden werden kann, und darnach ergiebt sich auch nur Ein zugehöriger Werth von <m>n</m>. Für die beiden Grenzen <m>m = 0</m> und <m>m = 1</m> erhält man <m>k = n = m</m>.
+        </p>
+        <p>
+            Für die Functionen <m>X</m>, <m>Y</m>, <m>Z</m> finden sich hiernach, wenn man über die additiven Constanten verfügt, die Ausdrücke:
+            <md>
+                <mrow>X \amp = \frac{h}{4K}\int_1^s \frac{ds}{\sqrt{(1 - s^2)(1 - k^2 s^2)}}</mrow>
+                <mrow>Y \amp = \frac{h}{8K}\int_1^s \frac{ds}{\sqrt{(1 - s^2)(1 - k^2 s^2)}} \left(\eta - \frac{1}{\eta}\right)</mrow>
+                <mrow>Z \amp = -\frac{ih}{8K}\int_1^s \frac{ds}{\sqrt{(1 - s^2)(1 - k^2 s^2)}} \left(\eta + \frac{1}{\eta}\right).</mrow>
+            </md>
+        </p>
+        <p>
+            Die beiden noch übrigen Constanten <m>m</m> und <m>\sqrt{\eta_0\eta_0'}</m> bestimmt man aus den gegebenen Längen der Dreieckseiten. Bezeichnen wir diese mit <m>a</m> und <m>b</m>, so ergiebt sich:
+            <md>
+                <mrow>a \amp = \frac{ih}{2K}\int_1^{\frac{1}{m}} \frac{ds}{\sqrt{(1 - s^2)(1 - k^2 s^2)}} \left(\eta + \frac{1}{\eta}\right)</mrow>
+                <mrow>b \amp = \frac{ih}{2K}\int_1^{\frac{1}{m}} \frac{ds}{\sqrt{(1 - s^2)(1 - k^2 s^2)}} \left(\frac{\eta}{\eta_0\eta_0'} + \frac{\eta_0\eta_0'}{\eta}\right).</mrow>
+            </md>
+        </p>
+        <p>
+            In dem besonderen Fall <m>a = b</m> ist <m>\eta_0\eta_0' = 1</m> und es bleibt zur Bestimmung der Constanten <m>m</m> die eine transcendente Gleichung
+            <md>
+                <mrow>\frac{a}{h} = \frac{i}{2K}\int_1^{\frac{1}{m}} \frac{ds}{\sqrt{(1 - s^2)(1 - k^2 s^2)}} \left(\eta + \frac{1}{\eta}\right).</mrow>
+            </md>
+            <!-- page 454 (PDF 470) -->
+            Lässt man in dem Ausdruck zur Rechten <m>m</m> von <m>0</m> bis <m>1</m> gehen, so behält derselbe positive Werthe, wird aber an beiden Grenzen unendlich gross. Er muss also für einen zwischenliegenden Werth von <m>m</m> ein Minimum haben. Daraus folgt, dass es für das Verhältniss <m>\frac{a}{h}</m> eine untere Grenze giebt, jenseits der die Aufgabe keine Lösung mehr hat, während für jeden Werth von <m>\frac{a}{h}</m>, der über dieser Grenze liegt, zwei Werthe von <m>m</m>, also zwei Lösungen der Aufgabe existiren. Es ist anzunehmen, dass nur der kleinere der beiden Werthe von <m>m</m> einem wirklichen Minimum des Flächeninhalts entspricht.
+        </p>
+        <!-- Original: a short closing rule ends the entry. -->
+    </section>
 </chapter>

@@ -1,0 +1,14 @@
+entry: ch27
+decisions:
+  - pdf_page: 462
+    where: "§ II, third paragraph, last line of the page: \"nach dem unendlichen fernen Punkt\""
+    reviewers: [claude]
+    severity: minor
+    verdict: as-printed
+    source: page
+    printed: 'unendlichen fernen'
+    corrected: 'unendlich fernen'
+    prints: '"unendlichen fernen"'
+    means: '"unendlich fernen"'
+    note: "the page image clearly prints \"unendlichen fernen\"; the adverb \"unendlich\" is required (an inflected adjective before \"fernen\" is ungrammatical), and PDF 463 prints \"unendlich fernen Punkte\". The old as-printed comment is replaced by <!-- CORRECTED 1 -->. Left as printed: the printed text stands 0 times in the entry."
+summary: "The single finding (\"unendlichen fernen\" on PDF 462) is confirmed on the page image and passed on as a misprint of the original to be corrected; nothing else needed changing. The bracket difference between a and b on PDF 469 noted by the transcriber is consistent (b is a's integrand written in η' = η0η0'/η), so it is left without a decision."
