@@ -1,8 +1,323 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Original: XXI. Zwei allgemeine Lehrsätze über lineare Differentialgleichungen mit algebraischen Coefficienten -->
+<!-- Original: XXI. Zwei allgemeine Sätze über lineare Differentialgleichungen mit algebraischen Coefficienten. -->
 <chapter xml:id="ch21" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Zwei allgemeine Lehrsätze über lineare Differentialgleichungen mit algebraischen Coefficienten</title>
-    <p>
-        Not yet transcribed (printed pages 379-390).
-    </p>
+    <title>Zwei allgemeine Sätze über lineare Differentialgleichungen mit algebraischen Coefficienten</title>
+    <!-- The heading on PDF 395 prints "Sätze"; the survey's title says "Lehrsätze". The title follows the page. -->
+    <!-- No byline: Riemann's posthumous paper; the survey lists no authors. -->
+    <!-- Printed numbered displays: (1) on PDF 396 and (2) on PDF 399; they are number="yes" here,
+         so PreTeXt gives them its own chapter-prefixed numbers. -->
+
+    <introduction>
+        <!-- page 379 (PDF 395) -->
+        <p>
+            (20. Febr. 1857.)
+        </p>
+        <p>
+            Bekanntlich lässt sich jede Lösung einer linearen homogenen Differentialgleichung <m>n</m>ter Ordnung in <m>n</m> von einander unabhängige particulare Lösungen linear mit constanten Coefficienten ausdrücken. Sind die Coefficienten der Differentialgleichung rationale Functionen der unabhängigen Veränderlichen <m>x</m>, so wird jeder Zweig der, allgemein zu reden, vielwerthigen Functionen, welche ihr genügen, sich linear mit constanten Coefficienten in <m>n</m> für jeden Werth von <m>x</m> eindeutig bestimmte Functionen ausdrücken lassen, welche freilich dann längs eines gewissen Liniensystems unstetig sein müssen. Sind die Coefficienten aber algebraische Functionen von <m>x</m>, welche sich rational in <m>x</m> und eine <m>\mu</m>-werthige algebraische Function von <m>x</m> ausdrücken lassen, so gehört zu jedem Zweig dieser <m>\mu</m>-werthigen Function eine Gruppe von <m>n</m> von einander unabhängigen particularen Lösungen, so dass in diesem Falle jeder Zweig einer Lösung der Differentialgleichung als ein linearer Ausdruck von höchstens <m>\mu n</m> eindeutigen Functionen sich darstellen lässt, welcher aber von ihnen immer nur <m>n</m> einer Gruppe angehörige enthalten wird. Aus diesen Vorbemerkungen wird man, da sich jede nicht homogene lineare Differentialgleichung leicht in eine homogene von der nächst höhern Ordnung verwandeln lässt, ersehen, dass die folgenden Sätze alle linearen Differentialgleichungen mit algebraischen Coefficienten umfassen.
+        </p>
+        <p>
+            Es seien <m>y_1, y_2, \ldots, y_n</m> Functionen von <m>x</m>, welche für alle complexen Werthe dieser Grösse einändrig und endlich sind, ausser für <m>a, b, c, \ldots, g</m>, und welche durch einen Umlauf des <m>x</m> um einen dieser Verzweigungswerthe in lineare Functionen mit constanten Coefficienten von ihren früheren Werthen übergehen.
+        </p>
+        <p>
+            Zu ihrer näheren Bestimmung scheide man die Gesammtheit der complexen Werthe in zwei Gebiete durch eine in sich zurücklaufende
+            <!-- page 380 (PDF 396) -->
+            Linie, die der Reihe nach durch sämmtliche Verzweigungswerthe <m>(g, \ldots, c, b, a)</m> geht, so dass in jedem dieser Gebiete die Functionen völlig gesondert und stetig verlaufen, und betrachte die Werthe der Functionen in dem auf der positiven Seite dieser Linie liegenden Gebiete als gegeben. Durch einen positiven Umlauf des <m>x</m> um <m>a</m> gehe nun <m>y_1</m> in <m>\mathop{\Sigma}\limits_{i=1}^{i=n} A_i^{(1)} y_i</m>; <m>y_2</m> in <m>\Sigma A_i^{(2)} y_i</m>, <m>\ldots</m>; <m>y_n</m> in <m>\Sigma A_i^{(n)} y_i</m> über und ähnlich durch einen positiven Umlauf um <m>b</m> <m>y_\nu</m> in <m>\Sigma B_i^{(\nu)} y_i</m>, etc., durch einen positiven Umlauf um <m>g</m> <m>y_\nu</m> in <m>\Sigma G_i^{(\nu)} y_i</m>.
+        </p>
+        <p>
+            Bezeichnet man nun zur Abkürzung das System der <m>n</m> Werthe <m>(y_1, y_2, \ldots, y_n)</m> durch <m>(y)</m>, das System der <m>nn</m> Coefficienten
+            <md>
+                <mrow>\begin{matrix} A_1^{(1)} \amp A_2^{(1)} \amp \ldots \amp A_n^{(1)} \\ A_1^{(2)} \amp A_2^{(2)} \amp \ldots \amp A_n^{(2)} \\ \cdot \amp \cdot \amp \cdot \amp \cdot \\ A_1^{(n)} \amp A_2^{(n)} \amp \ldots \amp A_n^{(n)} \end{matrix}</mrow>
+            </md>
+            durch <m>(A)</m>, das System der <m>B</m> durch <m>(B)</m>, <m>\ldots</m>, der <m>G</m> durch <m>(G)</m>, und die aus <m>(y)</m> mittelst des Coefficientensystems <m>(A)</m> gebildeten Werthe <m>\Sigma A_i^{(1)} y_i, \Sigma A_i^{(2)} y_i, \ldots, \Sigma A_i^{(n)} y_i</m> durch <m>(A)(y_1, y_2, \ldots, y_n) = (A)(y)</m>, so findet zwischen diesen Coefficientensystemen die Gleichung
+            <!-- Original: (1) -->
+            <md>
+                <mrow xml:id="ch21-eq-1" number="yes">(G)(F) \ldots (B)(A) = (0)</mrow>
+            </md>
+            statt, wenn man durch <m>(0)</m> ein Coefficientensystem bezeichnet, das nichts ändert, oder in welchem die Coefficienten der abwärts nach rechts gehenden Diagonale <m>= 1</m> und alle übrigen <m>= 0</m> sind. In der That, durchläuft <m>x</m> die ganze Grenzlinie so, dass es sich von einem Verzweigungswerth zum folgenden auf der positiven Seite bewegt, dann aber jedesmal um diesen Verzweigungswerth positiv herum, so gehen die Functionen <m>(y)</m> nach und nach in <m>(G)(y)</m>, <m>(G)(F)(y)</m>, schliesslich in <m>(G)(F) \ldots (B)(A)(y)</m> über. Es hat aber denselben Erfolg, wenn <m>x</m> die negative Seite der Grenzlinie oder die ganze Begrenzung des negativerseits liegenden Gebiets durchläuft, wobei <m>(y_1, y_2, \ldots, y_n)</m> ihre früheren Werthe wieder annehmen müssen, da sie in diesem Gebiet allenthalben einändrig sind.
+        </p>
+        <p>
+            Ein System von <m>n</m> Functionen, welches die eben angegebenen Eigenschaften hat, werde durch
+            <md>
+                <mrow>Q\left(\begin{matrix} a \amp b \amp c \\ A \amp B \amp C \end{matrix} \cdots \begin{matrix} g \\ G \end{matrix}\; x\right)</mrow>
+            </md>
+            bezeichnet.
+        </p>
+        <p>
+            Man betrachte nun als zu einer <term>Klasse</term> gehörig sämmtliche Systeme, für welche die Verzweigungswerthe und die um sie stattfindenden
+            <!-- page 381 (PDF 397) -->
+            Substitutionen gegebene der Gleichung <xref ref="ch21-eq-1" text="global"/> genügende Werthe haben, was, wie sich bald ergeben wird, für unendlich viele Systeme der Fall ist. Nach einem leicht zu beweisenden, von Jacobi vielfach angewandten Satze lässt sich jede Substitution, allgemein zu reden, in drei Substitutionen zerlegen, von denen die letzte die inverse der ersten ist, und in der mittleren die Coefficienten ausser der Diagonale sämmtlich <m>= 0</m> sind, so dass durch sie jede von den Grössen, auf welche sie angewandt wird, nur einen Factor erhält. Es lässt sich also z. B.
+            <md>
+                <mrow>(A) = (\alpha) \left\{\begin{matrix} \lambda_1, \amp 0 \amp \ldots \amp 0 \\ 0, \amp \lambda_2 \amp \ldots \amp 0 \\ \cdot \amp \cdot \amp \cdot \amp \cdot \\ 0, \amp 0 \amp \ldots \amp \lambda_n \end{matrix}\right\} (\alpha)^{-1}</mrow>
+            </md>
+            setzen, wenn <m>(\alpha)^{-1}</m> die inverse Substitution von <m>(\alpha)</m> bezeichnet. Die Grössen <m>\lambda</m> werden dabei die <m>n</m> Wurzeln einer durch <m>(A)</m> völlig bestimmten Gleichung <m>n</m>ten Grades. Für den Fall, dass diese Gleichung gleiche Wurzeln hätte, müsste man der mittleren Substitution eine etwas abgeänderte Form geben; wir wollen aber zur Vereinfachung diesen Fall vorläufig ausschliessen und annehmen, dass er bei der Zerlegung der Substitutionen <m>(A), (B), \ldots, (G)</m> nicht eintritt. Die Substitution <m>(\alpha)</m> kann in
+            <md>
+                <mrow>(\alpha) \left\{\begin{matrix} l_1, \amp 0, \amp \ldots \amp 0 \\ 0, \amp l_2, \amp \ldots \amp 0 \\ \cdot \amp \cdot \amp \cdot \amp \cdot \\ 0, \amp 0, \amp \ldots \amp l_n \end{matrix}\right\}</mrow>
+            </md>
+            durch Hinzufügung einer nur multiplicirenden Substitution verwandelt werden; in dieser Form aber sind, wie die Gleichungen, durch welche sie bestimmt wird, zeigen, alle möglichen Werthe derselben enthalten.
+        </p>
+        <p>
+            Durch einen positiven Umlauf des <m>x</m> um <m>a</m> gehen die Werthe der Functionen <m>y</m> aus <m>(p_1, p_2, \ldots, p_n)</m> in <m>(A)(p)</m> über. Die Werthe der durch die Substitution <m>(\alpha)^{-1}</m> aus <m>(y)</m> gebildeten Functionen
+            <md>
+                <mrow>(z_1, z_2, \ldots, z_n) = (\alpha)^{-1}(y)</mrow>
+            </md>
+            gehen daher aus <m>(\alpha)^{-1}(p)</m> in
+            <md>
+                <mrow>(\alpha)^{-1}(A)(p) = \left\{\begin{matrix} \lambda_1, \amp 0, \amp \ldots \amp 0 \\ 0, \amp \lambda_2, \amp \ldots \amp 0 \\ \cdot \amp \cdot \amp \cdot \amp \cdot \\ 0, \amp 0, \amp \ldots \amp \lambda_n \end{matrix}\right\} (\alpha)^{-1}(p)</mrow>
+            </md>
+            über, oder <m>(z_1, z_2, \ldots, z_n)</m> in <m>(\lambda_1 z_1, \lambda_2 z_2, \ldots, \lambda_n z_n)</m>.
+        </p>
+        <p>
+            Wenn eine Function <m>z</m> durch einen positiven Umlauf des <m>x</m> um <m>a</m> den constanten Factor <m>\lambda</m> erhält, so kann sie durch Multiplication mit einer Potenz von <m>(x - a)</m> in eine Function verwandelt werden, die in der Umgebung von <m>a</m> einändrig ist. In der That erhält <m>(x - a)^\mu</m> durch
+            <!-- page 382 (PDF 398) -->
+            einen positiven Umlauf des <m>x</m> um <m>a</m> den Factor <m>e^{\mu 2\pi i}</m>; bestimmt man also <m>\mu</m> so, dass <m>e^{\mu 2\pi i} = \lambda</m>, oder setzt man <m>\mu = \frac{\log\lambda}{2\pi i}</m>, so wird <m>z(x - a)^{-\mu}</m> eine für <m>x = a</m> einändrige Function. Diese Function lässt sich also nach ganzen Potenzen von <m>(x - a)</m> entwickeln, und <m>z</m> selbst nach Potenzen, die sich von <m>\mu</m> um ganze Zahlen unterscheiden.
+        </p>
+        <p>
+            Demnach sind <m>z_1, z_2, \ldots, z_n</m> nach Potenzen von <m>x - a</m> entwickelbar, deren Exponenten in der Form
+            <md>
+                <mrow>\frac{\log\lambda_1}{2\pi i} + m,\quad \frac{\log\lambda_2}{2\pi i} + m,\; \ldots,\; \frac{\log\lambda_n}{2\pi i} + m</mrow>
+            </md>
+            enthalten sind, wenn <m>m</m> eine ganze Zahl bedeutet. Wir wollen nun annehmen, dass die Functionen <m>y</m> nirgends unendlich von unendlich grosser Ordnung werden, so dass diese Reihen auf der Seite der fallenden Potenzen abbrechen müssen, und bezeichnen durch <m>\mu_1, \mu_2, \ldots, \mu_n</m> die niedrigsten Potenzen in diesen Reihen, so dass
+            <md>
+                <!-- The middle dot of the ellipsis is raised on the page (". ˙ ."), a misplaced point. -->
+                <mrow>z_1 (x - a)^{-\mu_1},\; \ldots,\; z_n (x - a)^{-\mu_n}</mrow>
+            </md>
+            endliche von 0 verschiedene Werthe haben. Offenbar kann die Differenz zweier von den Grössen <m>\mu_1, \mu_2, \ldots, \mu_n</m> nie eine ganze Zahl sein, da die Werthe der Grössen <m>\lambda_1, \lambda_2, \ldots, \lambda_n</m> sämmtlich von einander verschieden sind; dagegen werden die Werthe der entsprechenden Exponenten bei zwei zu derselben Klasse gehörigen Systemen sich nur um ganze Zahlen unterscheiden können, da die Grössen <m>\lambda_1, \lambda_2, \ldots, \lambda_n</m> durch <m>(A)</m> völlig bestimmt sind. Diese Exponenten können dazu dienen, die verschiedenen Functionensysteme derselben Klasse von einander zu unterscheiden, oder doch sie zu gruppiren, und es genügt, wenn sie bekannt sind, statt <m>(A)</m> die Substitution <m>(\alpha)</m> anzugeben, da die Grössen <m>\lambda_1, \lambda_2, \ldots, \lambda_n</m> schon durch sie bestimmt sind: wir werden uns daher zur genaueren <term>Charakteristik</term> des Systems <m>(y_1, y_2, \ldots, y_n)</m> des Ausdrucks
+            <md>
+                <mrow>Q \left\{\begin{matrix} a \amp b \amp \ldots \amp g \amp \\ (\alpha) \amp (\beta) \amp \ldots \amp (\vartheta) \amp \\ \mu_1 \amp \nu_1 \amp \ldots \amp \varrho_1 \amp x \\ \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \\ \mu_n \amp \nu_n \amp \ldots \amp \varrho_n \amp \end{matrix}\right\}</mrow>
+            </md>
+            bedienen, in welchem die Grössen der übrigen Verticalreihen für die Verzweigungswerthe <m>b, \ldots, g</m> die analoge Bedeutung haben sollen, wie die der ersten für <m>a</m>. Es liegt dabei auf der Hand, dass jedes System als ein specieller Fall eines andern betrachtet werden kann, in welchem die entsprechenden Exponenten zum Theil oder sämmtlich niedriger sind.
+        </p>
+        <p>
+            Es ist nun nicht schwer zu beweisen, dass zwischen je <m>n + 1</m> Systemen, die derselben Klasse angehören, eine lineare homogene Gleichung
+            <!-- page 383 (PDF 399) -->
+            mit ganzen Functionen von <m>x</m> als Coefficienten stattfindet. Wir unterscheiden die entsprechenden Grössen in diesen <m>n + 1</m> Systemen durch obere Indices. Nehmen wir an, dass zwischen ihnen die <m>n</m> Gleichungen stattfinden:
+            <!-- Original: (2), the label set beside the second line of the system -->
+            <md>
+                <mrow>a_0 y_1 + a_1 y_1^{(1)} + \cdots + a_n y_1^{(n)} = 0</mrow>
+                <mrow xml:id="ch21-eq-2" number="yes">a_0 y_2 + a_1 y_2^{(1)} + \cdots + a_n y_2^{(n)} = 0</mrow>
+                <mrow>\cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot</mrow>
+                <mrow>a_0 y_n + a_1 y_n^{(1)} + \cdots + a_n y_n^{(n)} = 0,</mrow>
+            </md>
+            so müssen die Grössen <m>a_0, a_1, \ldots, a_n</m> proportional sein den Determinanten der Systeme, welche man erhält, wenn man in dem Systeme der <m>n(n + 1)</m> Grössen <m>y</m> der Reihe nach die 1te, 2te, <m>\ldots</m>, (<m>n + 1</m>te) Verticalreihe weglässt. Eine solche Determinante <m>\Sigma \pm y_1^{(1)} y_2^{(2)} \ldots y_n^{(n)}</m> erhält durch einen positiven Umlauf des <m>x</m> um <m>a</m> den Factor <m>\text{Det.}\,(A)</m> und kann für <m>x = a</m> nicht unendlich von unendlich grosser Ordnung werden; sie lässt sich also nach um 1 steigenden Potenzen von <m>x - a</m> entwickeln. Um den niedrigsten Exponenten in dieser Entwicklung zu bestimmen, kann diese Determinante in die Form gesetzt werden
+            <md>
+                <mrow>\text{Det.}\,(\alpha)\, \Sigma \pm z_1^{(1)} z_2^{(2)} \ldots z_n^{(n)}.</mrow>
+            </md>
+            In letzterer Determinante ist das erste Glied
+            <md>
+                <mrow>z_1^{(1)} z_2^{(2)} \ldots z_n^{(n)} = (x - a)^{\mu_1^{(1)} + \mu_2^{(2)} + \cdots + \mu_n^{(n)}}</mrow>
+            </md>
+            multiplicirt in eine Function, die für <m>x = a</m> einen endlichen und von 0 verschiedenen Werth hat. Der niedrigste Exponent in der Entwicklung dieses Gliedes nach Potenzen von <m>(x - a)</m> ist daher
+            <md>
+                <mrow>= \mu_1^{(1)} + \mu_2^{(2)} + \cdots + \mu_n^{(n)}</mrow>
+            </md>
+            und hieraus erhält man durch Permutation der oberen Indices die niedrigsten Exponenten in den Entwicklungen der übrigen Glieder. Offenbar ist der gesuchte Exponent, allgemein zu reden, gleich dem kleinsten von diesen Werthen und jedenfalls nicht kleiner. Bezeichnen wir den kleinsten dieser Werthe durch <m>\bar{\mu}</m>, den ähnlichen Werth für den zweiten Verzweigungswerth durch <m>\bar{\nu}</m>, <m>\ldots</m>, für den letzten durch <m>\bar{\varrho}</m>, so ist
+            <md>
+                <mrow>\Sigma \pm y_1^{(1)} y_2^{(2)} \ldots y_n^{(n)}\, (x - a)^{-\bar{\mu}} (x - b)^{-\bar{\nu}} \ldots (x - g)^{-\bar{\varrho}}</mrow>
+            </md>
+            eine Function von <m>x</m>, welche für alle endlichen complexen Werthe einändrig und endlich bleibt und für <m>x = \infty</m> unendlich gross höchstens von der Ordnung <m>-(\bar{\mu} + \bar{\nu} + \cdots + \bar{\varrho})</m> wird, folglich eine ganze Function höchstens vom Grade <m>-(\bar{\mu} + \bar{\nu} + \cdots + \bar{\varrho})</m>. Diese Grösse muss daher,
+            <!-- page 384 (PDF 400) -->
+            wenn die Function nicht identisch verschwindet, eine ganze, nicht negative Zahl sein.
+        </p>
+        <p>
+            Die partiellen Determinanten, welchen die Grössen <m>a_0, a_1, \ldots, a_n</m> proportional sind, verhalten sich demnach wie ganze Functionen, multiplicirt mit Potenzen von <m>x - a</m>, <m>x - b</m>, <m>\ldots</m>, <m>x - g</m>, deren Exponenten in den verschiedenen Determinanten sich um ganze Zahlen unterscheiden. Die Grössen <m>a_0, a_1, \ldots, a_n</m> verhalten sich daher selbst wie ganze Functionen und können in den Gleichungen <xref ref="ch21-eq-2" text="global"/> durch diese ersetzt werden, wodurch man den zu beweisenden Satz erhält.
+        </p>
+        <p>
+            Die Derivirten der Functionen <m>y_1, y_2, \ldots, y_n</m> nach <m>x</m> bilden offenbar ein derselben Klasse angehöriges System, denn die Differentialquotienten der Functionen <m>(A)(y_1, y_2, \ldots, y_n)</m>, in welche <m>(y_1, y_2, \ldots\; y_n)</m><!-- As printed: no comma before y_n here, unlike the same list just before. --> durch einen positiven Umlauf des <m>x</m> um <m>a</m> übergehen, sind
+            <md>
+                <mrow>= (A) \left(\frac{dy_1}{dx}, \frac{dy_2}{dx}, \ldots, \frac{dy_n}{dx}\right),</mrow>
+            </md>
+            da die Coefficienten in <m>(A)</m> constant sind. Durch diese Bemerkung erhält man aus dem eben bewiesenen Satz die beiden Corollare:
+        </p>
+        <!-- Original: the two corollaries are set in italic, each between quotation marks, with no heading. -->
+        <corollary xml:id="ch21-corollary-1">
+            <statement>
+                <p>
+                    <q>Die Functionen <m>y</m> eines Systems genügen einer Differentialgleichung <m>n</m>ter Ordnung, deren Coefficienten ganze Functionen von <m>x</m> sind.</q>
+                </p>
+            </statement>
+        </corollary>
+        <p>
+            und:
+        </p>
+        <corollary xml:id="ch21-corollary-2">
+            <statement>
+                <p>
+                    <q>Jedes derselben Klasse angehörige System lässt sich in diese Functionen und ihre <m>n - 1</m> ersten Differentialquotienten linear mit rationalen Coefficienten ausdrücken.</q>
+                </p>
+            </statement>
+        </corollary>
+        <p>
+            Mit Hülfe des letzteren lässt sich ein allgemeiner Ausdruck für sämmtliche Systeme einer Klasse bilden, aus welchem man sofort sehen würde, dass die Anzahl sämmtlicher Systeme, wie oben behauptet, unendlich ist; es soll indess hier nur angewandt werden zur Aufsuchung aller Systeme, in welchen nicht bloss die Substitutionen, sondern auch die Exponenten dieselben sind. Für ein beliebiges System <m>Y_1, Y_2, \ldots, Y_n</m> mit denselben Substitutionen und denselben Exponenten wie <m>y_1, y_2, \ldots, y_n</m> hat man nach demselben, wenn man die Derivirten nach Lagrange bezeichnet, <m>n</m> lineäre Gleichungen von der Form:
+            <md>
+                <mrow>c_0 Y_1 = b_0 y_1 + b_1 y_1' + \cdots + b_{n-1} y_1^{(n-1)}</mrow>
+                <mrow>c_0 Y_2 = b_0 y_2 + b_1 y_2' + \cdots + b_{n-1} y_2^{(n-1)}</mrow>
+                <mrow>\cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot</mrow>
+                <mrow>c_0 Y_n = b_0 y_n + b_1 y_n' + \cdots + b_{n-1} y_n^{(n-1)},</mrow>
+            </md>
+            wobei die Coefficienten ganze Functionen von <m>x</m> sind. Die Function <m>c_0</m> hängt nur von den Functionen <m>y</m> ab, und für den Grad der Functionen <m>b</m> ergiebt sich ein endliches Maximum, so dass sie nur eine endliche Anzahl von Coefficienten haben. Damit umgekehrt die aus
+            <!-- page 385 (PDF 401) -->
+            diesen Gleichungen sich ergebenden Functionen <m>Y_1, Y_2, \ldots, Y_n</m> die verlangten Eigenschaften haben, müssen diese Coefficienten so beschaffen sein, dass für die Verzweigungswerthe ihre Exponenten nicht niedriger sind als die der Functionen <m>y</m> und dass sie für alle anderen Werthe von <m>x</m> endlich bleiben. Diese Bedingungen liefern für die Coefficienten der Potenzen von <m>x</m> in den Functionen <m>b</m> ein System linearer homogener Gleichungen. Die Auflösung dieser Gleichungen ergiebt, wenn sie zur Bestimmung der Coefficienten hinreichen, als allgemeinsten Werth der Functionen <m>(Y)</m> den Werth <m>\text{const.}\,(y)</m>, wenn dies nicht der Fall ist aber einen Ausdruck von der Form:
+            <md>
+                <mrow>Y_1 = k y_1 + k_1 Y_1^{(1)} + \cdots + k_m Y_1^{(m)}</mrow>
+                <mrow>\cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot</mrow>
+                <!-- The page shows a single centred dot between the plus signs of this line, where the line above has two: a broken mark, read as \cdots. -->
+                <mrow>Y_n = k y_n + k_1 Y_n^{(1)} + \cdots + k_m Y_n^{(m)}</mrow>
+            </md>
+            mit den willkürlichen Constanten <m>k, k_1, \ldots, k_m</m>. Von diesen willkürlichen Constanten kann man eine nach der andern als Function der übrigen so bestimmen, dass das Anfangsglied in der Entwicklung einer der Functionen <m>(\alpha)^{-1}(Y)</m>, <m>(\beta)^{-1}(Y), \ldots, (\vartheta)^{-1}(Y)</m> Null wird, wodurch die Exponentensumme jedesmal wenigstens um eine Einheit erhöht wird, so dass schliesslich die Exponentensumme wenigstens um <m>m</m> erhöht und die Anzahl der willkürlichen Constanten um ebenso viel vermindert ist. Auf diese Weise kann man aus jedem Systeme von <m>n</m> Functionen ein anderes mit höheren Exponenten ableiten, welches durch die Substitutionen und die Exponenten in seiner Charakteristik bis auf einen allen Functionen gemeinschaftlichen constanten Factor völlig bestimmt ist. Es werde nun auch dieser Factor dadurch bestimmt, dass man den Coefficienten der niedrigsten Potenz von <m>x - a</m> in der Entwicklung der ersten von den Functionen <m>(\alpha)^{-1}(y)</m> gleich 1 setzt, so dass die Functionen <m>y</m> eindeutig bestimmt sind.<!-- Original: footnote *) --><fn xml:id="ch21-fn-1">Bis hierher reicht ein vollständig ausgearbeitetes Manuscript Riemann's. Da wo die kleingedruckten Worte beginnen, steht am Rande die Bemerkung <q>von hier an nicht richtig</q>. Ich glaubte aber trotzdem nicht, diese Stelle ganz unterdrücken zu dürfen, weil sie doch die Keime zu einer Weiterentwicklung der darin angedeuteten wichtigen Theorie enthält. <mdash/> Auf einigen Blättern, welche Entwürfe zu der vorstehenden Abhandlung enthalten, finden sich die Grundzüge zu einer Weiterführung der vorstehenden Untersuchungen, die ich im Nachfolgenden in möglichst unveränderter Form mittheile. W.</fn>
+        </p>
+        <!-- Original: the next three paragraphs (PDF 401 foot to PDF 402) are set in small type:
+             the passage Riemann marked "von hier an nicht richtig" (see the footnote above). -->
+        <p>
+            Man hat dann nur nöthig scharf aufzufassen, wie sich der Verlauf dieser Functionen mit der Lage eines der Verzweigungswerthe, z. B. <m>a</m> ändert, um zu dem Satz zu gelangen, dass die Grössen <m>y</m> ein ähnliches System von Functionen wie von <m>x</m> auch von <m>a</m> bilden mit den Verzweigungswerthen <m>b, c, d, \ldots, g, x</m> und Substitutionen, die aus <m>(A), (B), \ldots, (F)</m> zusammengesetzt sind. Für den Fall, dass es unmöglich ist, die Functionen mit <m>a</m> so zu än<!-- page 386 (PDF 402) -->dern, dass sämmtliche Substitutionen constant bleiben, <mdash/> weil die Anzahl der in ihnen enthaltenen willkürlichen Constanten geringer ist als die Anzahl der hierfür zu erfüllenden Bedingungen <mdash/>, kann man das System als einen besonderen Fall eines Systems mit niedrigeren Exponenten betrachten, in welchem für diese speciellen Werthe von <m>a, b, \ldots, g</m> die Coefficienten einiger Anfangsglieder in den Reihen für <m>(\alpha)^{-1}(y)</m>, <m>(\beta)^{-1}(y), \ldots, (\vartheta)^{-1}(y)</m> verschwinden.
+        </p>
+        <p>
+            In Folge dieses Satzes bilden die Grössen <m>y_1, y_2, \ldots, y_n</m> Functionen von <m>p</m> Veränderlichen <m>a, b, \ldots, g, x</m>, welche, wenn sämmtliche veränderliche Grössen wieder ihre früheren Werthe annehmen, entweder die früheren Werthe wieder erhalten, oder in lineare Ausdrücke ihrer früheren Werthe übergehen, mit einem constanten Coefficientensystem, das aus den <m>p - 2</m> beliebig gegebenen Systemen <m>(A), (B), (C), \ldots, (F)</m> irgendwie zusammengesetzt ist.
+        </p>
+        <p>
+            Auf eine weitere Untersuchung dieser Functionen von mehreren Veränderlichen und der Hülfsmittel, welche der letzte Satz für die Integration linearer Differentialgleichungen bietet, muss ich für jetzt verzichten und bemerke nur noch, dass ein Integral einer algebraischen Function als ein specieller Fall der hier behandelten Functionen betrachtet werden kann, und dass man durch Anwendung dieser Principien auf ein solches Integral auf Functionen geführt wird, welche die allgemeinen <m>\vartheta</m>-Reihen mit beliebigen Periodicitätsmoduln darstellen.
+        </p>
+    </introduction>
+
+    <!-- Original: Bestimmung der Form der Differentialgleichung. (unnumbered heading) -->
+    <section xml:id="ch21-sec-form">
+        <title>Bestimmung der Form der Differentialgleichung</title>
+        <p>
+            Es wird die nächste Aufgabe der auf diese Principien zu gründenden Theorie der linearen Differentialgleichungen sein, die einfachsten Systeme jeder Klasse aufzusuchen, und zu diesem Ende zunächst die Form der Differentialgleichung näher zu bestimmen. Verstehen wir unter den obigen Functionen <m>y^{(1)}, y^{(2)}, \ldots, y^{(n)}</m> jetzt, wie Lagrange, die successiven Derivirten der Function <m>y</m>, so werden die Gleichungen <xref ref="ch21-eq-2" text="global"/> die Differentialgleichung, welcher sie genügen, darstellen. Der Grad der ganzen Functionen, welche für die Coefficienten gesetzt werden können, bestimmt sich folgendermassen: durch jede Differentiation nach <m>x</m> werden sämmtliche Exponenten der Charakteristik, vorausgesetzt dass keiner eine ganze Zahl ist, um die Einheit erniedrigt. Es bleibt daher:
+            <md>
+                <mrow>\sum \pm \left(y_1 y_2^{(1)} \ldots y_n^{(n-1)}\right) (x - a)^{-\bar{\mu}} (x - b)^{-\bar{\nu}} \ldots (x - g)^{-\bar{\varrho}} = X_0</mrow>
+            </md>
+            allenthalben endlich und einändrig, wenn man
+            <md>
+                <mrow>\bar{\mu} = \Sigma_i \mu_i - \frac{n \,.\, n - 1}{2};\; \bar{\nu} = \Sigma_i \nu_i - \frac{n \,.\, n - 1}{2};\; \ldots;\; \bar{\varrho} = \Sigma_i \varrho_i - \frac{n \,.\, n - 1}{2}</mrow>
+            </md>
+            setzt. Für <m>x = \infty</m> wird, da die Functionen <m>y</m> endlich und einändrig bleiben, <m>\Sigma \pm y_1 y_2^{(1)} \ldots y_n^{(n-1)}</m> unendlich klein von der Ordnung: <m>n(n - 1)</m>. Der Grad der ganzen Function <m>X_0</m> ist daher
+            <md>
+                <mrow>r = (m - 2) \frac{n \,.\, n - 1}{2} - s,</mrow>
+            </md>
+            wenn <m>m</m> die Anzahl der Verzweigungswerthe und <m>s</m> die Summe der Exponenten in der Charakteristik bezeichnet.
+        </p>
+        <!-- page 387 (PDF 403) -->
+        <p>
+            Wenn in dem System der <m>n \,.\, n + 1</m> Grössen <m>y</m> statt der letzten Verticalreihe die <m>(n + 1 - t)</m>te weggelassen wird, so muss die aus ihnen gebildete Determinante allgemein zu reden mit um <m>t</m> höheren Potenzen von <m>x - a</m>, <m>x - b, \ldots, x - g</m> multiplicirt werden und wird dadurch eine ganze Function vom Grade <m>r + (m - 1)t</m> [nur für <m>t = n</m> ist dieser Grad <m>r + (m - 2)n</m>].
+        </p>
+        <p>
+            Die Differentialgleichung lässt sich daher, wenn man das Product <m>(x - a)(x - b) \ldots (x - g)</m> durch <m>\omega</m> bezeichnet in die Form<!-- CORRECTED 1 -->:
+            <md>
+                <mrow>X_n y + \omega X_{n-1} y' + \cdots \omega^n X_0 y^{(n)} = 0</mrow>
+            </md>
+            setzen, so dass die Grössen <m>X_t</m> ganze rationale Functionen vom Grade <m>r + (m - 1)t</m> sind. [<m>X_n</m> vom Grade <m>r + (m - 2)n</m>.]
+        </p>
+        <p>
+            Man untersuche jetzt, welchen Bedingungen die Coefficienten dieser Functionen genügen müssen, damit nur für die Werthe <m>a, b, \ldots, g</m> eine Verzweigung eintritt und die Unstetigkeitsexponenten für sie die gegebenen Werthe haben. Eine Verzweigung findet so lange und nur so lange nicht statt, als sich alle Lösungen der Differentialgleichung nach ganzen Potenzen der Aenderung von <m>x</m> entwickeln lassen, oder so lange die Entwicklung von <m>y</m> nach dem Mac-Laurin'schen Satz <m>n</m> willkürliche Constanten enthält. Dies ist immer der Fall, wenn <m>a_n</m> von 0 verschieden ist. Man hat daher nur den Fall <m>a_n = 0</m> zu untersuchen. Setzt man die Differentialgleichung in die Form:
+            <md>
+                <mrow>b_0 y + b_1 (x - a) y' + b_2 (x - a)^2 y'' + \cdots + b_n (x - a)^n y^{(n)} = 0,</mrow>
+            </md>
+            so müssen, damit um <m>x = a</m> die Function <m>y</m> den vorgeschriebenen Charakter hat, <m>\mu_1, \mu_2, \ldots, \mu_n</m> sämmtlich Wurzeln der Gleichung
+            <md>
+                <mrow>b_0 + b_1 \mu + \cdots + b_n \mu (\mu - 1) \ldots (\mu - n + 1) = 0</mrow>
+            </md>
+            sein. Dieses liefert <m>n</m> Bedingungen für die Functionen <m>X</m> und erfordert überdies, da alle Grössen <m>\mu</m> endlich und unter einander ungleich sind, dass <m>b_n</m> für <m>x = a</m> nicht 0 sei. Aehnliches gilt für die übrigen Wurzeln <m>b, c, \ldots, g</m> von <m>\omega = 0</m>. Es kann sonach <m>X_0 = 0</m> mit <m>\omega = 0</m> keine Wurzel gemeinschaftlich haben.
+        </p>
+        <p>
+            Ist nun (für eine Wurzel von <m>X_0 = 0</m>) <m>a_n = 0</m>, <m>a_{n-1}</m> aber von 0 verschieden, so können (für diese) <m>y, y', \ldots, y^{(n-2)}</m> willkürlich angenommen werden, dann aber ist <m>y^{(n-1)}</m> durch die Differentialgleichung
+            <md>
+                <mrow>a_n y^{(n)} + a_{n-1} y^{(n-1)} + \cdots + a_0 y = 0</mrow>
+            </md>
+            bestimmt, so dass <m>n - 1</m> willkürliche Constanten in den <m>n - 1</m> ersten Gliedern der Mac-Laurin'schen Reihe auftreten, die letzte Constante aber frühestens im <m>(n + 1)</m>ten. Man nehme an, dass sie zuerst im <m>(n + h)</m>ten erscheine.
+        </p>
+        <!-- page 388 (PDF 404) -->
+        <p>
+            Eliminirt man dann aber in der <m>h</m>ten Derivirten der Differentialgleichung:
+            <md>
+                <mrow>a_n y^{(n+h)} + (h a_n' + a_{n-1}) y^{(n+h-1)} + \cdots = 0</mrow>
+            </md>
+            die Grössen <m>y^{(n+h-2)}, \ldots, y^{(n-1)}</m> mittelst der vorhergehenden Derivirten und der Differentialgleichung selbst, so müssen die Coefficienten von <m>y^{(n+h-1)}</m>, <m>y^{(n-2)}</m>, <m>y^{(n-3)}, \ldots, y</m> sämmtlich verschwinden, da diese Grössen von einander unabhängig sind. Man erhält also
+            <md>
+                <mrow>h a_n' + a_{n-1} = 0,</mrow>
+            </md>
+            also <m>a_n'</m> von 0 verschieden und ausserdem noch <m>n - 1</m> Gleichungen, und es ergeben sich <m>n</m> Bedingungsgleichungen für die Coefficienten der Functionen <m>X</m>.
+        </p>
+        <p>
+            Man setze nun zweitens voraus, dass <m>a_n</m> und <m>a_{n-1}</m> gleichzeitig verschwinden, <m>a_{n-2}</m> aber endlich bleibt, so dass die <m>n - 2</m> ersten Glieder der Mac-Laurin'schen Reihe <m>n - 2</m> willkürliche Constanten enthalten, und nehme an, dass die folgende im <m>(n + h - 1)</m>ten, die letzte im <m>(n + h' - 1)</m>ten zuerst auftrete. Alsdann ergeben sich, damit <m>y^{(n+h-2)}</m> und <m>y^{(n+h'-2)}</m> von den Werthen der niedrigeren Differentialquotienten unabhängig werden, die Gleichungen:
+            <md>
+                <mrow>a_n' = 0,\quad \frac{h \,.\, h - 1}{2} a_n'' + h a_{n-1}' + a_{n-2} = 0,</mrow>
+                <mrow>\frac{h' \,.\, h' - 1}{2} a_n'' + h' a_{n-1}' + a_{n-2} = 0,</mrow>
+            </md>
+            also <m>a_n''</m> und <m>a_{n-1}'</m> von Null verschieden, und ausserdem <m>2n - 3</m> Gleichungen. Es werden also zwei Linearfactoren von <m>a_n = 0</m> und man erhält <m>2n</m> Bedingungen für die Functionen <m>X</m>.
+        </p>
+        <p>
+            Auf ähnliche Art findet man für den Fall wenn <m>a_n</m>, <m>a_{n-1}</m>, <m>a_{n-2}</m> gleichzeitig verschwinden, <m>a_{n-3}</m> aber endlich bleibt, und die drei letzten willkürlichen Constanten zuerst im <m>(n + h - 2)</m>ten, <m>(n + h' - 2)</m>ten, <m>(n + h'' - 2)</m>ten Gliede auftreten, die Bedingungen:
+            <md>
+                <mrow>a_n' = 0,\quad a_n'' = 0,\; a_{n-1}' = 0,</mrow>
+                <mrow>\frac{h \,.\, h - 1 \,.\, h - 2}{1 \,.\, 2 \,.\, 3} a_n''' + \frac{h \,.\, h - 1}{1 \,.\, 2} a_{n-1}'' + h a_{n-2}' + a_{n-3} = 0</mrow>
+            </md>
+            für <m>h, h', h''</m> und ausserdem noch <m>3n - 6</m> Gleichungen, so dass <m>a_n</m> drei und nur drei gleiche Wurzeln hat, und <m>3n</m> Bedingungen erfüllt werden müssen. Durch Verallgemeinerung dieser Schlüsse ergiebt sich offenbar, dass jeder Linearfactor von <m>X_0</m> <m>n</m> Bedingungen zwischen den Functionen <m>X</m> zur Folge hat<!-- Original: footnote *) --><fn xml:id="ch21-fn-2">Ueber das Verhalten der Differentialgleichung für unendliche Werthe von <m>x</m> findet sich im Riemann'schen Manuscript nichts; die Abzählung der Constanten ist nur angedeutet; das Folgende ist daher so gut als möglich vom Herausgeber <!-- page 389 (PDF 405): the footnote continues at the foot of the next page. -->ergänzt. Es ist bereits in der ersten Auflage bemerkt, dass es eine wesentliche Vereinfachung zur Folge hat, wenn man einen der Unstetigkeitspunkte ins Unendliche verlegt. Bei dieser Vereinfachung, die hier durchgeführt ist, wird zugleich ein Irrthum vermieden, der bei der Constantenzählung in der ersten Auflage enthalten war, auf den mich Herr Dr. Hilbert aufmerksam gemacht hat. W.</fn>.
+        </p>
+        <!-- page 389 (PDF 405) -->
+        <p>
+            Wir wollen nun annehmen, dass einer der singulären Punkte, etwa <m>g</m> im Unendlichen liegt und mit <m>\omega</m> die Function <m>(m - 1)</m>ten Grades
+            <md>
+                <mrow>\omega = (x - a)(x - b) \cdots</mrow>
+            </md>
+            bezeichnen.
+        </p>
+        <p>
+            Die aus der Matrix<fn xml:id="ch21-corrected-1">The original prints <m>y_2</m> in the second column of the second row, an apparent misprint for <m>y_2'</m>. The columns of the matrix are <m>y, y', \ldots, y^{(n)}</m>, as the first and last rows show, and its <m>n</m>-rowed minors must be the coefficients <m>\Delta_0, \ldots, \Delta_n</m> of the differential equation that follows.</fn>
+            <md>
+                <mrow>\begin{matrix} y_1, \amp y_1' \amp \ldots \amp y_1^{(n)} \\ y_2, \amp y_2' \amp \ldots \amp y_2^{(n)} \\ \cdot \amp \cdot \amp \cdot \amp \cdot \\ y_n, \amp y_n' \amp \ldots \amp y_n^{(n)} \end{matrix}</mrow>
+            </md>
+            gebildeten <m>n</m>-reihigen Determinanten sollen mit <m>\Delta_0, \Delta_1, \ldots, \Delta_n</m> bezeichnet sein, so dass <m>y_1, y_2, \ldots, y_n</m> particulare Lösungen der Differentialgleichung
+            <md>
+                <mrow>y \Delta_0 + y' \Delta_1 + y'' \Delta_2 + \ldots + y^{(n)} \Delta_n = 0</mrow>
+            </md>
+            sind. Die Function
+            <md>
+                <mrow>\Delta_k (x - a)^{-\Sigma\mu} (x - b)^{-\Sigma\nu} \ldots \omega^{-k + \frac{n \,.\, n + 1}{2}} = X_{n-k}</mrow>
+            </md>
+            ist dann, wie schon oben bemerkt, eine ganze rationale Function von <m>x</m>, deren Grad sich aus der Betrachtung des singulären Punktes <m>x = \infty</m> ergiebt, nämlich, wenn mit <m>r_t</m> der Grad von <m>X_t</m> bezeichnet wird,
+            <md>
+                <mrow>r_t = r + (m - 2)t,</mrow>
+            </md>
+            worin
+            <md>
+                <mrow>r = (m - 2) \frac{n \,.\, n - 1}{2} - s</mrow>
+            </md>
+            der Grad von <m>X_0</m> und
+            <md>
+                <mrow>s = \Sigma\mu + \Sigma\nu + \cdots + \Sigma\varrho</mrow>
+            </md>
+            eine ganze Zahl ist.
+        </p>
+        <p>
+            Die Differentialgleichung für <m>y</m> lässt sich nun in die Form setzen
+            <md>
+                <mrow>\omega^n X_0 y^{(n)} + \omega^{n-1} X_1 y^{(n-1)} + \ldots + \omega X_{n-1} y' + X_n y = 0</mrow>
+            </md>
+            und wegen der <m>r</m> Nullpunkte von <m>X_0</m>, die nicht zu den singulären gehören sollen, müssen nach dem Obigen <m>rn</m> Bedingungen zwischen den in dieser Differentialgleichung enthaltenen Constanten stattfinden.
+        </p>
+        <p>
+            Es bleiben sonach in der Differentialgleichung an verfügbaren Constanten (da ein Coefficient <m>= 1</m> gesetzt werden darf)
+            <md>
+                <!-- A speck above the plus sign before n on the page; not part of the formula. -->
+                <mrow>\sum (r_t + 1) - 1 - rn = r + n + (m - 2) \frac{n \,.\, n + 1}{2}</mrow>
+            </md>
+            oder für <m>r</m> seinen Werth gesetzt
+            <!-- page 390 (PDF 406) -->
+            <md>
+                <mrow>- s + (m - 2) n^2 + n</mrow>
+            </md>
+            und in einem beliebigen System von <m>n</m> particularen Integralen <m>y_1, y_2 \ldots y_n</m>, wobei noch <m>n^2</m> Integrationsconstanten hinzutreten,
+            <md>
+                <mrow>- s + (m - 1) n^2 + n</mrow>
+            </md>
+            unbestimmte Constanten.
+        </p>
+        <p>
+            Die Zahl der Coefficienten in den Substitutionen <m>(A), (B) \ldots (G)</m> beträgt <m>mn^2</m> und so viele Bedingungen würden also erfüllt werden müssen, wenn diese Substitutionen beliebig vorgeschrieben sind. Nun sind aber diese Substitutionen an die Bedingung <xref ref="ch21-eq-1" text="global"/> gebunden, so dass <m>n^2</m> von den erwähnten Bedingungen eine identische Folge der übrigen sind. Es bleiben daher <m>(m - 1)n^2</m> Bedingungen übrig und die Anzahl der nun noch verfügbaren Constanten beträgt <m>n - s</m>. Diese Zahl muss mindestens <m>= 1</m> sein, da ein gemeinschaftlicher Factor bei allen <m>y</m> willkürlich bleiben muss und daraus folgt
+            <md>
+                <!-- The page prints "<" with two bars above it; by the book's conventions, \leqq. -->
+                <mrow>s \leqq n - 1.</mrow>
+            </md>
+        </p>
+    </section>
 </chapter>
