@@ -1,8 +1,701 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: I. Zur Psychologie und Metaphysik -->
 <chapter xml:id="anhang-1" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 509 (PDF 525) -->
     <title>Zur Psychologie und Metaphysik</title>
+    <!-- The Lucretius motto is printed above the heading "I. Zur Psychologie und Metaphysik"
+         on PDF 525, the first page after the editors' introduction (PDF 523-524). The schema
+         allows no epigraph directly in a chapter, so the two lines of verse are a poem. -->
+    <poem xml:id="anhang-1-motto">
+        <author>Lucretius</author>
+        <stanza>
+            <line>Nec mea dona tibi studio disperta fideli</line>
+            <line>Intellecta prius quam sint, contemta relinquas.</line>
+        </stanza>
+    </poem>
+
     <p>
-        Not yet transcribed (printed pages 509-520).
+        Mit jedem einfachen Denkact tritt etwas Bleibendes, Substantielles
+        in unsere Seele ein. Dieses Substantielle erscheint uns zwar als eine
+        Einheit, scheint aber (in sofern es der Ausdruck eines räumlich und
+        zeitlich ausgedehnten ist) eine innere Mannigfaltigkeit zu enthalten; ich
+        nenne es daher <q><term>Geistesmasse</term></q>. <mdash/> Alles Denken ist hiernach Bildung
+        neuer Geistesmassen.
     </p>
+    <p>
+        Die in die Seele eintretenden Geistesmassen erscheinen uns als
+        Vorstellungen; ihr verschiedener innerer Zustand bedingt die verschiedene
+        Qualität derselben.
+    </p>
+    <p>
+        Die sich bildenden Geistesmassen verschmelzen, verbinden oder
+        compliciren sich in bestimmtem Grade, theils unter einander, theils
+        mit älteren Geistesmassen. Die Art und Stärke dieser Verbindungen
+        hängt von Bedingungen ab, die von Herbart nur zum Theil erkannt
+        sind und die ich in der Folge ergänzen werde. Sie beruht hauptsächlich
+        auf der inneren Verwandtschaft der Geistesmassen.
+    </p>
+    <p>
+        Die Seele ist eine compacte, aufs Engste und auf die mannigfaltigste
+        Weise in sich verbundene Geistesmasse. Sie wächst beständig
+        durch eintretende Geistesmassen, und hierauf beruht ihre Fortbildung.
+    </p>
+    <p>
+        Die einmal gebildeten Geistesmassen sind unvergänglich, ihre Verbindungen
+        unauflöslich; nur die relative Stärke dieser Verbindungen
+        ändert sich durch das Hinzukommen neuer Geistesmassen.
+    </p>
+    <p>
+        Die Geistesmassen bedürfen zum Fortbestehen keines materiellen
+        Trägers und üben auf die Erscheinungswelt keine dauernde Wirkung
+        aus. Sie stehen daher in keiner Beziehung zu irgend einem Theile
+        der Materie und haben daher keinen Sitz im Raume.
+    </p>
+    <p>
+        Dagegen bedarf alles Eintreten, Entstehen, alle Bildung neuer
+        Geistesmassen und alle Vereinigung derselben eines materiellen Trägers.
+        Alles Denken geschieht daher an einem bestimmten Ort.
+    </p>
+    <p>
+        (Nicht das Behalten unserer Erfahrung, nur das Denken strengt
+        an, und der Kraftaufwand ist, soweit wir dies schätzen können, der
+        geistigen Thätigkeit proportional.)
+    </p>
+
+    <!-- page 510 (PDF 526) -->
+    <p>
+        Jede eintretende Geistesmasse regt alle mit ihr verwandten Geistesmassen
+        an und zwar desto stärker, je geringer die Verschiedenheit
+        ihres inneren Zustandes (Qualität) ist.
+    </p>
+    <p>
+        Diese Anregung beschränkt sich aber nicht blos auf die verwandten
+        Geistesmassen, sondern erstreckt sich mittelbar auch auf die
+        mit ihnen zusammenhängenden (d. h. in früheren Denkprocessen mit
+        ihnen verbundenen). Wenn also unter den verwandten Geistesmassen
+        ein Theil unter sich zusammenhängt, so werden diese nicht blos unmittelbar,
+        sondern auch mittelbar angeregt und daher verhältnissmässig
+        stärker als die übrigen.
+    </p>
+    <p>
+        Die Wechselwirkung zweier gleichzeitig sich bildenden Geistesmassen
+        wird bedingt durch einen materiellen Vorgang zwischen den
+        Orten, wo beide gebildet werden. Ebenso treten aus materiellen Ursachen
+        alle sich bildenden Geistesmassen mit unmittelbar vorher gebildeten
+        in unmittelbare Wechselwirkung; mittelbar aber werden alle
+        mit diesen zusammenhängenden älteren Geistesmassen zur Wirksamkeit
+        angeregt, und zwar desto schwächer,<!-- The page shows a low dot after this comma, a speck. --> je entfernter sie mit ihnen
+        und je weniger sie unter sich zusammenhängen.
+    </p>
+    <p>
+        Die allgemeinste und einfachste Aeusserung der Wirksamkeit
+        älterer Geistesmassen ist die <term>Reproduction</term>, welche darin besteht, dass
+        die wirkende Geistesmasse eine ihr ähnliche zu erzeugen strebt.
+    </p>
+    <p>
+        Die Bildung neuer Geistesmassen beruht auf der gemeinschaftlichen
+        Wirkung theils älterer Geistesmassen, theils materieller Ursachen, und
+        zwar hemmt oder begünstigt sich alles gemeinschaftlich Wirkende nach
+        der inneren Ungleichartigkeit oder Gleichartigkeit der Geistesmassen,
+        welche es zu erzeugen strebt.
+    </p>
+
+    <!-- Original: a short centred rule separates the fragments here. -->
+
+    <p>
+        Die Form der sich bildenden Geistesmasse (oder die Qualität der
+        ihre Bildung begleitenden Vorstellung) hängt ab von der relativen Bewegungsform
+        der Materie, in welcher sie gebildet wird, so dass gleiche
+        Bewegungsform der Materie eine gleiche Form der in ihr gebildeten
+        Geistesmasse bedingt, und umgekehrt gleiche Form der Geistesmasse
+        eine gleiche Bewegungsform der Materie, in welcher sie gebildet ist,
+        voraussetzt.
+    </p>
+    <p>
+        Sämmtliche gleichzeitig (in unserem Cerebrospinalsystem) sich
+        bildenden Geistesmassen verbinden sich in Folge eines physischen
+        (chemisch-electrischen) Processes zwischen den Orten, wo sie sich bilden.
+    </p>
+    <p>
+        Jede Geistesmasse strebt eine gleichgeformte Geistesmasse zu erzeugen.
+        Sie strebt also diejenige Bewegungsform der Materie herzustellen,
+        bei welcher sie gebildet ist.
+    </p>
+
+    <!-- page 511 (PDF 527) -->
+    <p>
+        Die Annahme einer Seele als eines einheitlichen Trägers des Bleibenden,
+        welches in den einzelnen Acten des Seelenlebens erzeugt wird
+        (der Vorstellungen), stützt sich
+        <ol marker="1.">
+            <li>
+                <p>
+                    auf den engen Zusammenhang und die gegenseitige Durchdringung
+                    aller Vorstellungen. Um aber die Verbindung einer bestimmten
+                    neuen Vorstellung mit anderen zu erklären, ist die Annahme eines
+                    einheitlichen Trägers allein <em>nicht ausreichend</em>; vielmehr muss die
+                    Ursache, weshalb sie gerade diese bestimmten Verbindungen in dieser
+                    bestimmten Stärke eingeht, in den Vorstellungen, mit welchen sie sich
+                    verbindet, gesucht werden. <em>Neben</em> diesen Ursachen aber ist die Annahme
+                    eines einheitlichen Trägers aller Vorstellungen überflüssig ....
+                </p>
+            </li>
+        </ol>
+    </p>
+
+    <!-- Original: a short centred rule separates the fragments here. -->
+
+    <p>
+        Wenden wir nun diese Gesetze geistiger Vorgänge, auf welche die
+        Erklärung unserer eigenen inneren Wahrnehmung führt, zur Erklärung
+        der auf der Erde wahrgenommenen Zweckmässigkeit, d. h. zur Erklärung
+        des Daseins und der geschichtlichen Entwicklung an.
+    </p>
+    <p>
+        Zur Erklärung unseres Seelenlebens mussten wir annehmen, dass
+        die in unseren Nervenprocessen erzeugten Geistesmassen als Theile
+        unserer Seele fortdauern, dass ihr innerer Zusammenhang ungeändert
+        fortbesteht, und sie nur in sofern einer Veränderung unterworfen sind,
+        als sie mit anderen Geistesmassen in Verbindung treten.
+    </p>
+    <p>
+        Eine unmittelbare Consequenz dieser Erklärungsprincipien ist es<!-- As printed: no comma after "es" at the line end; a comma is expected before "dass". -->
+        dass die Seelen der organischen Wesen, d. h. die während ihres Lebens
+        entstandenen compacten Geistesmassen, auch nach dem Tode fortbestehen.
+        (Ihr isolirtes Fortbestehen genügt nicht.) Um aber die planmässige
+        Entwicklung der organischen Natur, bei welcher offenbar die früher
+        gesammelten Erfahrungen den späteren Schöpfungen zur Grundlage
+        dienten, zu erklären, müssen wir annehmen, dass diese Geistesmassen
+        in eine grössere compacte Geistesmasse, die <term>Erdseele</term>, eintreten und
+        dort nach denselben Gesetzen einem höheren Seelenleben dienen, wie
+        die in unseren Nervenprocessen erzeugten Geistesmassen unserem eigenen
+        Seelenleben.<!-- The page prints this full stop raised, at mid-height. -->
+    </p>
+    <p>
+        Wie also z. B. bei dem Sehen einer rothen Fläche die in einer
+        Menge einzelner Primitivfasern erzeugten Geistesmassen zu einer einzigen
+        compacten Geistesmasse sich verbinden, welche gleichzeitig in
+        unserem Denken auftritt, so werden auch die in den verschiedenen
+        Individuen eines Pflanzengeschlechts erzeugten Geistesmassen, welche
+        aus einer klimatisch wenig verschiedenen Gegend der Erdoberfläche in
+        die Erdseele eintreten, zu einem Gesammteindruck sich verbinden.
+        Wie die verschiedenen Sinneswahrnehmungen von demselben Gegenstande
+        sich in unserer Seele zu einem Bilde desselben vereinigen, so
+        <!-- page 512 (PDF 528) -->
+        werden sämmtliche Pflanzen eines Theils der Erdoberfläche der Erdseele
+        ein bis ins Feinste ausgearbeitetes Bild von dem klimatischen
+        und chemischen Zustande desselben geben. Auf diese Weise erklärt
+        sich, wie aus dem früheren Leben der Erde sich der Plan zu späteren
+        Schöpfungen entwickelt.
+    </p>
+    <p>
+        Aber nach unseren Erklärungsprincipien bedarf zwar das Fortbestehen
+        vorhandener Geistesmassen keines materiellen Trägers, aber
+        alle Verbindung derselben, wenigstens alle Verbindung verschiedenartiger
+        Geistesmassen kann nur mittelst neuer in einem gemeinschaftlichen
+        Nervenprocesse erzeugter Geistesmassen geschehen.
+    </p>
+    <p>
+        Aus Gründen, die später entwickelt werden sollen, können wir
+        das Substrat einer geistigen Thätigkeit nur in der ponderablen Materie
+        suchen.
+    </p>
+    <p>
+        Nun ist es eine Thatsache, dass die starre Erdrinde und alles
+        Ponderable über ihr nicht einem gemeinschaftlichen geistigen Processe
+        dient, sondern die Bewegungen dieser ponderablen Massen aus andern
+        Ursachen erklärt werden müssen.
+    </p>
+    <p>
+        Hiernach bleibt nur die Annahme übrig, dass die ponderablen
+        Massen innerhalb der erstarrten Erdrinde Träger des Seelenlebens der
+        Erde sind.
+    </p>
+    <p>
+        Sind diese dazu geeignet? Welches sind die äusseren Bedingungen
+        für die Möglichkeit des Lebensprocesses? Die allgemeinen Erfahrungen
+        über die unserer Beobachtung zugänglichen Lebensprocesse müssen
+        dabei die Grundlage bilden; aber nur in soweit es uns gelingt, sie zu
+        erklären, können wir daraus Schlüsse ziehen, welche auch auf andere
+        Erscheinungskreise anwendbar sind.
+    </p>
+    <p>
+        Die allgemeinen Erfahrungen über die äusseren Bedingungen des
+        Lebensprocesses in dem uns zugänglichen Erscheinungskreise sind:
+        <ol marker="1.">
+            <li xml:id="anhang-1-erf-1">
+                <p>
+                    Je höher und vollständiger entwickelt der Lebensprocess, desto
+                    mehr bedürfen die Träger desselben des Schutzes gegen äussere Bewegungsursachen,
+                    welche die relative Lage der Theile zu verändern
+                    streben.
+                </p>
+            </li>
+            <li xml:id="anhang-1-erf-2">
+                <p>
+                    Die uns bekannten physikalischen Processe (Stoffwechsel), welche
+                    dem Denkprocesse als Mittel dienen:
+                    <ol marker="a)">
+                        <li>Absorption von elastischen durch liquide Flüssigkeiten.</li>
+                        <li>Endosmose.</li>
+                        <li>Bildung und Zersetzung von chemischen Verbindungen.</li>
+                        <li>galvanische Ströme.</li>
+                    </ol>
+                </p>
+            </li>
+            <li xml:id="anhang-1-erf-3">
+                <p>
+                    Die Stoffe in den Organismen haben keine erkennbare krystallinische
+                    Structur, sie sind theils fest (sehr wenig spröde), theils
+                    <!-- page 513 (PDF 529) -->
+                    gelatinös, theils liquide oder elastische Flüssigkeiten, immer aber <term>porös</term>,
+                    d. h. von elastischen Flüssigkeiten merklich durchdringbar.
+                </p>
+            </li>
+            <li xml:id="anhang-1-erf-4">
+                <p>
+                    Unter allen chemischen Elementen sind nur die vier sogenannten
+                    <term>organischen</term> allgemeine Träger des Lebensprocesses, und von diesen
+                    sind wieder ganz bestimmte Verbindungen, die sogenannten <term>organisirenden</term>,
+                    Bestandtheile der organischen Körper (Proteinstoffe, Cellulose
+                    etc.).
+                </p>
+            </li>
+            <li xml:id="anhang-1-erf-5">
+                <p>
+                    Die organischen Verbindungen bestehen nur bis zu einer bestimmten
+                    oberen Temperaturgrenze, und nur bis zu einer bestimmten
+                    unteren können sie Träger des Lebensprocesses sein.
+                </p>
+            </li>
+        </ol>
+    </p>
+    <p>
+        ad. <xref ref="anhang-1-erf-1" text="custom">1.</xref> Veränderungen in der relativen Lage der Theile werden
+        in stufenweise geringerem Grade bewirkt durch mechanische Kräfte,
+        durch Temperaturänderungen, durch Lichtstrahlen; hiernach können
+        wir die Thatsachen, deren allgemeiner Ausdruck unser Satz ist, folgendermassen
+        ordnen:
+        <ol marker="1.">
+            <li>
+                <p>
+                    Die Fortpflanzbarkeit der niederen Organismen durch Theilung.
+                    Die bei den höheren Thierorganismen allmählich abnehmende Reproductionsfähigkeit.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Die Theile der Pflanze sind gegen Temperaturänderungen desto
+                    empfindlicher, je intensiver und je höher entwickelt der Lebensprocess
+                    in ihnen ist. In den höheren Thierorganismen herrscht, und zwar in
+                    den wichtigsten Theilen am vollkommensten, eine fast constante Wärme.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Die Theile des Nervensystems, welche selbständiger Denkthätigkeit
+                    dienen, sind gegen alle diese Einflüsse möglichst geschützt.
+                </p>
+            </li>
+        </ol>
+    </p>
+    <p>
+        Die zuerst aufgeführte Thatsache hat ihren Grund offenbar darin,
+        dass die relative Lage der Theile desto eher von Vorgängen im Innern
+        der Materie bestimmt werden kann, je weniger sie von äusseren Bewegungsursachen
+        bestimmt wird. Diese Unabhängigkeit von äusseren
+        Bewegungsursachen findet aber innerhalb der Erdrinde in einem weit
+        höheren Grade statt, als es sich durch organische Einrichtungen ausserhalb
+        der Erdrinde irgend erreichen liess.
+    </p>
+    <p>
+        Unter den folgenden Thatsachen, welche wir im Zusammenhang
+        betrachten, sind die unter <xref ref="anhang-1-erf-4" text="custom">4.</xref> und <xref ref="anhang-1-erf-5" text="custom">5.</xref> zusammengestellten anscheinend
+        unserer Annahme entgegen; in der That würden sie es sein, wenn
+        diesen von uns wahrgenommenen Bedingungen für die Möglichkeit
+        eines Lebensprocesses eine absolute Gültigkeit beizulegen wäre und
+        nicht bloss eine relative für unsern Erfahrungskreis. Gegen ersteres
+        aber sprechen folgende Gründe:
+        <ol marker="1.">
+            <li>
+                <p>
+                    Man müsste alsdann die ganze Natur, mit Ausnahme der Erdoberfläche
+                    für todt halten, denn auf allen andern Himmelskörpern
+                    <!-- page 514 (PDF 530) -->
+                    herrschen Wärme- und Druckverhältnisse, unter welchen die organischen
+                    Verbindungen nicht bestehen können.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Es ist ungereimt, anzunehmen, dass auf der erstarrten Erdrinde
+                    Organisches aus Unorganischem entstanden sei. Um das Entstehen der
+                    niedersten Organismen auf der Erdrinde zu erklären, muss man schon
+                    ein organisirendes Princip, also einen Denkprocess unter Bedingungen
+                    annehmen, unter welchen die organischen Verbindungen nicht bestehen
+                    konnten.
+                </p>
+            </li>
+        </ol>
+    </p>
+    <p>
+        Wir müssen daher annehmen, dass diese Bedingungen nur für den
+        Lebensprocess unter den jetzigen Verhältnissen auf der Oberfläche der
+        Erde gültig sind, und nur in soweit es uns gelingt, sie zu erklären,
+        können wir daraus die Möglichkeit des Lebensprocesses unter anderen
+        Verhältnissen beurtheilen.
+    </p>
+    <p>
+        Weshalb also sind nur die vier organischen Elemente allgemeine
+        Träger des Lebensprocesses? Der Grund kann nur in Eigenschaften
+        gesucht werden, durch welche sich diese vier Elemente von allen
+        übrigen unterscheiden.
+        <ol marker="1.">
+            <li>
+                <p>
+                    Eine solche allgemeine Eigenschaft dieser vier Elemente findet
+                    sich nun darin, dass sie und ihre Verbindungen von allen Stoffen am
+                    schwersten und zum Theil bis jetzt gar nicht condensirt werden können.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Eine andere gemeinsame Eigenschaft derselben ist die grosse
+                    Mannigfaltigkeit ihrer Verbindungen und deren leichte Zersetzbarkeit.
+                    Diese Eigenschaft könnte aber ebenso wohl Folge, als Grund ihrer
+                    Verwendung zu Lebensprocessen sein.
+                </p>
+            </li>
+        </ol>
+    </p>
+    <p>
+        Dass aber die erstere Eigenschaft, schwer condensirt werden zu
+        können, diese vier Elemente vorzugsweise geeignet macht, Lebensprocessen
+        zu dienen, wird einigermassen schon unmittelbar aus den
+        unter <xref ref="anhang-1-erf-2" text="custom">2.</xref> und <xref ref="anhang-1-erf-3" text="custom">3.</xref> zusammengestellten thatsächlichen Bedingungen des
+        Lebensprocesses erklärlich, noch mehr aber wenn man die Erscheinungen
+        bei der Condensation der Gase zu liquiden Flüssigkeiten und
+        festen Körpern auf Ursachen zurück zu führen sucht....
+    </p>
+
+    <!-- Original: a short centred rule separates the fragments here. -->
+
+    <p>
+        <pubtitle>Zend-Avesta</pubtitle> in der That ein lebendig machendes Wort<fn>Vgl. Fechner, <pubtitle>Zend-Avesta</pubtitle>, I, Vorrede S. V.</fn>, neues
+        Leben schaffend unserem Geiste im Wissen wie im Glauben; denn wie
+        mancher Gedanke, welcher, einst zwar im Entwicklungsgang der Menschheit
+        mächtig wirkend, nur durch Ueberlieferung in uns fortdauerte,
+        ersteht jetzt auf einmal aus seinem Scheintode in reinerer Form zu
+        neuem Leben, neues Leben enthüllend in der Natur. Denn wie unermesslich
+        erweitert sich vor unserm Blick das Leben der Natur,
+        <!-- page 515 (PDF 531) -->
+        welches bisher nur auf der Oberfläche der Erde sich ihm kund that,
+        wie unaussprechlich erhabener erscheint es als bisher. Was wir als
+        den Sitz sinn- und bewusstlos wirkender Kräfte betrachteten, das erscheint
+        jetzt als die Werkstatt der höchsten geistigen Thätigkeit. In
+        wunderbarer Weise erfüllt sich, was unser grosser Dichter als das
+        Ziel, welches dem Geist des Forschers vorschwebte, in vorschauender
+        Begeisterung geschildert hat.
+    </p>
+    <p>
+        Wie Fechner in seiner <pubtitle>Nanna</pubtitle> die Beseeltheit der Pflanzen darzuthun
+        sucht, so ist der Ausgangspunkt seiner Betrachtungen im <pubtitle>Zend-Avesta</pubtitle>
+        die Lehre von der Beseeltheit der Gestirne. Die Methode,
+        deren er sich bedient, ist nicht die Abstraction allgemeiner Gesetze
+        durch die Induction und die Anwendung und Prüfung derselben in der
+        Naturerklärung, sondern die Analogie. Er vergleicht die Erde mit
+        unserem eigenen Organismus, von welchem wir wissen, dass er beseelt
+        ist. Er sucht dabei nicht blos einseitig die Aehnlichkeiten auf,
+        sondern lässt auch ebenso sehr den Unähnlichkeiten ihr Recht angedeihen,
+        und kommt so zu dem Resultat, dass alle Aehnlichkeiten
+        darauf hinweisen, dass die Erde ein beseeltes Wesen, alle Unähnlichkeiten
+        aber darauf, dass sie ein weit höher stehendes beseeltes Wesen,
+        als wir, sei. Die überzeugende Kraft dieser Darstellung liegt in ihrer
+        allseitigen Durchführung im Einzelnen. Der Gesammteindruck des vor
+        uns aufgerollten Bildes von dem Leben der Erde muss der Ansicht
+        Evidenz geben und ersetzen, was den einzelnen Schlüssen an Strenge
+        fehlt. Diese Evidenz beruht wesentlich auf der Anschaulichkeit des
+        Bildes, auf seiner grösstmöglichen Ausführung ins Einzelne. Ich
+        würde daher der Fechner'schen Ansicht zu schaden glauben, wenn
+        ich hier den Gang, welchen er in seinem Werke nimmt, im Auszug
+        darzulegen versuchte. Bei der folgenden Besprechung der Fechner'schen<!-- Printed "Fechner-" / "schen" across a line end; joined as the same word is printed six lines above. -->
+        Ansichten werde ich also von der Form, in welcher sie vorgetragen
+        sind, absehen und nur das Substantielle derselben ins Auge
+        fassen, und mich dabei auf die erstere Methode, die Abstraction allgemeiner
+        Gesetze durch Induction und ihre Bewährung in der Naturerklärung
+        stützen.
+    </p>
+    <p>
+        Fragen wir zunächst: woraus schliessen wir die <term>Beseeltheit</term> eines
+        Dinges (das Stattfinden eines fortdauernden einheitlichen Denkprocesses
+        in ihm)? Unserer eigenen Beseeltheit sind wir unmittelbar gewiss, bei
+        Anderen (Menschen und Thieren) schliessen wir sie aus individuellen
+        zweckmässigen Bewegungen.
+    </p>
+    <p>
+        Ueberall, wo wir wohlgeordnete Zweckmässigkeit auf eine Ursache
+        zurückführen, suchen wir diese Ursache in einem Denkprocesse; eine
+        andere Erklärung haben wir nicht. Das Denken selbst aber kann ich
+        <!-- page 516 (PDF 532) -->
+        wenigstens nur für einen Vorgang im Innern der ponderablen Materie
+        halten. Die Unmöglichkeit, das Denken aus räumlichen Bewegungen
+        der Materie zu erklären, wird bei einer unbefangenen Zergliederung
+        der inneren Wahrnehmung wohl Jedermann einleuchten; doch mag
+        die abstracte Möglichkeit einer solchen Erklärung hier zugegeben
+        werden.
+    </p>
+    <p>
+        Dass auf der Erde Zweckmässigkeit wahrgenommen werde, wird
+        Niemand läugnen. Es fragt sich also: wohin haben wir den Denkprocess,
+        welcher die Ursache dieser Zweckmässigkeit ist, zu verlegen?
+    </p>
+    <p>
+        Es ist hier nur von bedingten (in begrenzten Zeiten und Räumen
+        stattfindenden) Zwecken die Rede; unbedingte Zwecke finden ihre Erklärung
+        in einem ewigen (nicht in einem Denkprocess erzeugten) Wollen.
+        Die einzige Zweckmässigkeit, deren Ursache wir wahrnehmen, ist die
+        Zweckmässigkeit unserer eigenen Handlungen. Sie entspringt aus dem
+        Wollen der Zwecke und dem Nachdenken über die Mittel.
+    </p>
+    <p>
+        Finden wir nun einen aus ponderabler Materie bestehenden Körper,
+        in welchem ein System von fortlaufenden Zweck- und Wirkungsbezügen
+        vollkommen zum Abschluss kommt, so können wir zur Erklärung
+        dieser Zweckmässigkeit einen fortwährenden einheitlichen Denkprocess
+        in demselben annehmen; und diese Hypothese wird die wahrscheinlichste
+        sein, wenn 1) die Zweckmässigkeiten nicht schon in
+        Theilen des Körpers zum Abschluss kommen, und 2) kein Grund vorhanden
+        ist, die Ursache derselben in einem grösseren Ganzen, welchem
+        der Körper angehört, zu suchen.
+    </p>
+    <p>
+        Wenden wir dies auf die in Menschen, Thieren und Pflanzen wahrgenommene
+        Zweckmässigkeit an, so ergiebt sich, dass ein Theil dieser
+        Zweckmässigkeiten aus einem Denkprocess im Innern dieser Körper zu
+        erklären ist, ein anderer Theil, die Zweckmässigkeit des Organismus,
+        aber aus einem Denkprocess in einem grösseren Ganzen.
+    </p>
+    <p>
+        Die Gründe hierfür sind:
+        <ol marker="1.">
+            <li>
+                <p>
+                    Die Zweckmässigkeit der organischen Einrichtungen findet
+                    nicht in den einzelnen Organismen ihren Abschluss. Die Gründe für
+                    die Einrichtung des menschlichen Organismus sind offenbar in der Beschaffenheit
+                    der ganzen Erdoberfläche, die organische Natur mit eingerechnet,
+                    zu suchen.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Die organischen Bewegungen wiederholen sich unzählbar, theils
+                    in verschiedenen Individuen neben einander, theils in dem Leben eines
+                    Individuums oder eines Geschlechts nach einander. Für die Zweckmässigkeit,
+                    welche in ihnen für sich schon liegt, ist also nicht in jedem
+                    Fall eine besondere, sondern eine gemeinsame Ursache anzunehmen.
+                </p>
+            </li>
+            <li>
+                <!-- page 517 (PDF 533) -->
+                <p>
+                    Die organischen Einrichtungen erhalten theils (bei Menschen
+                    und Thieren) im Leben der einzelnen Individuen, theils (bei Pflanzen
+                    und Embryonen) im Leben der einzelnen Geschlechter keine Fortbildung.
+                    Die Ursache ihrer <em>Zweckmässigkeit</em> ist also nicht in einem gleichzeitig
+                    fortlaufenden Denkprocess zu suchen.
+                </p>
+            </li>
+        </ol>
+    </p>
+    <p>
+        Nach Abzug dieser (organischen) Zweckmässigkeiten bleibt nun
+        bei Menschen und Thieren anerkannter Maassen, bei Pflanzen nach
+        Fechner's Ansicht, noch ein abgeschlossenes System in einander
+        greifender veränderlicher Zweck- und Wirkungsbezüge übrig; und diese
+        Zweckmässigkeit ist aus einem einheitlichen Denkprocesse in ihnen
+        zu erklären.
+    </p>
+    <p>
+        Diese Folgerungen aus unseren Principien werden durch unsere
+        innere Wahrnehmung bestätigt.
+    </p>
+    <p>
+        Nach denselben Principien aber müssen wir die Ursache der in
+        den Organismen wahrgenommenen Zweckmässigkeiten in einem einheitlichen
+        Denkprocesse in der Erde suchen aus folgenden Gründen:
+        <ol marker="a)">
+            <li>
+                <p>
+                    Die Zweck- und Wirkungsbezüge in dem organischen Leben
+                    auf der Erde zerfallen nicht in einzelne Systeme, sondern es
+                    greift Alles in einander. Sie können daher nicht aus mehreren
+                    besonderen Denkprocessen in Theilen der Erde erklärt
+                    werden.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Es ist, so weit unsere Erfahrung reicht, kein Grund vorhanden,
+                    die Ursachen dieser Zweckmässigkeiten in einem grösseren
+                    Ganzen zu suchen. Alle Organismen sind nur zum Leben auf
+                    der Erde bestimmt. Der Zustand der Erdrinde enthält daher
+                    sämmtliche (äussere) Gründe ihrer Einrichtung.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Sie sind individuell. Nach Allem, was die Erfahrung darüber
+                    lehrt, müssen wir annehmen, dass sie sich auf andern Himmelskörpern
+                    nicht wiederholen.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Sie bleiben nicht während des Lebens der Erde. Es treten
+                    vielmehr im Lauf desselben immer neue, vollkommenere Organismen
+                    auf. Wir müssen also die Ursache in einem gleichzeitig
+                    zu höheren Stufen fortschreitenden Denkprocesse suchen.
+                </p>
+            </li>
+        </ol>
+    </p>
+    <p>
+        Vom Standpunkt der exacten Naturwissenschaft, der Natur-Erklärung<!-- Printed "Natur-" / "Erklärung" across a line end; the capital E suggests a hyphenated compound, so the hyphen is kept. -->
+        aus Ursachen ist also die Annahme einer Erdseele eine
+        Hypothese zur Erklärung des Daseins und der geschichtlichen Entwicklung
+        der organischen Welt.
+    </p>
+
+    <!-- Original: a short centred rule separates the fragments here. -->
+
+    <p>
+        <q>Wenn der Leib der niederen Seele stirbt</q>, sagt Fechner, <q>nimmt
+        die obere Seele sie aus ihrem Anschauungsleben in ihr Erinnerungsleben
+        <!-- page 518 (PDF 534) -->
+        auf.</q> Die Seelen der gestorbenen Geschöpfe sollen also die Elemente
+        bilden für das Seelenleben der Erde.
+    </p>
+    <p>
+        Die verschiedenen Denkprocesse scheinen sich hauptsächlich zu
+        unterscheiden durch ihren zeitlichen Rhythmus. Wenn die Pflanzen
+        beseelt sind, so müssen Stunden und Tage für sie sein, was für uns
+        Secunden sind; der entsprechende Zeitraum für die Erdseele, wenigstens
+        für ihre Thätigkeit nach aussen, umfasst vielleicht viele Jahrtausende.
+        Soweit die geschichtliche Erinnerung der Menschheit reicht, sind alle
+        Bewegungen der unorganischen Erdrinde wohl noch aus mechanischen
+        Gesetzen zu erklären.
+    </p>
+
+    <!-- Original: a short centred rule separates the fragments here. -->
+
+    <paragraphs xml:id="anhang-1-antinomien">
+        <title>Antinomien</title>
+        <!-- Original: two columns headed "Thesis." and "Antithesis." (spaced type), with the
+             groups I. to IV. headed by centred Roman numerals. Set here as a table. -->
+        <tabular>
+            <col width="50%"/>
+            <col width="50%"/>
+            <row header="yes">
+                <cell halign="center"><em>Thesis</em>.</cell>
+                <cell halign="center"><em>Antithesis</em>.</cell>
+            </row>
+            <row>
+                <cell>Endliches, Vorstellbares.</cell>
+                <cell>Unendliches, Begriffssysteme, die an der Grenze des Vorstellbaren liegen.</cell>
+            </row>
+            <row>
+                <cell colspan="2" halign="center">I.</cell>
+            </row>
+            <row>
+                <cell>Endliche Zeit- und Raumelemente.</cell>
+                <cell>Stetiges.</cell>
+            </row>
+            <row>
+                <cell colspan="2" halign="center">II.</cell>
+            </row>
+            <row>
+                <cell><term>Freiheit</term>, d. h. nicht das Vermögen, absolut anzufangen, sondern
+                    zwischen zwei oder mehreren gegebenen Möglichkeiten zu entscheiden.</cell>
+                <cell>Determinismus.</cell>
+            </row>
+            <row>
+                <cell>Damit trotz völlig bestimmter Gesetze des Wirkens der Vorstellungen
+                    Entscheidung durch Willkür möglich sei, muss man annehmen, dass der
+                    psychische Mechanismus selbst die Eigenthümlichkeit hat oder wenigstens
+                    in seiner Entwicklung annimmt, die Nothwendigkeit derselben herbeizuführen.</cell>
+                <cell>Niemand kann beim Handeln die Ueberzeugung aufgeben, dass die Zukunft
+                    durch sein Handeln mitbestimmt wird.</cell>
+            </row>
+            <row>
+                <cell colspan="2" halign="center">III.</cell>
+            </row>
+            <row>
+                <cell>Ein zeitlich wirkender Gott (Weltregierung).</cell>
+                <cell>Ein zeitloser, persönlicher, allwissender, allmächtiger, allgütiger
+                    Gott (Vorsehung).</cell>
+            </row>
+            <!-- page 519 (PDF 535) -->
+            <row>
+                <cell colspan="2" halign="center">IV.</cell>
+            </row>
+            <row>
+                <cell halign="center"><em>Thesis</em>.</cell>
+                <cell halign="center"><em>Antithesis</em>.</cell>
+            </row>
+            <row>
+                <cell>Unsterblichkeit.</cell>
+                <cell>Ein unserer zeitlichen Erscheinung zu Grunde liegendes Ding an sich
+                    mit transcendentaler Freiheit, radicalem Bösen, intelligiblem Charakter
+                    ausgestattet.</cell>
+            </row>
+            <row>
+                <cell>Freiheit ist sehr wohl vereinbar mit strenger Gesetzmässigkeit des
+                    Naturlaufs. Aber der Begriff eines zeitlosen Gottes ist daneben nicht
+                    haltbar. Es muss vielmehr die Beschränkung, welche Allmacht und
+                    Allwissenheit durch die Freiheit der Geschöpfe in der oben festgestellten
+                    Bedeutung erleiden, aufgehoben werden durch die Annahme eines zeitlich
+                    wirkenden Gottes, eines Lenkers der Herzen und Geschicke der Menschen,
+                    der Begriff der Vorsehung muss ergänzt und zum Theil ersetzt werden
+                    durch den Begriff der Weltregierung.</cell>
+                <cell/>
+            </row>
+        </tabular>
+    </paragraphs>
+
+    <paragraphs xml:id="anhang-1-verhaeltniss">
+        <title>Allgemeines Verhältniss der Begriffssysteme der Thesis und Antithesis</title>
+        <p>
+            Die Methode, welche Newton zur Begründung der Infinitesimalrechnung
+            anwandte, und welche seit Anfang dieses Jahrhunderts von
+            den besten Mathematikern als die einzige anerkannt worden ist, welche
+            sichere Resultate liefert, ist die <term>Grenzmethode</term>. Die Methode besteht
+            darin, dass man statt eines stetigen Uebergangs von einem Werth
+            einer Grösse zu einem andern, von einem Orte zu einem andern, oder
+            überhaupt von einer Bestimmungsweise eines Begriffs zu einer andern
+            zunächst einen Uebergang durch eine endliche Anzahl von Zwischenstufen
+            betrachtet und dann die Anzahl dieser Zwischenstufen so wachsen
+            lässt, dass die Abstände zweier aufeinanderfolgender Zwischenstufen
+            sämmtlich ins Unendliche abnehmen.
+        </p>
+        <p>
+            Die Begriffssysteme der Antithesis sind zwar durch negative Prädicate
+            fest bestimmte Begriffe, aber nicht positiv vorstellbar.
+        </p>
+        <!-- page 520 (PDF 536) -->
+        <p>
+            Eben deshalb, weil ein genaues und vollständiges Vorstellen dieser
+            Begriffssysteme unmöglich ist, sind sie der directen Untersuchung und
+            Bearbeitung durch unser Nachdenken unzugänglich. Sie können aber
+            als an der Grenze des Vorstellbaren liegend betrachtet werden, d. h.
+            man kann ein innerhalb des Vorstellbaren liegendes Begriffssystem
+            bilden, welches durch blosse Aenderung der Grössenverhältnisse in das
+            gegebene Begriffssystem übergeht. Von den Grössenverhältnissen abgesehen,
+            bleibt das Begriffssystem bei dem Uebergang zur Grenze ungeändert.
+            In dem Grenzfall selbst aber verlieren einige von den Correlativbegriffen
+            des Systems ihre Vorstellbarkeit, und zwar solche,
+            welche die Beziehung zwischen andern Begriffen vermitteln.
+        </p>
+        <!-- Original: a short centred rule closes the fragment. -->
+    </paragraphs>
 </chapter>

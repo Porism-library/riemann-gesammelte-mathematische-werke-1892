@@ -1,0 +1,17 @@
+entry: anhang-1
+decisions:
+  - pdf_page: 525
+    where: "Lucretius motto above the heading, line 1"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: >-
+      The page clearly prints "Nec mea dona tibi studio disperta fideli", as transcribed.
+      The difference from the usual modern text of Lucretius I, 52 ("Ne ... disposta") is a
+      variant reading in how the editors quoted the line, not a printer's slip with only one
+      possible correction, so the motto stays as printed, with no note.
+summary: >-
+  One finding: the reviewer's possible slip in the Lucretius motto (PDF 525). The page prints
+  exactly what was transcribed, and the wording is a variant quotation, not a certain misprint,
+  so it is rejected. The entry is unchanged.
