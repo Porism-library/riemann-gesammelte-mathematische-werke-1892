@@ -1,0 +1,215 @@
+entry: ch12
+decisions:
+  - pdf_page: 263
+    where: "Art. 8, proof of Lehrsatz 1, display after 'zerlege man das allgemeine Glied in'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: '\left(\frac{\sin(n-1)\alpha}{(n-1)\alpha}\right) - \left(\frac{\sin(n-1)\alpha}{n\alpha}\right)^2'
+    corrected: '\left(\frac{\sin(n-1)\alpha}{(n-1)\alpha}\right)^2 - \left(\frac{\sin(n-1)\alpha}{n\alpha}\right)^2'
+    prints: 'no exponent $2$ on the first bracket $\left(\frac{\sin(n-1)\alpha}{(n-1)\alpha}\right)$'
+    reason: 'The two parts must add up to the general term $\varepsilon_n\left\{\left(\frac{\sin(n-1)\alpha}{(n-1)\alpha}\right)^2 - \left(\frac{\sin n\alpha}{n\alpha}\right)^2\right\}$, and the bound that follows uses $\frac{1}{(n-1)^2\alpha\alpha}$.'
+    about: reading
+    note: "The full-size photograph clearly shows no exponent on the first bracket; the bracket after it, and the same bracket in the general term lower on the page, carry a clear 2. Splitting the general term ε_n{(A)² − (C)²} as ε_n{(A)² − (B)²} + ε_n{(B)² − (C)²} needs the square, the bound that follows uses 1/((n−1)²αα), and nothing later relies on the printed form. The worker left it as printed only because a correction that adds something has no `means`. Text stays as printed until this is answered."
+    card:
+      ask: "The page prints the first bracket of this term without the square that the bracket after it has. Is that a printer's slip, to be corrected with a note giving what was printed?"
+      place: "Art. 8, proof of Lehrsatz 1, p. 247"
+      after: "das allgemeine Glied in"
+      box: [200, 335, 420, 75]
+      marks: [[378, 336, 26, 26]]
+      compare:
+        - pdf_page: 263
+          box: [220, 715, 340, 55]
+          marks: [[422, 722, 16, 18]]
+          shows: "the same bracket in the general term of the series, with its square"
+          place: "p. 247, a few lines lower"
+      ours: '$\varepsilon_n\left\{\left(\frac{\sin(n-1)\alpha}{(n-1)\alpha}\right) - \left(\frac{\sin(n-1)\alpha}{n\alpha}\right)^2\right\}$'
+      choices:
+        - "A slip. The first bracket gets the exponent $2$, with a note saying the original prints none."
+        - "Not a slip. The text stays as printed, with no note."
+      suggest: A
+      why: "The two parts must add up to the general term, whose first bracket is squared, and the bound that follows uses $\\frac{1}{(n-1)^2\\alpha\\alpha}$; nothing later uses the unsquared form."
+    number: 1
+    printed_page: '247'
+    asked: https://github.com/Porism-library/riemann-gesammelte-mathematische-werke-1892/issues/16
+  - pdf_page: 265
+    where: "Art. 8, after Lehrsatz 3: 'die Reihe (Φ)'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: added
+    note: "the page has no editors' mark (4) after 'die Reihe (Φ)'; the only mark (4) is at the end of Art. 8 on PDF 267 (printed p. 251, matching 'Zu Seite 251' in the note), which stays; the added xref is removed"
+  - pdf_page: 266
+    where: "Art. 8, proof of Lehrsatz 3, second integral of the 'Aggregat der Integrale'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: '\sin(\mu \pm n)(x - \alpha)'
+    corrected: '\sin(\mu \pm n)(x - a)'
+    prints: '$x - \alpha$ in the second integral'
+    means: '$x - a$'
+    reason: 'The functions $B_{\mu\pm n}$ are combinations of $\cos(\mu\pm n)(x - a)$ and $\sin(\mu\pm n)(x - a)$, as in the first integral.'
+    note: "the worker's zoom and the reviewer's both show a Greek α (the 150 dpi page agrees); B_{μ±n} is defined from cos and sin of (μ±n)(x − a), so only a fits"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 269
+    where: "Art. 9, last display of the proof of III"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: 'C''t + A^0\frac{tt}{2}'
+    corrected: 'C''t + A_0\frac{tt}{2}'
+    prints: '$A^0$'
+    means: '$A_0$'
+    reason: 'The term subtracted from $F(t)$ throughout the proof is $C''t + A_0\frac{tt}{2}$, and the sentence goes on to say the integral converges to $A_0$.'
+    note: "the page image clearly shows the 0 raised; every other integral of the proof has A_0"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 277
+    where: "Art. 13, last line of the three-line display for −½∫φψ' sin y dx"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 4
+    source: page
+    printed: '\sqrt{2\psi''''(a)}'
+    corrected: '\sqrt{2\psi''''(\alpha)}'
+    prints: '$\psi''''(a)$ in the last denominator'
+    means: '$\psi''''(\alpha)$'
+    reason: 'The factor is constant in the substitution and stands as $\sqrt{2\psi''''(\alpha)}$ in the line above and in the result that follows.'
+    note: "the worker (600 dpi) and the reviewer both read a Latin a; I could not zoom in this session (the scan command was not available) and the 150 dpi image does not decide it, so the second reviewer should confirm the glyph; the mathematics needs α"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 282
+    where: "Anmerkung (1), last sentence: 'die charakterischen Merkmale'"
+    reviewers: []
+    severity: minor
+    verdict: misprint
+    correction: 5
+    source: page
+    printed: 'charakterischen'
+    corrected: 'charakteristischen'
+    prints: '"charakterischen"'
+    means: '"charakteristischen"'
+    note: "listed in notes.md; the page image clearly shows 'charakterischen'"
+  - pdf_page: 283
+    where: "Anmerkung (4), display for B, last fraction"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: '\frac{\sin\mu(x - \alpha)}{\mu}'
+    corrected: '\frac{\sin\mu(x - a)}{\mu}'
+    prints: '$\sin\mu(x - \alpha)$'
+    means: '$\sin\mu(x - a)$'
+    reason: 'Only then does $-\frac{1}{\mu\mu}\frac{d^2 B}{dx^2}$ equal $\left(C + C''x + A_0\frac{xx}{2}\right)\cos\mu(x - a)$, as the line above requires.'
+    about: reading
+    note: "The full-size photograph clearly shows Greek α in sin μ(x − α), and Latin a in cos μ(x − a) on the same line; the reading is certain. With P = C + C'x + A_0 xx/2, B = (P − 3A_0/μμ) cos μ(x − a) − 2P' sin μ(x − a)/μ gives B'' = −μμ P cos μ(x − a) exactly, as the line above requires (I checked it); with α it does not, and α is undefined here. The second reviewer's own working also uses x − a in both terms, although the worker recorded it as a different correction. Text stays as printed until this is answered."
+    card:
+      ask: "In the formula for $B$ the page prints $\\sin\\mu(x - \\alpha)$ with a Greek alpha, though $\\cos\\mu(x - a)$ in the same line has a Latin a. Is the alpha a printer's slip for a, to be corrected with a note?"
+      place: "Editors' note (4), formula for B, p. 267"
+      after: "am einfachsten, wenn man"
+      box: [90, 852, 655, 70]
+      marks: [[712, 876, 15, 18]]
+      compare:
+        - pdf_page: 283
+          box: [90, 852, 655, 70]
+          marks: [[457, 884, 15, 18]]
+          shows: "certainly a Latin a, in the same formula"
+          place: "p. 267, same line"
+      ours: '$\sin\mu(x - \alpha)$'
+      choices:
+        - "A slip. The text changes to $\\sin\\mu(x - a)$, with a note saying the original prints $\\alpha$."
+        - "Not a slip. The text stays as printed, with no note."
+      suggest: A
+      why: "Only with $x - a$ in both terms does $-\\frac{1}{\\mu\\mu}\\frac{d^2B}{dx^2}$ equal the line above; $\\alpha$ occurs nowhere else in this note."
+    reading: 1
+    reader_note: The original prints $\sin\mu(x - \alpha)$, perhaps a misprint for $\sin\mu(x - a)$. Only then does $-\frac{1}{\mu\mu}\frac{d^2 B}{dx^2}$ equal $\left(C + C'x + A_0\frac{xx}{2}\right)\cos\mu(x - a)$, as the line above requires.
+    number: 2
+    printed_page: '267'
+    asked: https://github.com/Porism-library/riemann-gesammelte-mathematische-werke-1892/issues/16
+  - pdf_page: 285
+    where: "Editors' addendum, last sentence: 'F(t) − c't − (A_0/2)t²'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 7
+    source: page
+    printed: 'F(t) - c''t - \frac{A_0}{2}t^2'
+    corrected: 'F(t) - C''t - \frac{A_0}{2}t^2'
+    prints: '$c''t$'
+    means: '$C''t$'
+    reason: 'It is the same function $F(t) - C''t - \frac{A_0}{2}t^2$ named two lines earlier; no constant $c''$ occurs.'
+    note: "the page image clearly shows a small c; the same expression a line earlier has C'"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 286
+    where: "Editors' addendum, 'Man wähle nun b, c so ...', condition 'λ_2'(π) = λ_1'(−π)'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: '\lambda_2''(\pi) = \lambda_1''(-\pi)'
+    corrected: '\lambda_2''(\pi) = -\lambda_1''(-\pi)'
+    prints: 'no minus sign before $\lambda_1''(-\pi)$'
+    reason: 'Since $\lambda_2(t) = -\lambda(t - 2\pi)$ to the left of $\pi$ and $\lambda_2(t) = \lambda(t)$ to the right, continuity of the derivative at $\pi$ requires the sign, just as continuity gives $\lambda_2(\pi) = -\lambda_1(-\pi)$ beside it.'
+    about: reading
+    note: "The full-size photograph clearly shows no minus before λ_1'(−π), while the companion condition λ_2(π) = −λ_1(−π) on the same line has a clear one. λ_2(t) = −λ(t − 2π) left of π and λ(t) right of π, so continuity of λ_2' at π needs λ_2'(π) = −λ_1'(−π); nothing later relies on the printed sign. The worker left it as printed only because a correction that adds something has no `means`. Text stays as printed until this is answered."
+    card:
+      ask: "The page prints $\\lambda_2'(\\pi) = \\lambda_1'(-\\pi)$ with no minus on the right, though the condition beside it has one. Is the missing minus a printer's slip, to be corrected with a note?"
+      place: "Editor's addendum to notes (5) and (6), p. 270"
+      after: "was also voraussetzt, dass"
+      box: [90, 704, 660, 32]
+      marks: [[672, 708, 42, 26]]
+      compare:
+        - pdf_page: 286
+          box: [500, 704, 250, 32]
+          marks: [[523, 712, 16, 14]]
+          shows: "the companion condition, with its minus sign"
+          place: "p. 270, same line"
+      ours: "$\\lambda_2'(\\pi) = \\lambda_1'(-\\pi)$"
+      choices:
+        - "A slip. The text changes to $\\lambda_2'(\\pi) = -\\lambda_1'(-\\pi)$, with a note saying the original has no minus."
+        - "Not a slip. The text stays as printed, with no note."
+      suggest: A
+      why: "Since $\\lambda_2(t) = -\\lambda(t - 2\\pi)$ left of $\\pi$, its derivative there tends to $-\\lambda_1'(-\\pi)$; the condition beside it carries the minus for the same reason."
+    number: 3
+    printed_page: '270'
+    asked: https://github.com/Porism-library/riemann-gesammelte-mathematische-werke-1892/issues/16
+  - pdf_page: 286
+    where: "Editors' addendum, display after 'oder wenn λ(t) = λ_1(t) sin (x−t)/2 und x = a + π gesetzt wird'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    note: "No question: the full-size photograph shows (−1)^n with no minus before it (the mark to its left is a speck at the baseline), and the transcription matches. The sign does not matter: the term only has to tend to 0, so it changes neither the mathematics nor the sense, and the text stays as printed with no note. Earlier finding: the page prints (−1)^n μ² ∫ Φ λ_1 cos μ(a − t) dt. With μ = n + ½ and x = a + π, sin μ(x − t) = (−1)^n cos μ(a − t), so the term −μ²∫Φ λ/sin((x−t)/2) sin μ(x−t) dt becomes −(−1)^n μ² ∫ ..., i.e. the sign is off. The correction is not unique (−(−1)^n or (−1)^{n+1}), the sign is immaterial because the term only has to vanish, and it may be the editor's own slip, so the text is left as printed."
+  - pdf_page: 287
+    where: "Anmerkung (9), first occurrence: 'wie Genochi in einem ... Aufsatz bemerkt'"
+    reviewers: [claude]
+    severity: minor
+    verdict: as-printed
+    source: page
+    printed: 'wie Genochi in einem'
+    corrected: 'wie Genocchi in einem'
+    prints: '"Genochi"'
+    means: '"Genocchi"'
+    note: "the page prints 'Genochi'; the author of 'Intorno ad alcune serie' (Torino 1875) is Angelo Genocchi Left as printed: the printed text stands 0 times in the entry."
+  - pdf_page: 287
+    where: "Anmerkung (9), second occurrence: 'wie Genochi angiebt'"
+    reviewers: [claude]
+    severity: minor
+    verdict: as-printed
+    source: page
+    printed: 'wie Genochi angiebt'
+    corrected: 'wie Genocchi angiebt'
+    prints: '"Genochi"'
+    means: '"Genocchi"'
+    note: "same misspelling of Genocchi's name as in the first occurrence Left as printed: the printed text stands 0 times in the entry."
+  - pdf_page: 262
+    where: "Art. 8, 'Ferner ist die Function F(x) stetig; d. h. ...'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the 'd. h.' clause explains a word the paper has used all along; it does not introduce a new term, so plain text is right"
+summary: "Fixed one real transcription error: the editors' mark (4) added after 'die Reihe (Φ)' on PDF 265 is removed. Ten slips of the original are marked for correction (CORRECTED 1-10): a missing square, Greek α for a three times or the reverse, A^0, c't, a missing minus in λ_2'(π), 'charakterischen' and 'Genochi' twice. The wrong sign of (−1)^n on PDF 286 is left as a question, and the <term> suggestion is rejected. I could not zoom in this session, so the a/α glyph on PDF 277 rests on the worker's and the reviewer's zooms."

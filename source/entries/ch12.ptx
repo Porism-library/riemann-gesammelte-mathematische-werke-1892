@@ -552,7 +552,6 @@
                 <md>
                     <mrow>\varepsilon_n\left\{\left(\frac{\sin(n-1)\alpha}{(n-1)\alpha}\right) - \left(\frac{\sin(n-1)\alpha}{n\alpha}\right)^2\right\}</mrow>
                 </md>
-                <!-- As printed: the first bracket has no exponent; the square (as in the bracket after it, and in the general term above) seems meant. -->
                 und
                 <md>
                     <mrow>\varepsilon_n\left\{\left(\frac{\sin(n-1)\alpha}{n\alpha}\right)^2 - \left(\frac{\sin n\alpha}{n\alpha}\right)^2\right\} = -\varepsilon_n\frac{\sin(2n-1)\alpha\sin\alpha}{(n\alpha)^2};</mrow>
@@ -656,7 +655,7 @@
                 <md>
                     <mrow>\mu\mu\int_b^c F(x)\cos\mu(x - a)\,\lambda(x)\, dx</mrow>
                 </md>
-                die Reihe (<m>\Phi</m>) <xref ref="ch12-anm-4" text="custom">(4)</xref>
+                die Reihe (<m>\Phi</m>)
                 <md>
                     <mrow xml:id="ch12-reihe-phi">\mu\mu\int_b^c \left(C + C'x + A_0\frac{xx}{2}\right)\cos\mu(x - a)\,\lambda(x)\, dx</mrow>
                     <mrow>- \sum_{1,\infty}\frac{\mu\mu}{nn}\int_b^c A_n\cos\mu(x - a)\,\lambda(x)\, dx.</mrow>
@@ -685,11 +684,10 @@
             <p>
                 Man überzeugt sich nun leicht, dass <m>\displaystyle\int_b^c B_{\mu\pm n}\lambda''(x)\, dx</m>, wenn <m>\mu</m>
                 <!-- page 250 (PDF 266) -->
-                in's Unendliche wächst, was auch <m>n</m> sei, unendlich klein wird; denn dieser Ausdruck ist gleich einem Aggregat der Integrale
+                in's Unendliche wächst, was auch <m>n</m> sei, unendlich klein wird; denn dieser Ausdruck ist gleich einem Aggregat der Integrale<fn xml:id="ch12-corrected-1">The original prints <m>x - \alpha</m> in the second integral, an apparent misprint for <m>x - a</m>. The functions <m>B_{\mu\pm n}</m> are combinations of <m>\cos(\mu\pm n)(x - a)</m> and <m>\sin(\mu\pm n)(x - a)</m>, as in the first integral.</fn>
                 <md>
-                    <mrow>\int_b^c \cos(\mu \pm n)(x - a)\,\lambda''(x)\, dx, \quad \int_b^c \sin(\mu \pm n)(x - \alpha)\,\lambda''(x)\, dx,</mrow>
+                    <mrow>\int_b^c \cos(\mu \pm n)(x - a)\,\lambda''(x)\, dx, \quad \int_b^c \sin(\mu \pm n)(x - a)\,\lambda''(x)\, dx,</mrow>
                 </md>
-                <!-- As printed: the second integral has (x - α) with a Greek alpha, clearly so on the zoom; (x - a), as in the first, seems meant. -->
                 und wenn <m>\mu \pm n</m> unendlich gross wird, so werden diese Integrale, wenn aber nicht, weil dann <m>n</m> unendlich gross wird, ihre Coefficienten in diesem Ausdrucke unendlich klein.
             </p>
             <p>
@@ -835,11 +833,10 @@
                 <md>
                     <mrow>\frac{1}{2\pi}\int_b^c\left(F(t) - C't - A_0\frac{tt}{2}\right)\frac{dd\dfrac{\sin\dfrac{2n+1}{2}(x - t)}{\sin\dfrac{x - t}{2}}}{dt^2}\,\varrho(t)\, dt</mrow>
                 </md>
-                mit wachsendem <m>n</m> zuletzt unendlich klein wird. Man überzeugt sich aber leicht durch partielle Integration, dass
+                mit wachsendem <m>n</m> zuletzt unendlich klein wird. Man überzeugt sich aber leicht durch partielle Integration, dass<fn xml:id="ch12-corrected-2">The original prints <m>A^0</m>, an apparent misprint for <m>A_0</m>. The term subtracted from <m>F(t)</m> throughout the proof is <m>C't + A_0\frac{tt}{2}</m>, and the sentence goes on to say the integral converges to <m>A_0</m>.</fn>
                 <md>
-                    <mrow>\frac{1}{2\pi}\int_b^c\left(C't + A^0\frac{tt}{2}\right)\frac{dd\dfrac{\sin\dfrac{2n+1}{2}(x - t)}{\sin\dfrac{x - t}{2}}}{dt^2}\,\varrho(t)\, dt,</mrow>
+                    <mrow>\frac{1}{2\pi}\int_b^c\left(C't + A_0\frac{tt}{2}\right)\frac{dd\dfrac{\sin\dfrac{2n+1}{2}(x - t)}{\sin\dfrac{x - t}{2}}}{dt^2}\,\varrho(t)\, dt,</mrow>
                 </md>
-                <!-- As printed: A^0 with the 0 raised; A_0 seems meant, as in the integrals above. -->
                 wenn <m>n</m> unendlich gross wird, gegen <m>A_0</m> convergirt, wodurch man obigen Satz erhält.
             </p>
         </paragraphs>
@@ -1100,13 +1097,12 @@
                 <md>
                     <mrow>\frac{dy}{dx} = \psi''(\alpha)(x - \alpha) = \pm\sqrt{2\psi''(\alpha)(y - \beta)},</mrow>
                 </md>
-                je nachdem <m>x - \alpha \gtrless 0</m>, und
+                je nachdem <m>x - \alpha \gtrless 0</m>, und<fn xml:id="ch12-corrected-3">The original prints <m>\psi''(a)</m> in the last denominator, an apparent misprint for <m>\psi''(\alpha)</m>. The factor is constant in the substitution and stands as <m>\sqrt{2\psi''(\alpha)}</m> in the line above and in the result that follows.</fn>
                 <md>
                     <mrow>\amp -\tfrac{1}{2}\int_{\alpha-\varepsilon}^{\alpha+\varepsilon}\varphi(x)\psi'(x)\sin y\, dx</mrow>
                     <mrow>\amp = \tfrac{1}{2}\left(\int_{\beta + \psi''(\alpha)\frac{\varepsilon\varepsilon}{2}}^{\beta} - \int_{\beta}^{\beta + \psi''(\alpha)\frac{\varepsilon\varepsilon}{2}}\right)\left(\sin y\frac{dy}{\sqrt{y - \beta}}\right)\frac{\varphi(\alpha)\psi'(\alpha)}{\sqrt{2\psi''(\alpha)}}</mrow>
-                    <mrow>\amp = -\int_0^{\psi''(\alpha)\frac{\varepsilon\varepsilon}{2}}\sin(y + \beta)\frac{dy}{\sqrt{y}}\,\frac{\varphi(\alpha)\psi'(\alpha)}{\sqrt{2\psi''(a)}}.</mrow>
+                    <mrow>\amp = -\int_0^{\psi''(\alpha)\frac{\varepsilon\varepsilon}{2}}\sin(y + \beta)\frac{dy}{\sqrt{y}}\,\frac{\varphi(\alpha)\psi'(\alpha)}{\sqrt{2\psi''(\alpha)}}.</mrow>
                 </md>
-                <!-- As printed: the last denominator has ψ''(a) with a Latin a (clear at 600 dpi); ψ''(α), as in the line above, seems meant. -->
                 Lässt man also mit wachsendem <m>n</m> die Grösse <m>\varepsilon</m> so abnehmen, dass <m>\psi''(\alpha)\varepsilon\varepsilon</m> unendlich gross wird, so wird, falls
                 <md>
                     <mrow>\int_0^\infty\sin(y + \beta)\frac{dy}{\sqrt{y}},</mrow>
@@ -1262,7 +1258,7 @@
         <paragraphs xml:id="ch12-anm-1">
             <title>(1)</title>
             <p>
-                (Zu <xref ref="ch12-fn-237" text="custom">Seite 237. Anmerkung</xref>.) Nehmen wir an, dass die Function <m>f(x)</m> in dem Intervalle <m>\Delta</m> zwischen <m>x</m> und <m>x_1 \gt x</m> nicht wachse, und bezeichnen wir mit <m>g</m> die <term>obere Grenze</term> der Werthe, die <m>f(x + \xi)</m> für <m>0 \lt \xi \lt \Delta</m> annimmt, d. h. einen Werth, der von keinem dieser Functionswerthe überschritten, aber mit jedem beliebigen Grad von Annäherung erreicht wird, so wird <m>g - f(x + \xi)</m> mit wachsendem <m>\xi</m> niemals abnehmen, während es doch beliebig klein werden soll, d. h. es ist <m>\displaystyle\operatorname*{Lim}_{\xi=0}\left(g - f(x + \xi)\right) = 0</m>, <m>g = f(x + 0)</m>. Der Satz, dass ein System reeller Zahlen <m>\mathfrak{S}</m>, dessen in endlicher, oder unendlicher Zahl vorhandene Individuen <m>s</m> einen endlichen Zahlwerth nicht übersteigen, eine obere Grenze hat, ist wohl zuerst von Weierstrass präcis ausgesprochen und bewiesen (vgl. O. Biermann, <pubtitle>Theorie der analytischen Functionen</pubtitle> §. 16. Leipzig, Teubner, 1884). Sehr einfach ist der Beweis auf Grund der Anschauungen von Dedekind über Irrationalzahlen (<pubtitle>Stetigkeit und irrationale Zahlen</pubtitle>, Braunschweig, Vieweg, 1872). Theilt man nämlich die reelle Zahlenreihe in zwei Theile <m>A</m> und <m>B</m> ein, so dass jede Zahl <m>a</m> in <m>A</m> von Zahlen des Systems <m>\mathfrak{S}</m> überschritten, jede Zahl <m>b</m> in <m>B</m> nicht überschritten wird, so werden diese beiden Theile <m>A</m> und <m>B</m> durch eine existirende Zahl <m>g</m> getrennt, der offenbar die charakterischen<!-- As printed: "charakterischen", for "charakteristischen". --> Merkmale der oberen Grenze von <m>\mathfrak{S}</m> zukommen.
+                (Zu <xref ref="ch12-fn-237" text="custom">Seite 237. Anmerkung</xref>.) Nehmen wir an, dass die Function <m>f(x)</m> in dem Intervalle <m>\Delta</m> zwischen <m>x</m> und <m>x_1 \gt x</m> nicht wachse, und bezeichnen wir mit <m>g</m> die <term>obere Grenze</term> der Werthe, die <m>f(x + \xi)</m> für <m>0 \lt \xi \lt \Delta</m> annimmt, d. h. einen Werth, der von keinem dieser Functionswerthe überschritten, aber mit jedem beliebigen Grad von Annäherung erreicht wird, so wird <m>g - f(x + \xi)</m> mit wachsendem <m>\xi</m> niemals abnehmen, während es doch beliebig klein werden soll, d. h. es ist <m>\displaystyle\operatorname*{Lim}_{\xi=0}\left(g - f(x + \xi)\right) = 0</m>, <m>g = f(x + 0)</m>. Der Satz, dass ein System reeller Zahlen <m>\mathfrak{S}</m>, dessen in endlicher, oder unendlicher Zahl vorhandene Individuen <m>s</m> einen endlichen Zahlwerth nicht übersteigen, eine obere Grenze hat, ist wohl zuerst von Weierstrass präcis ausgesprochen und bewiesen (vgl. O. Biermann, <pubtitle>Theorie der analytischen Functionen</pubtitle> §. 16. Leipzig, Teubner, 1884). Sehr einfach ist der Beweis auf Grund der Anschauungen von Dedekind über Irrationalzahlen (<pubtitle>Stetigkeit und irrationale Zahlen</pubtitle>, Braunschweig, Vieweg, 1872). Theilt man nämlich die reelle Zahlenreihe in zwei Theile <m>A</m> und <m>B</m> ein, so dass jede Zahl <m>a</m> in <m>A</m> von Zahlen des Systems <m>\mathfrak{S}</m> überschritten, jede Zahl <m>b</m> in <m>B</m> nicht überschritten wird, so werden diese beiden Theile <m>A</m> und <m>B</m> durch eine existirende Zahl <m>g</m> getrennt, der offenbar die charakteristischen<fn xml:id="ch12-corrected-4">The original prints <q>charakterischen</q>, an apparent typo for <q>charakteristischen</q>.</fn> Merkmale der oberen Grenze von <m>\mathfrak{S}</m> zukommen.
             </p>
         </paragraphs>
         <!-- Original: (2) -->
@@ -1309,12 +1305,11 @@
                 <md>
                     <mrow>\mu\mu\int_b^c\left(C + C'x + A_0\frac{xx}{2}\right)\cos\mu(x - a)\,\lambda(x)\, dx</mrow>
                 </md>
-                den Grenzwerth 0 hat. Dies erreicht man wohl am einfachsten, wenn man
+                den Grenzwerth 0 hat. Dies erreicht man wohl am einfachsten, wenn man<fn xml:id="ch12-reading-1">The original prints <m>\sin\mu(x - \alpha)</m>, perhaps a misprint for <m>\sin\mu(x - a)</m>. Only then does <m>-\frac{1}{\mu\mu}\frac{d^2 B}{dx^2}</m> equal <m>\left(C + C'x + A_0\frac{xx}{2}\right)\cos\mu(x - a)</m>, as the line above requires. <url href="https://github.com/Porism-library/riemann-gesammelte-mathematische-werke-1892/issues/16" visual="the question on GitHub">See the question on GitHub</url></fn>
                 <md>
                     <mrow>\left(C + C'x + A_0\frac{xx}{2}\right)\cos\mu(x - a) = -\frac{1}{\mu\mu}\frac{d^2 B}{dx^2},</mrow>
                     <mrow>B = \left(C - \frac{3A_0}{\mu\mu} + C'x + A_0\frac{xx}{2}\right)\cos\mu(x - a) - 2\left(C' + A_0 x\right)\frac{\sin\mu(x - \alpha)}{\mu}</mrow>
                 </md>
-                <!-- As printed: sin μ(x - α) with a Greek alpha (clear at 600 dpi); (x - a), as in the rest of the note, seems meant. -->
                 setzt und eine zweimalige partielle Integration anwendet. Dass Integrale wie
                 <md>
                     <mrow>\int_b^c\cos\mu(x - a)\,\lambda''(x)\, dx, \quad \int_b^c\sin\mu(x - a)\,\lambda''(x)\, dx</mrow>
@@ -1395,9 +1390,8 @@
             Der Beweis des Satzes, nach dem die in der Anmerkung <xref ref="ch12-anm-5" text="custom">(5)</xref> mit <m>\varphi(x)</m> bezeichnete Function eine lineare sein muss (für den ich auf eine Abhandlung von G. Cantor in <pubtitle>Crelle's Journal</pubtitle> Bd. 72, S. 141 verweise), setzt allerdings voraus, dass die Function <m>f(x)</m> für jeden Werth von <m>x</m> existirt (also auch endlich ist). Mir scheinen aber die Nummern <xref ref="ch12-art9-satz-1" text="custom">I</xref>, <xref ref="ch12-art9-satz-2" text="custom">II</xref> des Art. <xref ref="ch12-art-9" text="custom">9</xref> überhaupt nur dann ganz verständlich, wenn diese Existenz vorausgesetzt wird, selbst dann, wenn man wie Ascoli will, die Forderung, durch Hinzufügung eines Ausdrucks <m>-C'x - A_0\frac{xx}{2}</m> in eine periodische Function verwandelt zu werden, unter die Bedingungen für die Function <m>F(x)</m> mit aufnimmt. Lässt man die Voraussetzung der durchgängigen Existenz von <m>f(x)</m> fallen, so kann es unendlich viele verschiedene Functionen <m>F(x)</m> geben, die sich nicht blos um lineare Ausdrücke von einander unterscheiden. Art. <xref ref="ch12-art-9" text="custom">9</xref>, <xref ref="ch12-art9-satz-3" text="custom">III</xref> behält allerdings seine Bedeutung auch dann noch, wenn die durchgehende Existenz von <m>f(x)</m> nicht vorausgesetzt wird, sondern wie in Art. <xref ref="ch12-art-8" text="custom">8</xref> <m>F(x)</m> durch die Reihe <m>C - \frac{A_1}{1} - \frac{A_2}{4} - \frac{A_3}{9} \cdots</m> definirt ist.
         </p>
         <p>
-            Bei der Anmerkung <xref ref="ch12-anm-6" text="custom">(6)</xref> ist zuzugeben, dass es genügt, da die Function <m>\lambda(t)</m> in den Formeln des Textes nur in dem Intervall <m>-\pi</m> bis <m>+\pi</m> vorkommt, nicht die Periodicität von <m>\lambda(t)</m> und <m>\lambda'(t)</m>, sondern nur die Formeln <m>\lambda(\pi) = \lambda(-\pi)</m>, <m>\lambda'(\pi) = \lambda'(-\pi)</m> vorauszusetzen, also nicht eigentlich die Periodicität, sondern die Möglichkeit der stetigen periodischen Fortsetzung. Da aber die Function <m>F(t) - C't - \frac{A_0}{2}t^2</m> auf <xref ref="ch12-art-9" text="custom">Seite 251</xref> durch die Reihe <m>C - \frac{A_1}{1} - \frac{A_2}{4} - \frac{A_3}{9} \cdots</m> und nicht wie Ascoli annimmt, durch <m>-\frac{A_1}{1} - \frac{A_2}{4} - \frac{A_3}{9} \cdots</m> definirt ist, so ist die Annahme des Beispiels, dass <m>F(t) - c't - \frac{A_0}{2}t^2</m> eine von Null verschiedene Constante sei, sehr wohl zulässig.
+            Bei der Anmerkung <xref ref="ch12-anm-6" text="custom">(6)</xref> ist zuzugeben, dass es genügt, da die Function <m>\lambda(t)</m> in den Formeln des Textes nur in dem Intervall <m>-\pi</m> bis <m>+\pi</m> vorkommt, nicht die Periodicität von <m>\lambda(t)</m> und <m>\lambda'(t)</m>, sondern nur die Formeln <m>\lambda(\pi) = \lambda(-\pi)</m>, <m>\lambda'(\pi) = \lambda'(-\pi)</m> vorauszusetzen, also nicht eigentlich die Periodicität, sondern die Möglichkeit der stetigen periodischen Fortsetzung. Da aber die Function <m>F(t) - C't - \frac{A_0}{2}t^2</m> auf <xref ref="ch12-art-9" text="custom">Seite 251</xref> durch die Reihe <m>C - \frac{A_1}{1} - \frac{A_2}{4} - \frac{A_3}{9} \cdots</m> und nicht wie Ascoli annimmt, durch <m>-\frac{A_1}{1} - \frac{A_2}{4} - \frac{A_3}{9} \cdots</m> definirt ist, so ist die Annahme des Beispiels, dass <m>F(t) - C't - \frac{A_0}{2}t^2</m><fn xml:id="ch12-corrected-5">The original prints <m>c't</m>, an apparent misprint for <m>C't</m>. It is the same function <m>F(t) - C't - \frac{A_0}{2}t^2</m> named two lines earlier; no constant <m>c'</m> occurs.</fn> eine von Null verschiedene Constante sei, sehr wohl zulässig.
         </p>
-        <!-- As printed: "c't" with a small c in the last sentence; C't, as elsewhere, seems meant. -->
         <!-- page 270 (PDF 286) -->
         <p>
             Auch das Verfahren, das ich nach Analogie der Note <xref ref="ch12-anm-5" text="custom">(5)</xref> zum Beweis des Verschwindens des Integrals
