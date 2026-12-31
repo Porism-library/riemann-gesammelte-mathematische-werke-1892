@@ -80,14 +80,13 @@
                 <mrow>\frac{\partial \eta}{\partial t} \amp = \frac{d\alpha'}{dt}\,x + \frac{d\beta'}{dt}\,y + \frac{d\gamma'}{dt}\,z + \eta'</mrow>
                 <mrow>\frac{\partial \zeta}{\partial t} \amp = \frac{d\alpha''}{dt}\,x + \frac{d\beta''}{dt}\,y + \frac{d\gamma''}{dt}\,z + \zeta'</mrow>
             </md>
-            und wenn man hierin <m>x</m>, <m>y</m>, <m>z</m> wieder durch <m>\xi</m>, <m>\eta</m>, <m>\zeta</m> ausdrückt
+            und wenn man hierin <m>x</m>, <m>y</m>, <m>z</m> wieder durch <m>\xi</m>, <m>\eta</m>, <m>\zeta</m> ausdrückt<fn xml:id="ch10-corrected-1">The original prints <m>\frac{d\beta'}{dt}</m> in the first bracket of the equation for <m>\frac{\partial \zeta}{\partial t}</m>, an apparent misprint for <m>\frac{d\beta''}{dt}</m>. The equation comes from substituting for <m>y</m> in the term <m>\frac{d\beta''}{dt}\,y</m> of the preceding display, so every coefficient in it carries <m>\beta''</m>.</fn>
             <md>
                 <mrow>\frac{\partial \xi}{\partial t} \amp = \left(\frac{d\alpha}{dt}\,\alpha + \frac{d\beta}{dt}\,\beta + \frac{d\gamma}{dt}\,\gamma\right)\xi + \left(\frac{d\alpha}{dt}\,\alpha' + \frac{d\beta}{dt}\,\beta' + \frac{d\gamma}{dt}\,\gamma'\right)\eta</mrow>
                 <mrow>\amp \qquad + \left(\frac{d\alpha}{dt}\,\alpha'' + \frac{d\beta}{dt}\,\beta'' + \frac{d\gamma}{dt}\,\gamma''\right)\zeta + \xi'</mrow>
                 <mrow>\frac{\partial \eta}{\partial t} \amp = \left(\frac{d\alpha'}{dt}\,\alpha + \frac{d\beta'}{dt}\,\beta + \frac{d\gamma'}{dt}\,\gamma\right)\xi + \left(\frac{d\alpha'}{dt}\,\alpha' + \frac{d\beta'}{dt}\,\beta' + \frac{d\gamma'}{dt}\,\gamma'\right)\eta</mrow>
                 <mrow>\amp \qquad + \left(\frac{d\alpha'}{dt}\,\alpha'' + \frac{d\beta'}{dt}\,\beta'' + \frac{d\gamma'}{dt}\,\gamma''\right)\zeta + \eta'</mrow>
-                <!-- As printed: d\beta'/dt in the first bracket of the third equation, where the pattern requires d\beta''/dt. -->
-                <mrow>\frac{\partial \zeta}{\partial t} \amp = \left(\frac{d\alpha''}{dt}\,\alpha + \frac{d\beta'}{dt}\,\beta + \frac{d\gamma''}{dt}\,\gamma\right)\xi + \left(\frac{d\alpha''}{dt}\,\alpha' + \frac{d\beta''}{dt}\,\beta' + \frac{d\gamma''}{dt}\,\gamma'\right)\eta</mrow>
+                <mrow>\frac{\partial \zeta}{\partial t} \amp = \left(\frac{d\alpha''}{dt}\,\alpha + \frac{d\beta''}{dt}\,\beta + \frac{d\gamma''}{dt}\,\gamma\right)\xi + \left(\frac{d\alpha''}{dt}\,\alpha' + \frac{d\beta''}{dt}\,\beta' + \frac{d\gamma''}{dt}\,\gamma'\right)\eta</mrow>
                 <mrow>\amp \qquad + \left(\frac{d\alpha''}{dt}\,\alpha'' + \frac{d\beta''}{dt}\,\beta'' + \frac{d\gamma''}{dt}\,\gamma''\right)\zeta + \zeta'.</mrow>
             </md>
         </p>
@@ -107,10 +106,9 @@
             </md>
         </p>
         <p>
-            Durch ein ganz ähnliches Verfahren ergiebt sich aus den Gleichungen <xref ref="ch10-art2-eq-2" text="custom">(2)</xref>
+            Durch ein ganz ähnliches Verfahren ergiebt sich aus den Gleichungen <xref ref="ch10-art2-eq-2" text="custom">(2)</xref><fn xml:id="ch10-corrected-2">The original prints <m>\frac{\partial \eta'}{dt}</m>, an apparent misprint for <m>\frac{\partial \eta'}{\partial t}</m>. The other two lines of the display and equation <xref ref="ch10-art2-eq-4" text="custom">(4)</xref>, of which this is the analogue, have the partial derivative with respect to <m>t</m>.</fn>
             <md xml:id="ch10-art2-eq-5">
-                <!-- As printed: \partial\eta'/dt in the second line, with d in the denominator where the other lines have \partial t. -->
-                \begin{aligned} \frac{\partial^2 x}{\partial t^2}\,\alpha + \frac{\partial^2 y}{\partial t^2}\,\beta + \frac{\partial^2 z}{\partial t^2}\,\gamma \amp = \phantom{-q\xi' + {}}\frac{\partial \xi'}{\partial t} - r\eta' + q\zeta'\\ \frac{\partial^2 x}{\partial t^2}\,\alpha' + \frac{\partial^2 y}{\partial t^2}\,\beta' + \frac{\partial^2 z}{\partial t^2}\,\gamma' \amp = \phantom{-{}}r\xi' + \frac{\partial \eta'}{dt} - p\zeta'\\ \frac{\partial^2 x}{\partial t^2}\,\alpha'' + \frac{\partial^2 y}{\partial t^2}\,\beta'' + \frac{\partial^2 z}{\partial t^2}\,\gamma'' \amp = -q\xi' + p\eta' + \frac{\partial \zeta'}{\partial t}, \end{aligned} \tag{5}
+                \begin{aligned} \frac{\partial^2 x}{\partial t^2}\,\alpha + \frac{\partial^2 y}{\partial t^2}\,\beta + \frac{\partial^2 z}{\partial t^2}\,\gamma \amp = \phantom{-q\xi' + {}}\frac{\partial \xi'}{\partial t} - r\eta' + q\zeta'\\ \frac{\partial^2 x}{\partial t^2}\,\alpha' + \frac{\partial^2 y}{\partial t^2}\,\beta' + \frac{\partial^2 z}{\partial t^2}\,\gamma' \amp = \phantom{-{}}r\xi' + \frac{\partial \eta'}{\partial t} - p\zeta'\\ \frac{\partial^2 x}{\partial t^2}\,\alpha'' + \frac{\partial^2 y}{\partial t^2}\,\beta'' + \frac{\partial^2 z}{\partial t^2}\,\gamma'' \amp = -q\xi' + p\eta' + \frac{\partial \zeta'}{\partial t}, \end{aligned} \tag{5}
             </md>
             und aus den Gleichungen Art. <xref ref="ch10-art-1" text="custom">1</xref>, <xref ref="ch10-art1-eq-3" text="custom">(3)</xref>, wenn <m>p_{\prime}</m>, <m>q_{\prime}</m>, <m>r_{\prime}</m> die Grössen bezeichnen, welche von den Functionen <m>\alpha_{\prime}</m>, <m>\beta_{\prime}</m>, <m>\ldots</m>, <m>\gamma_{\prime}''</m> ebenso abhängen, wie die Grössen <m>p</m>, <m>q</m>, <m>r</m> von den Functionen <m>\alpha</m>, <m>\beta</m>, <m>\ldots</m>, <m>\gamma''</m>
             <md xml:id="ch10-art2-eq-6">
@@ -186,7 +184,7 @@
     <section xml:id="ch10-art-4">
         <title/>
         <p>
-            Es fragt sich nun, welche Hülfsmittel für die Integration dieser Differentialgleichungen <xref ref="ch10-art3-eq-alpha" text="custom">(<m>\alpha</m>)</xref>, <xref ref="ch10-art3-eq-beta" text="custom">(<m>\beta</m>)</xref>, <xref ref="ch10-art3-eq-gamma" text="custom">(<m>\gamma</m>)</xref> die allgemeinen hydrodynamischen Principien darbieten, aus denen Dirichlet sieben <!-- As printed: "Intergrale" for "Integrale". -->Intergrale erster Ordnung der durch die Functionen <m>l, m, \ldots, n''</m> zu erfüllenden Differentialgleichungen (§. 1. (a))<!-- XREF: Dirichlet's paper on the fluid ellipsoid, § 1, equations (a), not in this book --> schöpfte. Die aus ihnen fliessenden Gleichungen lassen sich mit Hülfe der oben für <m>\xi'</m>, <m>\eta'</m>, <m>\zeta'</m> gegebenen Ausdrücke leicht herleiten.
+            Es fragt sich nun, welche Hülfsmittel für die Integration dieser Differentialgleichungen <xref ref="ch10-art3-eq-alpha" text="custom">(<m>\alpha</m>)</xref>, <xref ref="ch10-art3-eq-beta" text="custom">(<m>\beta</m>)</xref>, <xref ref="ch10-art3-eq-gamma" text="custom">(<m>\gamma</m>)</xref> die allgemeinen hydrodynamischen Principien darbieten, aus denen Dirichlet sieben Integrale<fn xml:id="ch10-corrected-3">The original prints <q>Intergrale</q>, an apparent typo for <q>Integrale</q>.</fn> erster Ordnung der durch die Functionen <m>l, m, \ldots, n''</m> zu erfüllenden Differentialgleichungen (§. 1. (a))<!-- XREF: Dirichlet's paper on the fluid ellipsoid, § 1, equations (a), not in this book --> schöpfte. Die aus ihnen fliessenden Gleichungen lassen sich mit Hülfe der oben für <m>\xi'</m>, <m>\eta'</m>, <m>\zeta'</m> gegebenen Ausdrücke leicht herleiten.
         </p>
         <p>
             Der Satz von der Erhaltung der Flächen giebt
@@ -639,7 +637,7 @@
             <md>
                 <mrow>\frac{\varepsilon\pi}{2}\int_0^\infty \frac{ds}{\Delta}\left(\frac{s - ab}{(a^2 + s)(b^2 + s)} + \frac{c^2}{ab(c^2 + s)}\right),</mrow>
             </md>
-            also nur positiv, wenn <m>\frac{c}{a} \gt 0{,}303327\ldots</m> und folglich <m>\tau'^2 \lt \varepsilon\pi\varrho^4 \cdot 8{,}64004\ldots</m><!-- The multiplying point is printed on the line; written \cdot. -->, aber negativ, wenn <m>\frac{c}{a}</m> diesen Werth überschreitet.
+            also nur positiv, wenn <m>\frac{c}{a} \gt 0{,}303327\ldots</m> und folglich <m>\tau'^2 \lt \varepsilon\pi\varrho^4 \cdot 8{,}64004\ldots</m><!-- The multiplying point is printed on the line; written \cdot. -->, aber negativ, wenn <m>\frac{c}{a}</m> diesen Werth überschreitet<fn xml:id="ch10-reading-1">The original says the coefficient is negative when <m>c/a</m> <q>exceeds</q> <m>0.303327\ldots</m>, but it was just called positive exactly when <m>c/a &gt; 0.303327\ldots</m>, and the next paragraph speaks of axis ratios below this value. The sense needs <q>falls below</q> (or the same statement with <m>\tau'^2</m> in place of <m>c/a</m>). We keep the printed wording. <url href="https://github.com/Porism-library/riemann-gesammelte-mathematische-werke-1892/issues/13" visual="the question on GitHub">See the question on GitHub</url></fn>.
         </p>
         <p>
             Die Function <m>G</m> hat also für dieses Werthensystem nur im ersten Falle ein Minimum (<m>G^*</m>), und die Untersuchung der Gleichungen <xref ref="ch10-art7-eq-3" text="custom">(3)</xref> zeigt, dass die Variation erster Ordnung dann nur für dieses Werthensystem verschwindet; im letztern Falle aber hat sie einen Sattelwerth; sie muss dann nothwendig noch für zwei Werthensysteme ein Minimum (<m>G^*</m>) haben, und aus der Untersuchung der Gleichungen <xref ref="ch10-art7-eq-3" text="custom">(3)</xref> folgt, dass die Variation erster Ordnung nur noch für zwei Werthensysteme verschwindet, welche durch Vertauschung von <m>b</m> und <m>a</m> aus einander erhalten werden.
@@ -774,8 +772,7 @@
             <md>
                 <mrow>= \frac{3(a^2 - b^2)(a^2 - c^2)}{4E(b^2 - c^2)^2}.</mrow>
             </md>
-            Sie ist also positiv im Falle <xref ref="ch10-art6-eq-I" text="custom">(I)</xref>, wenn <m>E \lt 0</m>, und im Falle <xref ref="ch10-art6-eq-III" text="custom">(III)</xref>, aber negativ im Falle <xref ref="ch10-art6-eq-I" text="custom">(I)</xref>, wenn <!-- As printed: "E = 0"; the argument (the case E = 0 is excluded above, and the remark below speaks of E > 0) seems to require E > 0. -->
-            <m>E = 0</m>, und im Falle <xref ref="ch10-art6-eq-II" text="custom">(II)</xref>. In den beiden ersteren Fällen kann daher der Ausdruck <xref ref="ch10-art11-eq-4" text="custom">(4)</xref> sowohl positive, als negative Werthe annehmen, in den beiden andern aber entweder nur positive, oder nur negative. Er erhält aber für <m>\delta g_{\prime} = -\delta g</m> den Werth
+            Sie ist also positiv im Falle <xref ref="ch10-art6-eq-I" text="custom">(I)</xref>, wenn <m>E \lt 0</m>, und im Falle <xref ref="ch10-art6-eq-III" text="custom">(III)</xref>, aber negativ im Falle <xref ref="ch10-art6-eq-I" text="custom">(I)</xref>, wenn <m>E \gt 0</m><fn xml:id="ch10-corrected-4">The original prints <m>E = 0</m>, an apparent misprint for <m>E &gt; 0</m>. The determinant <m>\frac{3(a^2 - b^2)(a^2 - c^2)}{4E(b^2 - c^2)^2}</m> is undefined for <m>E = 0</m>, a case set aside just above, and in case (I) it changes sign with <m>E</m>; it was just called positive for <m>E &lt; 0</m>.</fn>, und im Falle <xref ref="ch10-art6-eq-II" text="custom">(II)</xref>. In den beiden ersteren Fällen kann daher der Ausdruck <xref ref="ch10-art11-eq-4" text="custom">(4)</xref> sowohl positive, als negative Werthe annehmen, in den beiden andern aber entweder nur positive, oder nur negative. Er erhält aber für <m>\delta g_{\prime} = -\delta g</m> den Werth
             <md>
                 <mrow>\delta g^2\left(\frac{1}{(b + c)^2} - \frac{b^2 + c^2 - 2a^2}{2E}\right),</mrow>
             </md>
@@ -799,9 +796,8 @@
             <md>
                 <mrow>\frac{h}{q} = b^2 + c^2 - 2a^2.</mrow>
             </md>
-            Durch Einsetzung dieses Werthes ergiebt sich
+            Durch Einsetzung dieses Werthes ergiebt sich<!-- The page prints an unmatched "]" at the end of the numerator below, kept as printed; it does not affect the formula. -->
             <md>
-                <!-- As printed: the numerator closes with "]" but has no opening bracket. -->
                 <mrow>\delta G = -\frac{(b^2 + c^2)\bigl(4a^2 - (b + c)^2\bigr) + (b - c)^2(b^2 + 4bc + c^2)]}{4(b^2 - c^2)^2(b^2 + c^2 - 2a^2)}\,\delta g^2</mrow>
             </md>
             also negativ, da <m>b^2 + c^2 - 2a^2</m> und <m>4a^2 - (b + c)^2</m> in diesem Falle positiv sind.
@@ -818,10 +814,9 @@
             <md>
                 <mrow>\delta g^2 + \delta h^2 + 2k\,\delta k = 0, \quad \delta g_{\prime}^2 + \delta h_{\prime}^2 + 2k_{\prime}\,\delta k_{\prime} = 0,</mrow>
             </md>
-            und die Variation von <m>G</m> wird daher
+            und die Variation von <m>G</m> wird daher<fn xml:id="ch10-corrected-5">The original prints <m>1 - \frac{\omega}{\omega}</m> in the second fraction of the first line of the second brace, an apparent misprint for <m>1 - \frac{\omega_{\prime}}{\omega}</m>. Only with it does the value of <m>\delta G</m> for <m>\delta h = \delta h_{\prime} = 0</m>, <m>\delta g_{\prime} = -\delta g</m> given just below follow, since <m>2 + \frac{\omega_{\prime}}{\omega} + \frac{\omega}{\omega_{\prime}} = \frac{(\omega + \omega_{\prime})^2}{\omega\omega_{\prime}}</m>.</fn>
             <md>
-                <!-- As printed: "1 - \omega/\omega" in the first line of the second brace, where the pattern of the other terms suggests \omega_{\prime}/\omega; no subscript is visible at 600 dpi. -->
-                <mrow>\frac{1}{4}\left\{\begin{aligned} \amp \left(\frac{\delta g + \delta g_{\prime}}{b - c}\right)^2 + \left(\frac{\delta h + \delta h_{\prime}}{c - a}\right)^2 +\\ \amp \left(\frac{\delta g - \delta g_{\prime}}{b + c}\right)^2 + \left(\frac{\delta h - \delta h_{\prime}}{c + a}\right)^2 \end{aligned}\right\} - \frac{1}{4}\left\{\begin{aligned} \amp \left(\frac{1 + \frac{\omega_{\prime}}{\omega}}{(a - b)^2} + \frac{1 - \frac{\omega}{\omega}}{(a + b)^2}\right)(\delta g^2 + \delta h^2) +\\ \amp \left(\frac{1 + \frac{\omega}{\omega_{\prime}}}{(a - b)^2} + \frac{1 - \frac{\omega}{\omega_{\prime}}}{(a + b)^2}\right)(\delta g_{\prime}^2 + \delta h_{\prime}^2) \end{aligned}\right\}.</mrow>
+                <mrow>\frac{1}{4}\left\{\begin{aligned} \amp \left(\frac{\delta g + \delta g_{\prime}}{b - c}\right)^2 + \left(\frac{\delta h + \delta h_{\prime}}{c - a}\right)^2 +\\ \amp \left(\frac{\delta g - \delta g_{\prime}}{b + c}\right)^2 + \left(\frac{\delta h - \delta h_{\prime}}{c + a}\right)^2 \end{aligned}\right\} - \frac{1}{4}\left\{\begin{aligned} \amp \left(\frac{1 + \frac{\omega_{\prime}}{\omega}}{(a - b)^2} + \frac{1 - \frac{\omega_{\prime}}{\omega}}{(a + b)^2}\right)(\delta g^2 + \delta h^2) +\\ \amp \left(\frac{1 + \frac{\omega}{\omega_{\prime}}}{(a - b)^2} + \frac{1 - \frac{\omega}{\omega_{\prime}}}{(a + b)^2}\right)(\delta g_{\prime}^2 + \delta h_{\prime}^2) \end{aligned}\right\}.</mrow>
             </md>
             Diese aber erhält einen negativen Werth, wenn <m>\omega</m> und <m>\omega_{\prime}</m> gleiche Zeichen haben und <m>\delta h = \delta h_{\prime} = 0</m>, <m>\delta g_{\prime} = -\delta g</m> angenommen wird; denn es ergiebt sich
             <md>
