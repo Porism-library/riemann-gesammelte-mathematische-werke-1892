@@ -2,7 +2,1236 @@
 <!-- Original: XVII. Ueber die Fläche vom kleinsten Inhalt bei gegebener Begrenzung -->
 <chapter xml:id="ch17" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Ueber die Fläche vom kleinsten Inhalt bei gegebener Begrenzung</title>
-    <p>
-        Not yet transcribed (printed pages 301-337).
-    </p>
+    <!-- page 301 (PDF 317) -->
+    <!-- No byline: Riemann's paper, worked up from his manuscript by K. Hattendorff, who signs the footnote to the title. -->
+    <!-- The numbered articles 1, 2, 3, ... are sections (17.1, 17.2, ...), as in ch1; the editors' Anmerkungen are a last section. -->
+    <!-- Equation labels (1), (2), (1*), (2*), (3), ... include starred labels, so every display label is written by hand (\tag), with xml:id ch17-eq-LABEL. -->
+    <!-- Original: 1. -->
+    <section xml:id="ch17-art-1">
+        <title/>
+        <p>
+            Eine Fläche<!-- Original: footnote *) on the chapter title; PreTeXt allows no footnote in a title, so it hangs on the first words. --><fn>Dieser Abhandlung liegt ein Manuscript Riemann's zu Grunde, welches nach der eigenen Aeusserung des Verfassers in den Jahren 1860 und 1861 entstanden ist. Dieses Manuscript, welches in gedrängter Kürze nur die Formeln und keinen Text enthält, wurde mir von Riemann im April 1866 zur Bearbeitung anvertraut. Es ist daraus die Abhandlung hervorgegangen, welche ich am 6. Januar 1867 der Königlichen Gesellschaft der Wissenschaften zu Göttingen eingereicht habe, und welche im 13. Band der <pubtitle>Abhandlungen dieser Gesellschaft</pubtitle> abgedruckt ist. Diese Abhandlung kommt hier in sorgfältiger Ueberarbeitung zum zweiten Male zum Abdruck. K. Hattendorff.</fn> lässt sich im Sinne der analytischen Geometrie darstellen, indem man die rechtwinkligen Coordinaten <m>x, y, z</m> eines in ihr beweglichen Punktes als eindeutige Functionen von zwei unabhängigen veränderlichen Grössen <m>p</m> und <m>q</m> angiebt. Nehmen dann <m>p</m> und <m>q</m> bestimmte constante Werthe an, so entspricht dieser einen Combination immer nur ein einziger Punkt der Fläche. Die unabhängigen Variabeln <m>p</m> und <m>q</m> können in sehr mannigfacher Weise gewählt werden. Für eine einfach zusammenhängende Fläche geschieht dies zweckmässig wie folgt. Man lässt die Fläche längs der ganzen Begrenzung abnehmen um einen Flächenstreifen, dessen Breite überall unendlich klein in derselben Ordnung ist. Durch Wiederholung dieses Verfahrens wird die Fläche fortwährend verkleinert, bis sie in einen Punkt übergeht. Die hierbei der Reihe nach auftretenden Begrenzungscurven sind in sich zurücklaufende, von einander getrennte Linien. Man kann<!-- a speck above the line after "kann" is not a mark of the text --> sie dadurch unterscheiden, dass man in jeder von ihnen der Grösse <m>p</m> einen besondern constanten Werth beilegt, der um ein Unendlichkleines zu- oder abnimmt, je nachdem man zu der benachbarten umschliessenden oder umschlossenen Curve übergeht. Die Function <m>p</m> hat dann einen constanten Maximalwerth in der Begrenzung der Fläche und einen Minimalwerth in dem einen Punkte im Innern, in welchen die
+            <!-- page 302 (PDF 318) -->
+            allmählich abnehmende Fläche zuletzt zusammenschrumpft. Den Uebergang von einer Begrenzung der abnehmenden Fläche zur nächsten kann man dadurch hergestellt denken, dass man jeden Punkt der Curve <m>(p)</m> in einen bestimmten unendlich nahen Punkt der Curve <m>(p + dp)</m> übergehen lässt. Die Wege der einzelnen Punkte bilden dann ein zweites System von Curven, die von dem Punkte des Minimalwerthes von <m>p</m> strahlenförmig nach der Begrenzung der Fläche verlaufen. In jeder dieser Curven legt man <m>q</m> einen besondern constanten Werth bei, der in einer beliebig gewählten Anfangscurve am kleinsten ist und von da beim Uebergange von einer Curve des zweiten Systems zur andern stetig wächst, wenn man zum Zweck des Ueberganges irgend eine Curve <m>(p)</m> in bestimmter Richtung durchläuft. Beim Uebergange von der letzten Curve <m>(q)</m> zur Anfangscurve ändert sich <m>q</m> sprungweise um eine endliche Constante.
+        </p>
+        <p>
+            Um eine mehrfach zusammenhängende Fläche ebenso zu behandeln, kann man sie zuvor durch Querschnitte in eine einfach zusammenhängende zerlegen.
+        </p>
+        <p>
+            Irgend ein Punkt der Fläche lässt sich hiernach als Durchschnitt einer bestimmten Curve des Systems <m>(p)</m> mit einer bestimmten Curve des Systems <m>(q)</m> auffassen. Die in dem Punkte <m>(p, q)</m> errichtete Normale verläuft von der Fläche aus in zwei entgegengesetzten Richtungen, der positiven und der negativen. Zu ihrer Unterscheidung hat man über die gegenseitige Lage der wachsenden positiven Normale, der wachsenden <m>p</m> und der wachsenden <m>q</m> eine Bestimmung zu treffen. Ist nichts anderes festgesetzt, so möge, von der positiven <m>x</m>-Axe aus gesehen, die positive <m>y</m>-Axe auf dem kürzesten Wege in die positive <m>z</m>-Axe übergeführt werden durch eine Drehung von rechts nach links<!-- the full stop after "links" is faint on the page -->. Und die Richtung der wachsenden positiven Normale liege zu den Richtungen der wachsenden <m>p</m> und der wachsenden <m>q</m>, wie die positive <m>x</m>-Axe zur positiven <m>y</m>-Axe und zur positiven <m>z</m>-Axe. Die Seite der Fläche, auf welcher die positive Normale liegt, soll die <term>positive Seite</term> der Fläche genannt werden.
+        </p>
+    </section>
+
+    <!-- Original: 2. -->
+    <section xml:id="ch17-art-2">
+        <title/>
+        <p>
+            Ueber das Gebiet der Fläche sei ein Integral zu erstrecken, dessen Element gleich ist dem Element <m>dpdq</m> multiplicirt in eine Functionaldeterminante, also
+            <md>
+                \int\!\!\int \left(\frac{\partial f}{\partial p}\frac{\partial g}{\partial q} - \frac{\partial f}{\partial q}\frac{\partial g}{\partial p}\right) dpdq,
+            </md>
+            wofür zur Abkürzung geschrieben werden soll
+            <md>
+                \int\!\!\int (df\, dg).
+            </md>
+        </p>
+        <!-- page 303 (PDF 319) -->
+        <p>
+            Denkt man sich <m>f</m> und <m>g</m> als unabhängige Variable eingeführt, so geht das Integral über in <m>\int\!\!\int df\, dg</m>, und es lässt sich die Integration nach <m>f</m> oder nach <m>g</m> ausführen. Die wirkliche Einsetzung von <m>f</m> und <m>g</m> als unabhängigen Variabeln verursacht aber Schwierigkeiten oder wenigstens weitläufige Unterscheidungen, wenn dieselbe Werthecombination von <m>f</m> und <m>g</m> in mehreren Punkten der Fläche oder in einer Linie vorhanden ist. Sie ist ganz unmöglich, wenn <m>f</m> und <m>g</m> complex sind.
+        </p>
+        <p>
+            Es ist daher zweckmässig, zur Ausführung der Integration nach <m>f</m> oder <m>g</m> das Verfahren von Jacobi (<pubtitle>Crelle's Journal</pubtitle> Bd. 27 p. 208) anzuwenden, bei welchem <m>p</m> und <m>q</m> als unabhängige Variable beibehalten werden. Um in Beziehung auf <m>f</m> zu integriren, hat man die Functionaldeterminante in die Form zu bringen
+            <md>
+                \frac{\partial\left(f\frac{\partial g}{\partial q}\right)}{\partial p} - \frac{\partial\left(f\frac{\partial g}{\partial p}\right)}{\partial q}
+            </md>
+            und erhält zunächst
+            <md>
+                \int \frac{\partial\left(f\frac{\partial g}{\partial p}\right)}{\partial q}\, dq = 0,
+            </md>
+            weil die Integration durch eine in sich zurücklaufende Linie erstreckt wird. Dagegen ist
+            <md>
+                \int \frac{\partial\left(f\frac{\partial g}{\partial q}\right)}{\partial p}\, dp
+            </md>
+            in der Richtung der wachsenden <m>p</m> zu nehmen, d. h. von dem Minimalpunkte im Innern durch eine Curve <m>(q)</m> bis zur Begrenzung. Man erhält <m>f\frac{\partial g}{\partial q}</m> und zwar den Werth, den dieser Ausdruck in der Begrenzung annimmt, da an der untern Grenze des Integrals <m>\frac{\partial g}{\partial q} = 0</m> ist. Folglich wird
+            <md>
+                \int\!\!\int (df\, dg) = \int f\frac{\partial g}{\partial q}\, dq = \int f\, dg
+            </md>
+            und das einfache Integral rechts ist in der Richtung der wachsenden <m>q</m> durch die Begrenzung erstreckt. Andererseits hat man nach der eingeführten Bezeichnung <m>(df\, dg) = -(dg\, df)</m>, und daher
+            <md>
+                \int\!\!\int (df\, dg) = -\int\!\!\int (dg\, df) = -\int g\, df,
+            </md>
+            wobei das einfache Integral rechts ebenfalls in der Richtung der wachsenden <m>q</m> durch die Begrenzung der Fläche zu nehmen ist.
+        </p>
+    </section>
+
+    <!-- page 304 (PDF 320) -->
+    <!-- Original: 3. -->
+    <section xml:id="ch17-art-3">
+        <title/>
+        <p>
+            Die Fläche, deren Punkte durch die Curvensysteme <m>(p)</m>, <m>(q)</m> festgelegt sind, soll in der folgenden Weise auf einer Kugel vom Radius 1 abgebildet werden. Im Punkte <m>(p, q)</m> der Fläche, dessen rechtwinklige Coordinaten <m>x, y, z</m> sind, ziehe man die positive Normale und lege zu ihr eine Parallele durch den Mittelpunkt der Kugel. Der Endpunkt dieser Parallelen auf der Kugeloberfläche ist die <term>Abbildung</term> des Punktes <m>(x, y, z)</m>. Durchläuft der Punkt <m>(x, y, z)</m> auf der stetig gekrümmten Fläche eine zusammenhängende Linie, so wird auch die Abbildung derselben auf der Kugel eine zusammenhängende Linie sein. Auf dieselbe Weise erhält man als Abbildung eines Flächenstücks ein Flächenstück, als Abbildung der ganzen Fläche eine Fläche, welche die Kugel oder einen Theil derselben einfach oder mehrfach bedeckt.
+        </p>
+        <p>
+            Der Punkt auf der Kugel, welcher die Richtung der positiven <m>x</m>-Axe angiebt, werde zum Pol gewählt und der Anfangsmeridian durch den Punkt gelegt, welcher der positiven <m>y</m>-Axe entspricht. Die Abbildung des Punktes <m>(x, y, z)</m> wird dann auf der Kugel festgelegt durch ihre Poldistanz <m>r</m> und den Winkel <m>\varphi</m>, welchen ihr Meridian mit dem Anfangsmeridian einschliesst. Für das Vorzeichen von <m>\varphi</m> gilt die Bestimmung, dass der der positiven <m>z</m>-Axe entsprechende Punkt die Coordinaten <m>r = \frac{\pi}{2}</m>, <m>\varphi = +\frac{\pi}{2}</m> haben soll.
+        </p>
+    </section>
+
+    <!-- Original: 4. -->
+    <section xml:id="ch17-art-4">
+        <title/>
+        <p>
+            Hiernach erhält man als Differential-Gleichung der Fläche
+            <md xml:id="ch17-eq-1">
+                \cos r\, dx + \sin r \cos\varphi\, dy + \sin r \sin\varphi\, dz = 0. \tag{1}
+            </md>
+        </p>
+        <p>
+            Sind <m>y</m> und <m>z</m> die unabhängigen Variabeln, so ergeben sich für <m>r</m> und <m>\varphi</m> die Gleichungen
+            <md>
+                <mrow>\cos r = \frac{1}{\pm\sqrt{1 + \left(\frac{\partial x}{\partial y}\right)^2 + \left(\frac{\partial x}{\partial z}\right)^2}},</mrow>
+                <mrow>\sin r \cos\varphi = \frac{\frac{\partial x}{\partial y}}{\mp\sqrt{1 + \left(\frac{\partial x}{\partial y}\right)^2 + \left(\frac{\partial x}{\partial z}\right)^2}},</mrow>
+                <mrow>\sin r \sin\varphi = \frac{\frac{\partial x}{\partial z}}{\mp\sqrt{1 + \left(\frac{\partial x}{\partial y}\right)^2 + \left(\frac{\partial x}{\partial z}\right)^2}},</mrow>
+            </md>
+            in welchen gleichzeitig entweder die oberen oder die unteren Vorzeichen gelten.
+        </p>
+        <!-- page 305 (PDF 321) -->
+        <p>
+            Ein Parallelogramm auf der positiven Seite der Fläche, begrenzt von den Curven <m>(p)</m> und <m>(p + dp)</m>, <m>(q)</m> und <m>(q + dq)</m>, projicirt sich auf der <m>yz</m>-Ebene in einem Flächenelemente, dessen Inhalt gleich dem absoluten Werthe von <m>(dy\, dz)</m> ist. Das Vorzeichen dieser Functionaldeterminante ist verschieden, je nachdem die im Punkte <m>(p, q)</m> errichtete positive Normale mit der positiven <m>x</m>-Axe einen spitzen oder stumpfen Winkel einschliesst. In dem ersten Falle liegen nämlich die Projectionen von <m>dp</m> und <m>dq</m> in der <m>yz</m>-Ebene ebenso zu einander wie die positive <m>y</m>-Axe zur positiven <m>z</m>-Axe, im zweiten Falle umgekehrt. Daher ist die Functionaldeterminante im ersten Falle positiv, im zweiten negativ. Und der Ausdruck
+            <md>
+                \frac{1}{\cos r}(dy\, dz)
+            </md>
+            ist immer positiv. Er giebt den Inhalt des unendlich kleinen Parallelogramms auf der Fläche. Um also den Inhalt der Fläche selbst zu erhalten, hat man das Doppelintegral
+            <md>
+                S = \int\!\!\int \frac{1}{\cos r}(dy\, dz)
+            </md>
+            über die ganze Fläche zu erstrecken.
+        </p>
+        <p>
+            Soll dieser Inhalt ein Minimum sein, so ist die erste Variation des Doppelintegrals <m>= 0</m> zu setzen. Man erhält
+            <md>
+                \int\!\!\int \frac{\frac{\partial x}{\partial y}\frac{\partial \delta x}{\partial y} + \frac{\partial x}{\partial z}\frac{\partial \delta x}{\partial z}}{\pm\sqrt{1 + \left(\frac{\partial x}{\partial y}\right)^2 + \left(\frac{\partial x}{\partial z}\right)^2}}(dy\, dz) = 0,
+            </md>
+            und es gilt das obere oder das untere Zeichen vor der Wurzel, je nachdem <m>(dy\, dz)</m> positiv oder negativ ist. Die linke Seite lässt sich schreiben
+            <md>
+                <mrow>\amp \int\!\!\int \frac{\partial}{\partial y}(-\sin r \cos\varphi\ \delta x)(dy\, dz)</mrow>
+                <mrow>+ \amp \int\!\!\int \frac{\partial}{\partial z}(-\sin r \sin\varphi\ \delta x)(dy\, dz)</mrow>
+                <mrow>- \amp \int\!\!\int \delta x \frac{\partial}{\partial y}(-\sin r \cos\varphi)(dy\, dz)</mrow>
+                <mrow>- \amp \int\!\!\int \delta x \frac{\partial}{\partial z}(-\sin r \sin\varphi)(dy\, dz).</mrow>
+            </md>
+            Die beiden ersten Integrale reduciren sich auf einfache Integrale, die in der Richtung der wachsenden <m>q</m> durch die Begrenzung der Fläche zu nehmen sind, nämlich
+            <md>
+                \int \delta x (-\sin r \cos\varphi\, dz + \sin r \sin\varphi\, dy).
+            </md>
+            <!-- page 306 (PDF 322) -->
+            Der Werth ist <m>= 0</m>, da in der Begrenzung <m>\delta x = 0</m> ist. Die Bedingung des Minimum lautet also
+            <md>
+                \int\!\!\int \delta x \left(\frac{\partial(\sin r \cos\varphi)}{\partial y} + \frac{\partial(\sin r \sin\varphi)}{\partial z}\right)(dy\, dz) = 0.
+            </md>
+            Sie wird erfüllt, wenn
+            <md xml:id="ch17-eq-2">
+                -\sin r \sin\varphi\, dy + \sin r \cos\varphi\, dz = d\mathfrak{x} \tag{2}
+            </md>
+            ein vollständiges Differential ist.
+        </p>
+    </section>
+
+    <!-- Original: 5. -->
+    <section xml:id="ch17-art-5">
+        <title/>
+        <p>
+            Die Coordinaten <m>r</m> und <m>\varphi</m> auf der Kugel lassen sich ersetzen durch eine complexe Grösse <m>\eta = \operatorname{tg}\frac{r}{2} e^{\varphi i}</m>, deren geometrische Bedeutung leicht zu erkennen ist. Legt man nämlich an die Kugel im Pol eine Tangentialebene, deren positive Seite von der Kugel abgekehrt ist, und zieht vom Gegenpol eine Gerade durch den Punkt <m>(r, \varphi)</m>, so trifft diese die Tangentialebene in einem Punkte, der die complexe Grösse <m>2\eta</m> repräsentirt. Dem Pol entspricht <m>\eta = 0</m>, dem Gegenpol <m>\eta = \infty</m>. Für die Punkte, welche die Richtungen der positiven <m>y</m>- und der positiven <m>z</m>-Axe angeben, ist <m>\eta = +1</m> und resp. <m>= +i</m>.
+        </p>
+        <p>
+            Führt man noch die complexen Grössen
+            <md>
+                \eta' = \operatorname{tg}\frac{r}{2} e^{-\varphi i},\ s = y + zi,\ s' = y - zi
+            </md>
+            ein, so gehen die Gleichungen <xref ref="ch17-eq-1" text="custom">(1)</xref> und <xref ref="ch17-eq-2" text="custom">(2)</xref> über in folgende:
+            <md>
+                <mrow xml:id="ch17-eq-1star">(1 - \eta\eta')\, dx + \eta'\, ds + \eta\, ds' = 0, \tag{$1^*$}</mrow>
+                <mrow xml:id="ch17-eq-2star">(1 + \eta\eta')\, d\mathfrak{x} i - \eta'\, ds + \eta\, ds' = 0. \tag{$2^*$}</mrow>
+            </md>
+            Diese lassen sich durch Addition und Subtraction verbinden. Dabei werde
+            <md>
+                x + \mathfrak{x} i = 2X,\ x - \mathfrak{x} i = 2X'
+            </md>
+            gesetzt, so dass umgekehrt <m>x = X + X'</m> ist. Das Problem findet dann seinen analytischen Ausdruck in den beiden Gleichungen
+            <md>
+                <mrow xml:id="ch17-eq-3">ds - \eta\, dX + \frac{1}{\eta'}\, dX' = 0, \tag{3}</mrow>
+                <mrow xml:id="ch17-eq-4">ds' + \frac{1}{\eta}\, dX - \eta'\, dX' = 0. \tag{4}</mrow>
+            </md>
+        </p>
+        <p>
+            Betrachtet man <m>X</m> und <m>X'</m> als unabhängige Variable und stellt die Bedingungen dafür auf, das<!-- As printed: "das"; "dass" is meant. --> <m>ds</m> und <m>ds'</m> vollständige Differentiale sind, so findet sich
+            <md>
+                \frac{\partial\eta}{\partial X'} = 0,\ \frac{\partial\eta'}{\partial X} = 0,
+            </md>
+            d. h. es ist <m>\eta</m> nur von <m>X</m>, <m>\eta'</m> nur von <m>X'</m> abhängig, und deshalb umgekehrt <m>X</m> eine Function nur von <m>\eta</m>, <m>X'</m> eine Function nur von <m>\eta'</m>.
+        </p>
+        <!-- page 307 (PDF 323) -->
+        <p>
+            Hiernach ist die Aufgabe darauf zurückgeführt, <m>\eta</m> als Function der complexen Variabeln <m>X</m> oder umgekehrt <m>X</m> als Function der complexen Variabeln <m>\eta</m> so zu bestimmen, dass zugleich den Grenzbedingungen Genüge geleistet werde. Kennt man <m>\eta</m> als Function von <m>X</m>, so ergiebt sich daraus <m>\eta'</m>, indem man in dem Ausdrucke von <m>\eta</m> jede complexe Zahl in die conjugirte verwandelt. Alsdann hat man nur noch die Gleichungen <xref ref="ch17-eq-3" text="custom">(3)</xref> und <xref ref="ch17-eq-4" text="custom">(4)</xref> zu integriren, um die Ausdrücke für <m>s</m> und <m>s'</m> zu erlangen. Aus diesen erhält man endlich durch Elimination von <m>\mathfrak{x}</m> eine Gleichung zwischen <m>x, y, z</m>, die Gleichung der Minimalfläche.
+        </p>
+    </section>
+
+    <!-- Original: 6. -->
+    <section xml:id="ch17-art-6">
+        <title/>
+        <p>
+            Sind die Gleichungen <xref ref="ch17-eq-3" text="custom">(3)</xref> und <xref ref="ch17-eq-4" text="custom">(4)</xref> integrirt, so lässt sich auch der Inhalt der Minimalfläche selbst leicht angeben, nämlich
+            <md>
+                S = \int\!\!\int \frac{1}{\cos r}(dy\, dz) = \int\!\!\int \frac{1 + \eta\eta'}{1 - \eta\eta'}(dy\, dz).
+            </md>
+            Die Functionaldeterminante <m>(dy\, dz)</m> formt sich in folgender Weise um
+            <md>
+                <mrow>(dy\, dz) \amp = \left(\frac{\partial y}{\partial s}\frac{\partial z}{\partial s'} - \frac{\partial y}{\partial s'}\frac{\partial z}{\partial s}\right)(ds\, ds')</mrow>
+                <mrow>\amp = \frac{i}{2}(ds\, ds')</mrow>
+                <mrow>\amp = \frac{i}{2}\left(\eta\eta' - \frac{1}{\eta\eta'}\right)\frac{\partial x}{\partial\eta}\frac{\partial x}{\partial\eta'}(d\eta\, d\eta').</mrow>
+            </md>
+            Danach erhält man
+            <md>
+                <mrow>2iS \amp = \int\!\!\int \left(2 + \eta\eta' + \frac{1}{\eta\eta'}\right)\frac{\partial x}{\partial\eta}\frac{\partial x}{\partial\eta'}(d\eta\, d\eta')</mrow>
+                <mrow>\amp = \int\!\!\int \left(2\frac{\partial x}{\partial\eta}\frac{\partial x}{\partial\eta'} + \frac{\partial s}{\partial\eta}\frac{\partial s'}{\partial\eta'} + \frac{\partial s}{\partial\eta'}\frac{\partial s'}{\partial\eta}\right)(d\eta\, d\eta')</mrow>
+                <mrow>\amp = 2\int\!\!\int \left(\frac{\partial x}{\partial\eta}\frac{\partial x}{\partial\eta'} + \frac{\partial y}{\partial\eta}\frac{\partial y}{\partial\eta'} + \frac{\partial z}{\partial\eta}\frac{\partial z}{\partial\eta'}\right)(d\eta\, d\eta').</mrow>
+            </md>
+        </p>
+        <p>
+            Zur weiteren Umformung dieses Ausdruckes kann man <m>y</m> aus <m>Y</m> und <m>Y'</m>, <m>z</m> aus <m>Z</m> und <m>Z'</m> ebenso zusammensetzen wie <m>x</m> aus <m>X</m> und <m>X'</m>, so dass die Gleichungen gelten
+            <md>
+                <mrow>X \amp = \int \frac{\partial x}{\partial\eta}\, d\eta,\ X' = \int \frac{\partial x}{\partial\eta'}\, d\eta',</mrow>
+                <mrow>Y \amp = \int \frac{\partial y}{\partial\eta}\, d\eta,\ Y' = \int \frac{\partial y}{\partial\eta'}\, d\eta',</mrow>
+                <mrow>Z \amp = \int \frac{\partial z}{\partial\eta}\, d\eta,\ Z' = \int \frac{\partial z}{\partial\eta'}\, d\eta'.</mrow>
+            </md>
+            <md>
+                <mrow>x \amp = X + X',\ \mathfrak{x} i = X - X',</mrow>
+                <mrow>y \amp = Y + Y',\ \mathfrak{y} i = Y - Y',</mrow>
+                <mrow>z \amp = Z + Z',\ \mathfrak{z} i = Z - Z'.</mrow>
+            </md>
+            <!-- Original: the mark (1) of the Anmerkung stands at the end of the last line of the display above. -->
+            <xref ref="ch17-anm-1" text="custom">(1)</xref>
+        </p>
+        <!-- page 308 (PDF 324) -->
+        <p>
+            Alsdann erhält man schliesslich
+            <md>
+                <mrow xml:id="ch17-eq-5">S \amp = -i\int\!\!\int [(dX\, dX') + (dY\, dY') + (dZ\, dZ')] \tag{5}</mrow>
+                <mrow>\amp = \tfrac{1}{2}\int\!\!\int [(dx\, d\mathfrak{x}) + (dy\, d\mathfrak{y}) + (dz\, d\mathfrak{z})].\notag</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: 7. -->
+    <section xml:id="ch17-art-7">
+        <title/>
+        <p>
+            Die Minimalfläche und ihre Abbildungen auf der Kugel wie in den Ebenen, deren Punkte resp. die complexen Grössen <m>\eta, X, Y, Z</m> repräsentiren, sind einander in den kleinsten Theilen ähnlich. Man erkennt dies sofort, wenn man das Quadrat des Linearelementes in diesen Flächen ausdrückt. Dasselbe ist
+            <md>
+                <mrow>\amp \text{auf der Kugel} \amp \amp \sin r^2\, d\log\eta\, d\log\eta',</mrow>
+                <mrow>\amp \text{in der Ebene der } \eta \amp \amp d\eta\, d\eta'</mrow>
+                <mrow>\amp \text{in der Ebene der } X \amp \amp \frac{\partial x}{\partial\eta}\frac{\partial x}{\partial\eta'}\, d\eta\, d\eta',</mrow>
+                <mrow>\amp \text{in der Ebene der } Y \amp \amp \frac{\partial y}{\partial\eta}\frac{\partial y}{\partial\eta'}\, d\eta\, d\eta',</mrow>
+                <mrow>\amp \text{in der Ebene der } Z \amp \amp \frac{\partial z}{\partial\eta}\frac{\partial z}{\partial\eta'}\, d\eta\, d\eta',</mrow>
+            </md>
+            in der Minimalfläche selbst
+            <md>
+                <mrow>dx^2 + dy^2 + dz^2 \amp = (dX + dX')^2 + (dY + dY')^2 + (dZ + dZ')^2</mrow>
+                <mrow>\amp = 2(dX\, dX' + dY\, dY' + dZ\, dZ')</mrow>
+                <mrow>\amp = 2\left(\frac{\partial x}{\partial\eta}\frac{\partial x}{\partial\eta'} + \frac{\partial y}{\partial\eta}\frac{\partial y}{\partial\eta'} + \frac{\partial z}{\partial\eta}\frac{\partial z}{\partial\eta'}\right) d\eta\, d\eta'.</mrow>
+            </md>
+            Es ist nämlich nach den Gleichungen <xref ref="ch17-eq-3" text="custom">(3)</xref> und <xref ref="ch17-eq-4" text="custom">(4)</xref>, wenn man darin <m>\eta</m> und <m>\eta'</m> als unabhängige Variable ansieht:
+            <md>
+                <mrow>\eta\frac{dX}{d\eta} \amp = \frac{\partial s}{\partial\eta} = -\eta^2\frac{\partial s'}{\partial\eta},</mrow>
+                <mrow>\eta'\frac{dX'}{d\eta'} \amp = \frac{\partial s'}{\partial\eta'} = -\eta'^2\frac{\partial s}{\partial\eta'}</mrow>
+            </md>
+            und deshalb
+            <md>
+                <mrow>dX^2 + dY^2 + dZ^2 \amp = 0,</mrow>
+                <mrow>dX'^2 + dY'^2 + dZ'^2 \amp = 0.</mrow>
+            </md>
+            Das Verhältniss von irgend zwei der obigen Quadrate von Linearelementen ist unabhängig von <m>d\eta</m> und <m>d\eta'</m>, d. h. von der Richtung des Elementes, und darin beruht die in den kleinsten Theilen ähnliche Abbildung. Da die Linearvergrösserung bei der Abbildung in irgend einem Punkte nach allen Richtungen dieselbe ist, so erhält man die Flächenvergrösserung gleich dem Quadrat der Linearvergrösserung. Das Quadrat des Linearelementes in der Minimalfläche ist aber gleich
+            <!-- page 309 (PDF 325) -->
+            der doppelten Summe der Quadrate der entsprechenden Linearelemente in den Ebenen der <m>X</m>, der <m>Y</m> und der <m>Z</m>. Daher ist auch das Flächenelement in der Minimalfläche gleich der doppelten Summe der entsprechenden Flächenelemente in jenen Ebenen. Dasselbe gilt von der ganzen Fläche und ihren Abbildungen in den Ebenen der <m>X, Y, Z</m>.
+        </p>
+    </section>
+
+    <!-- Original: 8. -->
+    <section xml:id="ch17-art-8">
+        <title/>
+        <p>
+            Eine wichtige Folgerung lässt sich noch aus dem Satze von der Aehnlichkeit in den kleinsten Theilen ziehen, wenn man eine neue complexe Variable <m>\eta_1</m> dadurch einführt, dass man auf der Kugel den Pol in einen beliebigen Punkt <m>(\eta = \alpha)</m> verlegt und den Anfangsmeridian beliebig wählt. Hat dann <m>\eta_1</m> für das neue Coordinatensystem dieselbe Bedeutung wie <m>\eta</m> für das alte, so kann man jetzt ein unendlich kleines Dreieck auf der Kugel sowohl in der Ebene der <m>\eta</m> als in der der <m>\eta_1</m> abbilden. Die beiden Bilder sind dann auch Abbildungen von einander und in den kleinsten Theilen ähnlich. Für den Fall der directen Aehnlichkeit ergiebt sich ohne Weiteres, dass <m>\frac{d\eta_1}{d\eta}</m> unabhängig ist von der Richtung der Verschiebung von <m>\eta</m>, d. h. dass <m>\eta_1</m> eine Function der complexen Variabeln <m>\eta</m> ist. Den Fall der inversen (symmetrischen) Aehnlichkeit kann man auf den vorigen zurückführen, indem man statt <m>\eta_1</m> die conjugirte complexe Grösse nimmt. Um nun <m>\eta_1</m> als Function von <m>\eta</m> auszudrücken, hat man zu beachten, dass <m>\eta_1 = 0</m> ist in dem einen Punkte der Kugel, für welchen <m>\eta = \alpha</m>, und <m>\eta_1 = \infty</m> in dem diametral gegenüberliegenden Punkte, d. h. für <m>\eta = -\frac{1}{\alpha'}</m>. Danach ergiebt sich <m>\eta_1 = c\frac{\eta - \alpha}{1 + \alpha'\eta}</m>. Zur Bestimmung der Constanten <m>c</m> dient die Bemerkung, dass, wenn <m>\eta_1 = \beta</m> ist für <m>\eta = 0</m>, daraus <m>\eta_1 = -\frac{1}{\beta'}</m> gefunden wird für <m>\eta = \infty</m>. Es ist also <m>\beta = -c\alpha</m> und <m>-\frac{1}{\beta'} = \frac{c}{\alpha'}</m>, d. h. <m>\beta = -\frac{\alpha}{c'}</m>. Hieraus ergiebt sich <m>cc' = 1</m> und daher <m>c = e^{\theta i}</m> für ein reelles <m>\theta</m>. Die Grössen <m>\alpha</m> und <m>\theta</m> können beliebige Werthe erhalten: <m>\alpha</m> hängt von der Lage des neuen Pols, <m>\theta</m> von der Lage des neuen Anfangsmeridians ab. Diesem neuen Coordinatensystem auf der Kugel entsprechen die Richtungen der Axen eines neuen rechtwinkligen Systems. Es mögen in dem neuen System <m>x_1</m>, <m>s_1</m>, <m>s_1'</m> dasselbe bezeichnen wie <m>x</m>, <m>s</m>, <m>s'</m> in dem alten. Dann erlangt man die Transformationsformeln
+            <!-- page 310 (PDF 326) -->
+            <md>
+                <mrow>\eta_1 \amp = \frac{\eta - \alpha}{1 + \alpha'\eta} e^{\theta i}, \notag</mrow>
+                <mrow xml:id="ch17-eq-6">(1 + \alpha\alpha') x_1 \amp = (1 - \alpha\alpha') x + \alpha' s + \alpha s', \tag{6}</mrow>
+                <mrow>(1 + \alpha\alpha') s_1 e^{-\theta i} \amp = -2\alpha x + s - \alpha^2 s', \notag</mrow>
+                <mrow>(1 + \alpha\alpha') s_1' e^{\theta i} \amp = -2\alpha' x - \alpha'^2 s + s'. \notag</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: 9. -->
+    <section xml:id="ch17-art-9">
+        <title/>
+        <p>
+            Aus den Transformationsformeln <xref ref="ch17-eq-6" text="custom">(6)</xref> berechnen wir
+            <md>
+                \left(\frac{d\eta_1}{d\eta}\right)^2 \frac{\partial x_1}{\partial\eta_1} = \frac{\eta_1}{\eta}\frac{\partial x}{\partial\eta}
+            </md>
+            oder
+            <md>
+                (d\log\eta_1)^2 \frac{dx_1}{\partial\log\eta_1} = (d\log\eta)^2 \frac{\partial x}{\partial\log\eta}.<!-- As printed: "dx_1" in the numerator on the left; "\partial x_1" is presumably meant (the line above and the right side have \partial). -->
+            </md>
+            Hiernach empfiehlt es sich, eine neue complexe Grösse <m>u</m> einzuführen, welche durch die Gleichung definirt wird
+            <md xml:id="ch17-eq-7">
+                u = \int \sqrt{i\frac{\partial x}{\partial\log\eta}}\, d\log\eta, \tag{7}
+            </md>
+            und die von der Lage des Coordinatensystems <m>(x, y, z)</m> unabhängig ist. Gelingt es dann, <m>u</m> als Function von <m>\eta</m> zu bestimmen, so erhält man
+            <md xml:id="ch17-eq-8">
+                x = -i\int \left(\frac{du}{d\log\eta}\right)^2 d\log\eta + i\int \left(\frac{du'}{d\log\eta'}\right)^2 d\log\eta'. \tag{8}
+            </md>
+            <m>x</m> ist der Abstand des zu <m>\eta</m> gehörigen Punktes der Minimalfläche von einer Ebene, die durch den Anfangspunkt der Coordinaten rechtwinklig zur Richtung <m>\eta = 0</m> gelegt ist. Man erhält den Abstand desselben Punktes der Minimalfläche von einer durch den Anfangspunkt der Coordinaten gelegten Ebene, die rechtwinklig auf der Richtung <m>\eta = \alpha</m> steht, indem man in <xref ref="ch17-eq-8" text="custom">(8)</xref> <m>\frac{\eta - \alpha}{1 + \alpha'\eta} e^{\theta i}</m> statt <m>\eta</m> setzt. Speciell also für <m>\alpha = 1</m> und <m>\alpha = i</m>
+            <md>
+                <mrow xml:id="ch17-eq-9">y \amp = -\frac{i}{2}\int \left(\frac{du}{d\log\eta}\right)^2 \left(\eta - \frac{1}{\eta}\right) d\log\eta \tag{9}</mrow>
+                <mrow>\amp \quad + \frac{i}{2}\int \left(\frac{du'}{d\log\eta'}\right)^2 \left(\eta' - \frac{1}{\eta'}\right) d\log\eta'. \notag</mrow>
+                <mrow xml:id="ch17-eq-10">z \amp = -\frac{1}{2}\int \left(\frac{du}{d\log\eta}\right)^2 \left(\eta + \frac{1}{\eta}\right) d\log\eta \tag{10}</mrow>
+                <mrow>\amp \quad - \frac{1}{2}\int \left(\frac{du'}{d\log\eta'}\right)^2 \left(\eta' + \frac{1}{\eta'}\right) d\log\eta'. \notag</mrow>
+            </md>
+        </p>
+    </section>
+    <!-- page 311 (PDF 327) -->
+    <!-- Original: 10. -->
+    <section xml:id="ch17-art-10">
+        <title/>
+        <p>
+            Die Grösse <m>u</m> ist als Function von <m>\eta</m> zu bestimmen, d. h. als einwerthige Function des Ortes in derjenigen Fläche, welche, über die <m>\eta</m>-Ebene ausgebreitet, die Minimalfläche in den kleinsten Theilen ähnlich abbildet. Daher kommt es vor allen Dingen auf die Unstetigkeiten und Verzweigungen in dieser Abbildung an. Bei der Untersuchung derselben hat man Punkte im Innern der Fläche von Begrenzungspunkten zu unterscheiden.
+        </p>
+        <p>
+            Handelt es sich um einen Punkt im Innern der Minimalfläche, so lege man in ihn den Anfangspunkt des Coordinatensystems <m>(x, y, z)</m>, die Axe der positiven <m>x</m> in die positive Normale, folglich die <m>yz</m>-Ebene tangential. Dann fehlen in der Entwicklung von <m>x</m> das freie Glied und die in <m>y</m> und <m>z</m> multiplicirten Glieder. Durch geeignet gewählte Richtung der <m>y</m>-Axe und der <m>z</m>-Axe kann man auch das in <m>yz</m> multiplicirte Glied verschwinden lassen. Die partielle Differentialgleichung der Minimalfläche reducirt sich unter dieser Voraussetzung für unendlich kleine Werthe von <m>y</m> und <m>z</m> auf <m>\frac{\partial^2 x}{\partial y^2} + \frac{\partial^2 x}{\partial z^2} = 0</m>. Das Krümmungsmass ist also negativ, die Haupt-Krümmungsradien sind einander entgegengesetzt gleich. Die Tangentialebene theilt die Fläche in vier Quadranten, wenn die Krümmungshalbmesser nicht <m>\infty</m> sind. Diese Quadranten liegen abwechselnd über und unter der Tangentialebene. Beginnt die Entwicklung von <m>x</m> erst mit den Gliedern <m>n</m>ter Ordnung <m>(n \gt 2)</m>, so sind die Krümmungsradien <m>\infty</m>, und die Tangentialebene theilt die Fläche in <m>2n</m> Sectoren, die abwechselnd über und unter jener Ebene liegen und von den Krümmungslinien halbirt werden. <xref ref="ch17-anm-2" text="custom">(2)</xref>
+        </p>
+        <p>
+            Will man nun <m>X</m> als Function der complexen Variabeln <m>Y</m> ansehen, so ergiebt sich in dem Falle der vier Sectoren
+            <md>
+                \log X = 2\log Y + \text{funct. cont.},
+            </md>
+            in dem Falle der <m>2n</m> Sectoren
+            <md>
+                \log X = n\log Y + \text{f. c.}
+            </md>
+            Und da nach <xref ref="ch17-eq-8" text="custom">(8)</xref> und <xref ref="ch17-eq-9" text="custom">(9)</xref> <m>\frac{dX}{dY} = \frac{-2\eta}{1 - \eta\eta}</m><!-- As printed: "1 - \eta\eta" in the denominator, with no prime (checked at 600 dpi). --> ist, so beginnt die Entwicklung von <m>\eta</m> im ersten Falle mit der ersten, im zweiten mit der <m>(n - 1)</m>ten Potenz von <m>Y</m>. Umgekehrt wird also, wenn <m>Y</m> als Function von <m>\eta</m> angesehen werden soll, die Entwicklung im ersten Falle nach ganzen Potenzen von <m>\eta</m>, im zweiten nach ganzen Potenzen von <m>\eta^{\frac{1}{n-1}}</m> fortschreiten. D. h. die Abbildung auf der <m>\eta</m>-Ebene hat an der betreffenden Stelle keinen oder einen <m>(n - 2)</m>fachen Verzweigungspunkt, je nachdem der erste oder der zweite Fall eintritt.
+        </p>
+        <!-- page 312 (PDF 328) -->
+        <p>
+            Was <m>u</m> betrifft, so ergiebt sich <m>\frac{du}{d\log Y} = \frac{du}{d\log\eta}\frac{d\log\eta}{d\log Y}</m>, also mit Hülfe der Gleichung <xref ref="ch17-eq-9" text="custom">(9)</xref>
+            <md>
+                \left(\frac{du}{d\log Y}\right)^2 = -2i\frac{dY}{d\eta}\,\frac{\eta^2}{1 - \eta^2}\left(\frac{d\eta}{dY}\right)^2 \frac{Y^2}{\eta^2}.<!-- the eta in "1 - \eta^2" is broken on the page; read as eta. -->
+            </md>
+            Demnach ist in einem <m>(n - 2)</m>fachen Verzweigungspunkte der Abbildung auf der <m>\eta</m>-Ebene
+            <md>
+                \log\frac{du}{d\log Y} = \frac{n}{2}\log Y + \text{f. c.}
+            </md>
+            oder
+            <md>
+                \log\frac{du}{dY} = \left(\frac{n}{2} - 1\right)\log Y + \text{f. c.}
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: 11. -->
+    <section xml:id="ch17-art-11">
+        <title/>
+        <p>
+            Die weitere Untersuchung soll zunächst auf den Fall beschränkt werden, dass die gegebene Begrenzung aus geraden Linien besteht. Dann lässt sich die Abbildung der Begrenzung auf der <m>\eta</m>-Ebene wirklich herstellen. Die in irgend welchen Punkten einer geraden Begrenzungslinie errichteten Normalen liegen in parallelen Ebenen, und daher ist die Abbildung auf der Kugel ein Bogen eines grössten Kreises.
+        </p>
+        <p>
+            Um einen Punkt im Innern einer geraden Begrenzungslinie zu untersuchen, legt man wie vorher in ihn den Anfangspunkt der Coordinaten, die positive <m>x</m>-Axe in die positive Normale. Dann fällt die ganze Begrenzungslinie in die <m>yz</m>-Ebene. Der reelle Theil von <m>X</m> ist demnach in der ganzen Begrenzungslinie <m>= 0</m>. Geht man also durch das Innere der Minimalfläche um den Anfangspunkt der Coordinaten herum von einem vorangehenden bis zu einem nachfolgenden Begrenzungspunkte, so muss dabei der Arcus von <m>X</m> sich ändern um <m>n\pi</m>, ein ganzes Vielfaches von <m>\pi</m>. Der Arcus von <m>Y</m> ändert sich gleichzeitig um <m>\pi</m>. Man hat also, wie vorher
+            <md>
+                <mrow>\log X \amp = n\log Y + \text{f. c.}</mrow>
+                <mrow>\log\eta \amp = (n - 1)\log Y + \text{f. c.}</mrow>
+                <mrow>\log\frac{du}{dY} \amp = \left(\frac{n}{2} - 1\right)\log Y + \text{f. c.}</mrow>
+            </md>
+            Dem betrachteten Begrenzungspunkte entspricht ein <m>(n - 2)</m>facher Verzweigungspunkt in der Abbildung auf der <m>\eta</m>-Ebene. In dieser Abbildung macht das auf den Punkt folgende Begrenzungsstück mit dem ihm vorhergehenden den Winkel <m>(n - 1)\pi</m>.
+        </p>
+    </section>
+
+    <!-- Original: 12. -->
+    <section xml:id="ch17-art-12">
+        <title/>
+        <p>
+            Bei dem Uebergange von einer Begrenzungslinie zur folgenden hat man zwei Fälle zu unterscheiden. Entweder treffen sie zusammen in
+            <!-- page 313 (PDF 329) -->
+            einem im Endlichen liegenden Schnittpunkte, oder sie erstrecken sich ins Unendliche.
+        </p>
+        <p>
+            Im ersten Falle sei <m>\alpha\pi</m> der im Innern der Minimalfläche liegende Winkel der beiden Begrenzungslinien. Legt man den Anfangspunkt der Coordinaten in den zu untersuchenden Eckpunkt, die positive <m>x</m>-Axe in die positive Normale, so ist in beiden Begrenzungslinien der reelle Theil von <m>X = 0</m>. Beim Uebergange von der ersten Begrenzungslinie zur folgenden ändert sich also der Arcus von <m>X</m> um <m>m\pi</m>, ein ganzes Vielfaches von <m>\pi</m>, der Arcus von <m>Y</m> um <m>\alpha\pi</m>. Man hat daher
+            <md>
+                <mrow>\frac{\alpha}{m}\log X \amp = \log Y + \text{f. c.}</mrow>
+                <mrow>\left(1 - \frac{\alpha}{m}\right)\log X \amp = \log\eta + \text{f. c.}</mrow>
+                <mrow>\log\frac{du}{dY} \amp = \left(\frac{m}{2\alpha} - 1\right)\log Y + \text{f. c.}</mrow>
+            </md>
+        </p>
+        <p>
+            Erstreckt sich die Fläche zwischen zwei auf einander folgenden Begrenzungsgeraden ins Unendliche, so lege man die positive <m>x</m>-Axe in ihre kürzeste Verbindungslinie, parallel der positiven Normalen im Unendlichen. Die Länge der kürzesten Verbindungslinie sei <m>A</m>, und <m>\alpha\pi</m> der Winkel, welchen die Projection der Minimalfläche in der <m>yz</m>-Ebene ausfüllt. Dann bleiben die reellen Theile von <m>X</m> und <m>i\log\eta</m> im Unendlichen endlich und stetig und nehmen in den begrenzenden Geraden constante Werthe an. Hieraus ergiebt sich (für <m>y = \infty, z = \infty</m>)
+            <md>
+                <mrow>X \amp = -\frac{Ai}{2\alpha\pi}\log\eta + \text{f. c.}</mrow>
+                <mrow>u \amp = \sqrt{\frac{A}{2\alpha\pi}}\log\eta + \text{f. c.}</mrow>
+                <mrow>Y \amp = -\frac{Ai}{4\alpha\pi}\,\frac{1}{\eta} + \text{f. c.}</mrow>
+            </md>
+            <!-- Original: the mark (3) of the Anmerkung stands at the end of the last line of the display above. -->
+            <xref ref="ch17-anm-3" text="custom">(3)</xref>
+        </p>
+        <p>
+            Legt man die <m>x_1</m>-Axe eines Coordinatensystems in eine begrenzende Gerade, die <m>x_2</m>-Axe eines andern Systems in die zweite begrenzende Gerade u. s. f., so ist in der ersten Linie <m>\log\eta_1</m>, in der zweiten <m>\log\eta_2</m> u. s. f. rein imaginär, da die Normale zu der betreffenden Axe der <m>x_1</m>, der <m>x_2</m> u. s. f. senkrecht steht. Es ist also <m>i\frac{\partial x_1}{\partial\log\eta_1}</m> in der ersten Begrenzungslinie reell, <m>i\frac{\partial x_2}{\partial\log\eta_2}</m> in der zweiten u. s. f. Da aber auch für ein beliebiges Coordinatensystem <m>(x, y, z)</m> immer
+            <md>
+                \sqrt{i\frac{\partial x}{\partial\log\eta}}\, d\log\eta = \sqrt{i\frac{\partial x_1}{\partial\log\eta_1}}\, d\log\eta_1 = \sqrt{i\frac{\partial x_2}{\partial\log\eta_2}}\, d\log\eta_2 \ldots
+            </md>
+            ist, so findet sich, dass in jeder geraden Begrenzungslinie
+            <!-- page 314 (PDF 330) -->
+            <md>
+                du = \sqrt{i\frac{\partial x}{\partial\log\eta}}\, d\log\eta
+            </md>
+            entweder reelle oder rein imaginäre Werthe besitzt.
+        </p>
+    </section>
+
+    <!-- Original: 13. -->
+    <section xml:id="ch17-art-13">
+        <title/>
+        <p>
+            Die Minimalfläche ist bestimmt, sobald man eine der Grössen <m>u, \eta, X, Y, Z</m> durch eine der übrigen ausgedrückt hat. Dies gelingt in vielen Fällen. Besondere Beachtung verdienen darunter diejenigen, in welchen <m>\frac{du}{d\log\eta}</m> eine algebraische Function von <m>\eta</m> ist. Dazu ist nöthig und hinreichend, dass die Abbildung auf der Kugel und ihre symmetrischen und congruenten Fortsetzungen eine geschlossene Fläche bilden, welche die ganze Kugel einfach oder mehrfach bedeckt.
+        </p>
+        <p>
+            Im Allgemeinen aber wird es schwierig sein, direct eine der Grössen <m>u, \eta, X, Y, Z</m> durch eine der übrigen auszudrücken. Statt dessen kann man aber auch jede von ihnen als Function einer neuen zweckmässig gewählten unabhängigen Variabeln bestimmen. Wir führen eine solche unabhängige Variable <m>t</m> ein, dass die Abbildung der Fläche auf der <m>t</m>-Ebene die halbe unendliche Ebene einfach bedeckt, und zwar diejenige Hälfte, für welche der imaginäre Theil von <m>t</m> positiv ist. In der That ist es immer möglich, <m>t</m> als Function von <m>u</m> (oder von irgend einer der übrigen Grössen <m>\eta, X, Y, Z</m>) in der Fläche so zu bestimmen, dass der imaginäre Theil in der Begrenzung <m>= 0</m> ist, und dass sie in einem beliebigen Begrenzungspunkte <m>(u = b)</m> unendlich von der ersten Ordnung wird, d. h.
+            <md>
+                t = \frac{\text{const.}}{u - b} + \text{f. c.} \qquad (u = b).
+            </md>
+            Der Arcus des Factors von <m>\frac{1}{u - b}</m> ist durch die Bedingung bestimmt, dass der imaginäre Theil von <m>t</m> in der Begrenzung <m>= 0</m>, im Innern der Fläche positiv sein soll. Es bleibt also in dem Ausdrucke von <m>t</m> nur der Modul dieses Factors und eine additive Constante willkürlich.
+        </p>
+        <p>
+            Es sei <m>t = a_1, a_2, ..,</m><!-- As printed: two dots, then a comma. --> für die Verzweigungspunkte im Innern der Abbildung auf der <m>\eta</m>-Ebene, <m>t = b_1, b_2, \ldots</m> für die Verzweigungspunkte in der Begrenzung, die nicht Eckpunkte sind, <m>t = c_1, c_2, \ldots</m> für die Eckpunkte, <m>t = e_1, e_2, \ldots</m> für die ins Unendliche sich erstreckenden Sectoren. Wir wollen der Einfachheit wegen voraussetzen, dass die sämmtlichen Grössen <m>a, b, c, e</m> im endlichen Gebiete der <m>t</m>-Ebene liegen.
+        </p>
+        <!-- page 315 (PDF 331) -->
+        <p>
+            Dann hat man
+            <md>
+                <mrow>\amp\text{für } t = a \amp \amp \log\frac{du}{dt} = \left(\frac{n}{2} - 1\right)\log(t - a) + \text{f. c.},</mrow>
+                <mrow>\amp\text{,,}\ \ t = b \amp \amp \log\frac{du}{dt} = \left(\frac{n}{2} - 1\right)\log(t - b) + \text{f. c.},</mrow>
+                <mrow>\amp\text{,,}\ \ t = c \amp \amp \log\frac{du}{dt} = \left(\frac{m}{2} - 1\right)\log(t - c) + \text{f. c.},</mrow>
+                <mrow>\amp\text{,,}\ \ t = e \amp \amp u = \sqrt{\frac{A\alpha}{2\pi}}\log(t - c) + \text{f. c.}<!-- As printed: "log(t - c)" in the row t = e; the same formula below has "log(t - e)", which is meant. The letter may be a worn e, but it shows as c at 600 dpi. --></mrow>
+            </md>
+        </p>
+        <p>
+            Man kann die Untersuchung auf den Fall <m>n = 3</m>, <m>m = 1</m> beschränken, d. h. auf einfache Verzweigungspunkte, und den allgemeinen Fall aus diesem dadurch ableiten, dass man mehrere einfache Verzweigungspunkte zusammenfallen lässt.
+        </p>
+        <p>
+            Um den Ausdruck für <m>\frac{du}{dt}</m> zu bilden, hat man zu beachten, dass längs der Begrenzung <m>dt</m> reell, <m>du</m> entweder reell oder rein imaginär ist. Demnach ist <m>\left(\frac{du}{dt}\right)^2</m> reell, wenn <m>t</m> reell ist. Diese Function kann man über die Linie der reellen Werthe von <m>t</m> hinüber stetig fortsetzen, indem man die Bestimmung trifft, dass für conjugirte Werthe <m>t</m> und <m>t'</m> der Variabeln auch die Function conjugirte Werthe haben soll. Alsdann ist <m>\left(\frac{du}{dt}\right)^2</m> für die ganze <m>t</m>-Ebene bestimmt und zeigt sich einwerthig.
+        </p>
+        <p>
+            Es seien <m>a_1', a_2', \ldots</m> die conjugirten Werthe zu <m>a_1, a_2, \ldots</m>, und das Product <m>(t - a_1)(t - a_2)\ldots</m> werde mit <m>\Pi(t - a)</m> bezeichnet<!-- no full stop after "bezeichnet" on the page --> Alsdann ist
+            <md xml:id="ch17-eq-11">
+                u = \text{const.} + \int \sqrt{\frac{\Pi(t - a)\,\Pi(t - a')\,\Pi(t - b)}{\Pi(t - c)}}\,\frac{\text{const.}\, dt}{\Pi(t - e)}. \tag{11}
+            </md>
+        </p>
+        <p>
+            Die Constanten <m>a, b, c</m> etc. müssen so bestimmt werden, dass für
+            <md>
+                t = e \quad u = \sqrt{\frac{A\alpha}{2\pi}}\log(t - e) + \text{f. c.}
+            </md>
+            wird. Damit <m>u</m> für alle Werthe von <m>t</m> ausser <m>a, b, c, e</m> endlich und stetig bleibe, muss für die Anzahl dieser letztgenannten Werthe eine Relation bestehen. Es muss die Differenz der Anzahl der Eckpunkte und der in der Begrenzung liegenden Verzweigungspunkte um 4 grösser sein als die doppelte Differenz der Anzahl der innern Verzweigungspunkte und der ins Unendliche verlaufenden Sectoren. Setzt man zur Abkürzung
+            <md>
+                <mrow>\Pi(t - a)\,\Pi(t - a')\,\Pi(t - b) \amp = \varphi(t),</mrow>
+                <mrow>\Pi(t - c)\,\Pi(t - e)^2 \amp = \chi(t),</mrow>
+            </md>
+            <!-- page 316 (PDF 332) -->
+            d. h.
+            <md>
+                \frac{du}{dt} = \text{const.}\sqrt{\frac{\varphi(t)}{\chi(t)}},
+            </md>
+            so ist die ganze Function <m>\varphi(t)</m> vom Grade <m>\nu - 4</m>, wenn <m>\chi(t)</m> vom Grade <m>\nu</m> ist. Hier bedeutet <m>\nu</m> die Anzahl der Eckpunkte vermehrt um die doppelte Anzahl der ins Unendliche verlaufenden Sectoren.
+        </p>
+    </section>
+
+    <!-- Original: 14. -->
+    <section xml:id="ch17-art-14">
+        <title/>
+        <p>
+            Es ist noch <m>\eta</m> als Function von <m>t</m> auszudrücken. Direct gelangt man dazu nur in den einfachsten Fällen. Im Allgemeinen ist der folgende Weg einzuschlagen. Es sei <m>v</m> eine noch näher zu bestimmende Function von <m>t</m>, die als bekannt vorausgesetzt wird. In den Gleichungen <xref ref="ch17-eq-8" text="custom">(8)</xref>, <xref ref="ch17-eq-9" text="custom">(9)</xref>, <xref ref="ch17-eq-10" text="custom">(10)</xref> kommt es wesentlich an auf <m>\frac{du}{d\log\eta}</m>, wofür man auch schreiben kann <m>\frac{du}{dv}\frac{dv}{d\log\eta}</m>. Der letzte Factor lässt sich ansehen als Product der beiden Factoren
+            <md xml:id="ch17-eq-12">
+                k_1 = \sqrt{\frac{dv}{d\eta}}, \quad k_2 = \eta\sqrt{\frac{dv}{d\eta}}, \tag{12}
+            </md>
+            die der Differentialgleichung erster Ordnung genügen
+            <md xml:id="ch17-eq-13">
+                k_1\frac{dk_2}{dv} - k_2\frac{dk_1}{dv} = 1, \tag{13}
+            </md>
+            sowie der Differentialgleichung zweiter Ordnung
+            <md xml:id="ch17-eq-14">
+                \frac{1}{k_1}\frac{d^2 k_1}{dv^2} = \frac{1}{k_2}\frac{d^2 k_2}{dv^2}. \tag{14}
+            </md>
+        </p>
+        <p>
+            Gelingt es also, die eine oder die andere Seite dieser letzten Gleichung als Function von <m>t</m> auszudrücken, so lässt sich eine homogene lineäre Differentialgleichung zweiter Ordnung herstellen, von welcher <m>k_1</m> und <m>k_2</m> particuläre Integrale sind. Es sei <m>k</m> das vollständige Integral. Wir ersetzen <m>\frac{d^2 k}{dv^2}</m> durch das ihm gleichbedeutende
+            <md>
+                \frac{\frac{dv}{dt}\frac{d^2 k}{dt^2} - \frac{dk}{dt}\frac{d^2 v}{dt^2}}{\left(\frac{dv}{dt}\right)^3}
+            </md>
+            und erhalten für <m>k</m> die Differentialgleichung
+            <md xml:id="ch17-eq-15">
+                \frac{dv}{dt}\frac{d^2 k}{dt^2} - \frac{d^2 v}{dt^2}\frac{dk}{dt} - \left(\frac{dv}{dt}\right)^3 \left\{\frac{1}{k_1}\frac{d^2 k_1}{dv^2}\right\} k = 0. \tag{15}
+            </md>
+        </p>
+        <p>
+            Von der Gleichung <xref ref="ch17-eq-15" text="custom">(15)</xref> seien zwei von einander unabhängige particuläre Integrale <m>K_1</m> und <m>K_2</m> gefunden, deren Quotient <m>K_2 : K_1 = H</m>
+            <!-- page 317 (PDF 333) -->
+            ein von Bögen grösster Kreise begrenztes Abbild der positiven <m>t</m>-Halbebene auf der Kugelfläche liefert. Dasselbe leistet dann jeder Ausdruck von der Form
+            <md xml:id="ch17-eq-16">
+                \eta = e^{\theta i}\frac{H - \alpha}{1 + \alpha' H}, \tag{16}
+            </md>
+            worin <m>\theta</m> reell und <m>\alpha</m>, <m>\alpha'</m> conjugirte complexe Grössen sind.
+        </p>
+        <p>
+            Die Function <m>v</m> ist so zu wählen, dass für endliche Werthe von <m>t</m> die Unstetigkeiten von <m>\frac{1}{k}\frac{d^2 k}{dv^2}</m> nicht ausserhalb der Punkte <m>a, a', b, c, e</m> liegen.
+        </p>
+        <p>
+            Setzt man
+            <md xml:id="ch17-eq-17">
+                \frac{dv}{dt} = \frac{1}{\sqrt{\varphi(t)\,\chi(t)}} = \frac{1}{\sqrt{f(t)}}, \tag{17}
+            </md>
+            so wird die Function <m>\frac{1}{k}\frac{d^2 k}{dv^2}</m> im Endlichen unstetig nur für die Punkte <m>a, a', b, c</m>, und zwar für jeden unendlich in erster Ordnung. Man erhält nämlich für <m>t = c</m>
+            <md>
+                <mrow>v - v_c \amp = \frac{2\sqrt{t - c}}{\sqrt{f'(c)}}</mrow>
+                <mrow>\eta - \eta_c \amp = \text{const.}\,(t - c)^{\gamma}.</mrow>
+            </md>
+            Folglich:
+            <md>
+                k_1 = \sqrt{\frac{dv}{d\eta}} = \text{const.}\,(v - v_c)^{\frac{1}{2} - \gamma}
+            </md>
+            und hieraus:
+            <md>
+                \frac{1}{k}\frac{d^2 k}{dv^2} = \frac{1}{4}\,\frac{(\gamma\gamma - \frac{1}{4})\, f'(c)}{t - c}.
+            </md>
+            Entsprechende Ausdrücke erhält man für <m>t = a, a', b</m>, in denen <m>c</m> resp. durch <m>a, a', b</m>, und <m>\gamma</m> durch 2 zu ersetzen ist.
+        </p>
+        <p>
+            Eine ähnliche Betrachtung lehrt, dass für <m>t = e</m> die Function <m>\frac{1}{k}\frac{d^2 k}{dv^2}</m> stetig bleibt.
+        </p>
+        <p>
+            Für <m>t = \infty</m> ergiebt sich
+            <md>
+                \frac{1}{k}\frac{d^2 k}{dv^2} = \left(-\frac{\nu}{2} + 2\right)\left(\frac{\nu}{2} - 1\right) t^{2\nu - 6}.
+            </md>
+            Demnach lautet der Ausdruck für <m>\frac{1}{k}\frac{d^2 k}{dv^2}</m> wie folgt:
+            <md>
+                \frac{1}{k}\frac{d^2 k}{dv^2} = \frac{1}{4}\sum \frac{(\gamma\gamma - \frac{1}{4})\, f'(g)}{(t - g)} + F(t).
+            </md>
+            Die Summe bezieht sich auf alle Punkte <m>g = a, a', b, c</m>, und bei <m>a, a', b</m> ist 2 statt <m>\gamma</m> zu setzen. <m>F(t)</m> ist eine ganze Function vom Grade <m>(2\nu - 6)</m>, in der die ersten beiden Coefficienten sich folgendermassen bestimmen. Man bringe <m>dv</m> in die Form
+            <!-- page 318 (PDF 334) -->
+            <md>
+                dv = \frac{t^{-\nu + 4}\frac{dt}{tt}}{\sqrt{f(t)\, t^{-2\nu + 4}}} = t^{-\nu + 4}\, dv_1
+            </md>
+            oder kürzer <m>= \alpha\, dv_1</m>.
+        </p>
+        <p>
+            Dann ergiebt sich durch Differentiation
+            <md>
+                \frac{d^2}{dv^2}\left[\left(\frac{d\eta}{dv}\right)^{-\frac{1}{2}}\right] = \alpha^{-\frac{3}{2}}\frac{d^2}{dv_1^2}\left[\left(\frac{d\eta}{dv_1}\right)^{-\frac{1}{2}}\right] + \left(\frac{d\eta}{dv_1}\right)^{-\frac{1}{2}}\frac{d^2(\alpha^{\frac{1}{2}})}{dv^2},
+            </md>
+            folglich
+            <md>
+                \left(\frac{d\eta}{dv}\right)^{\frac{1}{2}}\frac{d^2}{dv^2}\left[\left(\frac{d\eta}{dv}\right)^{-\frac{1}{2}}\right] = \alpha^{-2}\left(\frac{d\eta}{dv_1}\right)^{\frac{1}{2}}\frac{d^2}{dv_1^2}\left[\left(\frac{d\eta}{dv_1}\right)^{-\frac{1}{2}}\right] + \alpha^{-\frac{1}{2}}\frac{d^2(\alpha^{\frac{1}{2}})}{dv^2},
+            </md>
+            oder
+            <md>
+                \left(\frac{d\eta}{dv_1}\right)^{\frac{1}{2}}\frac{d^2}{dv_1^2}\left[\left(\frac{d\eta}{dv_1}\right)^{-\frac{1}{2}}\right] = t^{-2\nu + 8}\,\frac{1}{k}\frac{d^2 k}{dv^2} - \alpha^{\frac{3}{2}}\frac{d^2(\alpha^{\frac{1}{2}})}{dv^2},
+            </md>
+            oder
+            <md>
+                <mrow>\left(\frac{d\eta}{dv_1}\right)^{\frac{1}{2}}\frac{d^2}{dv_1^2}\left[\left(\frac{d\eta}{dv_1}\right)^{-\frac{1}{2}}\right] \amp = t^{-2\nu + 8}\, \Sigma\frac{1}{4}\frac{(\gamma\gamma - \frac{1}{4})\, f'(g)}{t - g}</mrow>
+                <mrow>\amp \quad + t^{-2\nu + 8} F(t) - \alpha^{\frac{3}{2}}\frac{d^2(\alpha^{\frac{1}{2}})}{dv^2}.</mrow>
+            </md>
+        </p>
+        <p>
+            Die Function auf der linken Seite ist endlich für <m>t = \infty</m>. Folglich hat man rechts in der Entwicklung von <m>t^{-2\nu + 8} F(t)</m> und von <m>\alpha^{\frac{3}{2}}\frac{d^2(\alpha^{\frac{1}{2}})}{dv^2}</m> die Coefficienten von <m>t^2</m> und resp. von <m>t</m> einander gleich zu setzen. Die Entwickelung von <m>\alpha^{\frac{3}{2}}\frac{d^2(\alpha^{\frac{1}{2}})}{dv^2}</m> giebt nach einfacher Rechnung
+            <md>
+                \alpha^{\frac{3}{2}}\frac{d^2(\alpha^{\frac{1}{2}})}{dv^2} = \frac{1}{2}\left(-\frac{\nu}{2} + 2\right) t^{-\nu + 5}\frac{d\left(t^{-\nu + 2} f(t)\right)}{dt}.
+            </md>
+        </p>
+        <p>
+            Hiernach bleiben in <m>F(t)</m> noch <m>2\nu - 7</m> unbestimmte Coefficienten. Es ist aber wichtig zu bemerken, dass dieselben reell sein müssen<!-- no full stop after "müssen" on the page --> Denn wir haben in <xref ref="ch17-art-12" text="custom">§. 12</xref> gefunden, dass <m>du</m> reell oder rein imaginär ist in allen geraden Begrenzungslinien der Minimalfläche und folglich auch an jeder Stelle in der Begrenzung der Abbildungen. Vermöge der Gleichung <xref ref="ch17-eq-17" text="custom">(17)</xref> gilt dasselbe von <m>dv</m>. Daraus lässt sich beweisen, dass für reelle Werthe von <m>t</m> die Function <m>\frac{1}{k}\frac{d^2 k}{dv^2}</m> nothwendigerweise reelle Werthe besitzt.
+        </p>
+        <p>
+            Um diesen Beweis zu führen, betrachten wir die Abbildung auf der Kugel vom Radius 1 und nehmen irgend einen Theil der Begrenzung, also den Bogen eines gewissen grössten Kreises. Im Pole dieses grössten Kreises legen wir die Tangential-Ebene an und bezeichnen
+            <!-- page 319 (PDF 335) -->
+            sie als die Ebene der <m>\eta_1</m>. Dann lassen sich die constanten Grössen <m>\alpha_1</m>, <m>\alpha_1'</m>, <m>\theta_1</m> so bestimmen, dass
+            <md>
+                \eta_1 = e^{\theta_1 i}\frac{H - \alpha_1}{1 + \alpha_1' H}
+            </md>
+            ist, und wir erhalten zwei Functionen <m>k_1' = \sqrt{\frac{dv}{d\eta_1}}</m> und <m>k_2' = \eta_1\sqrt{\frac{dv}{d\eta_1}}</m>, die particuläre Integrale der Differentialgleichung <xref ref="ch17-eq-15" text="custom">(15)</xref> sind. Folglich haben wir
+            <md>
+                \frac{1}{k}\frac{d^2 k}{dv^2} = \frac{1}{k_1}\frac{d^2 k_1'}{dv^2}.<!-- As printed: "k_1" without a prime in the denominator on the right; "k_1'" is presumably meant. -->
+            </md>
+        </p>
+        <p>
+            Der eben betrachtete Theil der Begrenzung bildet sich in der <m>\eta_1</m>-Ebene ab durch die Gleichung
+            <md>
+                \eta_1 = e^{\varphi_1 i},
+            </md>
+            und wenn man dies in <m>k_1'</m> einführt, so erkennt man leicht, dass in dem fraglichen Begrenzungstheile <m>\frac{1}{k_1'}\frac{d^2 k_1'}{dv^2}</m> reell ausfällt. Folglich gilt dasselbe von <m>\frac{1}{k}\frac{d^2 k}{dv^2}</m>, und da diese Betrachtung für jedes einzelne Begrenzungsstück angestellt werden kann, so ist <m>\frac{1}{k}\frac{d^2 k}{dv^2}</m> reell in der ganzen Begrenzung.
+        </p>
+        <p>
+            Nun fällt aber bei einem reellen oder rein imaginären <m>dv</m> die Function <m>\frac{1}{k_1'}\frac{d^2 k_1'}{dv^2}</m> auch dann reell aus, wenn man allgemeiner
+            <md>
+                \eta_1 = \varrho_1 e^{\varphi_1 i}
+            </md>
+            setzt und den Modul <m>\varrho_1</m> constant nimmt. Damit also die Axe der reellen <m>t</m> sich auf der Kugel vom Radius 1 wirklich in Bögen <em>grösster</em> Kreise abbilde, muss für jeden Begrenzungstheil <m>\varrho_1 = 1</m> sein. Dies liefert ebenso viele Bedingungsgleichungen, als einzelne Begrenzungslinien gegeben sind.
+        </p>
+        <p>
+            Bei dieser Untersuchung ist, wie schon im vorigen Paragraphen, vorausgesetzt, dass die Werthe <m>a, b, c, e</m> sämmtlich endlich seien. Trifft dies nicht zu, so bedarf die Betrachtung einer geringen Modification.
+        </p>
+        <!-- Original: Anmerkung. (spaced, small type) -->
+        <remark xml:id="ch17-art14-anm">
+            <title>Anmerkung</title>
+            <p>
+                Die Aufgabe ist hiermit vollständig formulirt. Im einzelnen Falle kommt es nur darauf an, die Differentialgleichung <xref ref="ch17-eq-15" text="custom">(15)</xref> wirklich aufzustellen und zu integriren. Uebrigens ist es nicht unwichtig, zu bemerken, dass die Anzahl der in der Lösung auftretenden willkürlichen reellen Constanten ebenso gross ist wie die Anzahl der Bedingungsgleichungen, welche vermöge der Natur der Aufgabe und vermöge der Daten des Problems erfüllt sein müssen. Wir bezeichnen die Anzahl der Punkte <m>a, b, c, e</m> resp. mit <m>A, B, C, E</m> und beachten, dass <m>2A + B + 4 = C + 2E = \nu</m> ist. In der Differentialgleichung <xref ref="ch17-eq-15" text="custom">(15)</xref> treten <m>2A + B + 4C + 5E - 10</m> willkürliche reelle Constanten auf, nämlich: die
+                <!-- page 320 (PDF 336) -->
+                Winkel <m>\gamma</m>, deren Anzahl <m>C</m> ist; die <m>2\nu - 7</m> Constanten der Function <m>F(t)</m>; die reellen Grössen <m>b, c, e</m>, von denen man dreien beliebige Werthe geben kann, indem man für <m>t</m> eine lineare Substitution mit reellen Coefficienten macht; die reellen und imaginären Theile der Grössen <m>a</m>. Zu diesen willkürlichen Constanten kommen bei der Integration noch 10 hinzu, nämlich, wenn <m>\eta = \frac{\alpha k_1 + \beta k_2}{\gamma k_1 + \delta k_2}</m> ist, die drei complexen Verhältnisse <m>\alpha : \beta : \gamma : \delta</m>, die für 6 reelle Constanten zu zählen sind, ein (reeller oder rein imaginärer) Factor von <m>du</m>, und je eine additive reelle Constante in den Ausdrücken für <m>x, y, z</m>. Diese Constanten müssen aber noch Bedingungsgleichungen unterworfen werden, die erfüllt sein müssen, wenn unsere Formeln wirklich eine Minimalfläche darstellen sollen. Von diesen Bedingungsgleichungen sind <m>2A + B</m> den Punkten <m>a, a', b</m> entsprechend, die aussagen, dass in den in der Umgebung dieser Punkte gültigen Entwicklungen der Lösungen der Differentialgleichung <xref ref="ch17-eq-15" text="custom">(15)</xref> keine Logarithmen auftreten (vergl. <xref ref="ch17-anm-4" text="custom">Anmerkung (4)</xref>), und <m>C + E</m>, die besagen, dass die zwischen den einzelnen Punkten <m>c, e</m> gelegenen Stücke der Axe der reellen <m>t</m> sich auf der Kugel mit dem Radius 1 in <m>C + E</m> Bögen grösster Kreise abbilden. Sonach ist die Anzahl der in der Lösung übrig bleibenden unbestimmten Constanten <m>3C + 4E</m>.
+            </p>
+            <p>
+                Die Daten des Problems bestehen in den Coordinaten der Eckpunkte, und in den Winkeln, die die Richtungen der ins Unendliche verlaufenden Begrenzungslinien festlegen. Diese Daten sprechen sich in <m>3C + 4E</m> Gleichungen aus, zu deren Erfüllung man eine ebenso grosse Zahl verfügbarer Constanten hat. <xref ref="ch17-anm-4" text="custom">(4)</xref>
+            </p>
+        </remark>
+    </section>
+
+    <!-- Original: Beispiele. (spaced heading, unnumbered, over articles 15 to the end of the paper), then 15. -->
+    <!-- PreTeXt cannot set an unnumbered heading over a run of numbered sections in a chapter, so the heading "Beispiele" is the title of article 15 (section 17.15); articles 16 ff. follow as sections 17.16 ff., keeping the printed numbers. -->
+    <section xml:id="ch17-art-15">
+        <title>Beispiele</title>
+        <p>
+            Die Begrenzung bestehe aus zwei unendlichen geraden Linien, die nicht in einer Ebene liegen. Ihre kürzeste Verbindungslinie habe die Länge <m>A</m>, und es sei <m>\alpha\pi</m> der Winkel, welchen die Projection der Fläche auf der rechtwinklig gegen jene Verbindungslinie gelegten Ebene ausfüllt.
+        </p>
+        <p>
+            Nimmt man die kürzeste Verbindungslinie zur <m>x</m>-Axe, so hat in jeder der beiden Begrenzungsgeraden <m>x</m> einen constanten Werth. Ebenso ist <m>\varphi</m> in jeder der beiden Begrenzungsgeraden constant. In unendlicher Entfernung ist die positive Normale für den einen Sector parallel der positiven, für den andern Sector parallel der negativen <m>x</m>-Axe. Die Begrenzung bildet sich auf der Kugel in zwei grössten Kreisen ab, die durch die Pole <m>\eta = 0</m> und <m>\eta = \infty</m> gehen und den Winkel <m>\alpha\pi</m> einschliessen.
+        </p>
+        <p>
+            Hiernach hat man
+            <md>
+                <mrow>X \amp = -\frac{iA}{2\alpha\pi}\log\eta</mrow>
+                <mrow>s \amp = -\frac{iA}{2\alpha\pi}\left(\eta - \frac{1}{\eta'}\right)</mrow>
+                <mrow>s' \amp = -\frac{iA}{2\alpha\pi}\left(\frac{1}{\eta} - \eta'\right),</mrow>
+            </md>
+            <!-- page 321 (PDF 337) -->
+            folglich
+            <md>
+                <mrow xml:id="ch17-eq-a">x \amp = -i\frac{A}{2\alpha\pi}\log\left(\frac{\eta}{\eta'}\right) \tag{a}</mrow>
+                <mrow>\amp = -i\frac{A}{2\alpha\pi}\log\left(-\frac{s}{s'}\right),\notag</mrow>
+            </md>
+            worin man die Gleichung der Schraubenfläche erkennt.
+        </p>
+    </section>
+
+    <!-- Original: 16. -->
+    <section xml:id="ch17-art-16">
+        <title/>
+        <p>
+            Die Begrenzung bestehe aus drei geraden Linien, von denen zwei sich schneiden und die dritte zur Ebene der beiden ersten parallel läuft.
+        </p>
+        <p>
+            Legt man den Anfangspunkt der Coordinaten in den Schnittpunkt der beiden ersten Geraden, die positive <m>x</m>-Axe in die negative Normale, so bildet jener Schnittpunkt auf der Kugel sich ab im Punkte <m>\eta = \infty</m>. Die Abbildung der beiden ersten Geraden sind grösste Halbkreise, die von <m>\eta = \infty</m> bis <m>\eta = 0</m> laufen. Ihr Winkel sei <m>\alpha\pi</m>. Die Abbildung der dritten Linie ist der Bogen eines grössten Kreises, der von <m>\eta = 0</m> ausgeht, an einer gewissen Stelle umkehrt und in sich selbst bis zum Punkte <m>\eta = 0</m> zurückläuft. Dieser Bogen bilde mit den beiden ersten grössten Halbkreisen die Winkel <m>-\beta\pi</m> und <m>\gamma\pi</m>, so dass <m>\beta</m> und <m>\gamma</m> absolute Zahlen sind und <m>\beta + \gamma = \alpha</m> sich ergiebt. Um die Abbildung auf der halben <m>t</m>-Ebene zu erhalten, setzen wir fest, dass <m>t = \infty</m> sein soll für <m>\eta = \infty</m>, dass dem unendlichen Sector zwischen der ersten und dritten Linie <m>t = b</m>, dem unendlichen Sector zwischen der zweiten und dritten Linie <m>t = c</m>, dem Umkehrpunkte der Normalen auf der dritten Linie <m>t = a</m> entsprechen soll. Dabei sind <m>a, b, c</m> reell und <m>c \gt a \gt b</m>. Diesen Bestimmungen entspricht <m>\eta = (t - b)^{\beta}(t - c)^{\gamma}</m>. Der Werth <m>a</m> hängt von <m>b</m> und <m>c</m> ab. Man hat nämlich
+            <md>
+                \frac{d\log\eta}{dt} = \frac{\beta(t - c) + \gamma(t - b)}{(t - b)(t - c)}
+            </md>
+            und dieses muss für den Umkehrpunkt <m>= 0</m> sein, also <m>a = \frac{c\beta + b\gamma}{\beta + \gamma}</m>. Man hat weiter nach <xref ref="ch17-art-12" text="custom">Art. 12</xref> und <xref ref="ch17-art-13" text="custom">13</xref>
+            <md>
+                du = \sqrt{\frac{A(c - b)(\beta + \gamma)}{2\pi}}\,\frac{(t - a)^{\frac{1}{2}}\, dt}{(t - b)(t - c)},
+            </md>
+            oder wenn man <m>c - b = \frac{2\pi}{A}</m> annimmt
+            <md>
+                <mrow>du \amp = \sqrt{\beta + \gamma}\,\frac{(t - a)^{\frac{1}{2}}\, dt}{(t - b)(t - c)},</mrow>
+                <mrow>\frac{du}{d\log\eta} \amp = \frac{1}{\sqrt{(\beta + \gamma)(t - a)}},</mrow>
+                <mrow>\left(\frac{du}{d\log\eta}\right)^2 d\log\eta \amp = \frac{dt}{(t - b)(t - c)}.</mrow>
+            </md>
+            <!-- page 322 (PDF 338) -->
+            Folglich
+            <md>
+                <mrow>x \amp = -i\int \frac{dt}{(t - b)(t - c)} + i\int \frac{dt'}{(t' - b)(t' - c)}, \notag</mrow>
+                <mrow>y \amp = -\frac{i}{2}\int \frac{(t - b)^{\beta}(t - c)^{\gamma} - (t - b)^{-\beta}(t - c)^{-\gamma}}{(t - b)(t - c)}\, dt \notag</mrow>
+                <mrow xml:id="ch17-eq-b">\amp \quad + \frac{i}{2}\int \frac{(t' - b)^{\beta}(t' - c)^{\gamma} - (t' - c)^{-\beta}(t' - c)^{-\gamma}}{(t' - b)(t' - c)}\, dt', \tag{b}<!-- As printed: "(t' - c)^{-\beta}" in the numerator; "(t' - b)^{-\beta}" is meant (compare the line above and the formula for z). Checked at 600 dpi. --></mrow>
+                <mrow>z \amp = -\frac{1}{2}\int \frac{(t - b)^{\beta}(t - c)^{\gamma} + (t - b)^{-\beta}(t - c)^{-\gamma}}{(t - b)(t - c)}\, dt \notag</mrow>
+                <mrow>\amp \quad - \frac{1}{2}\int \frac{(t' - b)^{\beta}(t' - c)^{\gamma} + (t' - b)^{-\beta}(t' - c)^{-\gamma}}{(t' - b)(t' - c)}\, dt'. \notag</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: 17. -->
+    <section xml:id="ch17-art-17">
+        <title/>
+        <p>
+            Die Begrenzung bestehe aus drei einander kreuzenden geraden Linien, deren kürzeste Abstände <m>A, B, C</m> sein mögen. Zwischen je zwei begrenzenden Linien erstreckt sich die Fläche ins Unendliche. Es seien <m>\alpha\pi, \beta\pi, \gamma\pi</m> die Winkel der Richtungen, in welchen die Grenzlinien des ersten, des zweiten, des dritten Sectors ins Unendliche verlaufen. Setzt man fest, dass für die drei Sectoren der Minimalfläche im Unendlichen die Grösse <m>t</m> resp. <m>= 0, \infty, 1</m> sein soll, so erhält man<!-- the full stop after "man" is faint -->.
+            <md>
+                \frac{du}{dt} = \frac{\sqrt{\varphi(t)}}{t(1 - t)}.
+            </md>
+        </p>
+        <p>
+            <m>\varphi(t)</m> ist eine ganze Function zweiten Grades. Ihre Coefficienten bestimmen sich daraus, dass
+            <md>
+                <mrow>\amp\text{für } t = 0 \amp \amp \frac{du}{d\log t} = \sqrt{\frac{A\alpha}{2\pi}}</mrow>
+                <mrow>\amp\text{für } t = \infty \amp \amp \frac{du}{d\log t} = \sqrt{\frac{B\beta}{2\pi}}</mrow>
+                <mrow>\amp\text{für } t = 1 \amp \amp \frac{du}{d\log(1 - t)} = \sqrt{\frac{C\gamma}{2\pi}}</mrow>
+            </md>
+            sein muss.
+        </p>
+        <p>
+            Danach ergiebt sich
+            <md>
+                \varphi(t) = \frac{A\alpha}{2\pi}(1 - t) + \frac{C\gamma}{2\pi}t - \frac{B\beta}{2\pi}t(1 - t).
+            </md>
+        </p>
+        <p>
+            Je nachdem die Wurzeln der Gleichung <m>\varphi(t) = 0</m> imaginär oder reell sind, hat die Abbildung auf der Kugel einen Verzweigungspunkt im Innern oder zwei Umkehrpunkte der Normalen auf der Begrenzung.
+        </p>
+        <!-- page 323 (PDF 339) -->
+        <p>
+            Die Functionen <m>k_1 = \sqrt{\frac{dv}{d\eta}}</m> und <m>k_2 = \eta\sqrt{\frac{dv}{d\eta}}</m> werden nur für die drei Sectoren unstetig, wenn man <m>\frac{dv}{d\eta} = \varphi(t)</m> nimmt. Und zwar ist die Unstetigkeit von <m>k_1</m> der Art, dass
+            <md>
+                <mrow>\amp\text{für } t = 0 \amp \amp t^{-\frac{1}{2} + \frac{\alpha}{2}} k_1,</mrow>
+                <mrow>\amp\text{für } t = \infty \amp \amp t^{-\frac{3}{2} - \frac{\beta}{2}} k_1,</mrow>
+                <mrow>\amp\text{für } t = 1 \amp \amp (1 - t)^{-\frac{1}{2} + \frac{\gamma}{2}} k_1</mrow>
+            </md>
+            einändrig und verschieden von 0 und <m>\infty</m> wird. <m>k_1</m> und <m>k_2</m> sind particuläre Integrale einer homogenen lineären Differentialgleichung zweiter Ordnung, die sich ergiebt, wenn man <m>\frac{1}{k}\frac{d^2 k}{dv^2}</m> aus seinen Unstetigkeiten als Function von <m>t</m> darstellt und <m>t</m> statt <m>v</m> als unabhängige Variable in <m>\frac{d^2 k}{dv^2}</m> einführt. Hat man das particuläre Integral <m>k_1</m> gefunden, so ergiebt sich <m>k_2</m> aus der Differentialgleichung erster Ordnung
+            <md xml:id="ch17-eq-c">
+                k_1\frac{dk_2}{dt} - k_2\frac{dk_1}{dt} = \varphi(t). \tag{c}
+            </md>
+        </p>
+        <p>
+            Das vollständige Integral der homogenen lineären Differentialgleichung zweiter Ordnung werde mit
+            <md xml:id="ch17-eq-d">
+                k = Q\left\{\begin{matrix} \frac{1}{2} - \frac{\alpha}{2} \amp -\frac{3}{2} - \frac{\beta}{2} \amp \frac{1}{2} - \frac{\gamma}{2} \\ \frac{1}{2} + \frac{\alpha}{2} \amp -\frac{3}{2} + \frac{\beta}{2} \amp \frac{1}{2} + \frac{\gamma}{2} \end{matrix}\ t\right\} \tag{d}
+            </md>
+            bezeichnet. Diese Function genügt wesentlich denselben Bedingungen, die in der Abhandlung über die Gauss'sche Reihe <m>F(\alpha, \beta, \gamma, x)</m> als Definition der <m>P</m>-Function ausgesprochen sind<!-- Original: footnote *) --><fn>Beiträge zur Theorie der durch die Gauss'sche Reihe <m>F(\alpha, \beta, \gamma, x)</m> darstellbaren Functionen. (<xref ref="ch4" text="custom">S. 67</xref> dieser Sammlung.)</fn>. Sie weicht von der <m>P</m>-Function darin ab, dass die Summe der Exponenten <m>-1</m> ist, nicht <m>+1</m> wie bei <m>P</m>.
+        </p>
+        <p>
+            Man kann die Function <m>Q</m> mit Hülfe einer Function <m>P</m> und ihrer ersten Derivirten ausdrücken. Zunächst ist nämlich
+            <md>
+                k = t^{\frac{1}{2} - \frac{\alpha}{2}}(1 - t)^{\frac{1}{2} - \frac{\gamma}{2}}\, Q\left\{\begin{matrix} 0 \amp \frac{-\alpha - \beta - \gamma - 1}{2} \amp 0 \\ \alpha \amp \frac{-\alpha + \beta - \gamma - 1}{2} \amp \gamma \end{matrix}\ t\right\}.
+            </md>
+            <!-- page 324 (PDF 340) -->
+            Setzt man nun
+            <md>
+                \sigma = P\left\{\begin{matrix} 0 \amp \frac{-\alpha - \beta - \gamma + 1}{2} \amp 0 \\ \alpha \amp \frac{-\alpha + \beta - \gamma + 1}{2} \amp \gamma \end{matrix}\ t\right\},
+            </md>
+            so lassen sich die Constanten <m>a, b, c</m> so bestimmen, dass
+            <md xml:id="ch17-eq-e">
+                k = t^{\frac{1}{2} - \frac{\alpha}{2}}(1 - t)^{\frac{1}{2} - \frac{\gamma}{2}}\left((a + bt)\sigma + ct(1 - t)\frac{d\sigma}{dt}\right) \tag{e}
+            </md>
+            wird. In der That hat man nur diesen Ausdruck in die Differentialgleichung <xref ref="ch17-eq-c" text="custom">(c)</xref> einzusetzen und die Differentialgleichung zweiter Ordnung für <m>\sigma</m> zu beachten, um zu der Gleichung zu gelangen
+            <md>
+                <mrow>\varphi(t) \amp = t^{1 - \alpha}(1 - t)^{1 - \gamma}\left(\sigma_1\frac{d\sigma_2}{dt} - \sigma_2\frac{d\sigma_1}{dt}\right) F(t),</mrow>
+                <mrow>F(t) \amp = a(a + c\alpha)(1 - t) + (a + b)(a + b - c\gamma)t</mrow>
+                <mrow>\amp \quad - t(1 - t)\left(b - \frac{\alpha + \beta + \gamma - 1}{2}c\right)\left(b - \frac{\alpha - \beta + \gamma - 1}{2}c\right).</mrow>
+            </md>
+            Vermöge der Eigenschaften der Function <m>\sigma</m> kann man setzen
+            <md>
+                t^{1 - \alpha}(1 - t)^{1 - \gamma}\left(\sigma_1\frac{d\sigma_2}{dt} - \sigma_2\frac{d\sigma_1}{dt}\right) = 1,
+            </md>
+            und folglich muss <m>F(t) = \varphi(t)</m> sein. Hieraus ergeben sich drei Bedingungsgleichungen für <m>a, b, c</m>, die eine sehr einfache Form annehmen, wenn man
+            <md>
+                a + \frac{\alpha}{2}c = p, \quad b - \frac{\alpha + \gamma - 1}{2}c = q, \quad a + b - \frac{\gamma}{2}c = -r
+            </md>
+            setzt. Die Bedingungsgleichungen lauten dann
+            <md>
+                <mrow>pp - \alpha\alpha(p + q + r)^2 \amp = \frac{A\alpha}{2\pi},</mrow>
+                <mrow>qq - \beta\beta(p + q + r)^2 \amp = \frac{B\beta}{2\pi},</mrow>
+                <mrow>rr - \gamma\gamma(p + q + r)^2 \amp = \frac{C\gamma}{2\pi}.</mrow>
+            </md>
+        </p>
+        <p>
+            Mit Hülfe der Function
+            <md>
+                \lambda = P\left\{\begin{matrix} -\frac{\alpha}{2} \amp -\frac{\beta}{2} \amp \frac{1}{2} - \frac{\gamma}{2} \\ \frac{\alpha}{2} \amp \frac{\beta}{2} \amp \frac{1}{2} + \frac{\gamma}{2} \end{matrix}\ t\right\},
+            </md>
+            deren Zweige <m>\lambda_1</m> und <m>\lambda_2</m> der Differentialgleichung genügen
+            <md>
+                \lambda_1\frac{d\lambda_2}{d\log t} - \lambda_2\frac{d\lambda_1}{d\log t} = 1,
+            </md>
+            <!-- page 325 (PDF 341) -->
+            kann man <m>k</m> noch einfacher ausdrücken, nämlich
+            <md xml:id="ch17-eq-f">
+                k = t^{\frac{1}{2}}\left((p + qt)\lambda + ct(1 - t)\frac{d\lambda}{dt}\right). \tag{f}
+            </md>
+        </p>
+        <p>
+            Es würde nicht schwer sein, die einzelnen Zweige der Function <m>k</m> in der Form von bestimmten Integralen herzustellen. Der Weg dazu ist in Art. 7<!-- XREF: ch4, Art. 7 (the paper on the Gauss series, called here "die Abhandlung über die Function P") --> der Abhandlung über die Function <m>P</m> vorgezeichnet.
+        </p>
+        <p>
+            In dem besondern Falle, dass die drei begrenzenden geraden Linien den Coordinatenaxen parallel laufen, ist <m>\alpha = \beta = \gamma = \frac{1}{2}</m>. Dann erhält man
+            <md>
+                \lambda = P\left(\begin{matrix} -\frac{1}{4} \amp -\frac{1}{4} \amp \frac{1}{4} \\ \frac{1}{4} \amp \frac{1}{4} \amp \frac{3}{4} \end{matrix}\ t\right) = \left(\frac{t - 1}{t}\right)^{\frac{1}{4}} P\left(\begin{matrix} 0 \amp -\frac{1}{4} \amp 0 \\ \frac{1}{2} \amp \frac{1}{4} \amp \frac{1}{2} \end{matrix}\ t\right).
+            </md>
+            Der Zweig <m>\lambda_1</m> dieser Function ist
+            <md>
+                = \left(\frac{t - 1}{t}\right)^{\frac{1}{4}}\sqrt{t^{\frac{1}{2}} + (t - 1)^{\frac{1}{2}}}\ \text{const.},
+            </md>
+            und daraus ergiebt sich
+            <md>
+                <mrow>k_1 \amp = \sqrt{2}\, t^{\frac{1}{4}}(t - 1)^{\frac{1}{4}}\sqrt{t^{\frac{1}{2}} + (t - 1)^{\frac{1}{2}}}\left\{p + qt - \frac{c}{4} - \frac{c}{4}\sqrt{t(t - 1)}\right\},</mrow>
+                <mrow>k_2 \amp = -\sqrt{2}\, t^{\frac{1}{4}}(t - 1)^{\frac{1}{4}}\sqrt{t^{\frac{1}{2}} - (t - 1)^{\frac{1}{2}}}\left\{p + qt - \frac{c}{4} + \frac{c}{4}\sqrt{t(t - 1)}\right\}.</mrow>
+            </md>
+            Mit Hülfe dieser beiden Functionen lassen sich <m>dX, dY, dZ</m> folgendermassen ausdrücken
+            <md>
+                <mrow>dX \amp = -ik_1 k_2\frac{dt}{t^2(1 - t)^2},</mrow>
+                <mrow>dY \amp = -\frac{i}{2}(k_2^2 - k_1^2)\frac{dt}{t^2(1 - t)^2},</mrow>
+                <mrow>dZ \amp = -\frac{1}{2}(k_2^2 + k_1^2)\frac{dt}{t^2(1 - t)^2}.</mrow>
+            </md>
+            <md>
+                <mrow>iX \amp = (p + q - r)^2\sqrt{\frac{t}{t - 1}} + (-p + q + r)^2\sqrt{\frac{t - 1}{t}} \notag</mrow>
+                <mrow>\amp \quad + \frac{1}{2}(p + 3q + r)(p - q + r)\log\frac{t^{\frac{1}{2}} + (t - 1)^{\frac{1}{2}}}{t^{\frac{1}{2}} - (t - 1)^{\frac{1}{2}}}, \notag</mrow>
+                <mrow xml:id="ch17-eq-g">iY \amp = -(p - q + r)^2 t^{\frac{1}{2}} - (-p + q + r)^2 t^{-\frac{1}{2}} \tag{g}</mrow>
+                <mrow>\amp \quad - \frac{1}{2}(p + q + 3r)(p + q - r)\log\frac{1 + t^{\frac{1}{2}}}{1 - t^{\frac{1}{2}}}, \notag</mrow>
+                <mrow>iZ \amp = (p - q + r)^2(1 - t)^{\frac{1}{2}} + (p + q - r)^2(1 - t)^{-\frac{1}{2}} \notag</mrow>
+                <mrow>\amp \quad + \frac{1}{2}(3p + q + r)(-p + q + r)\log\frac{1 + \sqrt{1 - t}}{1 - \sqrt{1 - t}}. \notag</mrow>
+            </md>
+            <!-- page 326 (PDF 342) -->
+            Wenn <m>p, q, r</m> reell sind, so geben die doppelten Coefficienten von <m>i</m> in den drei Grössen rechts die rechtwinkligen Coordinaten eines Punktes der Fläche.
+        </p>
+    </section>
+
+    <!-- Original: 18. -->
+    <section xml:id="ch17-art-18">
+        <title/>
+        <p>
+            Die Begrenzung bestehe aus vier sich schneidenden geraden Linien, die man erhält, wenn von den Kanten eines beliebigen Tetraeders zwei nicht zusammenstossende weggelassen werden. Die Abbildung auf der Kugeloberfläche ist ein sphärisches Viereck, dessen Winkel <m>\alpha\pi, \beta\pi, \gamma\pi, \delta\pi</m> sein mögen. Es ergiebt sich
+            <md>
+                du = \frac{C\, dt}{\sqrt{(t - a)(t - b)(t - c)(t - d)}} = \frac{C\, dt}{\sqrt{\Delta(t)}},
+            </md>
+            wenn die reellen Werthe <m>t = a, b, c, d</m> die Punkte der <m>t</m>-Ebene bezeichnen, in welchen sich die Eckpunkte des Vierecks abbilden.
+        </p>
+        <p>
+            Soll die in <xref ref="ch17-art-14" text="custom">§. 14</xref> entwickelte Methode zur Bestimmung von <m>\eta</m> angewandt werden, so hat man hier speciell <m>\varphi(t) = 1</m>, <m>\chi(t) = \Delta(t)</m>, folglich <m>v = \frac{u}{C}</m> und
+            <md>
+                k_1 = \sqrt{\frac{dv}{d\eta}}, \quad k_2 = \eta\sqrt{\frac{dv}{d\eta}}.
+            </md>
+            Die Functionen <m>k_1</m> und <m>k_2</m> genügen der Differentialgleichung
+            <md>
+                k_1\frac{dk_2}{dv} - k_2\frac{dk_1}{dv} = 1
+            </md>
+            und sind particuläre Integrale der Differentialgleichung zweiter Ordnung
+            <md>
+                <mrow>\frac{4}{k}\frac{d^2 k}{dv^2} \amp = \frac{(\alpha\alpha - \frac{1}{4})\,\Delta'(a)}{t - a} + \frac{(\beta\beta - \frac{1}{4})\,\Delta'(b)}{t - b}</mrow>
+                <mrow>\amp \quad + \frac{(\gamma\gamma - \frac{1}{4})\,\Delta'(c)}{t - c} + \frac{(\delta\delta - \frac{1}{4})\,\Delta'(d)}{t - d} + h.</mrow>
+            </md>
+            Die Function <m>F(t)</m> des <xref ref="ch17-art-14" text="custom">§. 14</xref> ist hier vom zweiten Grade, aber die Coefficienten von <m>t^2</m> und von <m>t</m> sind gleich Null, also <m>h</m> eine Constante. In der letzten Gleichung hat man auf der linken Seite <m>t</m> als unabhängige Variable einzuführen und erhält
+            <md>
+                <mrow xml:id="ch17-eq-h">\amp \frac{4}{k}\left(\Delta(t)\frac{d^2 k}{dt^2} + \frac{1}{2}\Delta'(t)\frac{dk}{dt}\right) \tag{h}</mrow>
+                <mrow>\amp = \frac{(\alpha\alpha - \frac{1}{4})\,\Delta'(a)}{t - a} + \frac{(\beta\beta - \frac{1}{4})\,\Delta'(b)}{t - b} + \frac{(\gamma\gamma - \frac{1}{4})\,\Delta'(c)}{t - c} + \frac{(\delta\delta - \frac{1}{4})\,\Delta'(d)}{t - d} + h \notag</mrow>
+            </md>
+            als die Differentialgleichung zweiter Ordnung, welcher <m>k</m> Genüge leisten muss.
+        </p>
+        <p>
+            Sind <m>x, y, z</m> als Functionen von <m>t</m> wirklich ausgedrückt, so treten in der Lösung noch 16 unbestimmte reelle Constanten auf, nämlich die vier Grössen <m>a, b, c, d</m>, von denen wie oben drei beliebig angenommen werden können, die vier Grössen <m>\alpha, \beta, \gamma, \delta</m>, die Grösse <m>h</m>,
+            <!-- page 327 (PDF 343) -->
+            ferner 6 reelle Constanten in dem Ausdrucke für <m>\eta</m>, ein constanter Factor in <m>du</m> und je eine additive Constante in <m>x, y, z</m>. Zur Bestimmung dieser 16 Grössen sind 16 Bedingungsgleichungen vorhanden, nämlich 4 Gleichungen, welche ausdrücken, dass die vier Begrenzungslinien in der Ebene der <m>\eta</m> sich auf der Kugel in grössten Kreisen abbilden, und 12 Gleichungen, welche aussagen, dass <m>x, y, z</m> in den 4 Eckpunkten gegebene Werthe haben.
+        </p>
+        <p>
+            In dem speciellen Falle eines regulären Tetraeders ist die Abbildung auf der Kugel ein regelmässiges Viereck, in welchem jeder Winkel <m>= \frac{2}{3}\pi</m>. Die Diagonalen halbiren sich und stehen rechtwinklig auf einander. Die den Eckpunkten diametral gegenüberliegenden Punkte der Kugeloberfläche sind die Ecken eines congruenten Vierecks. Zwischen beiden liegen vier dem ursprünglichen ebenfalls congruente Vierecke, die je zwei Eckpunkte mit dem ursprünglichen, zwei mit dem gegenüberliegenden gemein haben. Diese sechs Vierecke füllen die Kugeloberfläche einfach aus. Es wird also <m>\frac{du}{d\log\eta}</m> eine algebraische Function von <m>\eta</m> sein.
+        </p>
+        <p>
+            Man kann die gesuchte Minimalfläche über ihre ursprüngliche Begrenzung dadurch stetig fortsetzen, dass man sie um jede ihrer Grenzlinien als Drehungsaxe um <m>180^{\circ}</m> dreht. Längs einer solchen Grenzlinie haben dann die ursprüngliche Fläche und die Fortsetzung gemeinschaftliche Normalen. Wiederholt man die Construction an den neuen Flächentheilen, so lässt sich die ursprüngliche Fläche beliebig weit fortsetzen. Welche Fortsetzung man aber auch betrachte, immer bildet sie sich auf der Kugel in einem der sechs congruenten Vierecke ab. Und zwar haben die Abbildungen von zwei Flächentheilen eine Seite gemein oder sie liegen einander gegenüber, je nachdem die Flächentheile selbst in einer Grenzlinie an einander stossen oder an gegenüberliegenden Grenzlinien eines mittleren Flächentheils gelegen sind. In dem letzteren Falle können die betreffenden Flächentheile durch parallele Verschiebung zur Deckung gebracht werden. Daher muss <m>\left(\frac{du}{d\log\eta}\right)^2</m> unverändert bleiben, wenn <m>\eta</m> mit <m>-\frac{1}{\eta}</m> vertauscht wird.
+        </p>
+        <p>
+            Legt man den Pol <m>(\eta = 0)</m> in den Mittelpunkt eines Vierecks, den Anfangsmeridian durch die Mitte einer Seite, so ist für die Eckpunkte dieses Vierecks
+            <md>
+                \eta = \operatorname{tg}\frac{c}{2} e^{\pm\frac{\pi i}{4}}, \quad \operatorname{tg}\frac{c}{2} c^{\pm\frac{3\pi i}{4}}<!-- As printed: the base of the second exponential is "c" (no eye, checked at 600 dpi); "e" is meant, as in the first. -->
+            </md>
+            und
+            <md>
+                \operatorname{tg}\frac{c}{2} = \frac{\sqrt{3} - 1}{\sqrt{2}}.
+            </md>
+            <!-- page 328 (PDF 344) -->
+            Punkte, denen entgegengesetzte Werthe von <m>\eta</m> angehören, haben dieselbe <m>x</m>-Coordinate. Es muss also <m>\left(\frac{du}{d\log\eta}\right)^2</m> bei der Vertauschung von <m>\eta</m> mit <m>-\eta</m> unverändert bleiben. Hiernach erhält man
+            <md>
+                \left(\frac{du}{d\log\eta}\right)^2 = \frac{C_1}{\sqrt{\eta^4 + \eta^{-4} + 14}}.
+            </md>
+        </p>
+        <p>
+            Die Constante <m>C_1</m> muss reell sein, damit <m>du^2</m> in der Begrenzung reelle Werthe besitze.
+        </p>
+        <p>
+            Zu demselben Resultate gelangt man auf dem folgenden Wege. Die Substitution
+            <md>
+                \left\{\frac{\eta^2 + \eta^{-2} - 2\sqrt{3}\, i}{\eta^2 + \eta^{-2} + 2\sqrt{3}\, i}\right\}^3 = \left(\frac{t^2 - 1}{t^2 + 1}\right)^2
+            </md>
+            liefert auf der <m>t</m>-Ebene eine Abbildung, die von einer geschlossenen überall stetig gekrümmten Linie begrenzt wird. Die Rechnung zeigt, dass <m>d\log t</m> in der Begrenzung rein imaginär ist. Folglich ist die Abbildung der Begrenzung in der <m>t</m>-Ebene ein Kreis um den Mittelpunkt <m>t = 0</m>. Der Radius dieses Kreises ist <m>= 1</m>. Den Eckpunkten
+            <md>
+                \eta = \pm\operatorname{tg}\frac{c}{2} e^{\frac{\pi i}{4}}
+            </md>
+            entspricht <m>t = \pm 1</m>, den Eckpunkten
+            <md>
+                \eta = \pm\operatorname{tg}\frac{c}{2} e^{\frac{-\pi i}{4}}
+            </md>
+            entspricht <m>t = \pm i</m>. Geht man an irgend einer dieser vier Stellen durch das Innere der Minimalfläche von einer Grenzlinie zur folgenden, so ändert sich dabei der Arcus von <m>dt</m> um <m>\pi</m>. Daher kann man, wie in <xref ref="ch17-art-13" text="custom">§. 13</xref>, auch hier setzen
+            <md>
+                \frac{du}{dt} = \frac{C_2}{\sqrt{(t^2 - 1)(t^2 + 1)}},
+            </md>
+            und es muss <m>C_2^2</m> rein imaginär sein, damit <m>du^2</m> in der Begrenzung reell ausfalle. Es findet sich <m>C_1 = 3\sqrt{3}\, C_2^2\, i</m>.
+        </p>
+        <p>
+            Dieser Ausdruck stimmt mit dem vorher aufgestellten für <m>\left(\frac{du}{d\log\eta}\right)^2</m><!-- no full stop after the formula on the page --> Zur weitern Vereinfachung nehme man
+            <md>
+                \left(\frac{t^2 - 1}{t^2 + 1}\right)^2 = \omega^3, \quad \eta^2 + \eta^{-2} = 2\lambda
+            </md>
+            und beachte, dass
+            <md>
+                \left(\frac{du}{d\log\eta}\right)^2 d\log\eta = \left(\frac{du}{d\lambda}\right)^2\frac{d\lambda}{d\log\eta}\, d\lambda.
+            </md>
+            Dann ergiebt eine sehr einfache Rechnung
+            <!-- page 329 (PDF 345) -->
+            <md>
+                <mrow>X \amp = -i\int \left(\frac{du}{d\log\eta}\right)^2 d\log\eta = C\int \frac{d\omega}{\sqrt{\omega(1 - \varrho\omega)(1 - \varrho^2\omega)}}, \notag</mrow>
+                <mrow xml:id="ch17-eq-i">Y \amp = -\frac{i}{2}\int \left(\frac{du}{d\log\eta}\right)^2\left(\eta - \frac{1}{\eta}\right) d\log\eta = C\varrho^2\int \frac{d\omega}{\sqrt{\omega(1 - \omega)(1 - \varrho^2\omega)}}, \tag{i}</mrow>
+                <mrow>Z \amp = -\frac{1}{2}\int \left(\frac{du}{d\log\eta}\right)^2\left(\eta + \frac{1}{\eta}\right) d\log\eta = C\varrho\int \frac{d\omega}{\sqrt{\omega(1 - \omega)(1 - \varrho\omega)}}, \notag</mrow>
+            </md>
+            wenn <m>\varrho = -\frac{1}{2}(1 - i\sqrt{3})</m> eine dritte Wurzel der Einheit bezeichnet. Die reelle Constante <m>C = \frac{1}{8}C_1</m> bestimmt sich aus der gegebenen Länge der Tetraederkanten.
+        </p>
+    </section>
+
+    <!-- Original: 19. -->
+    <section xml:id="ch17-art-19">
+        <title/>
+        <p>
+            Endlich soll noch die Aufgabe der Minimalfläche für den Fall behandelt werden, dass die Begrenzung aus zwei beliebigen Kreisen besteht, die in parallelen Ebenen liegen. Dann kennt man die Richtung der Normalen in der Begrenzung nicht. Daher lässt sich diese auch nicht auf der Kugel abbilden. Man gelangt aber zur Lösung der Aufgabe durch die Annahme, dass alle zu den Ebenen der Grenzkreise parallel gelegten ebenen Schnitte Kreise seien. Und es wird sich zeigen, dass unter dieser Annahme der Minimalbedingung Genüge geleistet werden kann.
+        </p>
+        <p>
+            Legt man die <m>x</m>-Axe rechtwinklig gegen die Ebenen der Grenzkreise, so ist die Gleichung der Schnittcurve in einer parallelen Ebene
+            <md xml:id="ch17-eq-k">
+                F = y^2 + z^2 + 2\alpha y + 2\beta z + \gamma = 0, \tag{k}
+            </md>
+            und <m>\alpha, \beta, \gamma</m> sind als Functionen von <m>x</m> zu bestimmen. Zur Abkürzung werde
+            <md>
+                \sqrt{\left(\frac{\partial F}{\partial x}\right)^2 + \left(\frac{\partial F}{\partial y}\right)^2 + \left(\frac{\partial F}{\partial z}\right)^2} = \frac{1}{n}
+            </md>
+            gesetzt, so dass
+            <md>
+                \cos r = n\frac{\partial F}{\partial x}, \quad \sin r\cos\varphi = n\frac{\partial F}{\partial y}, \quad \sin r\sin\varphi = n\frac{\partial F}{\partial z}
+            </md>
+            ist. Dann lässt sich die Bedingung des Minimum in die Form bringen
+            <md>
+                \frac{\partial\left(n\frac{\partial F}{\partial x}\right)}{\partial x} + \frac{\partial\left(n\frac{\partial F}{\partial y}\right)}{\partial y} + \frac{\partial\left(n\frac{\partial F}{\partial z}\right)}{\partial z} = 0
+            </md>
+            oder nach Ausführung der Differentiation
+            <md>
+                <mrow>\amp 4\frac{\partial^2 F}{\partial x^2}(F + \alpha^2 + \beta^2 - \gamma) + 4\frac{\partial F}{\partial x}\frac{\partial F}{\partial x} - 4\frac{\partial F}{\partial x}\frac{\partial}{\partial x}(F + \alpha^2 + \beta^2 - \gamma)</mrow>
+                <mrow>\amp \qquad + 4 \cdot 2(F + \alpha^2 + \beta^2 - \gamma) = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Schreibt man <m>\alpha^2 + \beta^2 - \gamma = -q</m> und beachtet, dass <m>F = 0</m> ist, so geht die letzte Gleichung über in
+            <!-- page 330 (PDF 346) -->
+            <md xml:id="ch17-eq-l">
+                q\frac{\partial^2 F}{\partial x^2} - \frac{\partial F}{\partial x}\frac{\partial q}{\partial x} + 2q = 0 \tag{l}
+            </md>
+            und giebt nach einmaliger Integration
+            <md>
+                \frac{1}{q}\frac{\partial F}{\partial x} + 2\int \frac{dx}{q} + \text{const.} = 0.
+            </md>
+            Die Integrationsconstante ist von <m>x</m> unabhängig. Nimmt man andererseits <m>\int \frac{dx}{q}</m> unabhängig von <m>y</m> und <m>z</m>, so muss die Integrationsconstante eine lineäre Function von <m>y</m> und <m>z</m> sein, weil <m>\frac{1}{q}\frac{\partial F}{\partial x}</m> eine solche ist. Man hat also
+            <md>
+                \frac{1}{q}\frac{\partial F}{\partial x} + 2\int \frac{dx}{q} + 2ay + 2bz + \text{const.} = 0.
+            </md>
+            Vergleicht man damit das Resultat der directen Differentiation von <m>F</m>, nämlich
+            <md>
+                \frac{\partial F}{\partial x} = 2y\frac{d\alpha}{dx} + 2z\frac{d\beta}{dx} + \frac{d\gamma}{dx},
+            </md>
+            so ergiebt sich
+            <md>
+                \frac{d\alpha}{dx} = -aq, \quad \frac{d\beta}{dx} = -bq
+            </md>
+            und wenn man <m>\int q\, dx = m</m> setzt:
+            <md>
+                \alpha = -am + d, \quad \beta = -bm + e.
+            </md>
+            Hiernach hat man
+            <md>
+                <mrow>\frac{\partial F}{\partial x} \amp = -2aqy - 2bqz + \frac{d\gamma}{dx},</mrow>
+                <mrow>\frac{\partial^2 F}{\partial x^2} \amp = -2ay\frac{dq}{dx} - 2bz\frac{dq}{dx} + \frac{d^2\gamma}{dx^2},</mrow>
+            </md>
+            und diese Ausdrücke sind in die Gleichung <xref ref="ch17-eq-l" text="custom">(l)</xref> einzuführen. Nach gehöriger Hebung erhält man
+            <md>
+                q\frac{d^2\gamma}{dx^2} - \frac{dq}{dx}\frac{d\gamma}{dx} + 2q = 0,
+            </md>
+            eine Gleichung, die sich weiter vereinfacht, wenn man beachtet, dass
+            <md>
+                <mrow>\gamma = q + \alpha^2 + \beta^2 \amp = q + f(m) = \frac{dm}{dx} + f(m),</mrow>
+                <mrow>f(m) \amp = (a^2 + b^2)m^2 - 2(ad + be)m + d^2 + e^2.</mrow>
+            </md>
+        </p>
+        <p>
+            Nimmt man hieraus <m>\frac{d\gamma}{dx}</m> und <m>\frac{d^2\gamma}{dx^2}</m>, so geht die Differentialgleichung, welche die Bedingung des Minimum ausdrückt, über in folgende:
+            <md xml:id="ch17-eq-m">
+                q\frac{d^2 q}{dx^2} - \left(\frac{dq}{dx}\right)^2 + 2q + 2(a^2 + b^2)q^3 = 0. \tag{m}
+            </md>
+        </p>
+        <p>
+            Zur Ausführung der Integration setze man <m>\frac{dq}{dx} = p</m> und betrachte
+            <!-- page 331 (PDF 347) -->
+            <m>q</m> als unabhängige Variable. Dadurch erhält man für <m>p^2</m> als Function von <m>q</m> eine lineäre Differentialgleichung erster Ordnung, nämlich
+            <md>
+                \frac{1}{2}q\frac{d(p^2)}{dq} - p^2 + 2q + 2(a^2 + b^2)q^3 = 0
+            </md>
+            oder
+            <md>
+                \frac{q^2\, d(p^2) - p^2\, d(q^2)}{q^4} = -\left(\frac{4}{q^2} + 4(a^2 + b^2)\right) dq.
+            </md>
+            Das Integral lautet
+            <md xml:id="ch17-eq-n">
+                \frac{p^2}{q^2} = \frac{4}{q} - 4(a^2 + b^2)q + 8c. \tag{n}
+            </md>
+            Darin ist für <m>p</m> wieder <m>\frac{dq}{dx}</m> zu setzen, wodurch man erhält
+            <md>
+                <mrow>dx \amp = \frac{dq}{2\sqrt{q + 2cq^2 - (a^2 + b^2)q^3}},</mrow>
+                <mrow>dm \amp = \frac{q\, dq}{2\sqrt{q + 2cq^2 - (a^2 + b^2)q^3}}.</mrow>
+            </md>
+            Also ergiebt sich
+            <md>
+                <mrow>x \amp = \int \frac{dq}{2\sqrt{q + 2cq^2 - (a^2 + b^2)q^3}}, \notag</mrow>
+                <mrow xml:id="ch17-eq-o">m \amp = \int \frac{q\, dq}{2\sqrt{q + 2cq^2 - (a^2 + b^2)q^3}}, \tag{o}</mrow>
+                <mrow>y \amp = am - d + \sqrt{-q}\cos\psi, \notag</mrow>
+                <mrow>z \amp = bm - e + \sqrt{-q}\sin\psi. \notag</mrow>
+            </md>
+            Man hat demnach <m>x, y, z</m> als Functionen von zwei reellen Variabeln <m>q</m> und <m>\psi</m> ausgedrückt. Die Ausdrücke sind, abgesehen von algebraischen Gliedern, elliptische Integrale mit der obern Grenze <m>q</m>. Nach der oben entwickelten allgemeinen Methode hätte man <m>x, y, z</m> erhalten als Summen von zwei conjugirten Functionen zweier conjugirter complexer Variabeln. Danach liegt die Vermuthung nahe, dass diese complexen Ausdrücke mit Hülfe der Additionstheoreme der elliptischen Functionen sich je in einen einzigen Integralausdruck mit der Variabeln <m>q</m> zusammenziehen lassen.
+        </p>
+        <p>
+            Und dies ist leicht zu bestätigen. Man hat nämlich aus den Formeln für die Richtungscoordinaten <m>r</m> und <m>\varphi</m> der Normalen
+            <md>
+                \frac{\eta}{\eta'} = e^{2\varphi i} = \frac{\frac{\partial F}{\partial y} + \frac{\partial F}{\partial z}i}{\frac{\partial F}{\partial y} - \frac{\partial F}{\partial z}i} = \frac{y + zi + \alpha + \beta i}{y - zi + \alpha - \beta i} = e^{2\psi i}.
+            </md>
+            Verbindet man damit die Definitionsgleichung von <m>q</m>, nämlich:
+            <md>
+                (y + zi + \alpha + \beta i)(y - zi + \alpha - \beta i) = -q,
+            </md>
+            so ergiebt sich
+            <!-- page 332 (PDF 348) -->
+            <md>
+                <mrow>(y + zi) + (\alpha + \beta i) \amp = (-q)^{\frac{1}{2}}\eta^{\frac{1}{2}}\eta'^{-\frac{1}{2}},</mrow>
+                <mrow>(y - zi) + (\alpha - \beta i) \amp = (-q)^{\frac{1}{2}}\eta^{-\frac{1}{2}}\eta'^{\frac{1}{2}}.<!-- The exponent of (-q) shows only "1"; the bar and the 2 of the fraction look broken off (the 1 stands at numerator height). Read as 1/2, as in the line above; for the reviewer. --></mrow>
+            </md>
+            Ferner hat man
+            <md>
+                \operatorname{cotg} r = \frac{\frac{\partial F}{\partial x}}{\sqrt{\left(\frac{\partial F}{\partial y}\right)^2 + \left(\frac{\partial F}{\partial z}\right)^2}} = \frac{1}{2\sqrt{-q}}\{p - 2aq(y + \alpha) - 2bq(z + \beta)\}
+            </md>
+            oder
+            <md>
+                \frac{1}{\sqrt{\eta\eta'}} - \sqrt{\eta\eta'} = \frac{\cos\frac{r^2}{2} - \sin\frac{r^2}{2}}{\sin\frac{r}{2}\cos\frac{r}{2}} = \frac{1}{\sqrt{-q}}\{p - 2aq(y + \alpha) - 2bq(z + \beta)\}.
+            </md>
+            Auf der rechten Seite sind für <m>y + \alpha</m> und <m>z + \beta</m> die eben gefundenen Ausdrücke in <m>\eta</m> und <m>\eta'</m> einzuführen. Dadurch geht die Gleichung über in folgende:
+            <md>
+                <mrow>\frac{p}{q} \amp = (-q)^{\frac{1}{2}}\left[(a + bi)\left(\frac{\eta'}{\eta}\right)^{\frac{1}{2}} + (a - bi)\left(\frac{\eta}{\eta'}\right)^{\frac{1}{2}}\right]</mrow>
+                <mrow>\amp \quad + (-q)^{-\frac{1}{2}}\left(\sqrt{\eta\eta'} - \frac{1}{\sqrt{\eta\eta'}}\right).</mrow>
+            </md>
+            Quadrirt man beide Seiten dieser Gleichung und setzt für <m>\frac{p^2}{q^2}</m> seinen Werth aus <xref ref="ch17-eq-n" text="custom">(n)</xref>, so ergiebt sich nach gehöriger Reduction
+            <md>
+                <mrow xml:id="ch17-eq-p">\amp (-q)\left[(a + bi)\left(\frac{\eta'}{\eta}\right)^{\frac{1}{2}} - (a - bi)\left(\frac{\eta}{\eta'}\right)^{\frac{1}{2}}\right]^2 + \frac{1}{(-q)}\left[\sqrt{\eta\eta'} + \frac{1}{\sqrt{\eta\eta'}}\right]^2 \tag{p}</mrow>
+                <mrow>\amp = 8c - 2(a + bi)\left(\eta' - \frac{1}{\eta}\right) - 2(a - bi)\left(\eta - \frac{1}{\eta'}\right). \notag</mrow>
+            </md>
+        </p>
+        <p>
+            Die so gefundene Gleichung, welche den Zusammenhang von <m>q, \eta, \eta'</m> angiebt, kann man als Integral einer Differentialgleichung für <m>\eta</m> und <m>\eta'</m> ansehen und <m>q</m> als Integrationsconstante auffassen. Die Differentialgleichung ergiebt sich durch unmittelbare Differentiation in folgender Form
+            <md>
+                <mrow>0 = \frac{d\eta}{\eta}\Bigg[\amp\frac{1}{\sqrt{-q}}\left(\sqrt{\eta\eta'} + \frac{1}{\sqrt{\eta\eta'}}\right)</mrow>
+                <mrow>\amp \qquad - \sqrt{-q}\left((a + bi)\left(\frac{\eta'}{\eta}\right)^{\frac{1}{2}} - (a - bi)\left(\frac{\eta}{\eta'}\right)^{\frac{1}{2}}\right)\Bigg]</mrow>
+                <mrow>+ \frac{d\eta'}{\eta'}\Bigg[\amp\frac{1}{\sqrt{-q}}\left(\sqrt{\eta\eta'} + \frac{1}{\sqrt{\eta\eta'}}\right)</mrow>
+                <mrow>\amp \qquad + \sqrt{-q}\left((a + bi)\left(\frac{\eta'}{\eta}\right)^{\frac{1}{2}} - (a - bi)\left(\frac{\eta}{\eta'}\right)^{\frac{1}{2}}\right)\Bigg].</mrow>
+            </md>
+            Mit Hülfe der primitiven Gleichung <xref ref="ch17-eq-p" text="custom">(p)</xref> lassen sich aber die Factoren von <m>\frac{d\eta}{\eta}</m> und <m>\frac{d\eta'}{\eta'}</m> anders ausdrücken. Man braucht nur die linke Seite
+            <!-- page 333 (PDF 349) -->
+            von <xref ref="ch17-eq-p" text="custom">(p)</xref> in zweifacher Weise zu einem vollständigen Quadrat zu ergänzen, indem man das fehlende doppelte Product das eine mal positiv, das andere mal negativ hinzufügt. Dadurch erhält man
+            <md>
+                <mrow>\amp \frac{1}{\sqrt{-q}}\left(\sqrt{\eta\eta'} + \frac{1}{\sqrt{\eta\eta'}}\right) + \sqrt{-q}\left((a + bi)\sqrt{\frac{\eta'}{\eta}} - (a - bi)\sqrt{\frac{\eta}{\eta'}}\right)</mrow>
+                <mrow>\amp \qquad = \pm 2\sqrt{\left[2c + (a + bi)\frac{1}{\eta} - (a - bi)\eta\right]},</mrow>
+                <mrow>\amp \frac{1}{\sqrt{-q}}\left(\sqrt{\eta\eta'} + \frac{1}{\sqrt{\eta\eta'}}\right) - \sqrt{-q}\left((a + bi)\sqrt{\frac{\eta'}{\eta}} - (a - bi)\sqrt{\frac{\eta}{\eta'}}\right)</mrow>
+                <mrow>\amp \qquad = \pm 2\sqrt{\left[2c + (a - bi)\frac{1}{\eta'} - (a + bi)\eta'\right]}.</mrow>
+            </md>
+            Nimmt man die Quadratwurzeln mit gleichen Vorzeichen, so geht die Differentialgleichung über in
+            <md>
+                <mrow xml:id="ch17-eq-q">0 \amp = \frac{d\eta}{2\eta\sqrt{2c + (a + bi)\frac{1}{\eta} - (a - bi)\eta}} \tag{q}</mrow>
+                <mrow>\amp \quad + \frac{d\eta'}{2\eta'\sqrt{2c + (a - bi)\frac{1}{\eta'} - (a + bi)\eta'}}. \notag</mrow>
+            </md>
+            Ihr Integral in algebraischer Form ist in der Gleichung <xref ref="ch17-eq-p" text="custom">(p)</xref> ausgesprochen oder, was auf dasselbe hinauskommt, in den beiden Gleichungen
+            <md>
+                <mrow>\frac{1}{\sqrt{-q}}(1 + \eta\eta') \amp = \sqrt{\eta'[(a + bi) + 2c\eta - (a - bi)\eta^2]} \notag</mrow>
+                <mrow xml:id="ch17-eq-r">\amp \quad + \sqrt{\eta[(a - bi) + 2c\eta' - (a + bi)\eta'^2]}, \tag{r}</mrow>
+                <mrow>\sqrt{-q}\big((a + bi)\eta' - (a - bi)\eta\big) \amp = \sqrt{\eta'[(a + bi) + 2c\eta - (a - bi)\eta^2]}<!-- the closing bracket "]" is broken on the page and shows as a bar --> \notag</mrow>
+                <mrow>\amp \quad - \sqrt{\eta[(a - bi) + 2c\eta' - (a + bi)\eta'^2]}. \notag</mrow>
+            </md>
+            In transcendenter Form lautet das Integral
+            <md>
+                <mrow xml:id="ch17-eq-s">\text{const.} \amp = \int \frac{d\eta}{2\sqrt{\eta[(a + bi) + 2c\eta - (a - bi)\eta^2]}} \tag{s}</mrow>
+                <mrow>\amp \quad + \int \frac{d\eta'}{2\sqrt{\eta'[(a - bi) + 2c\eta' - (a + bi)\eta'^2]}}, \notag</mrow>
+            </md>
+            und die Integrationsconstante lässt sich ausdrücken
+            <md>
+                \text{const.} = \int \frac{dq}{2\sqrt{q[1 + 2cq - (a^2 + b^2)q^2]}},
+            </md>
+            was aus der Gleichung <xref ref="ch17-eq-r" text="custom">(r)</xref> leicht hervorgeht, wenn man <m>\eta</m> oder <m>\eta'</m> constant und zwar <m>= 0</m> nimmt. Man erkennt darin das Additionstheorem der elliptischen Integrale erster Gattung.
+        </p>
+    </section>
+    <!-- Original: a short rule ends the paper; the editors' Anmerkungen follow on a new page. -->
+    <!-- page 334 (PDF 350) -->
+    <!-- Original: Anmerkungen. (spaced heading, small type throughout) -->
+    <section xml:id="ch17-anmerkungen">
+        <title>Anmerkungen</title>
+        <p>
+            Die erste Ausgabe der Abhandlung über Flächen kleinsten Inhalts durch Hattendorff in den <pubtitle>Abhandlungen der Gesellschaft der Wissenschaften zu Göttingen</pubtitle> vom Jahre 1867 war eingeleitet durch eine historische Betrachtung, die bereits in der ersten Auflage dieser Gesammtausgabe als nicht von Riemann herrührend in Uebereinstimmung mit dem leider früh verstorbenen Hattendorff unterdrückt wurde. Sie ist auch in der zweiten Auflage nicht mit aufgenommen. Zu erwähnen ist aber, dass ungefähr gleichzeitig mit Riemann Weierstrass Untersuchungen über die Flächen vom kleinsten Inhalt angestellt hat, deren Resultate in den <pubtitle>Monatsberichten der Berliner Akademie</pubtitle> vom October und December 1866 zuerst veröffentlicht sind. Die Weierstrass'schen Arbeiten haben den Anstoss gegeben zu den weitergehenden Untersuchungen von H. A. Schwarz, von denen die erste Mittheilung im <pubtitle>Monatsberichte der Berliner Akademie</pubtitle> vom April 1865 gemacht ist. Die ausführliche Veröffentlichung der gekrönten Preisschrift <q><pubtitle>Bestimmung einer speciellen Minimalfläche</pubtitle></q> erschien im Jahre 1871. Darin ist neben Anderem das in <xref ref="ch17-art-18" text="custom">Art. 18</xref> der Riemann'schen Abhandlung behandelte Problem der durch ein regelmässiges räumliches Viereck begrenzten Minimalfläche bis zur wirklichen Aufstellung einer Gleichung zwischen den Coordinaten <m>x, y, z</m> der Fläche durchgeführt. Zu erwähnen ist noch die an Riemann direct anknüpfende, im Jahre 1867 von der philosophischen Facultät zu Göttingen gekrönte Preisschrift von Arthur Schondorff <q><pubtitle>Ueber die Minimalfläche, deren Begrenzung von einem doppelt-gleichschenkligen räumlichen Viereck gebildet wird</pubtitle></q>.<!-- "doppelt-" / "gleichschenkligen" is split at a line end; the hyphen is kept, since the word occurs only here. -->
+        </p>
+        <p>
+            Die Riemann'sche Abhandlung ist hier, mit wenigen nothwendigen Aenderungen, in der letzten Hattendorff'schen Bearbeitung abgedruckt. Einige Erläuterungen und Zusätze gebe ich in den nachstehenden Anmerkungen, wobei ich Mittheilungen und Winke von H. A. Schwarz mit Dank benutzt habe.
+        </p>
+
+        <!-- Original: (1) -->
+        <paragraphs xml:id="ch17-anm-1">
+            <title>(1)</title>
+            <p>
+                (Zu <xref ref="ch17-art-6" text="custom">Seite 307</xref>.) Es ist hierbei zu beachten, dass nach <xref ref="ch17-eq-3" text="custom">(3)</xref> und <xref ref="ch17-eq-4" text="custom">(4)</xref>
+                <md>
+                    2\frac{dy}{d\eta} = \left(\eta - \frac{1}{\eta}\right)\frac{dX}{d\eta}, \quad 2i\frac{dz}{d\eta} = \left(\eta + \frac{1}{\eta}\right)\frac{dX}{d\eta}
+                </md>
+                Functionen von <m>\eta</m> allein sind, und dass also auch <m>Y</m>, <m>Z</m> als Functionen von <m>\eta</m> allein betrachtet werden können. <m>Y'</m>, <m>Z'</m> sind dann die conjugierten Functionen, die nur von <m>\eta'</m> abhängen.
+            </p>
+        </paragraphs>
+
+        <!-- Original: (2) -->
+        <paragraphs xml:id="ch17-anm-2">
+            <title>(2)</title>
+            <p>
+                (Zu <xref ref="ch17-art-10" text="custom">Seite 311</xref>.) Für unendlich kleine Werthe von <m>\eta</m> (also auch von <m>r</m>) ergiebt sich aus <xref ref="ch17-eq-1" text="custom">(1)</xref> und <xref ref="ch17-eq-2" text="custom">(2)</xref>
+                <md>
+                    <mrow>\frac{dx}{dy} \amp = -\sin r\cos\varphi, \amp \frac{d\mathfrak{x}}{dy} \amp = -\sin r\sin\varphi,</mrow>
+                    <mrow>\frac{dx}{dz} \amp = -\sin r\sin\varphi, \amp \frac{d\mathfrak{x}}{dz} \amp = \sin r\cos\varphi,</mrow>
+                </md>
+                <!-- page 335 (PDF 351) -->
+                also
+                <md>
+                    <mrow>\frac{dx}{dy} = -\frac{d\mathfrak{x}}{dz}, \quad \frac{dx}{dz} = \frac{d\mathfrak{x}}{dy},</mrow>
+                    <mrow>\frac{d^2 x}{dy^2} + \frac{d^2 x}{dz^2} = 0.</mrow>
+                </md>
+                Hieraus folgt, dass <m>2X = x + i\mathfrak{x}</m> eine Function von <m>y - iz</m> ist; also ist auch <m>2Y</m> eine Function von <m>y - iz</m>. Da nun <m>y</m> der reelle Theil von <m>2Y</m> ist, so ergiebt sich für unendlich kleine <m>\eta</m>, wenn eine rein imaginäre additive Constante bei <m>Y</m> geeignet bestimmt wird,
+                <md>
+                    2Y = y - iz.
+                </md>
+                Wird nun auch die rein imaginäre additive Constante bei <m>X</m> so bestimmt, dass <m>X</m> mit <m>\eta</m> verschwindet, so ergeben sich die weiterhin benutzten Entwicklungen.
+            </p>
+        </paragraphs>
+
+        <!-- Original: (3) -->
+        <paragraphs xml:id="ch17-anm-3">
+            <title>(3)</title>
+            <p>
+                (Zu <xref ref="ch17-art-12" text="custom">Seite 313</xref>.) Wenn der Winkel <m>\alpha = 0</m> und also zwei Begrenzungsgerade einander parallel werden, so treten an Stelle dieser Entwickelungen die folgenden:
+                <md>
+                    <mrow>Y \amp = -\frac{iA}{2\pi}\log\eta + \text{f. c.},</mrow>
+                    <mrow>\left(\frac{du}{d\eta}\right)^2 \amp = -\frac{A}{\pi\eta} + \text{f. c.},</mrow>
+                    <mrow>X \amp = -\frac{iA}{\pi}\eta + \text{f. c.}</mrow>
+                </md>
+            </p>
+        </paragraphs>
+
+        <!-- Original: (4) -->
+        <!-- The equations of this note are numbered (1) to (7) afresh; they are hand-labelled with xml:id ch17-anm4-eq-N. -->
+        <paragraphs xml:id="ch17-anm-4">
+            <title>(4)</title>
+            <p>
+                (Zu <xref ref="ch17-art-14" text="custom">Seite 320</xref>.) Der Schlüssel zu <xref ref="ch17-art-14" text="custom">Art. 14</xref> ist in den Entwicklungen des Fragments XXV<!-- XREF: probably ch26, the fragment on the conformal mapping of figures bounded by circular arcs, numbered XXVI in this volume; the page prints "XXV", and ch25 is "Verbreitung der Wärme im Ellipsoid" --> zu suchen. Es handelt sich bei der Bestimmung von <m>\eta</m> als Function von <m>t</m> um die conforme Abbildung einer von Kreisbogen begrenzten Figur in der <m>\eta</m>-Ebene auf die positive <m>t</m>-Halbebene.
+            </p>
+            <p>
+                Setzt man
+                <md xml:id="ch17-anm4-eq-1">
+                    y_1 = \sqrt{\frac{dt}{d\eta}}, \quad y_2 = \eta\sqrt{\frac{dt}{d\eta}}, \tag{1}
+                </md>
+                so ist nach dem genannten Fragment
+                <md>
+                    \frac{1}{y_1}\frac{d^2 y_1}{dt^2} = \frac{1}{y_2}\frac{d^2 y_2}{dt^2} = \sigma
+                </md>
+                eine rationale Function von <m>t</m>, die für reelle Werthe von <m>t</m> reelle Werthe hat, und <m>y_1</m>, <m>y_2</m> sind zwei particulare Lösungen der linearen Differentialgleichung
+                <md xml:id="ch17-anm4-eq-2">
+                    \frac{d^2 y}{dt^2} = \sigma y; \tag{2}
+                </md>
+                <m>\eta</m> ist der Quotient zweier Particularlösungen dieser Gleichung. Man kann diese Gleichung dadurch transformiren, dass man <m>y_1</m>, <m>y_2</m> mit einem und demselben Factor multiplicirt, ohne ihm dadurch die Eigenschaft zu nehmen, dass der Quotient zweier Particularlösungen die Function <m>\eta</m> giebt. Setzt man, indem man unter <m>f</m> zunächst eine willkürliche Function von <m>t</m> versteht,
+                <md xml:id="ch17-anm4-eq-3">
+                    k = yf^{-\frac{1}{4}}, \tag{3}
+                </md>
+                so erhält man für <m>k</m> die Differentialgleichung
+                <md xml:id="ch17-anm4-eq-4">
+                    f\frac{d^2 k}{dt^2} + \frac{1}{2}f'(t)\frac{dk}{dt} = k\,\Phi(t), \tag{4}
+                </md>
+                <!-- page 336 (PDF 352) -->
+                worin
+                <md xml:id="ch17-anm4-eq-5">
+                    \Phi(t) = \sigma f - \frac{1}{16f}[4ff''(t) - 3f'(t)^2], \tag{5}
+                </md>
+                und wenn also <m>f</m> eine rationale Function von <m>t</m> ist, so gilt das gleiche von <m>\Phi</m>.
+            </p>
+            <p>
+                Die Formeln des <xref ref="ch17-art-14" text="custom">Art. 14</xref> erhält man, wenn man unter <m>f(t)</m> die ganze rationale Function <m>(2\nu - 4)^{\text{ten}}</m> Grades
+                <md>
+                    f(t) = \Pi(t - a)\,\Pi(t - a')\,\Pi(t - b)\,\Pi(t - c)\,\Pi(t - e)^2
+                </md>
+                versteht, und die Betrachtung der Unstetigkeiten ergiebt
+                <md xml:id="ch17-anm4-eq-6">
+                    \Phi(t) = \frac{1}{4}\,\Sigma\,\frac{\left(\gamma\gamma - \frac{1}{4}\right) f'(g)}{t - g} + F(t), \tag{6}
+                </md>
+                wenn <m>F(t)</m> eine ganze rationale Function vom Grade <m>2\nu - 6</m> mit reellen Coefficienten ist. Um auf andere Weise als im Text die Coefficienten der beiden höchsten Potenzen in der Function <m>F(t)</m> zu finden, beachte man, dass, wenn <m>t = \infty</m> ein gewöhnlicher Punkt der Fläche ist, die Entwicklung von <m>\frac{d\eta}{dt}</m> nach fallenden Potenzen von <m>t</m> mit <m>t^{-2}</m> anfängt, und dass folglich die Entwicklung <m>k_1</m> mit <m>t^{-\frac{\nu}{2} + 2}</m> beginnt.
+            </p>
+            <p>
+                Es muss sich also die Differentialgleichung <xref ref="ch17-anm4-eq-4" text="custom">(4)</xref> durch eine Reihe von folgender Form integriren lassen
+                <md>
+                    k = \sum_{0, \infty}^{i} c_i t^{-\frac{\nu}{2} + 2 - i}
+                </md>
+                und dies hat man in <xref ref="ch17-anm4-eq-4" text="custom">(4)</xref> einzusetzen, um Recursionsformeln zur successiven Berechnung der Coefficienten <m>c_i</m> zu erhalten. Setzt man
+                <md>
+                    <mrow>\Phi(t) \amp = \sum^{i} h_i t^{2\nu - 6 - i},</mrow>
+                    <mrow>f(t) \amp = \sum^{i} a_i t^{2\nu - 4 - i},</mrow>
+                </md>
+                so erhält man aus <xref ref="ch17-anm4-eq-4" text="custom">(4)</xref>
+                <md>
+                    <mrow>\amp \sum a_i t^{-i}\sum c_i\left(2 - \frac{\nu}{2} - i\right)\left(1 - \frac{\nu}{2} - i\right) t^{-i}</mrow>
+                    <mrow>\amp + \frac{1}{2}\sum a_i(2\nu - 4 - i)t^{-i}\sum c_i\left(2 - \frac{\nu}{2} - i\right) t^{-i}</mrow>
+                    <mrow>\amp = \sum c_i t^{-i}\sum h_i t^{-i}.</mrow>
+                </md>
+                Die Gleichsetzung der von <m>t</m> unabhängigen Glieder ergiebt
+                <md>
+                    h_0 = \left(2 - \frac{\nu}{2}\right)\left(\frac{\nu}{2} - 1\right)
+                </md>
+                und die Vergleichung der Glieder mit <m>t^{-1}</m>
+                <md>
+                    h_1 = a_1\left(1 - \frac{\nu}{4}\right)(\nu - 3).
+                </md>
+                <m>c_0</m> und <m>c_1</m> können nicht bestimmt werden und die Vergleichung der höheren Glieder ergiebt die Coefficienten <m>c_2, c_3, \ldots</m>
+            </p>
+            <!-- page 337 (PDF 353) -->
+            <p>
+                Auf ganz ähnliche Weise kann man auch die in der <xref ref="ch17-art14-anm" text="custom">Anmerkung zu Art. 14</xref> erwähnten, den Punkten <m>a, a', b</m> entsprechenden Bedingungsgleichungen erhalten.
+            </p>
+            <p>
+                Setzt man nämlich <m>\tau = t - a,\ t - a',\ t - b</m>, so muss sich die Differentialgleichung <xref ref="ch17-anm4-eq-4" text="custom">(4)</xref> durch eine Reihe der Form
+                <md>
+                    k = \sum_{0, \infty}^{s} c_s \tau^{-\frac{3}{4} + s}
+                </md>
+                integriren lassen. Ist nun
+                <md>
+                    \Phi = \sum l_s \tau^{s - 1}, \quad f = \sum a_s \tau^{s + 1},
+                </md>
+                so ergiebt sich aus der Differentialgleichung <xref ref="ch17-anm4-eq-4" text="custom">(4)</xref>
+                <md>
+                    <mrow xml:id="ch17-anm4-eq-7">\amp \sum a_s \tau^s\sum c_s\left(s - \frac{3}{4}\right)\left(s - \frac{7}{4}\right)\tau^s + \frac{1}{2}\sum a_s(s + 1)\tau^s\sum c_s\left(s - \frac{3}{4}\right)\tau^s \tag{7}</mrow>
+                    <mrow>\amp \qquad = \sum c_s \tau^s\sum l_s \tau^s. \notag</mrow>
+                </md>
+                Die Vergleichung der von <m>\tau</m> unabhängigen Glieder giebt in Uebereinstimmung mit der Formel <xref ref="ch17-anm4-eq-6" text="custom">(6)</xref>
+                <md>
+                    l_0 = \frac{15}{16}\alpha_0,
+                </md>
+                und die beiden nächsten Potenzen von <m>\tau</m> ergeben
+                <md>
+                    <mrow>c_1\left(l_0 + \frac{7}{16}\alpha_0\right) + c_0\left(l_1 - \frac{9}{16}\alpha_1\right) \amp = 0</mrow>
+                    <mrow>c_1\left(l_1 - \frac{1}{16}\alpha_1\right) + c_0\left(l_2 - \frac{3}{16}\alpha_2\right) \amp = 0,</mrow>
+                </md>
+                woraus durch Elimination von <m>c_0</m>, <m>c_1</m> eine Relation zwischen <m>l_0, l_1, l_2</m> folgt. <m>c_2</m> kann aus <xref ref="ch17-anm4-eq-7" text="custom">(7)</xref> nicht bestimmt werden. Die höheren Glieder geben die Bestimmung der Coefficienten <m>c_3, c_4 \ldots</m>
+            </p>
+        </paragraphs>
+    </section>
 </chapter>
