@@ -2,7 +2,395 @@
 <!-- Original: XI. Ueber das Verschwinden der Theta-Functionen -->
 <chapter xml:id="ch11" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Ueber das Verschwinden der Theta-Functionen</title>
-    <p>
-        Not yet transcribed (printed pages 212-224).
-    </p>
+    <!-- page 212 (PDF 228) -->
+    <!-- No byline: Riemann's own paper, in his collected works. -->
+    <!-- Equation numbers restart in each article; every display label is written by hand (\tag), with xml:id ch11-artN-eq-LABEL. -->
+    <!-- Riemann's notation for a row v_1, ..., v_m (a letter nu with m above and 1 below, followed by (v_nu)) is written with the macro \Rseq{m}{1}{\nu}. -->
+    <introduction>
+        <p>
+            (Aus <pubtitle>Borchardt's Journal für reine und angewandte Mathematik</pubtitle>, Bd. 65. 1865.)
+        </p>
+        <p>
+            Die zweite Abtheilung<!-- XREF: ch6, Zweite Abtheilung --> meiner im 54. Bande des <pubtitle>mathematischen Journals</pubtitle> erschienenen <xref ref="ch6" text="custom">Theorie der Abel'schen Functionen</xref> enthält den Beweis eines Satzes über das Verschwinden der <m>\vartheta</m>-Functionen, welchen ich sogleich wieder anführen werde, indem ich dabei die in jener Abhandlung angewandten Bezeichnungen als dem Leser bekannt voraussetze. Alles in der Abhandlung noch Folgende enthält kurze Andeutungen über die Anwendung dieses Satzes, welcher bei unserer Methode, die sich auf die Bestimmung der Functionen durch ihre Unstetigkeiten und ihr Unendlichwerden stützt, wie man leicht sieht, die Grundlage der Theorie der Abel'schen Functionen bilden muss. Bei dem Satze selbst und dessen Beweis ist jedoch der Umstand nicht gehörig berücksichtigt worden, dass die <m>\vartheta</m>-Function durch die<!-- The page shows a speck under the e of "die", like a cedilla: noise. --> Substitution der Integrale algebraischer Functionen Einer Veränderlichen identisch, d. h. für jeden Werth dieser Veränderlichen, verschwinden kann. Diesem Mangel abzuhelfen ist die folgende kleine Abhandlung bestimmt.
+        </p>
+        <p>
+            Bei der Darstellung der Untersuchungen über <m>\vartheta</m>-Functionen mit einer unbestimmten Anzahl von Variablen macht sich das Bedürfniss einer abkürzenden Bezeichnung einer Reihe, wie
+            <md>
+                <mrow>v_1,\ v_2,\ \ldots,\ v_m</mrow>
+            </md>
+            geltend, sobald der Ausdruck von <m>v_\nu</m> durch <m>\nu</m> complicirt ist. Man könnte dieses Zeichen ganz analog den Summen- und Productenzeichen bilden; eine solche Bezeichnung würde aber zu viel Raum wegnehmen und innerhalb der Functionszeichen unbequem für den Druck sein; ich ziehe es daher vor
+            <md>
+                <mrow>v_1,\ v_2,\ \ldots,\ v_m \quad\text{durch}\quad \left(\Rseq{m}{1}{\nu}\,(v_\nu)\right)</mrow>
+            </md>
+            zu bezeichnen, also
+            <md>
+                <mrow>\vartheta(v_1,\ v_2,\ \ldots,\ v_p) \quad\text{durch}\quad \vartheta\left(\Rseq{p}{1}{\nu}\,(v_\nu)\right).</mrow>
+            </md>
+        </p>
+    </introduction>
+
+    <!-- page 213 (PDF 229) -->
+    <!-- Original: 1. -->
+    <section xml:id="ch11-art-1">
+        <title/>
+        <p>
+            Wenn man in der Function <m>\vartheta(v_1, v_2, \ldots, v_p)</m> für die <m>p</m> Veränderlichen <m>v</m> die <m>p</m> Integrale <m>u_1 - e_1</m>, <m>u_2 - e_2</m>, <m>\ldots</m>, <m>u_p - e_p</m> algebraischer wie die Fläche <m>T</m> verzweigter Functionen von <m>z</m> substituirt, so erhält man eine Function von <m>z</m>, welche in der ganzen Fläche <m>T</m> ausser den Linien <m>b</m> sich stetig ändert, beim Uebertritt von der negativen auf die positive Seite der Linie <m>b_\nu</m> aber den Factor <m>e^{-u_\nu^{+} - u_\nu^{-} + 2e_\nu}</m> erlangt. Wie im §. 22<!-- XREF: ch6, §. 22 --> bewiesen worden ist, wird diese Function, wenn sie nicht für alle Werthe von <m>z</m> verschwindet, nur für <m>p</m> Punkte der Fläche <m>T</m> unendlich klein von der ersten Ordnung. Diese Punkte wurden durch <m>\eta_1, \eta_2, \ldots, \eta_p</m> bezeichnet, und der Werth der Function <m>u_\nu</m> im Punkte <m>\eta_\mu</m> durch <m>\alpha_\nu^{(\mu)}</m>. Es ergab sich dann nach den <m>2p</m> Modulsystemen der <m>\vartheta</m>-Function die Congruenz
+            <md xml:id="ch11-art1-eq-1">
+                (e_1, e_2, \ldots, e_p) \equiv \left(\sum_1^p \alpha_1^{(\mu)} + K_1, \sum_1^p \alpha_2^{(\mu)} + K_2, \ldots, \sum_1^p \alpha_p^{(\mu)} + K_p\right), \tag{1}
+            </md>
+            worin die Grössen <m>K</m> von den bis dahin noch willkürlichen additiven Constanten in den Functionen <m>u</m> abhingen, aber von den Grössen <m>e</m> und den Punkten <m>\eta</m> unabhängig waren.
+        </p>
+        <p>
+            Führt man die dort angegebene Rechnung aus, so findet sich
+            <md xml:id="ch11-art1-eq-2">
+                2K_\nu = \sum \frac{1}{\pi i}\int (u_\nu^{+} + u_\nu^{-})\, du_{\nu'} - \varepsilon_\nu \pi i - \sum_{\mu=1}^{\mu=p} \varepsilon'_\mu a_{\mu,\nu}. \tag{2}
+            </md>
+            In diesem Ausdrucke ist das Integral <m>\int (u_\nu^{+} + u_\nu^{-})\, du_{\nu'}</m> positiv durch <m>b_{\nu'}</m> auszudehnen, und in der Summe sind für <m>\nu'</m> alle Zahlen von 1 bis <m>p</m> ausser <m>\nu</m> zu setzen; <m>\varepsilon_\nu = \pm 1</m>, je nachdem das Ende von <m>l_\nu</m> auf der positiven oder negativen Seite von <m>a_\nu</m> liegt, und <m>\varepsilon'_\nu = \pm 1</m>, je nachdem dasselbe auf der positiven oder negativen Seite von <m>b_\nu</m> liegt. Die Bestimmung der Vorzeichen ist übrigens nur nöthig, wenn die Grössen <m>e</m> nach den in §. 22<!-- XREF: ch6, §. 22 --> gegebenen Gleichungen aus den Unstetigkeiten von <m>\log\vartheta</m> völlig bestimmt werden sollen; die obige Congruenz <xref ref="ch11-art1-eq-1" text="custom">(1)</xref> bleibt richtig, welche Vorzeichen man wählen mag.
+        </p>
+        <p>
+            Wir behalten zunächst die dort gemachte vereinfachende Voraussetzung bei, dass die additiven Constanten in den Functionen <m>u</m> so bestimmt werden, dass die Grössen <m>K</m> sämmtlich gleich Null sind. Um die so gewonnenen Resultate schliesslich von dieser beschränkenden Voraussetzung zu befreien, hat man offenbar nur nöthig, überall in den <m>\vartheta</m>-Functionen zu den Argumenten <m>-K_1</m>, <m>-K_2</m>, <m>\ldots</m>, <m>-K_p</m> hinzuzufügen.
+        </p>
+        <p>
+            Wenn also die Function <m>\vartheta(u_1 - e_1, u_2 - e_2, \ldots, u_p - e_p)</m> für die <m>p</m> Punkte <m>\eta_1, \eta_2, \ldots, \eta_p</m> verschwindet <em>und nicht identisch für jeden Werth von <m>z</m> verschwindet</em>, so ist
+            <!-- page 214 (PDF 230) -->
+            <md>
+                <mrow>(e_1, e_2, \ldots, e_p) \equiv \left(\sum_1^p \alpha_1^{(\mu)}, \sum_1^p \alpha_2^{(\mu)}, \ldots, \sum_1^p \alpha_p^{(\mu)}\right).</mrow>
+            </md>
+            <!-- The second letter of the left side shows no crossbar on the page, so that it looks like c_2; a broken e, read as e_2. -->
+        </p>
+        <p>
+            Dieser Satz gilt für ganz beliebige Werthe der Grössen <m>e</m>, und wir haben hieraus, indem wir den Punkt <m>(s, z)</m> mit dem Punkte <m>\eta_p</m> zusammenfallen liessen, geschlossen, dass
+            <md>
+                <mrow>\vartheta\left(-\sum_1^{p-1} \alpha_1^{(\mu)}, -\sum_1^{p-1} \alpha_2^{(\mu)}, \ldots, -\sum_1^{p-1} \alpha_p^{(\mu)}\right) = 0,</mrow>
+            </md>
+            oder da die <m>\vartheta</m>-Function gerade ist,
+            <md>
+                <mrow>\vartheta\left(\sum_1^{p-1} \alpha_1^{(\mu)}, \sum_1^{p-1} \alpha_2^{(\mu)}, \ldots, \sum_1^{p-1} \alpha_p^{(\mu)}\right) = 0,</mrow>
+            </md>
+            welches auch die Punkte <m>\eta_1, \eta_2, \ldots, \eta_{p-1}</m> seien.
+        </p>
+    </section>
+
+    <!-- Original: 2. -->
+    <section xml:id="ch11-art-2">
+        <title/>
+        <p>
+            Der Beweis dieses Satzes bedarf jedoch einer Vervollständigung wegen des Umstandes, dass die Function
+            <md>
+                <mrow>\vartheta(u_1 - e_1, u_2 - e_2, \ldots, u_p - e_p)</mrow>
+            </md>
+            identisch verschwinden kann (was in der That bei jedem System von gleich verzweigten algebraischen Functionen für gewisse Werthe der Grössen <m>e</m> eintritt).
+        </p>
+        <p>
+            Wegen dieses Umstandes muss man sich begnügen, zunächst zu zeigen, dass der Satz richtig bleibt, während die Punkte <m>\eta</m> unabhängig von einander innerhalb endlicher Grenzen ihre Lage ändern. Hieraus folgt dann die allgemeine Richtigkeit des Satzes nach dem Principe, dass eine Function einer complexen Grösse nicht innerhalb eines endlichen Gebiets gleich Null sein kann, ohne überall gleich Null zu sein.
+        </p>
+        <p>
+            Wenn <m>z</m> gegeben ist, so können die Grössen <m>e_1, e_2, \ldots, e_p</m> immer so gewählt werden, dass
+            <md>
+                <mrow>\vartheta(u_1 - e_1, u_2 - e_2, \ldots, u_p - e_p)</mrow>
+            </md>
+            nicht verschwindet; denn sonst müsste die Function <m>\vartheta(v_1, v_2, \ldots, v_p)</m> für jedwede Werthe der Grössen <m>v</m> verschwinden, und folglich müssten in ihrer Entwicklung nach ganzen Potenzen von <m>e^{2v_1}, e^{2v_2}, \ldots, e^{2v_p}</m> sämmtliche Coefficienten gleich Null sein, was nicht der Fall ist. Die Grössen <m>e</m> können sich dann von einander unabhängig innerhalb endlicher Grössengebiete ändern, ohne dass die Function
+            <md>
+                <mrow>\vartheta(u_1 - e_1, u_2 - e_2, \ldots, u_p - e_p)</mrow>
+            </md>
+            für diesen Werth von <m>z</m> verschwindet. Oder mit anderen Worten: man kann immer ein Grössengebiet <m>E</m> von <m>2p</m> Dimensionen angeben,
+            <!-- page 215 (PDF 231) -->
+            innerhalb dessen sich das System der Grössen <m>e</m> bewegen kann, ohne dass die Function
+            <md>
+                <mrow>\vartheta(u_1 - e_1, u_2 - e_2, \ldots, u_p - e_p)</mrow>
+            </md>
+            für diesen Werth von <m>z</m> verschwindet. Sie wird also nur für <m>p</m> Lagen von <m>(s, z)</m> unendlich klein von der ersten Ordnung, und bezeichnet man diese Punkte durch <m>\eta_1, \eta_2, \ldots, \eta_p</m>, so ist
+            <md xml:id="ch11-art2-eq-1">
+                (e_1, e_2, \ldots, e_p) \equiv \left(\sum_1^p \alpha_1^{(\mu)}, \sum_1^p \alpha_2^{(\mu)}, \ldots, \sum_1^p \alpha_p^{(\mu)}\right). \tag{1}
+            </md>
+            <!-- The first letter of the left side is broken on the page (an open loop without crossbar, like a rho); a broken e, read as e_1, as the parallel congruence on PDF 230 and the context require. -->
+            Jeder Bestimmungsweise des Systems der Grössen <m>e</m> innerhalb <m>E</m> oder jedem Punkte von <m>E</m> entspricht dann eine Bestimmungsweise der Punkte <m>\eta</m>, deren Gesammtheit ein dem Grössengebiete <m>E</m> entsprechendes Grössengebiet <m>H</m> bildet. In Folge der Gleichung <xref ref="ch11-art2-eq-1" text="custom">(1)</xref> entspricht jedem Punkte von <m>H</m> aber auch nur ein Punkt von <m>E</m>; hätte also <m>H</m> nur <m>2p - 1</m>, oder weniger Dimensionen, so würde <m>E</m> nicht <m>2p</m> Dimensionen haben können. Es hat folglich <m>H</m> <m>2p</m> Dimensionen. Die Schlüsse, auf welche sich unser Satz stützt, bleiben daher anwendbar für beliebige Lagen der Punkte <m>\eta</m> innerhalb endlicher Gebiete, und die Gleichung
+            <md>
+                <mrow>\vartheta\left(-\sum_1^{p-1} \alpha_1^{(\mu)}, -\sum_1^{p-1} \alpha_2^{(\mu)}, \ldots, -\sum_1^{p-1} \alpha_p^{(\mu)}\right) = 0</mrow>
+            </md>
+            gilt für beliebige Lagen der Punkte <m>\eta_1, \eta_2, \ldots, \eta_{p-1}</m> innerhalb endlicher Gebiete und folglich allgemein.
+        </p>
+    </section>
+
+    <!-- Original: 3. -->
+    <section xml:id="ch11-art-3">
+        <title/>
+        <p>
+            Hieraus folgt, dass sich das Grössensystem <m>(e_1, e_2, \ldots, e_p)</m> immer und nur auf eine Weise congruent einem Ausdrucke von der Form <m>\left(\Rseq{p}{1}{\nu}\left(\sum\limits_1^p \alpha_\nu^{(\mu)}\right)\right)</m> setzen lässt, wenn <m>\vartheta\left(\Rseq{p}{1}{\nu}\,(u_\nu - e_\nu)\right)</m> nicht für jeden Werth von <m>z</m> verschwindet; denn liessen sich die Punkte <m>\eta_1, \eta_2, \ldots, \eta_p</m> auf mehr als eine Weise so bestimmen, dass der Congruenz
+            <md>
+                <mrow>\left(\Rseq{p}{1}{\nu}\,(e_\nu)\right) \equiv \left(\Rseq{p}{1}{\nu}\left(\sum_1^p \alpha_\nu^{(\mu)}\right)\right)</mrow>
+            </md>
+            genügt wäre, so würde nach dem eben bewiesenen Satze die Function <m>\vartheta\left(\Rseq{p}{1}{\nu}\,(u_\nu - e_\nu)\right)</m> für mehr als <m>p</m> Punkte verschwinden, ohne identisch gleich Null zu sein, was unmöglich ist.
+        </p>
+        <!-- page 216 (PDF 232) -->
+        <p>
+            Wenn <m>\vartheta\left(\Rseq{p}{1}{\nu}\,(u_\nu - e_\nu)\right)</m> identisch verschwindet, muss man, um <m>\left(\Rseq{p}{1}{\nu}\,(e_\nu)\right)</m> in die obige Form zu setzen,
+            <md>
+                <mrow>\vartheta\left(\Rseq{p}{1}{\nu}\,(u_\nu + \alpha_\nu^{(1)} - u_\nu^{(1)} - e_\nu)\right)</mrow>
+            </md>
+            betrachten, und wenn diese Function identisch für jeden Werth <m>z</m>, <m>\zeta_1</m>, <m>z_1</m> verschwindet, die Function
+            <md>
+                <mrow>\vartheta\left(\Rseq{p}{1}{\nu}\left(u_\nu + \sum_1^2 \alpha_\nu^{(\mu)} - \sum_1^2 u_\nu^{(\mu)} - e_\nu\right)\right).</mrow>
+            </md>
+            <md xml:id="ch11-art3-eq-1">
+                \left\{\begin{array}{l} \text{Wir nehmen an, dass}\\ \displaystyle\vartheta\left(\Rseq{p}{1}{\nu}\left(\sum_1^m \alpha_\nu^{(p+2-\mu)} - \sum_1^{m-1} u_\nu^{(p-\mu)} - e_\nu\right)\right)\\ \text{identisch verschwindet,}\\ \displaystyle\vartheta\left(\Rseq{p}{1}{\nu}\left(\sum_1^{m+1} \alpha_\nu^{(p+2-\mu)} - \sum_1^{m} u_\nu^{(p-\mu)} - e_\nu\right)\right)\\ \text{aber nicht identisch verschwindet.} \end{array}\right. \tag{1}
+            </md>
+            Diese letztere Function verschwindet dann, als Function von <m>\zeta_{p+1}</m> betrachtet, für <m>\varepsilon_{p-1}, \varepsilon_{p-2}, \ldots, \varepsilon_{p-m}</m>, ausserdem also noch für <m>p - m</m> Punkte, und bezeichnet man diese mit <m>\eta_1, \eta_2, \ldots, \eta_{p-m}</m>, so ist
+            <md>
+                <mrow>\left(\Rseq{p}{1}{\nu}\left(-\sum_{p-m+1}^{p} \alpha_\nu^{(\mu)} + e_\nu\right)\right) \equiv \left(\Rseq{p}{1}{\nu}\left(\sum_1^{p-m} \alpha_\nu^{(\mu)}\right)\right)</mrow>
+            </md>
+            und diese Punkte <m>\eta_1, \eta_2, \ldots, \eta_{p-m}</m> können nur auf eine Weise so bestimmt werden, dass diese Congruenz erfüllt wird, weil sonst die Function für mehr als <m>p</m> Punkte verschwinden würde. Dieselbe Function verschwindet, als Function von <m>z_{p-1}</m> betrachtet, ausser für
+            <md>
+                <mrow>\eta_{p+1},\ \eta_p,\ \ldots,\ \eta_{p-m+1}</mrow>
+            </md>
+            <!-- The page shows a dot far to the right of this display line: a speck, not punctuation. -->
+            noch für <m>p - m - 1</m> Punkte, und bezeichnet man diese durch
+            <md>
+                <mrow>\varepsilon_1,\ \varepsilon_2,\ \ldots,\ \varepsilon_{p-m-1},</mrow>
+            </md>
+            so ist
+            <md>
+                <mrow>\left(\Rseq{p}{1}{\nu}\left(-\sum_{p-m}^{p-2} u_\nu^{(\mu)} - e_\nu\right)\right) \equiv \left(\Rseq{p}{1}{\nu}\left(\sum_1^{p-m-1} u_\nu^{(\mu)}\right)\right),</mrow>
+            </md>
+            und die Punkte <m>\varepsilon_1, \varepsilon_2, \ldots, \varepsilon_{p-m-1}</m> sind durch diese Congruenz völlig bestimmt.
+        </p>
+        <!-- page 217 (PDF 233) -->
+        <p>
+            Unter der gemachten Voraussetzung <xref ref="ch11-art3-eq-1" text="custom">(1)</xref> können also, um den Congruenzen
+            <md xml:id="ch11-art3-eq-2">
+                \left(\Rseq{p}{1}{\nu}\,(e_\nu)\right) \equiv \left(\Rseq{p}{1}{\nu}\left(\sum_1^p \alpha_\nu^{(\mu)}\right)\right) \tag{2}
+            </md>
+            und
+            <md xml:id="ch11-art3-eq-3">
+                \left(\Rseq{p}{1}{\nu}\,(-e_\nu)\right) \equiv \left(\Rseq{p}{1}{\nu}\left(\sum_1^{p-2} u_\nu^{(\mu)}\right)\right) \tag{3}
+            </md>
+            zu genügen, <m>m</m> von den Punkten <m>\eta</m> und <m>m - 1</m> von den Punkten <m>\varepsilon</m> beliebig gewählt werden, dadurch aber sind die übrigen bestimmt. Offenbar gelten diese Sätze auch umgekehrt, d. h. die Function verschwindet, wenn eine dieser Bedingungen erfüllt ist. Wenn also die Congruenz <xref ref="ch11-art3-eq-2" text="custom">(2)</xref> auf mehr als eine Weise lösbar ist, so ist auch die Congruenz <xref ref="ch11-art3-eq-3" text="custom">(3)</xref> lösbar, und wenn von den Punkten <m>\eta</m> <m>m</m>, aber nicht mehr, beliebig gewählt werden können, so können von den Punkten <m>\varepsilon</m> <m>m - 1</m> beliebig gewählt werden und dadurch sind die übrigen bestimmt, und umgekehrt.
+        </p>
+        <p>
+            Auf ganz ähnlichem Wege ergiebt sich, dass, wenn
+            <md>
+                <mrow>\vartheta\left(\Rseq{p}{1}{\nu}\,(r_\nu)\right) = 0</mrow>
+            </md>
+            ist, die Congruenzen
+            <md xml:id="ch11-art3-eq-4">
+                \left(\Rseq{p}{1}{\nu}\,(r_\nu)\right) \equiv \left(\Rseq{p}{1}{\nu}\left(\sum_1^{p-1} \alpha_\nu^{(\mu)}\right)\right), \tag{4}
+            </md>
+            <md xml:id="ch11-art3-eq-5">
+                \left(\Rseq{p}{1}{\nu}\,(-r_\nu)\right) \equiv \left(\Rseq{p}{1}{\nu}\left(\sum_1^{p-1} u_\nu^{(\mu)}\right)\right) \tag{5}
+            </md>
+            immer lösbar sind; und zwar können sowohl von den Punkten <m>\eta</m> als von den Punkten <m>\varepsilon</m> <m>m</m> beliebig gewählt werden, und es sind dadurch die übrigen <m>p - 1 - m</m> bestimmt, wenn
+            <md>
+                <mrow>\vartheta\left(\Rseq{p}{1}{\nu}\left(\sum_1^m u_\nu^{(\mu)} - \sum_1^m \alpha_\nu^{(\mu)} + r_\nu\right)\right)</mrow>
+            </md>
+            identisch gleich Null ist,
+            <md>
+                <mrow>\vartheta\left(\Rseq{p}{1}{\nu}\left(\sum_1^{m+1} u_\nu^{(\mu)} - \sum_1^{m+1} \alpha_\nu^{(\mu)} + r_\nu\right)\right)</mrow>
+            </md>
+            aber nicht identisch gleich Null ist, wobei der Fall <m>m = 0</m> nicht ausgeschlossen ist. Dieser Satz lässt sich auch umkehren. Wenn also von den Punkten <m>\eta</m> <m>m</m> und nicht mehr beliebig gewählt werden können,
+            <!-- page 218 (PDF 234) -->
+            so ist die Voraussetzung desselben erfüllt; und es können folglich auch von den Punkten <m>\varepsilon</m> <m>m</m> und nicht mehr beliebig gewählt werden.
+        </p>
+    </section>
+
+    <!-- Original: 4. -->
+    <section xml:id="ch11-art-4">
+        <title/>
+        <p>
+            <md xml:id="ch11-art4-eq-1">
+                \left\{\begin{array}{l} \qquad\text{Bezeichnen wir die Derivirte von}\\ \qquad\qquad\qquad \vartheta(v_1, v_2, \ldots, v_p)\\ \text{nach } v_\nu \text{ mit } \vartheta'_\nu\text{, die zweite Derivirte nach } v_\nu \text{ und } v_\mu \text{ mit}\\ \vartheta''_{\nu,\mu} \text{ u. s. f.,} \end{array}\right. \tag{1}
+            </md>
+            so sind, wenn
+            <md>
+                <mrow>\vartheta\left(\Rseq{p}{1}{\nu}\,(u_\nu^{(1)} - \alpha_\nu^{(1)} + r_\nu)\right)</mrow>
+            </md>
+            identisch für jeden Werth von <m>z_1</m> und <m>\zeta_1</m> verschwindet, sämmtliche Functionen <m>\vartheta'\left(\Rseq{p}{1}{\nu}\,(r_\nu)\right)</m> gleich Null. In der That geht die Gleichung
+            <md>
+                <mrow>\vartheta\left(\Rseq{p}{1}{\nu}\,(u_\nu^{(1)} - \alpha_\nu^{(1)} + r_\nu)\right) = 0,</mrow>
+            </md>
+            wenn <m>s_1</m> und <m>z_1</m> unendlich wenig von <m>\sigma_1</m> und <m>\zeta_1</m> verschieden sind, über in die Gleichung
+            <md>
+                <mrow>\sum_1^p \vartheta'_\mu\left(\Rseq{p}{1}{\nu}\,(r_\nu)\right) d\alpha_\mu^{(1)} = 0.</mrow>
+            </md>
+            Nehmen wir an, dass
+            <md>
+                <mrow>du_\mu = \frac{\varphi_\mu(s, z)\, dz}{\frac{\partial F}{\partial s}}</mrow>
+            </md>
+            sei, so verwandelt sich diese Gleichung nach Weglassung des Factors <m>\frac{d\zeta_1}{\frac{\partial F(\sigma_1, \zeta_1)}{\partial \sigma_1}}</m> in
+            <md>
+                <mrow>\sum_1^p \vartheta'_\mu\left(\Rseq{p}{1}{\nu}\,(r_\nu)\right) \varphi_\mu(\sigma_1, \zeta_1) = 0;</mrow>
+            </md>
+            und da zwischen den Functionen <m>\varphi</m> keine lineare Gleichung mit constanten Coefficienten stattfindet, so folgt hieraus, dass sämmtliche erste Derivirten von <m>\vartheta(v_1, v_2, \ldots, v_p)</m> für <m>\Rseq{p}{1}{\nu}\,(v_\nu = r_\nu)</m> verschwinden müssen.
+        </p>
+        <p>
+            Um den umgekehrten Satz zu beweisen, nehmen wir an, dass <m>\Rseq{p}{1}{\nu}\,(v_\nu = r_\nu)</m> und <m>\Rseq{p}{1}{\nu}\,(v_\nu = t_\nu)</m> zwei Werthsysteme seien, für welche die
+            <!-- page 219 (PDF 235) -->
+            Function <m>\vartheta</m> verschwindet, ohne für <m>\Rseq{p}{1}{\nu}\,(v_\nu = u_\nu^{(1)} - \alpha_\nu^{(1)} + r_\nu)</m> und <m>\Rseq{p}{1}{\nu}\,(v_\nu = u_\nu^{(1)} - \alpha_\nu^{(1)} + t_\nu)</m> identisch zu verschwinden, und bilden den Ausdruck
+            <md xml:id="ch11-art4-eq-2">
+                \frac{\vartheta\left(\Rseq{p}{1}{\nu}\,(u_\nu^{(1)} - \alpha_\nu^{(1)} + r_\nu)\right) \vartheta\left(\Rseq{p}{1}{\nu}\,(\alpha_\nu^{(1)} - u_\nu^{(1)} + r_\nu)\right)}{\vartheta\left(\Rseq{p}{1}{\nu}\,(u_\nu^{(1)} - \alpha_\nu^{(1)} + t_\nu)\right) \vartheta\left(\Rseq{p}{1}{\nu}\,(\alpha_\nu^{(1)} - u_\nu^{(1)} + t_\nu)\right)}. \tag{2}
+            </md>
+        </p>
+        <p>
+            Betrachten wir diesen Ausdruck als Function von <m>z_1</m>, so ergiebt sich, dass er eine algebraische Function von <m>z_1</m> und zwar eine rationale Function von <m>s_1</m> und <m>z_1</m> ist, da Nenner und Zähler in <m>T''</m> stetig sind und an den Querschnitten dieselben Factoren erlangen. Für <m>z_1 = \zeta_1</m> und <m>s_1 = \sigma_1</m> werden Nenner und Zähler unendlich klein von der zweiten Ordnung, so dass die Function endlich bleibt; die übrigen Werthe aber, für welche Nenner oder Zähler verschwinden, sind, wie oben bewiesen, durch die Werthe der Grössen <m>r</m> und der Grössen <m>t</m> völlig bestimmt, also von <m>\zeta_1</m> ganz unabhängig. Da nun eine algebraische Function durch die Werthe, für welche sie Null und unendlich wird, bis auf einen constanten Factor bestimmt ist, so ist der Ausdruck gleich einer rationalen von <m>\zeta_1</m> unabhängigen Function von <m>s_1</m> und <m>z_1</m>, <m>\chi(s_1, z_1)</m>, multiplicirt in eine Constante, d. h. eine von <m>z_1</m> unabhängige Grösse. Da der Ausdruck symmetrisch in Bezug auf die Grössensysteme <m>(s_1, z_1)</m> und <m>(\sigma_1, \zeta_1)</m> ist, so ist diese Constante gleich <m>\chi(\sigma_1, \zeta_1)</m>, multiplicirt in eine auch von <m>\zeta_1</m> unabhängige Grösse <m>A</m>. Setzt man nun
+            <md>
+                <mrow>\sqrt{A}\, \chi(s, z) = \varrho(s, z),</mrow>
+            </md>
+            so erhält man für unsern Ausdruck <xref ref="ch11-art4-eq-2" text="custom">(2)</xref> den Werth
+            <md xml:id="ch11-art4-eq-3">
+                \varrho(s_1, z_1)\, \varrho(\sigma_1, \zeta_1), \tag{3}
+            </md>
+            wo <m>\varrho(s, z)</m> eine rationale Function von <m>s</m> und <m>z</m> ist.
+        </p>
+        <p>
+            Um diese zu bestimmen, hat man nur nöthig <m>\zeta_1 = z_1</m> und <m>\sigma_1 = s_1</m> werden zu lassen; es ergiebt sich dann
+            <md>
+                <mrow>(\varrho(s_1, z_1))^2 = \left\{\frac{\displaystyle\sum_\mu \vartheta'_\mu\left(\Rseq{p}{1}{\nu}\,(r_\nu)\right) du_\mu^{(1)}}{\displaystyle\sum_\mu \vartheta'_\mu\left(\Rseq{p}{1}{\nu}\,(t_\nu)\right) du_\mu^{(1)}}\right\}^2</mrow>
+            </md>
+            <!-- page 220 (PDF 236) -->
+            oder nach Ausziehung der Quadratwurzel und Weghebung des Factors <m>\frac{dz_1}{\frac{\partial F(s_1, z_1)}{\partial s_1}}</m>
+            <md xml:id="ch11-art4-eq-4">
+                \varrho(s_1, z_1) = \pm \frac{\displaystyle\sum_\mu \vartheta'_\mu\left(\Rseq{p}{1}{\nu}\,(r_\nu)\right) \varphi_\mu(s_1, z_1)}{\displaystyle\sum_\mu \vartheta'_\mu\left(\Rseq{p}{1}{\nu}\,(t_\nu)\right) \varphi_\mu(s_1, z_1)}. \tag{4}
+            </md>
+            Man hat daher aus <xref ref="ch11-art4-eq-3" text="custom">(3)</xref> und <xref ref="ch11-art4-eq-4" text="custom">(4)</xref> die Gleichung
+            <md xml:id="ch11-art4-eq-5">
+                \left\{\begin{aligned} \amp \frac{\vartheta\left(\Rseq{p}{1}{\nu}\,(u_\nu^{(1)} - \alpha_\nu^{(1)} + r_\nu)\right) \vartheta\left(\Rseq{p}{1}{\nu}\,(\alpha_\nu^{(1)} - u_\nu^{(1)} + r_\nu)\right)}{\vartheta\left(\Rseq{p}{1}{\nu}\,(u_\nu^{(1)} - \alpha_\nu^{(1)} + t_\nu)\right) \vartheta\left(\Rseq{p}{1}{\nu}\,(\alpha_\nu^{(1)} - u_\nu^{(1)} + t_\nu)\right)}\\ \amp = \frac{\displaystyle\sum_\mu \vartheta'_\mu\left(\Rseq{p}{1}{\nu}\,(r_\nu)\right) \varphi_\mu(s_1, z_1)}{\displaystyle\sum_\mu \vartheta'_\mu\left(\Rseq{p}{1}{\nu}\,(t_\nu)\right) \varphi_\mu(s_1, z_1)} \cdot \frac{\displaystyle\sum_\mu \vartheta'_\mu\left(\Rseq{p}{1}{\nu}\,(r_\nu)\right) \varphi_\mu(\sigma_1, \zeta_1)}{\displaystyle\sum_\mu \vartheta'_\mu\left(\Rseq{p}{1}{\nu}\,(t_\nu)\right) \varphi_\mu(\sigma_1, \zeta_1)}. \end{aligned}\right. \tag{5}
+            </md>
+        </p>
+        <p>
+            Aus dieser Gleichung folgt, dass
+            <md>
+                <mrow>\vartheta\left(\Rseq{p}{1}{\nu}\,(u_\nu^{(1)} - \alpha_\nu^{(1)} + r_\nu)\right)</mrow>
+            </md>
+            für jeden Werth von <m>z_1</m> und <m>\zeta_1</m> gleich Null sein muss, wenn die ersten Derivirten der Function <m>\vartheta(v_1, v_2, \ldots, v_p)</m> für <m>\Rseq{p}{1}{\nu}\,(v_\nu = r_\nu)</m> sämmtlich verschwinden.
+        </p>
+    </section>
+
+    <!-- Original: 5. -->
+    <section xml:id="ch11-art-5">
+        <title/>
+        <p>
+            Wenn
+            <md xml:id="ch11-art5-eq-1">
+                \vartheta\left(\Rseq{p}{1}{\nu}\left(\sum_1^m \alpha_\nu^{(\mu)} - \sum_1^m u_\nu^{(\mu)} + r_\nu\right)\right) \tag{1}
+            </md>
+            identisch, d. h. für jedwede Werthe von <m>\Rseq{m}{1}{\mu}\,(\sigma_\mu, \zeta_\mu)</m> und <m>\Rseq{m}{1}{\mu}\,(s_\mu, z_\mu)</m>, verschwindet, so findet man auf dem oben angegebenen Wege zunächst, indem man <m>\zeta_m = z_m</m>, <m>\sigma_m = s_m</m> werden lässt, dass die ersten Derivirten der Function
+            <md>
+                <mrow>\vartheta(v_1, v_2, \ldots, v_p) \text{ für } \Rseq{p}{1}{\nu}\left(v_\nu = \sum_1^{m-1} \alpha_\nu^{(\mu)} - \sum_1^{m-1} u_\nu^{(\mu)} + r_\nu\right)</mrow>
+            </md>
+            <!-- page 221 (PDF 237) -->
+            sämmtlich verschwinden, dann, indem man <m>\zeta_{m-1} - z_{m-1}</m>, <m>\sigma_{m-1} - s_{m-1}</m> unendlich klein werden lässt, dass für
+            <md>
+                <mrow>\Rseq{p}{1}{\nu}\left(v_\nu = \sum_1^{m-2} \alpha_\nu^{(\mu)} - \sum_1^{m-2} u_\nu^{(\mu)} + r_\nu\right)</mrow>
+            </md>
+            auch die zweiten Derivirten sämmtlich verschwinden; und offenbar ergiebt sich allgemein, dass die Derivirten <m>n</m>ter Ordnung sämmtlich verschwinden für
+            <md>
+                <mrow>\Rseq{p}{1}{\nu}\left(v_\nu = \sum_1^{m-n} \alpha_\nu^{(\mu)} - \sum_1^{m-n} u_\nu^{(\mu)} + r_\nu\right),</mrow>
+            </md>
+            welche Werthe auch die Grössen <m>z</m> und die Grössen <m>\zeta</m> haben mögen.
+        </p>
+        <p>
+            Es folgt hieraus, dass unter der gegenwärtigen Voraussetzung <xref ref="ch11-art5-eq-1" text="custom">(1)</xref> für <m>\Rseq{p}{1}{\nu}\,(v_\nu = r_\nu)</m> die ersten bis <m>m</m>ten Derivirten der Function
+            <md>
+                <mrow>\vartheta(v_1, v_2, \ldots, v_p)</mrow>
+            </md>
+            sämmtlich gleich Null sind.
+        </p>
+        <p>
+            Um zu zeigen, dass dieser Satz auch umgekehrt gilt, beweisen wir zunächst, dass wenn
+            <md>
+                <mrow>\vartheta\left(\Rseq{p}{1}{\nu}\left(\sum_1^{m-1} \alpha_\nu^{(\mu)} - \sum_1^{m-1} u_\nu^{(\mu)} + r_\nu\right)\right)</mrow>
+            </md>
+            identisch verschwindet und die Grössen <m>\vartheta^{(m)}\left(\Rseq{p}{1}{\nu}\,(r_\nu)\right)</m> sämmtlich gleich Null sind, auch
+            <md>
+                <mrow>\vartheta\left(\Rseq{p}{1}{\nu}\left(\sum_1^{m} \alpha_\nu^{(\mu)} - \sum_1^{m} u_\nu^{(\mu)} + r_\nu\right)\right)</mrow>
+            </md>
+            identisch verschwinden muss und verallgemeinern zu diesem Zwecke die Gleichung <xref ref="ch11-art-4" text="custom">§. 4</xref>, <xref ref="ch11-art4-eq-5" text="custom">(5)</xref>.
+        </p>
+        <p>
+            Wir nehmen an, dass
+            <md>
+                <mrow>\vartheta\left(\Rseq{p}{1}{\nu}\left(\sum_1^{m-1} u_\nu^{(\mu)} - \sum_1^{m-1} \alpha_\nu^{(\mu)} + r_\nu\right)\right)</mrow>
+            </md>
+            identisch verschwinde,
+            <md>
+                <mrow>\vartheta\left(\Rseq{p}{1}{\nu}\left(\sum_1^{m} u_\nu^{(\mu)} - \sum_1^{m} \alpha_\nu^{(\mu)} + r_\nu\right)\right)</mrow>
+            </md>
+            aber nicht identisch verschwinde, behalten in Bezug auf die Grössen <m>t</m> die frühere Voraussetzung bei und betrachten den Ausdruck
+            <!-- page 222 (PDF 238) -->
+            <md xml:id="ch11-art5-eq-2">
+                \frac{\left\{\begin{array}{c} \displaystyle\vartheta\left(\Rseq{p}{1}{\nu}\left(\sum_1^m u_\nu^{(\mu)} - \sum_1^m \alpha_\nu^{(\mu)} + r_\nu\right)\right) \vartheta\left(\Rseq{p}{1}{\nu}\left(\sum_1^m \alpha_\nu^{(\mu)} - \sum_1^m u_\nu^{(\mu)} + r_\nu\right)\right) \times\\ \displaystyle\prod_{\varrho, \varrho'} \vartheta\left(\Rseq{p}{1}{\nu}\,(u_\nu^{(\varrho)} - u_\nu^{(\varrho')} + t_\nu)\right) \vartheta\left(\Rseq{p}{1}{\nu}\,(\alpha_\nu^{(\varrho)} - \alpha_\nu^{(\varrho')} + t_\nu)\right) \end{array}\right\}}{\displaystyle\left(\prod_1^m\right)^2 \vartheta\left(\Rseq{p}{1}{\nu}\,(u_\nu^{(\varrho)} - \alpha_\nu^{(\varrho')} + t_\nu)\right) \vartheta\left(\Rseq{p}{1}{\nu}\,(\alpha_\nu^{(\varrho)} - u_\nu^{(\varrho')} + t_\nu)\right)}. \tag{2}
+            </md>
+            In diesem Ausdrucke sind unter den Productzeichen sowohl für <m>\varrho</m>, als für <m>\varrho'</m> sämmtliche Werthe von 1 bis <m>m</m> zu setzen, im Zähler aber die Fälle, wo <m>\varrho = \varrho'</m> würde, wegzulassen.
+        </p>
+        <p>
+            Betrachten wir diesen Ausdruck als Function von <m>z_1</m>, so ergiebt sich, dass er an den Querschnitten den Factor 1 erlangt und folglich eine algebraische Function von <m>z_1</m> ist. Für <m>z_1 = \zeta_\varrho</m> und <m>s_1 = \sigma_\varrho</m> werden Nenner und Zähler unendlich klein von der zweiten Ordnung, der Bruch bleibt also endlich; die übrigen Werthe aber, für welche Zähler und Nenner verschwinden, sind durch die Grössen <m>\Rseq{m}{2}{\mu}\,(s_\mu, z_\mu)</m>, die Grössen <m>r</m> und die Grössen <m>t</m>, wie oben (<xref ref="ch11-art-3" text="custom">§. 3</xref>) bewiesen, völlig bestimmt, und folglich von den Grössen <m>\zeta</m> ganz unabhängig. Da der Ausdruck nun eine symmetrische Function von den Grössen <m>z</m> ist, so gilt dasselbe für jedes beliebige <m>z_\mu</m>: er ist eine algebraische Function von <m>z_\mu</m>, und die Werthe dieser Grösse, für welche er unendlich gross oder unendlich klein wird, sind von den Grössen <m>\zeta</m> unabhängig. Er ist daher gleich einer von den Grössen <m>\zeta</m> unabhängigen algebraischen Function der Grössen <m>z</m>, <m>\chi(z_1, z_2, \ldots, z_m)</m>, multiplicirt in einen von den Grössen <m>z</m> unabhängigen Factor. Da er aber ungeändert bleibt, wenn man die Grössen <m>z</m> mit den Grössen <m>\zeta</m> vertauscht, so ist dieser Factor gleich <m>\chi(\zeta_1, \zeta_2, \ldots, \zeta_m)</m>, multiplicirt mit einer von den Grössen <m>z</m> und den Grössen <m>\zeta</m> unabhängigen Constanten <m>A</m>; und wir können daher, wenn wir <m>\sqrt{A}\, \chi(z_1, z_2, \ldots, z_m) = \psi(z_1, z_2, \ldots, z_m)</m> setzen, unserm Ausdrucke <xref ref="ch11-art5-eq-2" text="custom">(2)</xref> die Form
+            <md xml:id="ch11-art5-eq-3">
+                \psi(z_1, z_2, \ldots, z_m)\, \psi(\zeta_1, \zeta_2, \ldots, \zeta_m) \tag{3}
+            </md>
+            geben, wo <m>\psi(z_1, z_2, \ldots, z_m)</m> eine algebraische von den Grössen <m>\zeta</m> unabhängige Function der Grössen <m>z</m> ist, welche in Folge ihrer Verzweigungsart sich rational in <m>\Rseq{m}{1}{\mu}\,(s_\mu, z_\mu)</m> ausdrücken lassen muss. Lässt man nun die Punkte <m>\eta</m> mit den Punkten <m>\varepsilon</m> zusammenfallen, so dass die Grössen <m>\zeta_\mu - z_\mu</m> und die Grössen <m>\sigma_\mu - s_\mu</m> sämmtlich unendlich
+            <!-- page 223 (PDF 239) -->
+            klein werden, so ergiebt sich, wenn man die Derivirten von <m>\vartheta(v_1, v_2, \ldots, v_p)</m> wie oben (<xref ref="ch11-art-4" text="custom">§. 4</xref>, <xref ref="ch11-art4-eq-1" text="custom">(1)</xref>) bezeichnet,
+            <!-- The page shows a small speck above the upper limit p of the sum in the numerator: noise, not a prime. -->
+            <md xml:id="ch11-art5-eq-4">
+                \psi(z_1, z_2, \ldots, z_m) = \pm \frac{\displaystyle\left(\sum_1^p\right)^m \vartheta^{(m)}_{\nu_1, \nu_2, \ldots, \nu_m}\left(\Rseq{p}{1}{\varrho}\,(r_\varrho)\right) du_{\nu_1}^{(1)}\, du_{\nu_2}^{(2)} \ldots du_{\nu_m}^{(m)}}{\displaystyle\prod_{\mu=1}^{\mu=m} \sum_{\nu=1}^{\nu=p} \vartheta'_\nu\left(\Rseq{p}{1}{\varrho}\,(r_\varrho)\right) du_\nu^{(\mu)}}, \tag{4}
+            </md>
+            wo die Summationen im Zähler sich auf <m>\nu_1, \nu_2, \ldots, \nu_m</m> beziehen. Es ist kaum nöthig zu bemerken, dass die Wahl des Vorzeichens gleichgültig ist, da sie auf den Werth von <m>\psi(z_1, z_2, \ldots, z_m)\, \psi(\zeta_1, \zeta_2, \ldots, \zeta_m)</m> keinen Einfluss hat, und dass statt der Grössen <m>du_1^{(\mu)}, du_2^{(\mu)}, \ldots, du_p^{(\mu)}</m> auch, im Zähler und Nenner gleichzeitig, die ihnen proportionalen Grössen <m>\varphi_1(s_\mu, z_\mu)</m>, <m>\varphi_2(s_\mu, z_\mu)</m>, <m>\ldots</m>, <m>\varphi_p(s_\mu, z_\mu)</m> eingeführt werden können.
+        </p>
+        <p>
+            Aus der in <xref ref="ch11-art5-eq-2" text="custom">(2)</xref>, <xref ref="ch11-art5-eq-3" text="custom">(3)</xref> und <xref ref="ch11-art5-eq-4" text="custom">(4)</xref> enthaltenen Gleichung, welche für den Fall bewiesen ist, dass
+            <md>
+                <mrow>\vartheta\left(\Rseq{p}{1}{\nu}\left(\sum_1^{m-1} u_\nu^{(\mu)} - \sum_1^{m-1} \alpha_\nu^{(\mu)} + r_\nu\right)\right)</mrow>
+            </md>
+            gleich Null und
+            <md>
+                <mrow>\vartheta\left(\Rseq{p}{1}{\nu}\left(\sum_1^{m} u_\nu^{(\mu)} - \sum_1^{m} \alpha_\nu^{(\mu)} + r_\nu\right)\right)</mrow>
+            </md>
+            von Null verschieden ist, folgt, dass
+            <md>
+                <mrow>\vartheta\left(\Rseq{p}{1}{\nu}\left(\sum_1^{m} u_\nu^{(\mu)} - \sum_1^{m} \alpha_\nu^{(\mu)} + r_\nu\right)\right)</mrow>
+            </md>
+            nicht von Null verschieden sein kann, wenn die Functionen <m>\vartheta^{(m)}\left(\Rseq{p}{1}{\nu}\,(r_\nu)\right)</m> sämmtlich gleich Null sind.
+        </p>
+        <p>
+            Wenn also die Functionen <m>\vartheta^{(m+1)}\left(\Rseq{p}{1}{\nu}\,(r_\nu)\right)</m> sämmtlich gleich Null sind, so folgt aus der Gültigkeit der Gleichung
+            <md>
+                <mrow>\vartheta\left(\Rseq{p}{1}{\nu}\left(\sum_1^{n} u_\nu^{(\mu)} - \sum_1^{n} \alpha_\nu^{(\mu)} + r_\nu\right)\right) = 0</mrow>
+            </md>
+            <!-- The page shows a dot centred above the equals sign of this display: a speck, read as =. -->
+            für <m>n = m</m> ihre Gültigkeit für <m>n = m + 1</m>. Gilt daher die Gleichung für <m>n = 0</m>, oder ist <m>\vartheta\left(\Rseq{p}{1}{\nu}\,(r_\nu)\right) = 0</m>, und verschwinden die ersten bis
+            <!-- page 224 (PDF 240) -->
+            <m>m</m>ten Derivirten der Function <m>\vartheta\left(\Rseq{p}{1}{\nu}\,(v_\nu)\right)</m> für <m>\Rseq{p}{1}{\nu}\,(v_\nu = r_\nu)</m> sämmtlich, die <m>(m + 1)</m>ten aber nicht sämmtlich, so gilt die Gleichung auch für alle grösseren Werthe von <m>n</m> bis <m>n = m</m>, aber nicht für <m>n = m + 1</m>; denn aus <m>\vartheta\left(\Rseq{p}{1}{\nu}\left(\sum\limits_1^{m+1} u_\nu^{(\mu)} - \sum\limits_1^{m+1} \alpha_\nu^{(\mu)} + r_\nu\right)\right) = 0</m><!-- The page shows a small tick before the superscript of the first u, like a prime: a speck, read as u_\nu^{(\mu)}. --> würde, wie wir vorher schon gefunden hatten, folgen, dass die Grössen <m>\vartheta^{(m+1)}\left(\Rseq{p}{1}{\nu}\,(r_\nu)\right)</m> sämmtlich verschwinden müssten.
+        </p>
+    </section>
+
+    <!-- Original: 6. -->
+    <section xml:id="ch11-art-6">
+        <title/>
+        <p>
+            Fassen wir das eben Bewiesene mit dem Früheren zusammen, so erhalten wir folgendes Resultat:
+        </p>
+        <!-- Original: unnumbered result, set in upright type without a heading, page 224 -->
+        <theorem xml:id="ch11-theorem-result">
+            <statement>
+                <p>
+                    Ist <m>\vartheta(r_1, r_2, \ldots, r_p) = 0</m>, so lassen sich <m>(p-1)</m> Punkte <m>\eta_1, \eta_2, \ldots, \eta_{p-1}</m> so bestimmen, dass
+                    <md>
+                        <mrow>(r_1, r_2, \ldots, r_p) \equiv \left(\sum_1^{p-1} \alpha_1^{(\mu)}, \sum_1^{p-1} \alpha_2^{(\mu)}, \ldots, \sum_1^{p-1} \alpha_p^{(\mu)}\right);</mrow>
+                    </md>
+                    und umgekehrt.
+                </p>
+                <p>
+                    Wenn ausser der Function <m>\vartheta(v_1, v_2, \ldots, v_p)</m> auch ihre ersten bis <m>m</m>ten Derivirten für <m>v_1 = r_1</m>, <m>v_2 = r_2</m>, <m>\ldots</m>, <m>v_p = r_p</m> sämmtlich gleich Null, die <m>(m + 1)</m>ten aber nicht sämmtlich gleich Null sind, so können <m>m</m> von diesen Punkten <m>\eta</m>, ohne dass die Grössen <m>r</m> sich ändern, beliebig gewählt werden und dadurch sind die übrigen <m>p - 1 - m</m> völlig bestimmt.
+                </p>
+                <p>
+                    Und umgekehrt:
+                </p>
+                <p>
+                    Wenn <m>m</m> und nicht mehr von den Punkten <m>\eta</m>, ohne dass sich die Grössen <m>r</m> ändern, beliebig gewählt werden können, so sind ausser der Function <m>\vartheta(v_1, v_2, \ldots, v_p)</m> auch ihre ersten bis <m>m</m>ten Derivirten für <m>v_1 = r_1</m>, <m>v_2 = r_2</m>, <m>\ldots</m>, <m>v_p = r_p</m> sämmtlich gleich Null, die <m>(m + 1)</m>ten aber nicht sämmtlich gleich Null.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Die vollständige Untersuchung aller besondern Fälle, welche bei dem Verschwinden einer <m>\vartheta</m>-Function eintreten können, war weniger nöthig wegen der besondern Systeme von gleichverzweigten algebraischen Functionen, für welche diese Fälle eintreten, als vielmehr deshalb, weil ohne diese Untersuchung Lücken in dem Beweise der Sätze entstehen würden, welche auf unsern Satz über das Verschwinden einer <m>\vartheta</m>-Function gegründet werden.
+        </p>
+    </section>
 </chapter>
