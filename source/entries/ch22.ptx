@@ -131,7 +131,7 @@
                 <md>
                     <mrow>\begin{pmatrix} a, \amp b, \amp c \\ a', \amp b', \amp c' \end{pmatrix}</mrow>
                 </md>
-                si <m>u</m> a <m>\gamma</m> non pendet, aequatio differerentialis<!-- As printed: "differerentialis", for "differentialis". --> erit formae
+                si <m>u</m> a <m>\gamma</m> non pendet, aequatio differentialis<fn xml:id="ch22-corrected-1">The original prints <q>differerentialis</q>, an apparent typo for <q>differentialis</q>.</fn> erit formae
                 <md>
                     <mrow xml:id="ch22-eq-II">a \frac{\partial^2 u}{\partial \alpha^2} + 2c' \frac{\partial^2 u}{\partial \alpha\, \partial \beta} + b \frac{\partial^2 u}{\partial \beta^2} + e \frac{\partial u}{\partial \alpha} + f \frac{\partial u}{\partial \beta} - k \frac{\partial u}{\partial t} = F = 0 \tag{II}</mrow>
                 </md>
@@ -445,7 +445,7 @@
                 manifesto obtinebuntur casus omnes, in quibus <m>u</m> functio temporis et duarum tantum variabilium fieri possit. Unde quaestio prior soluta erit.
             </p>
             <p>
-                Superest ut quaeramus, quando expressio <m>\Sigma \beta_{\iota,\iota'}\, ds_\iota\, ds_{\iota'}</m> in formam datam <m>\Sigma \alpha_{\iota,\iota'}\, dx\, dx_{\iota'}</m><!-- As printed: "dx" with no subscript, for dx_ι. --> transformari possit.
+                Superest ut quaeramus, quando expressio <m>\Sigma \beta_{\iota,\iota'}\, ds_\iota\, ds_{\iota'}</m> in formam datam <m>\Sigma \alpha_{\iota,\iota'}\, dx\, dx_{\iota'}</m> transformari possit.
             </p>
         </paragraphs>
     </section>
@@ -485,9 +485,9 @@
             <md>
                 <mrow xml:id="ch22-eq-p2-3">(3)\quad \sum_\nu \frac{\partial x_\nu}{\partial s_\iota} \frac{\partial x_\nu}{\partial s_{\iota'}} = b_{\iota,\iota'}, \qquad (4)\quad \sum_\nu \frac{\partial s_\iota}{\partial x_\nu} \frac{\partial s_{\iota'}}{\partial x_\nu} = \frac{\beta_{\iota,\iota'}}{B}</mrow>
             </md>
-            et differentiando formulam <xref ref="ch22-eq-p2-3" text="custom">(3)</xref>
+            et differentiando formulam <xref ref="ch22-eq-p2-3" text="custom">(3)</xref><fn xml:id="ch22-reading-1">The original prints <m>b_{\iota,\iota}</m>, perhaps a misprint for <m>b_{\iota,\iota'}</m>. The display is the derivative of <xref ref="ch22-eq-p2-3" text="custom">this formula</xref>, whose right-hand side is <m>b_{\iota,\iota'}</m>, and its left-hand side is symmetric in <m>\iota</m> and <m>\iota'</m>. <url href="https://github.com/Porism-library/riemann-gesammelte-mathematische-werke-1892/issues/31" visual="the question on GitHub">See the question on GitHub</url></fn>
             <md>
-                <!-- As printed: this display is labelled (4) again, after the (4) in the line above; and the numerator on the right is b_{ι,ι} (600 dpi), where b_{ι,ι'} is meant. -->
+                <!-- As printed: this display is labelled (4) again, after the (4) in the line above. -->
                 <mrow xml:id="ch22-eq-p2-4b">\sum_\nu \frac{\partial^2 x_\nu}{\partial s_\iota\, \partial s_{\iota''}} \frac{\partial x_\nu}{\partial s_{\iota'}} + \sum_\nu \frac{\partial^2 x_\nu}{\partial s_{\iota'}\, \partial s_{\iota''}} \frac{\partial x_\nu}{\partial s_\iota} = \frac{\partial b_{\iota,\iota}}{\partial s_{\iota''}}. \tag{4}</mrow>
             </md>
         </p>
@@ -545,7 +545,7 @@
             <md>
                 <mrow xml:id="ch22-eq-p2-III">-\frac{1}{2} \frac{\sum (\iota\iota', \iota''\iota''')\, (ds_\iota\, \delta s_{\iota'} - ds_{\iota'}\, \delta s_\iota)\, (ds_{\iota''}\, \delta s_{\iota'''} - ds_{\iota'''}\, \delta s_{\iota''})}{\sum b_{\iota,\iota'}\, ds_\iota\, ds_{\iota'} \sum b_{\iota,\iota'}\, \delta s_\iota\, \delta s_{\iota'} - \left(\sum b_{\iota,\iota'}\, ds_\iota\, \delta s_{\iota'}\right)^2} \tag{III}</mrow>
             </md>
-            mutatis variabilibus independentibus non mutari, insuperque immutatam manere, si in locos variationum <m>ds_\iota</m>, <m>\delta s_\iota</m> expressiones ipsarum lineares quaelibet independentes <m>\alpha\, ds_\iota + \beta\, \delta s_\iota</m>, <m>\gamma\, ds_\iota + \delta\, \delta s_\iota</m> substituantur. Valores autem maximi et minimi hujus functionis <xref ref="ch22-eq-p2-III" text="custom">(III)</xref> ipsarum <m>ds_\iota</m>, <m>\delta s^\iota</m><!-- As printed: the ι of δs is set as a superscript, for δs_ι. --> neque a forma expressionis <m>\Sigma b_{\iota,\iota'}\, ds_\iota\, ds_{\iota'}</m> neque a valoribus variationum <m>ds_\iota</m>, <m>\delta s_\iota</m> pendebunt, unde ex his valoribus dignosci poterit, an duae hujusmodi expressiones in se transformari possint.
+            mutatis variabilibus independentibus non mutari, insuperque immutatam manere, si in locos variationum <m>ds_\iota</m>, <m>\delta s_\iota</m> expressiones ipsarum lineares quaelibet independentes <m>\alpha\, ds_\iota + \beta\, \delta s_\iota</m>, <m>\gamma\, ds_\iota + \delta\, \delta s_\iota</m> substituantur. Valores autem maximi et minimi hujus functionis <xref ref="ch22-eq-p2-III" text="custom">(III)</xref> ipsarum <m>ds_\iota</m>, <m>\delta s^\iota</m> neque a forma expressionis <m>\Sigma b_{\iota,\iota'}\, ds_\iota\, ds_{\iota'}</m> neque a valoribus variationum <m>ds_\iota</m>, <m>\delta s_\iota</m> pendebunt, unde ex his valoribus dignosci poterit, an duae hujusmodi expressiones in se transformari possint.
         </p>
         <p>
             Disquisitiones haece interpretatione quadam geometrica illustrari possunt, quae quamquam conceptibus inusitatis nitatur, tamen obiter eam addigitavisse juvabit.
@@ -827,7 +827,7 @@
                 </md>
                 und man erhält also den umgeformten Ausdruck von <m>\Theta</m>, indem man in <xref ref="ch22-anm1-eq-II" text="custom">(II)</xref> <m>b_{\iota,\iota'}</m>, <m>s_\iota</m> an Stelle von <m>a_{\iota,\iota'}</m>, <m>x_\iota</m> setzt, oder mit andern Worten, indem man in <xref ref="ch22-anm1-eq-II" text="custom">(II)</xref> unter den <m>x_\iota</m> nicht mehr die Centralcoordinaten, sondern beliebige Coordinaten versteht. Freilich werden die Bedingungen <xref ref="ch22-anm1-eq-5" text="custom">(5)</xref>, <xref ref="ch22-anm1-eq-6" text="custom">(6)</xref>, <xref ref="ch22-anm1-eq-7" text="custom">(7)</xref>, <xref ref="ch22-anm1-eq-10" text="custom">(10)</xref> dann nicht mehr
                 <!-- page 411 (PDF 427) -->
-                gültig sein, wohl aber werden die Bedingungen <xref ref="ch22-anm1-eq-I" text="custom">(I)</xref>, <xref ref="ch22-anm1-eq-III" text="custom">(III)</xref>, <xref ref="ch22-anm1-eq-IV" text="custom">(IV)</xref>, <xref ref="ch22-anm1-eq-V" text="custom">(V)</xref> für alle Systeme von Coordinaten befriedigt sein, wenn sie es für eines, z. B. das der Centralcoordinaten, sind. Wenn wir also bei der weiteren Umformung von <xref ref="ch22-anm1-eq-II" text="custom">(II)</xref> von keinen andern als den Relationen <xref ref="ch22-anm1-eq-I" text="custom">(I)</xref>, <xref ref="ch22-anm1-eq-III" text="custom">(III)</xref>, <xref ref="ch22-anm1-eq-IV" text="custom">(IV)</xref>, <xref ref="ch22-anm1-eq-V" text="custom">(V)</xref> Gebrauch machen, so werden die Resultate für beliebige Variabeln gültig sein. Die Rechnung ist nun, wenn auch etwas lang, doch ganz ohne Schwierigkeiten. Berechnet man die rechte Seite von <xref ref="ch22-anm1-eq-II" text="custom">(II)</xref>, so heben sich allein schon durch die Vertauschbarkeit der Differentiale die Differentiale dritter Ordnung fort. Die Differentiale zweiter Ordnung kann man mit Hilfe der aus <xref ref="ch22-anm1-eq-III" text="custom">(III)</xref>, <xref ref="ch22-anm1-eq-IV" text="custom">(IV)</xref>, <xref ref="ch22-anm1-eq-V" text="custom">(V)</xref> folgenden Gleichungen
+                gültig sein, wohl aber werden die Bedingungen <xref ref="ch22-anm1-eq-I" text="custom">(I)</xref>, <xref ref="ch22-anm1-eq-III" text="custom">(III)</xref>, <xref ref="ch22-anm1-eq-IV" text="custom">(IV)</xref>, <xref ref="ch22-anm1-eq-V" text="custom">(V)</xref> für alle Systeme von Coordinaten befriedigt sein, wenn sie es für eines, z. B. das der Centralcoordinaten, sind. Wenn wir also bei der weiteren Umformung von <xref ref="ch22-anm1-eq-II" text="custom">(II)</xref> von keinen andern als den Relationen <xref ref="ch22-anm1-eq-I" text="custom">(I)</xref>, <xref ref="ch22-anm1-eq-III" text="custom">(III)</xref>, <xref ref="ch22-anm1-eq-IV" text="custom">(IV)</xref>, <xref ref="ch22-anm1-eq-V" text="custom">(V)</xref> Gebrauch machen, so werden die Resultate für beliebige Variabeln gültig sein. Die Rechnung ist nun, wenn auch etwas lang, doch ganz ohne Schwierigkeiten. Berechnet man die rechte Seite von <xref ref="ch22-anm1-eq-II" text="custom">(II)</xref>, so heben sich allein schon durch die Vertauschbarkeit der Differentiale die Differentiale dritter Ordnung fort. Die Differentiale zweiter Ordnung kann man mit Hilfe der aus <xref ref="ch22-anm1-eq-III" text="custom">(III)</xref>, <xref ref="ch22-anm1-eq-IV" text="custom">(IV)</xref>, <xref ref="ch22-anm1-eq-V" text="custom">(V)</xref> folgenden Gleichungen<fn xml:id="ch22-reading-2">In the three equations below, the left-hand sides print <m>a_{\iota,\iota'}</m>, although <m>\iota'</m> is summed on the right and the free index there is <m>\nu</m>. Derived from (IV) and (V), they hold with <m>a_{\iota,\nu}</m> on the left, which is evidently meant. <url href="https://github.com/Porism-library/riemann-gesammelte-mathematische-werke-1892/issues/32" visual="the question on GitHub">See the question on GitHub</url></fn>
                 <md>
                     <mrow>2 \sum_\iota a_{\iota,\iota'}\, d\, dx_\iota = -\sum_{\iota,\iota'} p_{\nu,\iota,\iota'}\, dx_\iota\, dx_{\iota'},</mrow>
                     <mrow>2 \sum_\iota a_{\iota,\iota'}\, d\, \delta x_\iota = -\sum_{\iota,\iota'} p_{\nu,\iota,\iota'}\, dx_\iota\, \delta x_{\iota'},</mrow>
@@ -861,14 +861,13 @@
                 <md>
                     <mrow>\Delta = \frac{1}{2}\, ds\, \delta s \sin \vartheta</mrow>
                 </md>
-                und es ergiebt sich
+                und es ergiebt sich<fn xml:id="ch22-reading-3">The original prints <m>\delta x_\iota^{\prime}</m> as the last factor of the first numerator, perhaps a misprint for <m>\delta x_{\iota'}</m>. The sum runs over <m>\iota, \iota'</m>, and the same expression in the next numerator reads <m>\delta x_\iota \delta x_{\iota'}</m>. <url href="https://github.com/Porism-library/riemann-gesammelte-mathematische-werke-1892/issues/31" visual="the question on GitHub">See the question on GitHub</url></fn>
                 <md>
                     <mrow>4 \Delta^2 = \sum_{\iota,\iota'} a_{\iota,\iota'}\, dx_\iota\, dx_{\iota'} \sum_{\iota,\iota'} a_{\iota,\iota'}\, \delta x_\iota\, \delta x_{\iota'} - \left(\sum_{\iota,\iota'} a_{\iota,\iota'}\, dx_\iota\, \delta x_{\iota'}\right)^2</mrow>
                     <mrow>= \sum_{\iota\iota',\iota''\iota'''} (a_{\iota,\iota''} a_{\iota',\iota'''} - a_{\iota',\iota''} a_{\iota,\iota'''})\, (dx_\iota\, \delta x_{\iota'} - \delta x_\iota\, dx_{\iota'})\, (dx_{\iota''}\, \delta x_{\iota'''} - \delta x_{\iota''}\, dx_{\iota'''}),</mrow>
                 </md>
                 <!-- page 412 (PDF 428) -->
                 <md>
-                    <!-- As printed: the last factor of the first numerator is δx with ι below and a prime above (δx_ι'), where δx_{ι'} is meant. -->
                     <mrow>-\frac{3}{8} \frac{dd \sum\limits_{\iota,\iota'} a_{\iota,\iota'}\, \delta x_\iota\, \delta x_\iota^{\prime}}{\Delta^2}</mrow>
                     <mrow>= -\frac{1}{2} \frac{dd \sum\limits_{\iota,\iota'} a_{\iota,\iota'}\, \delta x_\iota\, \delta x_{\iota'} - 2 d\delta \sum\limits_{\iota,\iota'} a_{\iota,\iota'}\, dx_\iota\, \delta x_{\iota'} + \delta\delta \sum\limits_{\iota,\iota'} a_{\iota,\iota'}\, dx_\iota\, dx_{\iota'}}{\sum\limits_{\iota,\iota'} a_{\iota,\iota'}\, dx_\iota\, dx_{\iota'} \sum\limits_{\iota,\iota'} a_{\iota,\iota'}\, \delta x_\iota\, \delta x_{\iota'} - \left(\sum\limits_{\iota,\iota'} a_{\iota,\iota'}\, dx_\iota\, \delta x_{\iota'}\right)^2}</mrow>
                     <mrow>= -\frac{1}{2} \frac{\sum\limits_{\iota\iota',\iota''\iota'''} (\iota\iota', \iota''\iota''')\, (dx_\iota\, \delta x_{\iota'} - \delta x_\iota\, dx_{\iota'})\, (dx_{\iota''}\, \delta x_{\iota'''} - \delta x_{\iota''}\, dx_{\iota'''})}{\sum\limits_{\iota\iota',\iota''\iota'''} (a_{\iota,\iota''} a_{\iota',\iota'''} - a_{\iota,\iota'''} a_{\iota',\iota''})\, (dx_\iota\, \delta x_{\iota'} - \delta x_\iota\, dx_{\iota'})\, (dx_{\iota''}\, \delta x_{\iota'''} - \delta x_{\iota''}\, dx_{\iota'''})}.</mrow>
@@ -886,7 +885,7 @@
                 <md>
                     <mrow>\sum_{\iota,\iota'} a_{\iota,\iota'} c_\iota c_{\iota'} = \sum_{\iota,\iota'} a_{\iota,\iota'}^{(0)} c_\iota c_{\iota'} = 1.</mrow>
                 </md>
-                Legen wir nun zwei feste Systeme der Grössen <m>c_\iota</m> zu Grunde, <m>c_\iota^{(0)}</m> und <m>c_i'</m><!-- As printed: the subscript here is a dotted Latin i, where the formula below has ι. --> und betrachten ein veränderliches System
+                Legen wir nun zwei feste Systeme der Grössen <m>c_\iota</m> zu Grunde, <m>c_\iota^{(0)}</m> und <m>c_i'</m> und betrachten ein veränderliches System
                 <md>
                     <mrow xml:id="ch22-anm1-eq-11">c_\iota = \alpha c_\iota^{(0)} + \beta c_\iota', \tag{11}</mrow>
                 </md>
@@ -981,7 +980,6 @@
             <p>
                 Construirt man die vom Punkt <m>0</m> auslaufenden kürzesten Linien, deren Anfangsrichtung durch die Gleichungen <xref ref="ch22-anm1-eq-11" text="custom">(11)</xref> bestimmt sind, so erhält man eine Fläche im transcendenten Raume. Die Coordinaten eines Punktes dieser Fläche lassen sich durch zwei unabhängige Variabeln ausdrücken, und wenn diese mit <m>p</m>, <m>q</m> bezeichnet werden, so ergiebt sich für das Quadrat des Linienelementes auf dieser Fläche ein Ausdruck der Form
                 <md>
-                    <!-- As printed: "ds" on the left, without the square that "das Quadrat des Linienelementes" calls for. -->
                     <mrow>ds = E\, dp^2 + 2F\, dp\, dq + G\, dq^2,</mrow>
                 </md>
                 worin <m>E</m>, <m>F</m>, <m>G</m> Functionen von <m>p</m> und <m>q</m> sind. Nimmt man für <m>x</m>, <m>y</m>, <m>z</m> ein System particularer Lösungen der simultanen partiellen Differentialgleichungen
@@ -1354,7 +1352,7 @@
                 <md>
                     <mrow>(a\, d\alpha + c\, d\gamma)^2 + 2m\, d\alpha\, d\beta = \left(a_1\, d\alpha + c\left(f(\alpha)\, d\alpha + d\gamma\right)\right)^2 + 2m\, d\alpha\, d\beta;</mrow>
                 </md>
-                führt man also statt <m>\gamma</m> eine neue Variable <m>\gamma + \int f(\alpha)\, d\alpha</m> ein, so geht die quadratische Form in eine andere von derselben Gestalt über, in der nur <m>a</m> von <m>\gamma</m> unabhängig ist. Bei dieser Annahme erhält die Gleichung <xref ref="ch22-anm2-eq-22" text="custom">(2,2)</xref> die Form
+                führt man also statt <m>\gamma</m> eine neue Variable <m>\gamma + \int f(\alpha)\, d\alpha</m> ein, so geht die quadratische Form in eine andere von derselben Gestalt über, in der nun<fn xml:id="ch22-corrected-2">The original prints <q>nur</q>, an apparent typo for <q>nun</q>.</fn> <m>a</m> von <m>\gamma</m> unabhängig ist. Bei dieser Annahme erhält die Gleichung <xref ref="ch22-anm2-eq-22" text="custom">(2,2)</xref> die Form
                 <md>
                     <mrow>m \frac{\partial^2 c}{\partial \alpha^2} - \frac{\partial c}{\partial \alpha} \frac{\partial m}{\partial \alpha} = 0,</mrow>
                 </md>
