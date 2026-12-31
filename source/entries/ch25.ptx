@@ -57,20 +57,18 @@
             <mrow>\int\!\!\int\!\!\int \left(\left(\frac{\partial u}{\partial x}\right)^2 + \left(\frac{\partial u}{\partial y}\right)^2 + \left(\frac{\partial u}{\partial z}\right)^2\right) dx\, dy\, dz</mrow>
             <mrow>= \int\!\!\int\!\!\int \left(\left(\frac{\partial u}{\partial \lambda}\right)^2 \frac{1}{f'(\lambda)} + \left(\frac{\partial u}{\partial \mu}\right)^2 \frac{1}{f'(\mu)} + \left(\frac{\partial u}{\partial \nu}\right)^2 \frac{1}{f'(\nu)}\right) \frac{1}{2} \sqrt{f'(\lambda) f'(\mu) f'(\nu)}\, d\lambda\, d\mu\, d\nu.</mrow>
         </md>
-        Indem man von diesem Integral in beiden Formen die erste Variation bildet, erhält man die gesuchte Umformung
+        Indem man von diesem Integral in beiden Formen die erste Variation bildet, erhält man die gesuchte Umformung<fn xml:id="ch25-corrected-1">The original prints <m>\frac{\partial \mu}{\partial \nu}</m> in the last term, an apparent misprint for <m>\frac{\partial u}{\partial \nu}</m>. The first variation of the integral in elliptic coordinates gives the derivative of <m>u</m> in each term, as the first two terms have <m>\frac{\partial u}{\partial \lambda}</m> and <m>\frac{\partial u}{\partial \mu}</m>, and the third term of <xref ref="ch25-eq-7"/> has it with respect to <m>\nu</m>.</fn>
         <md>
             <mrow>\left(\frac{\partial^2 u}{\partial x^2} + \frac{\partial^2 u}{\partial y^2} + \frac{\partial^2 u}{\partial z^2}\right) \frac{1}{4} \sqrt{f'(\lambda) f'(\mu) f'(\nu)}</mrow>
-            <mrow>= \frac{\partial}{\partial \lambda} \sqrt{\frac{f'(\mu) f'(\nu)}{f'(\lambda)}}\, \frac{\partial u}{\partial \lambda} + \frac{\partial}{\partial \mu} \sqrt{\frac{f'(\nu) f'(\lambda)}{f'(\mu)}}\, \frac{\partial u}{\partial \mu} + \frac{\partial}{\partial \nu} \sqrt{\frac{f'(\lambda) f'(\mu)}{f'(\nu)}}\, \frac{\partial \mu}{\partial \nu},</mrow>
+            <mrow>= \frac{\partial}{\partial \lambda} \sqrt{\frac{f'(\mu) f'(\nu)}{f'(\lambda)}}\, \frac{\partial u}{\partial \lambda} + \frac{\partial}{\partial \mu} \sqrt{\frac{f'(\nu) f'(\lambda)}{f'(\mu)}}\, \frac{\partial u}{\partial \mu} + \frac{\partial}{\partial \nu} \sqrt{\frac{f'(\lambda) f'(\mu)}{f'(\nu)}}\, \frac{\partial u}{\partial \nu},</mrow>
         </md>
-        <!-- As printed: the last fraction is "∂μ/∂ν"; by the pattern of the first two terms "∂u/∂ν" is meant. -->
         und durch Einführung der Bezeichnung <xref ref="ch25-eq-4"/>, <xref ref="ch25-eq-5"/> geht die Differentialgleichung <xref ref="ch25-eq-1"/> in folgende über
         <!-- Original: (7), the label printed beside the first line -->
         <md>
             <mrow xml:id="ch25-eq-7" number="yes">- (\mu - \nu)(\nu - \lambda)(\lambda - \mu) \frac{\partial u}{\partial t}</mrow>
-            <mrow number="no">= 4a^2 \left\{ (\mu - \nu) \sqrt{\theta(\lambda)}\, \frac{\partial \sqrt{\theta(\lambda)}\, \frac{\partial u}{\partial \lambda}}{\partial \lambda} + (\nu - \lambda) \sqrt{\theta(\mu)}\, \frac{\partial \sqrt{\theta(\mu)}\, \frac{\partial u}{\partial \mu}}{\partial u} \right.</mrow>
+            <mrow number="no">= 4a^2 \left\{ (\mu - \nu) \sqrt{\theta(\lambda)}\, \frac{\partial \sqrt{\theta(\lambda)}\, \frac{\partial u}{\partial \lambda}}{\partial \lambda} + (\nu - \lambda) \sqrt{\theta(\mu)}\, \frac{\partial \sqrt{\theta(\mu)}\, \frac{\partial u}{\partial \mu}}{\partial \mu} \right.</mrow>
             <mrow number="no">\left. + (\lambda - \mu) \sqrt{\theta(\nu)}\, \frac{\partial \sqrt{\theta(\nu)}\, \frac{\partial u}{\partial \nu}}{\partial \nu} \right\}.</mrow>
         </md>
-        <!-- As printed: the denominator of the second term reads "∂u" (a u with no descender, a speck below it, on a 600-dpi zoom, PDF 454); "∂μ" is meant, as in the first and third terms. It may be a μ whose descender did not print. -->
         Um particulare Lösungen dieser Gleichung aufzusuchen, setze man
         <!-- Original: (8) -->
         <md xml:id="ch25-eq-8" number="yes">
