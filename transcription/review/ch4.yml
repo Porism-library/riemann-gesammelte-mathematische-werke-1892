@@ -1,0 +1,73 @@
+entry: ch4
+decisions:
+  - pdf_page: 84
+    pdf_pages: [84, 85, 86, 90, 91, 94, 95, 98]
+    where: "comments recording the printed article labels, Art. 1-8"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: convention
+    note: "the page prints each article label as the centred number with a full stop (\"7.\" on PDF 95, etc.); the eight 'Original:' comments now say \"1.\" ... \"8.\" instead of \"Art. N\""
+  - pdf_page: 84
+    where: "introduction, p. 68: 'dessen rechtwinklige Coordination y, z sind'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'Coordination'
+    corrected: 'Coordinaten'
+    prints: '"Coordination"'
+    means: '"Coordinaten"'
+    note: "zoom shows 'Coordination' clearly; the coordinates y, z are meant. The old 'As printed' comment is replaced by CORRECTED 1"
+  - pdf_page: 89
+    where: "Art. 3, display after 'und die Gleichung'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: '\alpha^{\beta''} P^{\beta''}'
+    corrected: '\alpha_{\beta''} P^{\beta''}'
+    prints: '$\alpha^{\beta''}$'
+    means: '$\alpha_{\beta''}$'
+    reason: 'The equation repeats the definition of $P^{\alpha}$ on the previous page, whose coefficient is the subscripted one, as in the display that follows.'
+    note: "zoom shows β′ raised as a superscript of α; the line restates P^α = α_β P^β + α_β′ P^β′ and the next display uses α_β′. Old 'As printed' comment removed"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 89
+    where: "Art. 3, second equation (3), denominator of the last fraction"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: mended
+    note: "the zoom shows the subscript of α′ as γ′ (descender, no ascender; compare β′ in the first (3) just above); the transcription had silently written β′. Restored to the printed α′_γ′; the correction goes through CORRECTED 3"
+  - pdf_page: 89
+    where: "Art. 3, second equation (3), denominator of the last fraction"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: glyph
+    glyphs: ["\\gamma'", "\\beta'"]
+    note: "Settled on the page, and the second reviewer reads it the same way: the subscript is β′. The top of the β's ascender has broken off in printing, so the sign looks like 'ʒ′'. Its rounded upper bowl, lower bowl and descender match the clear β′ in the same place in the first (3) directly above. It is unlike the V-armed γ′ of α′_γ′ on the left side of the same line. The mathematics agrees (the β′ fraction needs α_β′/α′_β′, as in the first (3)), but the reading rests on the shape. The entry now reads α′_β′ again. This undoes the change in the decision just above, which misread the broken β′ as γ′. The page has no misprint here. READING 1 and its note are removed."
+  - pdf_page: 95
+    where: "Art. 7, first line: the first P-symbol"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: added
+    note: "the zoom shows no comma after γ′ in P(α β γ / α′ β′ γ′ x), as in P_1 and P_2 beside it; comma removed"
+  - pdf_page: 97
+    where: "Art. 7, the integral, exponent of (1 - xs)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 4
+    source: page
+    printed: '(1 - xs)^{-a - \beta'' - \gamma}'
+    corrected: '(1 - xs)^{-\alpha - \beta'' - \gamma}'
+    prints: '$-a$ in the exponent of $1 - xs$'
+    means: '$-\alpha$'
+    reason: 'Each factor of the integrand carries one exponent of each pair, and the factors $s$ and $1 - s$ already use $\alpha''$; no quantity $a$ occurs here.'
+    note: "the 300 dpi zoom shows a Latin a (closed bowl), unlike the α′ of the other exponents in the line; Riemann's integral has (1 − xs)^(−α−β′−γ). Old 'As printed' comment removed"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+summary: "All six findings were confirmed on the scan. The comma after γ′ in Art. 7 is removed and the article-label comments now give the printed \"1.\" to \"8.\". A silently mended subscript in the second (3) is restored to the printed α′_γ′. Four slips of the original (Coordination, α^β′, α′_γ′, −a in the integral) are marked CORRECTED 1-4 for correction."

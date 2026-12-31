@@ -22,14 +22,14 @@
         </p>
         <!-- page 68 (PDF 84) -->
         <p>
-            Betrachtet man den Werth der unabhängig veränderlichen Grösse <m>x = y + zi</m> zur leichteren Auffassung ihrer Veränderlichkeit als vertreten durch einen Punkt einer unendlichen Ebene, dessen rechtwinklige Coordination<!-- As printed: "Coordination"; "Coordinaten" is meant (PDF 84). --> <m>y</m>, <m>z</m> sind, und denkt sich die Function <m>w</m> in einem Theile dieser Ebene gegeben, so kann sie von dort aus nach einem leicht zu beweisenden Satze nur auf eine Weise der Gleichung <m>\frac{\partial w}{\partial z} = i\frac{\partial w}{\partial y}</m> gemäss stetig fortgesetzt werden. Diese Fortsetzung muss selbstredend nicht in blossen Linien geschehen, worauf eine partielle Differentialgleichung nicht angewandt werden könnte, sondern in Flächenstreifen von endlicher Breite. Bei Functionen, welche, wie die hier zu untersuchende, <q><term>mehrwerthig</term></q> sind oder für denselben Werth von <m>x</m> je nach dem Wege, auf welchem die Fortsetzung geschehen ist, mehrere Werthe annehmen können, giebt es<!-- The "es" is blotted in the print (PDF 84). --> gewisse Punkte der <m>x</m>-Ebene, um welche herum sich die Function in eine andere fortsetzt, wie z. B. bei <m>\sqrt{(x - a)}</m>, <m>\log(x - a)</m>, <m>(x - a)^{\mu}</m>, wenn <m>\mu</m> keine ganze Zahl ist, der Punkt <m>a</m>. Wenn man von diesem Punkte <m>a</m> aus sich eine beliebige Linie gezogen denkt, so kann der Werth der Function in der Umgebung von <m>a</m> so gewählt werden, dass er sich ausserhalb dieser Linie überall stetig ändert; sie nimmt aber dann zu beiden Seiten dieser Linie verschiedene Werthe an, so dass die Fortsetzung der Function über diese Linie hinüber eine von der jenseits schon vorhandenen verschiedene Function giebt.
+            Betrachtet man den Werth der unabhängig veränderlichen Grösse <m>x = y + zi</m> zur leichteren Auffassung ihrer Veränderlichkeit als vertreten durch einen Punkt einer unendlichen Ebene, dessen rechtwinklige Coordinaten<fn xml:id="ch4-corrected-1">The original prints <q>Coordination</q>, an apparent typo for <q>Coordinaten</q>.</fn> <m>y</m>, <m>z</m> sind, und denkt sich die Function <m>w</m> in einem Theile dieser Ebene gegeben, so kann sie von dort aus nach einem leicht zu beweisenden Satze nur auf eine Weise der Gleichung <m>\frac{\partial w}{\partial z} = i\frac{\partial w}{\partial y}</m> gemäss stetig fortgesetzt werden. Diese Fortsetzung muss selbstredend nicht in blossen Linien geschehen, worauf eine partielle Differentialgleichung nicht angewandt werden könnte, sondern in Flächenstreifen von endlicher Breite. Bei Functionen, welche, wie die hier zu untersuchende, <q><term>mehrwerthig</term></q> sind oder für denselben Werth von <m>x</m> je nach dem Wege, auf welchem die Fortsetzung geschehen ist, mehrere Werthe annehmen können, giebt es<!-- The "es" is blotted in the print (PDF 84). --> gewisse Punkte der <m>x</m>-Ebene, um welche herum sich die Function in eine andere fortsetzt, wie z. B. bei <m>\sqrt{(x - a)}</m>, <m>\log(x - a)</m>, <m>(x - a)^{\mu}</m>, wenn <m>\mu</m> keine ganze Zahl ist, der Punkt <m>a</m>. Wenn man von diesem Punkte <m>a</m> aus sich eine beliebige Linie gezogen denkt, so kann der Werth der Function in der Umgebung von <m>a</m> so gewählt werden, dass er sich ausserhalb dieser Linie überall stetig ändert; sie nimmt aber dann zu beiden Seiten dieser Linie verschiedene Werthe an, so dass die Fortsetzung der Function über diese Linie hinüber eine von der jenseits schon vorhandenen verschiedene Function giebt.
         </p>
         <p>
             Zur Erleichterung des Ausdrucks sollen die verschiedenen Fortsetzungen Einer Function für denselben Theil der <m>x</m>-Ebene <q><term>Zweige</term></q> dieser Function genannt werden und ein Werth von <m>x</m>, um welchen herum sich ein Zweig einer Function in einen andern fortsetzt, ein <q><term>Verzweigungswerth</term></q>; für einen Werth, in welchem keine Verzweigung stattfindet, heisst die Function <q><term>einändrig</term> oder <term>monodrom</term></q>.
         </p>
     </introduction>
 
-    <!-- Original: Art. 1 -->
+    <!-- Original: 1. -->
     <section xml:id="ch4-art-1">
         <title/>
         <p>
@@ -73,7 +73,7 @@
         </p>
     </section>
 
-    <!-- Original: Art. 2 -->
+    <!-- Original: 2. -->
     <section xml:id="ch4-art-2">
         <title/>
         <p>
@@ -111,7 +111,7 @@
         </p>
     </section>
 
-    <!-- Original: Art. 3 -->
+    <!-- Original: 3. -->
     <section xml:id="ch4-art-3">
         <title/>
         <p>
@@ -160,10 +160,9 @@
         </p>
         <!-- page 73 (PDF 89) -->
         <p>
-            Multiplicirt man diese Gleichung mit einem willkürlichen Factor <m>e^{-\sigma\pi i}</m> und die Gleichung
+            Multiplicirt man diese Gleichung mit einem willkürlichen Factor <m>e^{-\sigma\pi i}</m> und die Gleichung<fn xml:id="ch4-corrected-2">The original prints <m>\alpha^{\beta'}</m>, an apparent misprint for <m>\alpha_{\beta'}</m>. The equation repeats the definition of <m>P^{\alpha}</m> on the previous page, whose coefficient is the subscripted one, as in the display that follows.</fn>
             <md>
-                <!-- As printed: the page has a superscript in "\alpha^{\beta'} P^{\beta'}"; the subscript \alpha_{\beta'} of the line above is meant (PDF 89). -->
-                <mrow>\alpha_{\gamma} P^{\gamma} + \alpha_{\gamma'} P^{\gamma'} = \alpha_{\beta} P^{\beta} + \alpha^{\beta'} P^{\beta'} \text{ mit } e^{\sigma\pi i}</mrow>
+                <mrow>\alpha_{\gamma} P^{\gamma} + \alpha_{\gamma'} P^{\gamma'} = \alpha_{\beta} P^{\beta} + \alpha_{\beta'} P^{\beta'} \text{ mit } e^{\sigma\pi i}</mrow>
             </md>
             und subtrahirt, so ergiebt sich nach Abwerfung eines allgemeinen Factors
             <md>
@@ -193,7 +192,7 @@
     </section>
 
     <!-- page 74 (PDF 90) -->
-    <!-- Original: Art. 4 -->
+    <!-- Original: 4. -->
     <section xml:id="ch4-art-4">
         <title/>
         <p>
@@ -255,7 +254,7 @@
         </p>
     </section>
 
-    <!-- Original: Art. 5 -->
+    <!-- Original: 5. -->
     <section xml:id="ch4-art-5">
         <title/>
         <p>
@@ -358,7 +357,7 @@
         </p>
     </section>
 
-    <!-- Original: Art. 6 -->
+    <!-- Original: 6. -->
     <section xml:id="ch4-art-6">
         <title/>
         <p>
@@ -406,11 +405,11 @@
         </p>
     </section>
 
-    <!-- Original: Art. 7 -->
+    <!-- Original: 7. -->
     <section xml:id="ch4-art-7">
         <title/>
         <p>
-            Sind jetzt <m>P\begin{pmatrix} \alpha \amp \beta \amp \gamma \amp \\ \alpha' \amp \beta' \amp \gamma', \amp x \end{pmatrix}</m>, <m>P_1\begin{pmatrix} \alpha_1 \amp \beta_1 \amp \gamma_1 \amp \\ \alpha'_1 \amp \beta'_1 \amp \gamma'_1 \amp x \end{pmatrix}</m>, <m>P_2\begin{pmatrix} \alpha_2 \amp \beta_2 \amp \gamma_2 \amp \\ \alpha'_2 \amp \beta'_2 \amp \gamma'_2 \amp x \end{pmatrix}</m> drei Functionen, in welchen sich die entsprechenden Exponenten um ganze Zahlen unterscheiden, so fliesst aus diesem Satze mittelst der identischen Gleichung
+            Sind jetzt <m>P\begin{pmatrix} \alpha \amp \beta \amp \gamma \amp \\ \alpha' \amp \beta' \amp \gamma' \amp x \end{pmatrix}</m>, <m>P_1\begin{pmatrix} \alpha_1 \amp \beta_1 \amp \gamma_1 \amp \\ \alpha'_1 \amp \beta'_1 \amp \gamma'_1 \amp x \end{pmatrix}</m>, <m>P_2\begin{pmatrix} \alpha_2 \amp \beta_2 \amp \gamma_2 \amp \\ \alpha'_2 \amp \beta'_2 \amp \gamma'_2 \amp x \end{pmatrix}</m> drei Functionen, in welchen sich die entsprechenden Exponenten um ganze Zahlen unterscheiden, so fliesst aus diesem Satze mittelst der identischen Gleichung
             <md>
                 <mrow>P^{\alpha}\,(P_1^{\alpha_1} P_2^{\alpha'_2} - P_1^{\alpha'_1} P_2^{\alpha_2}) + P_1^{\alpha_1}\,(P_2^{\alpha_2} P^{\alpha'} - P_2^{\alpha'_2} P^{\alpha})</mrow>
                 <mrow>+ P_2^{\alpha_2}\,(P^{\alpha} P_1^{\alpha'_1} - P^{\alpha'} P_1^{\alpha_1}) = 0</mrow>
@@ -493,10 +492,9 @@
             </md>
         </p>
         <p>
-            Aus demselben erhält man auch leicht einen Ausdruck der P-function durch ein bestimmtes Integral, indem man in dem allgemeinen Gliede der Reihe für die <m>\Pi</m>-functionen ein Euler'sches Integral zweiter Gattung einführt und dann die Ordnung der Summation und Integration vertauscht. Auf diese Weise findet man, dass das Integral
+            Aus demselben erhält man auch leicht einen Ausdruck der P-function durch ein bestimmtes Integral, indem man in dem allgemeinen Gliede der Reihe für die <m>\Pi</m>-functionen ein Euler'sches Integral zweiter Gattung einführt und dann die Ordnung der Summation und Integration vertauscht. Auf diese Weise findet man, dass das Integral<fn xml:id="ch4-corrected-3">The original prints <m>-a</m> in the exponent of <m>1 - xs</m>, an apparent misprint for <m>-\alpha</m>. Each factor of the integrand carries one exponent of each pair, and the factors <m>s</m> and <m>1 - s</m> already use <m>\alpha'</m>; no quantity <m>a</m> occurs here.</fn>
             <md>
-                <!-- As printed: the exponent of (1 - xs) begins with a Latin a (compared on a zoom with the alpha of x^\alpha in the same line); \alpha is meant (PDF 97). -->
-                <mrow>x^{\alpha}\,(1 - x)^{\gamma} \int s^{-\alpha' - \beta' - \gamma'}\, (1 - s)^{-\alpha' - \beta - \gamma}\, (1 - xs)^{-a - \beta' - \gamma}\, ds</mrow>
+                <mrow>x^{\alpha}\,(1 - x)^{\gamma} \int s^{-\alpha' - \beta' - \gamma'}\, (1 - s)^{-\alpha' - \beta - \gamma}\, (1 - xs)^{-\alpha - \beta' - \gamma}\, ds</mrow>
             </md>
             von einem der vier Werthe <m>0, 1, \frac{1}{x}, \infty</m> bis zu einem dieser vier Werthe auf beliebigem Wege erstreckt eine Function <m>P\begin{pmatrix} \alpha \amp \beta \amp \gamma \amp \\ \alpha' \amp \beta' \amp \gamma', \amp x \end{pmatrix}</m> bildet und bei passender Wahl dieser Grenzwerthe und des Weges von einem zum andern jede der sechs Functionen <m>P^{\alpha}, P^{\beta}, \ldots, P^{\gamma'}</m> darstellt. (2)<!-- XREF: ch5, Anmerkungen zur Abhandlung IV, (2) --> Es
             <!-- page 82 (PDF 98) -->
@@ -504,7 +502,7 @@
         </p>
     </section>
 
-    <!-- Original: Art. 8 -->
+    <!-- Original: 8. -->
     <section xml:id="ch4-art-8">
         <title/>
         <p>
