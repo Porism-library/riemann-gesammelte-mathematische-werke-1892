@@ -1,8 +1,527 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: IV. Beiträge zur Theorie der durch die Gauss'sche Reihe F(α, β, γ, x) darstellbaren Functionen -->
 <chapter xml:id="ch4" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Beiträge zur Theorie der durch die Gauss'sche Reihe F(α, β, γ, x) darstellbaren Functionen</title>
-    <p>
-        Not yet transcribed (printed pages 67-83).
-    </p>
+    <title>Beiträge zur Theorie der durch die Gauss'sche Reihe <m>F(\alpha, \beta, \gamma, x)</m> darstellbaren Functionen</title>
+    <!-- A short title is required because the title contains mathematics; it is the same title in plain characters. -->
+    <shorttitle>Beiträge zur Theorie der durch die Gauss'sche Reihe F(α, β, γ, x) darstellbaren Functionen</shorttitle>
+    <!-- The paper's unheaded opening (PDF 83-84) comes before article 1, so it is the chapter's introduction. -->
+    <!-- The editors' Anmerkungen to this paper are printed after V and are transcribed in entry ch5. -->
+    <introduction>
+        <!-- page 67 (PDF 83) -->
+        <!-- No byline: Riemann's own paper, in his collected works. -->
+        <!-- The line below is set in small type under the title, centred. -->
+        <p>
+            (Aus dem siebenten Bande der <pubtitle>Abhandlungen der Königlichen Gesellschaft der Wissenschaften zu Göttingen</pubtitle>. 1857.)
+        </p>
+
+        <p>
+            Die Gauss'sche Reihe <m>F(\alpha, \beta, \gamma, x)</m>, als Function ihres vierten Elements <m>x</m> betrachtet, stellt diese Function nur dar, so lange der Modul von <m>x</m> die Einheit nicht überschreitet. Um diese Function in ihrem ganzen Umfange, bei unbeschränkter Veränderlichkeit dieses ihres Arguments, zu untersuchen, bieten die bisherigen Arbeiten über dieselbe zwei Wege dar. Man kann nämlich entweder von einer lineären Differentialgleichung, welcher sie genügt, ausgehen, oder von ihrem Ausdrucke durch bestimmte Integrale. Jeder dieser Wege gewährt eigenthümliche Vortheile; jedoch ist bis jetzt, in der reichhaltigen Abhandlung von Kummer im 15. Bande des <pubtitle>mathematischen Journals von Crelle</pubtitle> und auch in den noch unveröffentlichten Untersuchungen von Gauss<!-- Original: footnote *) --><fn><pubtitle>Gauss Werke</pubtitle>. Bd. III 1886. S. 207. W.</fn>, nur der erste betreten, wohl hauptsächlich deshalb, weil die Rechnung mit bestimmten Integralen zwischen complexen Grenzen noch zu wenig ausgebildet war, oder doch nicht als einem grossen Leserkreise geläufig vorausgesetzt werden konnte.
+        </p>
+        <p>
+            In der folgenden Abhandlung habe ich diese Transcendente nach einer neuen Methode behandelt, welche im Wesentlichen auf jede Function, die einer lineären Differentialgleichung mit algebraischen Coefficienten genügt, anwendbar bleibt. Nach derselben lassen sich die früher zum Theil durch ziemlich mühsame Rechnungen gefundenen Resultate fast unmittelbar aus der Definition ableiten, und dies ist in dem hier vorliegenden Theile dieser Abhandlung geschehen, hauptsächlich in der Absicht für die vielfachen Anwendungen dieser Function in physikalischen und astronomischen Untersuchungen eine bequeme Uebersicht über ihre möglichen Darstellungen zu geben. Es ist nöthig, einige allgemeine Vorbemerkungen über die Betrachtung einer Function bei unbeschränkter Veränderlichkeit ihres Arguments voraufzuschicken.
+        </p>
+        <!-- page 68 (PDF 84) -->
+        <p>
+            Betrachtet man den Werth der unabhängig veränderlichen Grösse <m>x = y + zi</m> zur leichteren Auffassung ihrer Veränderlichkeit als vertreten durch einen Punkt einer unendlichen Ebene, dessen rechtwinklige Coordination<!-- As printed: "Coordination"; "Coordinaten" is meant (PDF 84). --> <m>y</m>, <m>z</m> sind, und denkt sich die Function <m>w</m> in einem Theile dieser Ebene gegeben, so kann sie von dort aus nach einem leicht zu beweisenden Satze nur auf eine Weise der Gleichung <m>\frac{\partial w}{\partial z} = i\frac{\partial w}{\partial y}</m> gemäss stetig fortgesetzt werden. Diese Fortsetzung muss selbstredend nicht in blossen Linien geschehen, worauf eine partielle Differentialgleichung nicht angewandt werden könnte, sondern in Flächenstreifen von endlicher Breite. Bei Functionen, welche, wie die hier zu untersuchende, <q><term>mehrwerthig</term></q> sind oder für denselben Werth von <m>x</m> je nach dem Wege, auf welchem die Fortsetzung geschehen ist, mehrere Werthe annehmen können, giebt es<!-- The "es" is blotted in the print (PDF 84). --> gewisse Punkte der <m>x</m>-Ebene, um welche herum sich die Function in eine andere fortsetzt, wie z. B. bei <m>\sqrt{(x - a)}</m>, <m>\log(x - a)</m>, <m>(x - a)^{\mu}</m>, wenn <m>\mu</m> keine ganze Zahl ist, der Punkt <m>a</m>. Wenn man von diesem Punkte <m>a</m> aus sich eine beliebige Linie gezogen denkt, so kann der Werth der Function in der Umgebung von <m>a</m> so gewählt werden, dass er sich ausserhalb dieser Linie überall stetig ändert; sie nimmt aber dann zu beiden Seiten dieser Linie verschiedene Werthe an, so dass die Fortsetzung der Function über diese Linie hinüber eine von der jenseits schon vorhandenen verschiedene Function giebt.
+        </p>
+        <p>
+            Zur Erleichterung des Ausdrucks sollen die verschiedenen Fortsetzungen Einer Function für denselben Theil der <m>x</m>-Ebene <q><term>Zweige</term></q> dieser Function genannt werden und ein Werth von <m>x</m>, um welchen herum sich ein Zweig einer Function in einen andern fortsetzt, ein <q><term>Verzweigungswerth</term></q>; für einen Werth, in welchem keine Verzweigung stattfindet, heisst die Function <q><term>einändrig</term> oder <term>monodrom</term></q>.
+        </p>
+    </introduction>
+
+    <!-- Original: Art. 1 -->
+    <section xml:id="ch4-art-1">
+        <title/>
+        <p>
+            Ich bezeichne durch
+            <md>
+                <mrow>P\begin{Bmatrix} a \amp b \amp c \amp \\ \alpha \amp \beta \amp \gamma \amp x \\ \alpha' \amp \beta' \amp \gamma' \amp \end{Bmatrix}</mrow>
+            </md>
+            eine Function von <m>x</m>, welche folgende Bedingungen erfüllt:
+            <ol marker="1)">
+                <li>
+                    <p>
+                        Sie ist für alle Werthe von <m>x</m> ausser <m>a</m>, <m>b</m>, <m>c</m> einändrig und endlich.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        Zwischen je drei Zweigen dieser Function <m>P'</m>, <m>P''</m>, <m>P'''</m> findet eine lineäre homogene Gleichung mit constanten Coefficienten Statt,
+                        <md>
+                            <mrow>c' P' + c'' P'' + c''' P''' = 0.</mrow>
+                        </md>
+                    </p>
+                </li>
+                <li>
+                    <!-- page 69 (PDF 85) -->
+                    <p>
+                        Die Function lässt sich in die Formen
+                        <md>
+                            <mrow>c_{\alpha} P^{(\alpha)} + c_{\alpha'} P^{(\alpha')},\ c_{\beta} P^{(\beta)} + c_{\beta'} P^{(\beta')},\ c_{\gamma} P^{(\gamma)} + c_{\gamma'} P^{(\gamma')}</mrow>
+                        </md>
+                        mit constanten <m>c_{\alpha}, c_{\alpha'}, \cdots, c_{\gamma'}</m> setzen, so dass
+                        <md>
+                            <mrow>P^{(\alpha)}\,(x - a)^{-\alpha},\ P^{(\alpha')}\,(x - a)^{-\alpha'}</mrow>
+                        </md>
+                        für <m>x = a</m> einändrig bleiben und weder Null noch unendlich werden, und ebenso <m>P^{(\beta)}\,(x - b)^{-\beta}</m>, <m>P^{(\beta')}\,(x - b)^{-\beta'}</m> für <m>x = b</m> und <m>P^{(\gamma)}\,(x - c)^{-\gamma}</m>, <m>P^{(\gamma')}\,(x - c)^{-\gamma'}</m> für <m>x = c</m>. In Betreff der sechs Grössen <m>\alpha, \alpha', \ldots, \gamma'</m> wird vorausgesetzt, dass keine der Differenzen <m>\alpha - \alpha'</m>, <m>\beta - \beta'</m>, <m>\gamma - \gamma'</m> eine ganze Zahl und die Summe aller, <m>\alpha + \alpha' + \beta + \beta' + \gamma + \gamma' = 1</m> sei.
+                    </p>
+                </li>
+            </ol>
+        </p>
+        <p>
+            Wie mannigfaltig die Functionen seien, welche diesen Bedingungen genügen, bleibt vorläufig unentschieden und wird sich im Laufe der Untersuchung (<xref ref="ch4-art-4" text="custom">Art. 4</xref>) ergeben. Zu grösserer Bequemlichkeit des Ausdrucks werde ich <m>x</m> die <term>Veränderliche</term>, <m>a</m>, <m>b</m>, <m>c</m> den ersten, zweiten, dritten <term>Verzweigungswerth</term> und <m>\alpha, \alpha'</m>; <m>\beta, \beta'</m>; <m>\gamma, \gamma'</m> das erste, zweite, dritte <term>Exponentenpaar</term> der P-function nennen.
+        </p>
+    </section>
+
+    <!-- Original: Art. 2 -->
+    <section xml:id="ch4-art-2">
+        <title/>
+        <p>
+            Zunächst einige unmittelbare Folgerungen aus der Definition.
+        </p>
+        <p>
+            In der Function <m>P\begin{Bmatrix} a \amp b \amp c \amp \\ \alpha \amp \beta \amp \gamma \amp x \\ \alpha' \amp \beta' \amp \gamma' \amp \end{Bmatrix}</m> können die drei ersten Verticalreihen beliebig unter einander vertauscht werden, sowie auch <m>\alpha</m> mit <m>\alpha'</m>, <m>\beta</m> mit <m>\beta'</m>, <m>\gamma</m> mit <m>\gamma'</m>. Es ist ferner
+            <md>
+                <mrow>P\begin{Bmatrix} a \amp b \amp c \amp \\ \alpha \amp \beta \amp \gamma \amp x \\ \alpha' \amp \beta' \amp \gamma' \amp \end{Bmatrix} = P\begin{Bmatrix} a' \amp b' \amp c' \amp \\ \alpha \amp \beta \amp \gamma \amp x' \\ \alpha' \amp \beta' \amp \gamma' \amp \end{Bmatrix},</mrow>
+            </md>
+            wenn man für <m>x'</m> einen rationalen Ausdruck ersten Grades von <m>x</m> setzt, der für <m>x = a, b, c</m> die Werthe <m>a', b', c'</m> annimmt.
+        </p>
+        <p>
+            Für <m>P\begin{Bmatrix} 0 \amp \infty \amp 1 \amp \\ \alpha \amp \beta \amp \gamma \amp x \\ \alpha' \amp \beta' \amp \gamma' \amp \end{Bmatrix}</m>, auf welche Function sich demzufolge alle P-functionen mit denselben <m>\alpha, \alpha', \ldots, \gamma'</m> zurückführen lassen, werde ich zur Abkürzung auch blos <m>P\begin{pmatrix} \alpha \amp \beta \amp \gamma \amp \\ \alpha' \amp \beta' \amp \gamma', \amp x \end{pmatrix}</m> setzen.
+        </p>
+        <p>
+            In einer solchen Function können also von den Grössen <m>\alpha, \alpha'</m>; <m>\beta, \beta'</m>; <m>\gamma, \gamma'</m> die Grössen jedes Paars unter sich, sowie auch die drei Grössenpaare beliebig mit einander vertauscht werden, wenn man nur in der sich ergebenden P-function als Veränderliche einen rationalen Ausdruck ersten Grades von <m>x</m> substituirt, welcher für die zum ersten,
+            <!-- page 70 (PDF 86) -->
+            zweiten, dritten Exponentenpaar dieser Function gehörigen Werthe von <m>x</m> die Werthe <m>0, \infty, 1</m> annimmt. Auf diese Weise erhält man die Function <m>P\begin{pmatrix} \alpha \amp \beta \amp \gamma \amp \\ \alpha' \amp \beta' \amp \gamma', \amp x \end{pmatrix}</m> ausgedrückt durch P-functionen mit den Veränderlichen <m>x</m>, <m>1 - x</m>, <m>\frac{1}{x}</m>, <m>1 - \frac{1}{x}</m>, <m>\frac{x}{x - 1}</m>, <m>\frac{1}{1 - x}</m> und denselben Exponenten in anderer Ordnung.
+        </p>
+        <p>
+            Aus der Definition folgt ferner:
+            <md>
+                <mrow>P\begin{Bmatrix} a \amp b \amp c \amp \\ \alpha \amp \beta \amp \gamma \amp x \\ \alpha' \amp \beta' \amp \gamma' \amp \end{Bmatrix} \left(\frac{x - a}{x - b}\right)^{\delta} = P\begin{Bmatrix} a \amp b \amp c \amp \\ \alpha + \delta \amp \beta - \delta \amp \gamma \amp x \\ \alpha' + \delta \amp \beta' - \delta \amp \gamma' \amp \end{Bmatrix};</mrow>
+            </md>
+            also auch
+            <md>
+                <mrow>x^{\delta}\,(1 - x)^{\varepsilon}\, P\begin{pmatrix} \alpha \amp \beta \amp \gamma \amp \\ \alpha' \amp \beta' \amp \gamma', \amp x \end{pmatrix} = P\begin{pmatrix} \alpha + \delta \amp \beta - \delta - \varepsilon \amp \gamma + \varepsilon \amp \\ \alpha' + \delta \amp \beta' - \delta - \varepsilon \amp \gamma' + \varepsilon \amp x \end{pmatrix}.</mrow>
+            </md>
+            Durch diese Umformung können zwei Exponenten verschiedener Paare beliebig gegebene Werthe erhalten und als Werthe der Exponenten, da zwischen ihnen die Bedingung <m>\alpha + \alpha' + \beta + \beta' + \gamma + \gamma' = 1</m> stattfindet, jedwede andere eingeführt werden, für welche die drei Differenzen <m>\alpha - \alpha'</m>, <m>\beta - \beta'</m>, <m>\gamma - \gamma'</m> dieselben sind. Aus diesem Grunde werde ich später zur Erleichterung der Uebersicht durch
+            <md>
+                <mrow>P(\alpha - \alpha', \beta - \beta', \gamma - \gamma', x)</mrow>
+            </md>
+            sämmtliche in der Form <m>x^{\delta}\,(1 - x)^{\varepsilon}\, P\begin{pmatrix} \alpha \amp \beta \amp \gamma \amp \\ \alpha' \amp \beta' \amp \gamma', \amp x \end{pmatrix}</m> enthaltenen Functionen bezeichnen.
+        </p>
+    </section>
+
+    <!-- Original: Art. 3 -->
+    <section xml:id="ch4-art-3">
+        <title/>
+        <p>
+            Es ist jetzt vor allen Dingen nöthig, den Verlauf der Function etwas genauer zu untersuchen. Zu diesem Ende denke man sich durch sämmtliche Verzweigungspunkte der Function eine in sich zurücklaufende Linie <m>l</m> gezogen, welche die Gesammtheit der complexen Werthe in zwei Grössengebiete scheidet. Innerhalb jedes von ihnen wird alsdann jeder Zweig der Function stetig und von den übrigen gesondert verlaufen; längs der gemeinschaftlichen Grenzlinie aber werden zwischen den Zweigen des einen und des andern Gebiets in verschiedenen Begrenzungstheilen verschiedene Relationen stattfinden. Zu ihrer bequemeren Darstellung werde ich die mittels des Coefficientensystems <m>S = \begin{pmatrix} p, \amp q \\ r, \amp s \end{pmatrix}</m> aus den Grössen <m>t</m>, <m>u</m> gebildeten lineären Ausdrücke <m>pt + qu</m>, <m>rt + su</m> durch <m>(S)\,(t, u)</m> bezeichnen. Es möge ferner nach Analogie der von Gauss vorgeschlagenen Benennung <q>positiv laterale Einheit</q> für <m>+i</m> als <q><term>positive</term></q> <term>Seitenrichtung</term> zu einer gegebenen Richtung diejenige bezeichnet werden, welche zu ihr ebenso
+            <!-- page 71 (PDF 87) -->
+            liegt, wie <m>+i</m> zu 1 (also bei der üblichen Darstellungsweise der complexen Grössen die linke). Demgemäss macht <m>x</m> einen <q><term>positiven Umlauf</term> um einen Verzweigungswerth <m>a</m></q>, wenn es sich durch die ganze Begrenzung eines nur diesen und keinen andern Verzweigungswerth enthaltenden Grössengebiets in einer gegen die Richtung von Innen nach Aussen positiv liegenden Richtung bewegt. Es gehe nun die Linie <m>l</m> der Reihe nach durch die Punkte <m>x = c</m>, <m>x = b</m>, <m>x = a</m>, und in dem auf ihrer positiven Seite liegenden Gebiete seien <m>P'</m>, <m>P''</m> zwei in keinem constanten Verhältnisse stehende Zweige der Function <m>P</m>. Jeder andere Zweig <m>P'''</m> lässt sich dann, da in der vorausgesetztermassen stattfindenden Gleichung <m>c' P' + c'' P'' + c''' P''' = 0</m> <m>c'''</m> nicht verschwinden kann, lineär und mit constanten Coefficienten in <m>P'</m> und <m>P''</m> ausdrücken. Nimmt man nun an, dass <m>P'</m>, <m>P''</m> durch einen positiven Umlauf der Grösse <m>x</m> um <m>a</m> in <m>(A)\,(P', P'')</m>, um <m>b</m> in <m>(B)\,(P', P'')</m>, um <m>c</m> in <m>(C)\,(P', P'')</m> übergehe, so wird durch die Coefficienten der Systeme <m>(A)</m>, <m>(B)</m>, <m>(C)</m> die Periodicität der Function völlig bestimmt sein. Zwischen diesen finden aber noch Relationen Statt. Wenn nämlich <m>x</m> das negative Ufer der Linie <m>l</m> durchläuft, so müssen die Functionen <m>P'</m>, <m>P''</m> die vorigen Werthe wieder annehmen, da der durchlaufene Weg negativerseits die ganze Begrenzung eines Grössengebiets bildet, innerhalb dessen diese Functionen allenthalben einändrig sind. Es ist dies aber dasselbe, als ob der Werth <m>x</m> sich von einem der Werthe <m>c</m>, <m>b</m>, <m>a</m> bis zum folgenden auf der positiven Seite fortbewegt, dann aber jedesmal um diesen Werth positiv herum, wobei <m>(P', P'')</m> der Reihe nach in <m>(C)\,(P', P'')</m>, <m>(C)\,(B)\,(P', P'')</m>, schliesslich in <m>(C)\,(B)\,(A)\,(P', P'')</m> übergeht. Es ist daher
+            <!-- Original: label (1), at the left -->
+            <md>
+                <mrow xml:id="ch4-eq-1">(C)\,(B)\,(A) = \begin{pmatrix} 1, \amp 0 \\ 0, \amp 1 \end{pmatrix}, \tag{1}</mrow>
+            </md>
+            welche Gleichung vier Bedingungsgleichungen zwischen den zwölf Coefficienten von <m>A</m>, <m>B</m>, <m>C</m> liefert.
+        </p>
+        <p>
+            Bei der Discussion dieser Bedingungsgleichungen beschränke ich mich, zur Fixirung der Vorstellungen, auf die Function <m>P\begin{pmatrix} \alpha \amp \beta \amp \gamma \amp \\ \alpha' \amp \beta' \amp \gamma', \amp x \end{pmatrix}</m>, also auf den Fall, wenn <m>a = 0</m>, <m>b = \infty</m>, <m>c = 1</m>, was die Allgemeinheit der Resultate nicht wesentlich beeinträchtigt, und wähle für die durch <m>1, \infty, 0</m> zu ziehende Linie <m>l</m> die Linie der reellen Werthe, welche, um der Reihe nach durch <m>c</m>, <m>b</m>, <m>a</m> zu gehen, von <m>-\infty</m> nach <m>+\infty</m> gerichtet sein muss. Innerhalb des auf der positiven Seite dieser Linie liegenden Gebiets, welches die complexen Werthe mit positiv imaginärem Gliede enthält, sind dann die oben charakterisirten Bestandtheile der Function <m>P</m>, die Grössen <m>P^{\alpha}</m>, <m>P^{\alpha'}</m>, <m>P^{\beta}</m>, <m>P^{\beta'}</m>, <m>P^{\gamma}</m>, <m>P^{\gamma'}</m>, einändrige
+            <!-- page 72 (PDF 88) -->
+            Functionen von <m>x</m> und sind<!-- The "n" of "sind" is blotted in the print (PDF 88). --> bis auf constante Factoren, welche von der Wahl der Grössen <m>c_{\alpha}, c_{\alpha'}, \ldots, c_{\gamma'}</m> abhängen, völlig bestimmt, wenn die Function <m>P</m> gegeben ist. Die Functionen <m>P^{\alpha}</m>, <m>P^{\alpha'}</m> gehen durch einen positiven Umlauf der Grösse <m>x</m> um 0 in <m>P^{\alpha} e^{\alpha 2\pi i}</m>, <m>P^{\alpha'} e^{\alpha' 2\pi i}</m> über und ebenso durch einen positiven Umlauf dieser Grösse um <m>\infty</m> die Functionen <m>P^{\beta}</m>, <m>P^{\beta'}</m> in <m>P^{\beta} e^{\beta 2\pi i}</m>, <m>P^{\beta'} e^{\beta' 2\pi i}</m> und durch einen positiven Umlauf um 1 die Functionen <m>P^{\gamma}</m>, <m>P^{\gamma'}</m> in <m>P^{\gamma} e^{\gamma 2\pi i}</m>, <m>P^{\gamma'} e^{\gamma' 2\pi i}</m>. Bezeichnet man den Werth, in welchen <m>P</m> durch einen positiven Umlauf von <m>x</m> um 0 übergeht, durch <m>P'</m>, so ist, wenn
+            <md>
+                <mrow>P = c_{\alpha} P^{\alpha} + c_{\alpha'} P^{\alpha'},\ P' = c_{\alpha} e^{\alpha 2\pi i} P^{\alpha} + c_{\alpha'} e^{\alpha' 2\pi i} P^{\alpha'}.</mrow>
+            </md>
+            Diese Ausdrücke haben eine von Null verschiedene Determinante, da n. V. <m>\alpha - \alpha'</m> keine ganze Zahl ist, und folglich können <m>P^{\alpha}</m>, <m>P^{\alpha'}</m> auch umgekehrt in <m>P</m>, <m>P'</m> also auch in <m>P^{\beta}, P^{\beta'}</m>; <m>P^{\gamma}\, P^{\gamma'}</m> lineär mit constanten Coefficienten ausgedrückt werden. Setzt man nun
+            <md>
+                <mrow>P^{\alpha} = \alpha_{\beta} P^{\beta} + \alpha_{\beta'} P^{\beta'} = \alpha_{\gamma} P^{\gamma} + \alpha_{\gamma'} P^{\gamma'},</mrow>
+                <mrow>P^{\alpha'} = \alpha'_{\beta} P^{\beta} + \alpha'_{\beta'} P^{\beta'} = \alpha'_{\gamma} P^{\gamma} + \alpha'_{\gamma'} P^{\gamma'},</mrow>
+            </md>
+            und zur Abkürzung <m>\begin{Bmatrix} \alpha_{\beta}, \amp \alpha_{\beta'} \\ \alpha'_{\beta}, \amp \alpha'_{\beta'} \end{Bmatrix} = (b)</m>, <m>\begin{Bmatrix} \alpha_{\gamma}, \amp \alpha_{\gamma'} \\ \alpha'_{\gamma}, \amp \alpha'_{\gamma'} \end{Bmatrix} = (c)</m> und die inversen Substitutionen von <m>(b)</m> und <m>(c)</m> bezw. <m>= (b)^{-1}</m> und <m>(c)^{-1}</m>, so ergeben sich für die Functionen <m>(P^{\alpha}, P^{\alpha'})</m> die Substitutionen
+            <md>
+                <mrow>(A) = \begin{Bmatrix} e^{\alpha 2\pi i}, \amp 0 \\ 0 \amp , e^{\alpha' 2\pi i} \end{Bmatrix},\ (B) = (b) \begin{Bmatrix} e^{\beta 2\pi i}, \amp 0 \\ 0 \amp , e^{\beta' 2\pi i} \end{Bmatrix} (b)^{-1},\ (C) = (c) \begin{Bmatrix} e^{\gamma 2\pi i}, \amp 0 \\ 0 \amp , e^{\gamma' 2\pi i} \end{Bmatrix} (c)^{-1}.</mrow>
+            </md>
+            Aus der Gleichung <m>(C)\,(B)\,(A) = \begin{pmatrix} 1, \amp 0 \\ 0, \amp 1 \end{pmatrix}</m> folgt nun zunächst, da die Determinante einer zusammengesetzten Substitution dem Producte aus den Determinanten ihrer Componenten gleich ist,
+            <md>
+                <mrow>1 \amp = \operatorname{Det}(A)\, \operatorname{Det}(B)\, \operatorname{Det}(C)</mrow>
+                <mrow>\amp = e^{(\alpha + \alpha' + \beta + \beta' + \gamma + \gamma') 2\pi i}\, \operatorname{Det}(b)\, \operatorname{Det}(b)^{-1}\, \operatorname{Det}(c)\, \operatorname{Det}(c)^{-1}</mrow>
+            </md>
+            oder, da <m>\operatorname{Det}(b)\, \operatorname{Det}(b)^{-1} = 1</m>, <m>\operatorname{Det}(c)\, \operatorname{Det}(c)^{-1} = 1</m>,
+            <!-- Original: label (2), at the start of a text line; the formula runs on into the sentence, so it is not set as a display. -->
+            (2) <m>\alpha + \alpha' + \beta + \beta' + \gamma + \gamma' =</m> einer ganzen Zahl, womit die obige Annahme, dass diese Exponentensumme <m>= 1</m> sei, vereinbar ist.
+        </p>
+        <p>
+            Die übrigen drei in <m>(C)\,(B)\,(A) = \begin{pmatrix} 1, \amp 0 \\ 0, \amp 1 \end{pmatrix}</m> enthaltenen Relationen geben drei Bedingungen für <m>(b)</m> und <m>(c)</m>, welche indess leichter auf folgendem Wege gefunden werden.
+        </p>
+        <p>
+            Wenn <m>x</m> erst um 0 und dann um <m>\infty</m> negativ herumgeht, so bildet der durchlaufene Weg zugleich einen positiven Umlauf um 1. Der Werth, in welchen <m>P^{\alpha}</m> dadurch übergeht, ist daher
+            <md>
+                <mrow>= \alpha_{\gamma} e^{\gamma 2\pi i} P^{\gamma} + \alpha_{\gamma'} e^{\gamma' 2\pi i} P^{\gamma'} = (\alpha_{\beta} e^{-\beta 2\pi i} P^{\beta} + \alpha_{\beta'} e^{-\beta' 2\pi i} P^{\beta'})\, e^{-\alpha 2\pi i}.</mrow>
+            </md>
+        </p>
+        <!-- page 73 (PDF 89) -->
+        <p>
+            Multiplicirt man diese Gleichung mit einem willkürlichen Factor <m>e^{-\sigma\pi i}</m> und die Gleichung
+            <md>
+                <!-- As printed: the page has a superscript in "\alpha^{\beta'} P^{\beta'}"; the subscript \alpha_{\beta'} of the line above is meant (PDF 89). -->
+                <mrow>\alpha_{\gamma} P^{\gamma} + \alpha_{\gamma'} P^{\gamma'} = \alpha_{\beta} P^{\beta} + \alpha^{\beta'} P^{\beta'} \text{ mit } e^{\sigma\pi i}</mrow>
+            </md>
+            und subtrahirt, so ergiebt sich nach Abwerfung eines allgemeinen Factors
+            <md>
+                <mrow>\alpha_{\gamma} \sin(\sigma - \gamma)\pi\, e^{\gamma\pi i} P^{\gamma} + \alpha_{\gamma'} \sin(\sigma - \gamma')\pi\, e^{\gamma'\pi i} P^{\gamma'} =</mrow>
+                <mrow>\alpha_{\beta} \sin(\sigma + \alpha + \beta)\pi\, e^{-(\alpha + \beta)\pi i} P^{\beta} + \alpha_{\beta'} \sin(\sigma + \alpha + \beta')\pi\, e^{-(\alpha + \beta')\pi i} P^{\beta'}.</mrow>
+            </md>
+            Aus ganz ähnlichen Gründen hat man auch, wenn man überall <m>\alpha'</m> für <m>\alpha</m> setzt, die Gleichung
+            <md>
+                <mrow>\alpha'_{\gamma} \sin(\sigma - \gamma)\pi\, e^{\gamma\pi i} P^{\gamma} + \alpha'_{\gamma'} \sin(\sigma - \gamma')\pi\, e^{\gamma'\pi i} P^{\gamma'} =</mrow>
+                <mrow>\alpha'_{\beta} \sin(\sigma + \alpha' + \beta)\pi\, e^{-(\alpha' + \beta)\pi i} P^{\beta} + \alpha'_{\beta'} \sin(\sigma + \alpha' + \beta')\pi\, e^{-(\alpha' + \beta')\pi i} P^{\beta'}</mrow>
+            </md>
+            mit der willkürlichen Grösse <m>\sigma</m>. Befreit man beide Gleichungen von einer der Functionen, z. B. <m>P^{\gamma'}</m>, indem man <m>\sigma</m> demgemäss bestimmt, so können sich die resultirenden Gleichungen nur durch einen allgemeinen constanten Factor unterscheiden, da <m>\frac{P^{\beta}}{P^{\beta'}}</m> nicht constant ist. Diese Elimination von <m>P^{\gamma'}</m> giebt daher:
+            <!-- Original: label (3), at the left; the next display carries the same label (3). -->
+            <md>
+                <mrow xml:id="ch4-eq-3a">\frac{\alpha_{\gamma}}{\alpha'_{\gamma}} = \frac{\alpha_{\beta} \sin(\alpha + \beta + \gamma')\pi\, e^{-\alpha\pi i}}{\alpha'_{\beta} \sin(\alpha' + \beta + \gamma')\pi\, e^{-\alpha'\pi i}} = \frac{\alpha_{\beta'} \sin(\alpha + \beta' + \gamma')\pi\, e^{-\alpha\pi i}}{\alpha'_{\beta'} \sin(\alpha' + \beta' + \gamma')\pi\, e^{-\alpha'\pi i}} \tag{3}</mrow>
+            </md>
+            und die ähnliche Elimination von <m>P^{\gamma}</m>
+            <!-- Original: label (3), at the left (printed twice). -->
+            <md>
+                <mrow xml:id="ch4-eq-3b">\frac{\alpha_{\gamma'}}{\alpha'_{\gamma'}} = \frac{\alpha_{\beta} \sin(\alpha + \beta + \gamma)\pi\, e^{-\alpha\pi i}}{\alpha'_{\beta} \sin(\alpha' + \beta + \gamma)\pi\, e^{-\alpha'\pi i}} = \frac{\alpha_{\beta'} \sin(\alpha + \beta' + \gamma)\pi\, e^{-\alpha\pi i}}{\alpha'_{\beta'} \sin(\alpha' + \beta' + \gamma)\pi\, e^{-\alpha'\pi i}}, \tag{3}</mrow>
+            </md>
+            welches die vier gesuchten Relationen sind. Aus ihnen ergeben sich die Verhältnisse der Quotienten <m>\frac{\alpha_{\beta}}{\alpha'_{\beta}}</m>, <m>\frac{\alpha_{\beta'}}{\alpha'_{\beta'}}</m>, <m>\frac{\alpha_{\gamma}}{\alpha'_{\gamma}}</m>, <m>\frac{\alpha_{\gamma'}}{\alpha'_{\gamma'}}</m>. Die Gleichheit der beiden aus der zweiten und vierten fliessenden Werthe von <m>\frac{\alpha_{\beta}}{\alpha'_{\beta}} : \frac{\alpha_{\beta'}}{\alpha'_{\beta'}}</m> erhellt leicht als eine Folge aus <m>\alpha + \alpha' + \beta + \beta' + \gamma + \gamma' = 1</m> mittelst der Identität <m>\sin s\pi = \sin(1 - s)\pi</m>.
+        </p>
+        <p>
+            Demnach sind von den Grössen <m>\frac{\alpha_{\beta}}{\alpha'_{\beta}}</m>, <m>\frac{\alpha_{\beta'}}{\alpha'_{\beta'}}</m>, <m>\frac{\alpha_{\gamma}}{\alpha'_{\gamma}}</m>, <m>\frac{\alpha_{\gamma'}}{\alpha'_{\gamma'}}</m> durch eine von ihnen, z. B. <m>\frac{\alpha_{\beta}}{\alpha'_{\beta}}</m>, die übrigen bestimmt und die drei Grössen <m>\alpha'_{\beta'}</m>, <m>\alpha'_{\gamma}</m>, <m>\alpha'_{\gamma'}</m> durch die fünf Grössen <m>\alpha_{\beta}</m>, <m>\alpha'_{\beta}</m>, <m>\alpha_{\beta'}</m>, <m>\alpha_{\gamma}</m>, <m>\alpha_{\gamma'}</m>. Diese fünf Grössen aber hängen von den in <m>P^{\alpha}</m>, <m>P^{\alpha'}</m>, <m>P^{\beta}</m>, <m>P^{\beta'}</m>, <m>P^{\gamma}</m>, <m>P^{\gamma'}</m>, wenn die Function <m>P</m> gegeben ist, noch willkürlichen Factoren oder vielmehr von deren Verhältnissen ab, und können durch geeignete Bestimmung derselben jedwede endliche Werthe erhalten. (1)<!-- XREF: ch5, Anmerkungen zur Abhandlung IV, (1) -->
+        </p>
+    </section>
+
+    <!-- page 74 (PDF 90) -->
+    <!-- Original: Art. 4 -->
+    <section xml:id="ch4-art-4">
+        <title/>
+        <p>
+            Die soeben gemachte Bemerkung bahnt den Weg zu dem Satze, dass in zwei P-functionen mit gleichen Exponenten die denselben Exponenten entsprechenden Bestandtheile sich nur durch einen constanten Factor unterscheiden.
+        </p>
+        <p>
+            In der That, ist <m>P_1</m> eine Function mit denselben Exponenten wie <m>P</m>, so kann man die fünf Grössen <m>\alpha_{\beta}</m>, <m>\alpha_{\beta'}</m>, <m>\alpha_{\gamma}</m>, <m>\alpha_{\gamma'}</m> und <m>\alpha'_{\beta}</m> bei beiden gleich annehmen und dann müssen auch die Grössen <m>\alpha'_{\beta'}</m>, <m>\alpha'_{\gamma}</m>, <m>\alpha'_{\gamma'}</m> bei beiden übereinstimmen. Man hat also gleichzeitig:
+            <md>
+                <mrow>(P^{\alpha}, P^{\alpha'}) = (b)\,(P^{\beta}, P^{\beta'}) = (c)\,(P^{\gamma}, P^{\gamma'})</mrow>
+            </md>
+            und
+            <md>
+                <mrow>(P_1^{\alpha}, P_1^{\alpha'}) = (b)\,(P_1^{\beta}, P_1^{\beta'}) = (c)\,(P_1^{\gamma}, P_1^{\gamma'}),</mrow>
+            </md>
+            folglich
+            <md>
+                <mrow>(P^{\alpha} P_1^{\alpha'} - P^{\alpha'} P_1^{\alpha}) = \operatorname{Det}(b)\,(P^{\beta} P_1^{\beta'} - P^{\beta'} P_1^{\beta}) = \operatorname{Det}(c)\,(P^{\gamma} P_1^{\gamma'} - P^{\gamma'} P_1^{\gamma}).</mrow>
+            </md>
+            Von diesen drei Ausdrücken bleibt der erste, mit <m>x^{-\alpha - \alpha'}</m> multiplicirt, offenbar für <m>x = 0</m> einändrig und endlich; ebenso der zweite, mit <m>x^{\beta + \beta'} = x^{-\alpha - \alpha' - \gamma - \gamma' + 1}</m> multiplicirt, für <m>x = \infty</m>, der dritte, mit <m>(1 - x)^{-\gamma - \gamma'}</m> multiplicirt, für <m>x = 1</m>, und dasselbe gilt von allen drei Ausdrücken für alle von <m>0, \infty, 1</m> verschiedenen Werthe von <m>x</m>; es ist daher
+            <md>
+                <mrow>(P^{\alpha} P_1^{\alpha'} - P^{\alpha'} P_1^{\alpha})\, x^{-\alpha - \alpha'}\, (1 - x)^{-\gamma - \gamma'}</mrow>
+            </md>
+            eine allenthalben stetige und einändrige Function, also eine Constante. Sie ist ferner <m>= 0</m> für <m>x = \infty</m> und muss folglich allenthalben <m>= 0</m> sein.
+        </p>
+        <p>
+            Hieraus folgt
+            <md>
+                <mrow>\frac{P_1^{\alpha'}}{P^{\alpha'}} = \frac{P_1^{\alpha}}{P^{\alpha}}</mrow>
+                <mrow>\frac{P_1^{\beta}}{P^{\beta}} = \frac{P_1^{\beta'}}{P^{\beta'}} = \frac{\alpha_{\beta} P_1^{\beta} + \alpha_{\beta'} P_1^{\beta'}}{\alpha_{\beta} P^{\beta} + \alpha_{\beta'} P^{\beta'}} = \frac{P_1^{\alpha}}{P^{\alpha}}</mrow>
+                <mrow>\frac{P_1^{\gamma}}{P^{\gamma}} = \frac{P_1^{\gamma'}}{P^{\gamma'}} = \frac{\alpha_{\gamma} P_1^{\gamma} + \alpha_{\gamma'} P_1^{\gamma'}}{\alpha_{\gamma} P^{\gamma} + \alpha_{\gamma'} P^{\gamma'}} = \frac{P_1^{\alpha}}{P^{\alpha}}.</mrow>
+            </md>
+            Die Function <m>\frac{P_1^{\alpha}}{P^{\alpha}}</m> ist demnach einwerthig und muss überdies allenthalben endlich, also, w. z. b. ist, constant sein, wenn noch bewiesen wird, dass <m>P^{\alpha}</m> und <m>P^{\alpha'}</m> nicht zugleich für einen von <m>0, 1, \infty</m> verschiedenen Werth von <m>x</m> verschwinden können.
+        </p>
+        <p>
+            Zu diesem Ende bemerke man, dass
+            <md>
+                <mrow>P^{\alpha} \frac{dP^{\alpha'}}{dx} - P^{\alpha'} \frac{dP^{\alpha}}{dx} \amp = \operatorname{Det}(b) \left(P^{\beta} \frac{dP^{\beta'}}{dx} - P^{\beta'} \frac{dP^{\beta}}{dx}\right)</mrow>
+                <mrow>\amp = \operatorname{Det}(c) \left(P^{\gamma} \frac{dP^{\gamma'}}{dx} - P^{\gamma'} \frac{dP^{\gamma}}{dx}\right),</mrow>
+            </md>
+            <!-- page 75 (PDF 91) -->
+            und folglich für <m>x = 0, \infty, 1</m> unendlich klein von den Ordnungen <m>\alpha + \alpha' - 1, \beta + \beta' + 1 = 2 - \alpha - \alpha' - \gamma - \gamma', \gamma + \gamma' - 1</m><!-- The minus sign before the last \gamma' of "2 - ... - \gamma'" is broken in the print (PDF 91). --> wird, übrigens aber stetig und einändrig bleibt, so dass
+            <md>
+                <mrow>\left(P^{\alpha} \frac{dP^{\alpha'}}{dx} - P^{\alpha'} \frac{dP^{\alpha}}{dx}\right) x^{-\alpha - \alpha' + 1}\, (1 - x)^{-\gamma - \gamma' + 1}</mrow>
+            </md>
+            eine allenthalben stetige und einändrige Function bildet, folglich einen constanten Werth hat. Dieser constante Werth dieser Function ist nothwendig von Null verschieden, weil sonst <m>\log P^{\alpha} - \log P^{\alpha'} = \text{const.}</m>, folglich <m>\alpha = \alpha'</m> sein würde gegen die Voraussetzung; offenbar müsste sie gleich Null werden, wenn für einen von <m>0, 1, \infty</m> verschiedenen Werth von <m>x</m> <m>P^{\alpha}</m> und <m>P^{\alpha'}</m> gleichzeitig verschwänden, da <m>\frac{dP^{\alpha}}{dx}</m>, <m>\frac{dP^{\alpha'}}{dx}</m> als Derivirte einändrig und stetig bleibender Functionen nicht unendlich werden können.
+        </p>
+        <p>
+            Es werden daher <m>P^{\alpha}</m> und <m>P^{\alpha'}</m> für keinen von <m>0, 1, \infty</m> verschiedenen Werth von <m>x</m> gleichzeitig <m>= 0</m>, und es bleibt die einwerthige Function
+            <md>
+                <mrow>\frac{P_1^{\alpha}}{P^{\alpha}} = \frac{P_1^{\alpha'}}{P^{\alpha'}} = \frac{P_1^{\beta}}{P^{\beta}} = \frac{P_1^{\beta'}}{P^{\beta'}} = \frac{P_1^{\gamma}}{P^{\gamma}} = \frac{P_1^{\gamma'}}{P^{\gamma'}}</mrow>
+            </md>
+            allenthalben endlich, mithin constant, w. z. b. w.
+        </p>
+        <p>
+            Aus dem eben bewiesenen Satze folgt, dass in zwei Zweige Einer P-function, deren Quotient nicht constant ist, jede andere P-function mit gleichen Exponenten sich lineär mit constanten Coefficienten ausdrücken lässt und dass durch die im <xref ref="ch4-art-1" text="custom">Art. 1</xref> geforderten Eigenschaften die zu definirende Function bis auf zwei lineär in ihr enthaltene Constanten völlig bestimmt ist. Diese werden in jedem Falle leicht aus den Werthen der Function für specielle Werthe der Veränderlichen gefunden, am bequemsten, indem man die Veränderliche einem der Verzweigungswerthe gleich setzt.
+        </p>
+        <p>
+            Ob es immer eine jenen Bedingungen genügende Function gebe, bleibt freilich noch unentschieden, wird sich aber später durch die wirkliche Darstellung der Function mittelst bestimmter Integrale und hypergeometrischer Reihen erledigen und bedarf daher keiner besondern Untersuchung.
+        </p>
+    </section>
+
+    <!-- Original: Art. 5 -->
+    <section xml:id="ch4-art-5">
+        <title/>
+        <p>
+            Ausser den für jedwede Werthe der Exponenten möglichen Transformationen des <xref ref="ch4-art-2" text="custom">Art. 2</xref> ergeben sich aus der Definition noch leicht die beiden Transformationen:
+            <!-- page 76 (PDF 92) -->
+            <!-- Original: label (A), at the left -->
+            <md>
+                <mrow xml:id="ch4-eq-A">P\begin{Bmatrix} 0 \amp \infty \amp 1 \amp \\ 0 \amp \beta \amp \gamma \amp x \\ \frac{1}{2} \amp \beta' \amp \gamma' \amp \end{Bmatrix} = P\begin{Bmatrix} -1 \amp \infty \amp 1 \amp \\ \gamma \amp 2\beta \amp \gamma \amp \sqrt{x} \\ \gamma' \amp 2\beta' \amp \gamma' \amp \end{Bmatrix}, \tag{A}</mrow>
+            </md>
+            wo nach dem Früheren <m>\beta + \beta' + \gamma + \gamma' = \frac{1}{2}</m> sein muss, und
+            <!-- Original: label (B), at the left -->
+            <md>
+                <mrow xml:id="ch4-eq-B">P\begin{Bmatrix} 0 \amp \infty \amp 1 \amp \\ 0 \amp 0 \amp \gamma \amp x \\ \frac{1}{3} \amp \frac{1}{3} \amp \gamma' \amp \end{Bmatrix} = P\begin{Bmatrix} 1 \amp \varrho \amp \varrho^2 \amp \\ \gamma \amp \gamma \amp \gamma \amp \sqrt[3]{x} \\ \gamma' \amp \gamma' \amp \gamma' \amp \end{Bmatrix}, \tag{B}</mrow>
+            </md>
+            wo <m>\gamma + \gamma' = \frac{1}{3}</m> und <m>\varrho</m> eine imaginäre dritte Wurzel der Einheit bezeichnet. Um sämmtliche Functionen, welche sich mit Hülfe dieser Transformationen auf einander zurückführen lassen, bequem zu übersehen, ist es zweckmässig, statt der Exponenten ihre Differenzen einzuführen und, wie oben vorgeschlagen, durch <m>P(\alpha - \alpha', \beta - \beta', \gamma - \gamma', x)</m> sämmtliche in der Form <m>x^{\delta}\,(1 - x)^{\varepsilon}\, P\begin{pmatrix} \alpha \amp \beta \amp \gamma \amp \\ \alpha' \amp \beta' \amp \gamma', \amp x \end{pmatrix}</m> enthaltenen Functionen zu bezeichnen, wobei <m>\alpha - \alpha'</m>, <m>\beta - \beta'</m>, <m>\gamma - \gamma'</m> die erste, zweite, dritte <term>Exponentendifferenz</term> genannt werden mag.
+        </p>
+        <p>
+            Aus den Formeln im <xref ref="ch4-art-2" text="custom">Art. 2</xref> folgt dann, dass in der Function
+            <md>
+                <mrow>P(\lambda, \mu, \nu, x)</mrow>
+            </md>
+            die Grössen <m>\lambda</m>, <m>\mu</m>, <m>\nu</m> beliebig in's Entgegengesetzte verwandelt und beliebig unter einander vertauscht werden können. Die Veränderliche nimmt dabei einen der 6 Werthe <m>x</m>, <m>1 - x</m>, <m>\frac{1}{x}</m>, <m>1 - \frac{1}{x}</m>, <m>\frac{1}{1 - x}</m>, <m>\frac{x}{x - 1}</m> an, und zwar haben von den 48 auf diese Weise sich ergebenden P-functionen je <em>acht</em>, welche durch blosse Zeichenänderung der Grössen <m>\lambda</m>, <m>\mu</m>, <m>\nu</m> aus einander hervorgehen, dieselbe Veränderliche.
+        </p>
+        <p>
+            Von den in diesem Art. angegebenen Transformationen <xref ref="ch4-eq-A" text="custom">A</xref> und <xref ref="ch4-eq-B" text="custom">B</xref> ist die erste anwendbar, wenn von den Exponentendifferenzen entweder eine gleich <m>\frac{1}{2}</m> oder zwei einander gleich sind, die zweite, wenn von ihnen entweder zwei <m>= \frac{1}{3}</m> oder alle drei einander gleich sind. Durch successive Anwendung dieser Transformationen erhält man daher durch einander ausgedrückt:
+            <dl width="narrow">
+                <li xml:id="ch4-fall-I">
+                    <title>I.</title>
+                    <p>
+                        <md>
+                            <mrow>P(\mu, \nu, \tfrac{1}{2}, x_2),\ P(\mu, 2\nu, \mu, x_1) \text{ und } P(\nu, 2\mu, \nu, x_3),</mrow>
+                        </md>
+                        wobei <m>\sqrt{(1 - x_2)} = 1 - 2x_1</m>, <m>\sqrt{\left(1 - \frac{1}{x_2}\right)} = 1 - 2x_3</m>, also
+                        <md>
+                            <mrow>x_2 = 4x_1\,(1 - x_1) = \frac{1}{4x_3\,(1 - x_3)} \text{ sich ergiebt.}</mrow>
+                        </md>
+                    </p>
+                </li>
+                <li xml:id="ch4-fall-II">
+                    <title>II.</title>
+                    <p>
+                        <md>
+                            <mrow>P(\nu, \nu, \nu, x_3),\ P\left(\nu, \frac{\nu}{2}, \tfrac{1}{2}, x_2\right),\ P\left(\frac{\nu}{2}, 2\nu, \frac{\nu}{2}, x_1\right),</mrow>
+                            <mrow>P(\tfrac{1}{3}, \nu, \tfrac{1}{3}, x_4),\ P\left(\tfrac{1}{3}, \frac{\nu}{2}, \tfrac{1}{2}, x_5\right),\ P\left(\frac{\nu}{2}, \tfrac{2}{3}, \frac{\nu}{2}, x_6\right),</mrow>
+                        </md>
+                        <!-- page 77 (PDF 93) -->
+                        wenn
+                        <md>
+                            <mrow>1 - \frac{1}{x_4} = \left(\frac{x_3 + \varrho}{x_3 + \varrho^2}\right)^3 \text{ und folglich } \frac{1}{x_4} = \frac{3\,(\varrho - \varrho^2)\, x_3\,(1 - x_3)}{(\varrho^2 + x_3)^3},</mrow>
+                            <mrow>x_4\,(1 - x_4) = \frac{(\varrho + x_3)^3\,(\varrho^2 + x_3)^3}{27\, x_3^2\,(1 - x_3)^2} = \frac{(1 - x_3\,(1 - x_3))^3}{27\, x_3^2\,(1 - x_3)^2};</mrow>
+                        </md>
+                        ferner nach <xref ref="ch4-fall-I" text="custom">I.</xref>
+                        <md>
+                            <mrow>4x_4\,(1 - x_4) = x_5 = \frac{1}{4x_6\,(1 - x_6)},\ 4x_3\,(1 - x_3) = x_2 = \frac{1}{4x_1\,(1 - x_1)}.</mrow>
+                        </md>
+                    </p>
+                </li>
+                <li xml:id="ch4-fall-III">
+                    <title>III.</title>
+                    <p>
+                        <md>
+                            <mrow>P(\nu, \nu, \tfrac{1}{2}, x_2),\ P(\nu, 2\nu, \nu, x_1),</mrow>
+                            <mrow>P(\tfrac{1}{4}, \nu, \tfrac{1}{2}, x_3),\ P(\tfrac{1}{4}, 2\nu, \tfrac{1}{4}, x_4),</mrow>
+                        </md>
+                        <!-- The minus sign before 1/x_2 is broken in the print (PDF 93). -->
+                        wenn
+                        <md>
+                            <mrow>x_3 = \tfrac{1}{4}\left(2 - x_2 - \frac{1}{x_2}\right) = 4x_4\,(1 - x_4),\ x_2 = 4x_1\,(1 - x_1).</mrow>
+                        </md>
+                    </p>
+                </li>
+            </dl>
+        </p>
+        <p>
+            Alle diese Functionen können noch mittelst der allgemeinen Transformationen umgeformt und dadurch ihre Exponentendifferenzen beliebig vertauscht und mit beliebigen Vorzeichen versehen werden. Ausser den beiden Transcendenten <xref ref="ch4-fall-II" text="custom">II.</xref> und <xref ref="ch4-fall-III" text="custom">III.</xref> lässt, wenn eine Exponentendifferenz willkürlich bleiben soll, nur noch die Function <m>P(\nu, \frac{1}{2}, \frac{1}{2}) = P(\nu, 1, \nu)</m> eine häufigere Wiederholung der Transformationen <xref ref="ch4-eq-A" text="custom">A</xref> und <xref ref="ch4-eq-B" text="custom">B</xref> zu, welche indess, da
+            <md>
+                <mrow>P\begin{pmatrix} 0 \amp 0 \amp 0 \amp \\ \nu \amp -\nu \amp 1 \amp x \end{pmatrix} = \text{const. } x^{\nu} + \text{const.}',</mrow>
+            </md>
+            auf ganz elementare Formeln führt.
+        </p>
+        <p>
+            In der That ist die Transformation <xref ref="ch4-eq-B" text="custom">B</xref> nur anwendbar auf <m>P(\nu, \nu, \nu)</m> oder <m>P(\frac{1}{3}, \nu, \frac{1}{3})</m>, also nur auf die Transcendente <xref ref="ch4-fall-II" text="custom">II.</xref>; die Transformation <xref ref="ch4-eq-A" text="custom">A</xref> aber lässt sich häufiger als in <xref ref="ch4-fall-I" text="custom">I.</xref> nur wiederholen, wenn entweder von den Grössen <m>\mu</m>, <m>\nu</m>, <m>2\mu</m>, <m>2\nu</m> eine gleich <m>\frac{1}{2}</m> gesetzt oder eine der Gleichungen <m>\mu = \nu</m>, <m>\mu = 2\nu</m>, <m>\nu = 2\mu</m> angenommen wird. Von diesen Annahmen führt <m>\mu = 2\nu</m> oder <m>\nu = 2\mu</m> auf die Transcendente <xref ref="ch4-fall-II" text="custom">II.</xref>, <m>\mu = \nu</m>, sowie <m>2\mu</m> oder <m>2\nu = \frac{1}{2}</m> auf die Transcendente <xref ref="ch4-fall-III" text="custom">III.</xref>, endlich <m>\mu</m> oder <m>\nu = \frac{1}{2}</m> auf die Function <m>P(\nu, \frac{1}{2}, \frac{1}{2})</m>.
+        </p>
+        <p>
+            Die Anzahl der verschiedenen Ausdrücke, welche man durch diese Transformationen für jede der Transcendenten <xref ref="ch4-fall-I" text="custom">I</xref><mdash/><xref ref="ch4-fall-III" text="custom">III.</xref> erhält, ergiebt sich, wenn man berücksichtigt, dass in den obigen P-functionen als Veränderliche alle Wurzeln der Gleichungen, durch welche sie bestimmt werden, zulässig sind und jede Wurzel zu einem Systeme von 6 Werthen gehört, welche mittelst der allgemeinen Transformation für einander als Veränderliche eingeführt werden können.
+        </p>
+        <p>
+            Es führen aber im Falle <xref ref="ch4-fall-I" text="custom">I.</xref> die beiden Werthe von <m>x_1</m> und <m>x_3</m>, welche zu einem gegebenen <m>x_2</m> gehören, auf dasselbe System von 6 Werthen, so dass jede der Functionen <xref ref="ch4-fall-I" text="custom">I.</xref> durch P-functionen mit <m>6 \cdot 3 = 18</m> verschiedenen Veränderlichen ausgedrückt werden kann.
+        </p>
+        <p>
+            Im Falle <xref ref="ch4-fall-II" text="custom">II.</xref> führen von den zu einem gegebenen Werthe von <m>x_5</m> gehörigen Werthen die beiden Werthe von <m>x_6</m> und <m>x_4</m>, die 6 Werthe von <m>x_3</m> und von den 6 Werthen von <m>x_1</m> je zwei zu demselben Systeme
+            <!-- page 78 (PDF 94) -->
+            von 6 Werthen, während die drei Werthe von <m>x_2</m> zu drei verschiedenen Systemen von je 6 Werthen führen. Es liefern also <m>x_1</m> und <m>x_2</m> je drei und <m>x_3</m>, <m>x_4</m>, <m>x_5</m>, <m>x_6</m> je ein System von 6 Werthen, also alle zusammen <m>6 \cdot 10 = 60</m> Werthe, durch deren P-functionen sich jede der Functionen <xref ref="ch4-fall-II" text="custom">II.</xref> ausdrücken lässt.
+        </p>
+        <p>
+            Im Falle <xref ref="ch4-fall-III" text="custom">III.</xref> endlich liefern <m>x_3</m>, die beiden Werthe von <m>x_2</m>, die beiden Werthe von <m>x_4</m>, und von den vier Werthen von <m>x_1</m> je zwei ein System von 6 Werthen, so dass jede der Functionen <xref ref="ch4-fall-III" text="custom">III.</xref> durch P-functionen von <m>6 \cdot 5 = 30</m> verschiedenen Veränderlichen darstellbar ist.
+        </p>
+        <p>
+            In jeder P-function können nun ohne Aenderung der Veränderlichen mittelst der allgemeinen Transformationen die Exponentendifferenzen beliebige Vorzeichen erhalten, und also kann, da keine dieser Exponentendifferenzen <m>= 0</m> ist, eine und dieselbe Function auf 8 verschiedene Arten als P-function derselben Veränderlichen dargestellt werden. Die Anzahl sämmtlicher Ausdrücke beträgt also im Falle <xref ref="ch4-fall-I" text="custom">I.</xref> <m>8 \cdot 6 \cdot 3 = 144</m>, im Falle <xref ref="ch4-fall-II" text="custom">II.</xref> <m>8 \cdot 6 \cdot 10 = 480</m>, im Falle <xref ref="ch4-fall-III" text="custom">III.</xref> <m>8 \cdot 6 \cdot 5 = 240</m>.
+        </p>
+    </section>
+
+    <!-- Original: Art. 6 -->
+    <section xml:id="ch4-art-6">
+        <title/>
+        <p>
+            Wenn man sämmtliche Exponenten einer P-function um ganze Zahlen ändert, so bleiben in den Gleichungen <xref ref="ch4-eq-3a" text="custom">(3)</xref> <xref ref="ch4-art-3" text="custom">Art. 3</xref> die Grössen
+            <!-- The "e" of two of the exponentials in the left column is damaged in the print (PDF 94). -->
+            <md>
+                <mrow>\frac{\sin(\alpha + \beta + \gamma')\pi\, e^{-\alpha\pi i}}{\sin(\alpha' + \beta + \gamma')\pi\, e^{-\alpha'\pi i}},\quad \frac{\sin(\alpha + \beta' + \gamma')\pi\, e^{-\alpha\pi i}}{\sin(\alpha' + \beta' + \gamma')\pi\, e^{-\alpha'\pi i}}</mrow>
+                <mrow>\frac{\sin(\alpha + \beta + \gamma)\pi\, e^{-\alpha\pi i}}{\sin(\alpha' + \beta + \gamma)\pi\, e^{-\alpha'\pi i}},\quad \frac{\sin(\alpha + \beta' + \gamma)\,\pi\, e^{-\alpha\pi i}}{\sin(\alpha' + \beta' + \gamma)\,\pi\, e^{-\alpha'\pi i}}</mrow>
+            </md>
+            ungeändert.
+        </p>
+        <p>
+            Sind daher in den Functionen <m>P\begin{pmatrix} \alpha \amp \beta \amp \gamma \amp \\ \alpha' \amp \beta' \amp \gamma' \amp x \end{pmatrix}</m>, <m>P_1\begin{pmatrix} \alpha_1 \amp \beta_1 \amp \gamma_1 \amp \\ \alpha'_1 \amp \beta'_1 \amp \gamma'_1 \amp x \end{pmatrix}</m> die entsprechenden Exponenten <m>\alpha_1</m> und <m>\alpha</m>, etc., um ganze Zahlen verschieden, so kann man die acht Grössen <m>(\alpha_{\beta})_1</m>, <m>(\alpha'_{\beta})_1</m>, <m>(\alpha_{\beta'})_1</m>, <m>\ldots</m> den acht Grössen <m>\alpha_{\beta}</m>, <m>\alpha'_{\beta}</m>, <m>\alpha_{\beta'}</m>, <m>\ldots</m> gleich annehmen, da aus der Gleichheit der fünf willkürlichen die Gleichheit der drei übrigen folgt.
+        </p>
+        <p>
+            Nach der im <xref ref="ch4-art-4" text="custom">Art. 4</xref> angewandten Schlussweise folgt hieraus:
+            <md>
+                <mrow>P^{\alpha} P_1^{\alpha'_1} - P^{\alpha'} P_1^{\alpha_1} = \operatorname{Det}(b)\,(P^{\beta} P_1^{\beta'_1} - P^{\beta'} P_1^{\beta_1}) = \operatorname{Det}(c)\,(P^{\gamma} P_1^{\gamma'_1} - P^{\gamma'} P_1^{\gamma_1});</mrow>
+            </md>
+            und wenn man von den Grössen <m>\alpha + \alpha'_1</m> und <m>\alpha_1 + \alpha'</m>, <m>\beta + \beta'_1</m> und <m>\beta_1 + \beta'</m>, <m>\gamma + \gamma'_1</m> und <m>\gamma_1 + \gamma'</m> diejenigen Grössen jedes Paars, welche um eine <em>positive</em> ganze Zahl kleiner sind, als die andern, durch <m>\overline{\alpha}</m>, <m>\overline{\beta}</m>, <m>\overline{\gamma}</m> bezeichnet, so ist
+            <md>
+                <mrow>(P^{\alpha} P_1^{\alpha'_1} - P^{\alpha'} P_1^{\alpha_1})\, x^{-\overline{\alpha}}\, (1 - x)^{-\overline{\gamma}}</mrow>
+            </md>
+            eine Function von <m>x</m>, welche einändrig und endlich bleibt für <m>x = 0</m>, <m>x = 1</m> und alle übrigen endlichen Werthe von <m>x</m>, für <m>x = \infty</m> aber
+            <!-- page 79 (PDF 95) -->
+            unendlich wird von der Ordnung <m>-\overline{\alpha} - \overline{\gamma} - \overline{\beta}</m>, folglich eine ganze Function <m>F</m> vom Grade <m>-\overline{\alpha} - \overline{\beta} - \overline{\gamma}</m>.
+        </p>
+        <p>
+            Man bezeichne nun, wie früher, die Exponentendifferenzen <m>\alpha - \alpha'</m>, <m>\beta - \beta'</m>, <m>\gamma - \gamma'</m> durch <m>\lambda</m>, <m>\mu</m>, <m>\nu</m>. In Betreff dieser ergiebt sich zunächst: ihre Summe ändert sich um eine gerade Zahl, wenn sich sämmtliche Exponenten um ganze Zahlen ändern; denn sie übertrifft die Summe sämmtlicher Exponenten, welche unverändert <m>= 1</m> bleibt, um
+            <!-- The minus sign has a speck under it in the print (PDF 95). -->
+            <md>
+                <mrow>-2\,(\alpha' + \beta' + \gamma'),</mrow>
+            </md>
+            welche Grösse sich dabei um eine gerade Zahl ändert. Sie können sich aber dabei um jedwede ganze Zahlen ändern, deren Summe gerade ist. Bezeichnet man ferner <m>\alpha_1 - \alpha'_1</m>, <m>\beta_1 - \beta'_1</m>, <m>\gamma_1 - \gamma'_1</m> durch <m>\lambda_1</m>, <m>\mu_1</m>, <m>\nu_1</m> und durch <m>\Delta\lambda</m>, <m>\Delta\mu</m>, <m>\Delta\nu</m> die absoluten Werthe der Differenzen <m>\lambda - \lambda_1</m>, <m>\mu - \mu_1</m>, <m>\nu - \nu_1</m>, so ist von den Grössen <m>\alpha + \alpha'_1</m> und <m>\alpha' + \alpha_1</m> diejenige, welche um die positive Zahl <m>\Delta\lambda</m> kleiner ist als die andere
+            <md>
+                <mrow>= \frac{\alpha + \alpha'_1 + \alpha' + \alpha_1}{2} - \frac{\Delta\lambda}{2}, \text{ also}</mrow>
+                <mrow>-\overline{\alpha} = \frac{\Delta\lambda}{2} - \frac{\alpha + \alpha'_1 + \alpha' + \alpha_1}{2} \text{ und ebenso}</mrow>
+                <mrow>-\overline{\beta} = \frac{\Delta\mu}{2} - \frac{\beta + \beta'_1 + \beta' + \beta_1}{2}</mrow>
+                <mrow>-\overline{\gamma} = \frac{\Delta\nu}{2} - \frac{\gamma + \gamma'_1 + \gamma' + \gamma_1}{2}.</mrow>
+            </md>
+            Der Grad der ganzen Function <m>F</m>, welcher gleich der Summe dieser Grössen ist, ergiebt sich daher
+            <md>
+                <mrow>= \frac{\Delta\lambda + \Delta\mu + \Delta\nu}{2} - 1.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: Art. 7 -->
+    <section xml:id="ch4-art-7">
+        <title/>
+        <p>
+            Sind jetzt <m>P\begin{pmatrix} \alpha \amp \beta \amp \gamma \amp \\ \alpha' \amp \beta' \amp \gamma', \amp x \end{pmatrix}</m>, <m>P_1\begin{pmatrix} \alpha_1 \amp \beta_1 \amp \gamma_1 \amp \\ \alpha'_1 \amp \beta'_1 \amp \gamma'_1 \amp x \end{pmatrix}</m>, <m>P_2\begin{pmatrix} \alpha_2 \amp \beta_2 \amp \gamma_2 \amp \\ \alpha'_2 \amp \beta'_2 \amp \gamma'_2 \amp x \end{pmatrix}</m> drei Functionen, in welchen sich die entsprechenden Exponenten um ganze Zahlen unterscheiden, so fliesst aus diesem Satze mittelst der identischen Gleichung
+            <md>
+                <mrow>P^{\alpha}\,(P_1^{\alpha_1} P_2^{\alpha'_2} - P_1^{\alpha'_1} P_2^{\alpha_2}) + P_1^{\alpha_1}\,(P_2^{\alpha_2} P^{\alpha'} - P_2^{\alpha'_2} P^{\alpha})</mrow>
+                <mrow>+ P_2^{\alpha_2}\,(P^{\alpha} P_1^{\alpha'_1} - P^{\alpha'} P_1^{\alpha_1}) = 0</mrow>
+            </md>
+            der wichtige Satz, dass zwischen ihren entsprechenden Gliedern eine lineäre homogene Gleichung stattfindet, deren Coefficienten ganze Functionen von <m>x</m> sind, und dass also
+            <q>sämmtliche P-functionen, deren entsprechende Exponenten sich um ganze Zahlen unterscheiden, sich in zwei beliebige von ihnen
+            <!-- page 80 (PDF 96) -->
+            lineär mit rationalen Functionen von <m>x</m> als Coefficienten ausdrücken lassen</q>.
+        </p>
+        <p>
+            Eine specielle Folge aus den Beweisgründen dieses Satzes ist, dass sich der zweite Differentialquotient einer P-function lineär mit rationalen Functionen als Coefficienten in den ersten und die Function selbst ausdrücken lässt, und also die Function einer lineären homogenen Differentialgleichung zweiter Ordnung genügt.
+        </p>
+        <p>
+            Beschränkt man sich, um ihre Ableitung möglichst zu vereinfachen, auf den Fall <m>\gamma = 0</m>, auf welchen der allgemeine nach <xref ref="ch4-art-2" text="custom">Art. 2</xref> leicht zurückgeführt wird, und setzt <m>P = y</m>, <m>P^{\alpha} = y'</m>, <m>P^{\alpha'} = y''</m>, so ergiebt sich, dass die Functionen
+            <md>
+                <mrow>y' \frac{dy''}{d\log x} - y'' \frac{dy'}{d\log x},</mrow>
+                <mrow>\frac{d^2 y'}{d\log x^2}\, y'' - \frac{d^2 y''}{d\log x^2}\, y',</mrow>
+                <mrow>\frac{dy'}{d\log x}\, \frac{d^2 y''}{d\log x^2} - \frac{dy''}{d\log x}\, \frac{d^2 y'}{d\log x^2}</mrow>
+            </md>
+            mit <m>x^{-\alpha - \alpha'}\, (1 - x)^{-\gamma' + 2}</m> multiplicirt, endlich und einändrig bleiben für endliche Werthe von <m>x</m> und unendlich von der ersten Ordnung werden für <m>x = \infty</m>, und dass überdies das erste dieser Producte für <m>x = 1</m> unendlich klein von der ersten Ordnung wird. Für
+            <md>
+                <mrow>y = \text{const.}'\, y' + \text{const.}''\, y''</mrow>
+            </md>
+            findet daher eine Gleichung von der Form statt
+            <md>
+                <mrow>(1 - x) \frac{d^2 y}{d\log x^2} - (A + Bx) \frac{dy}{d\log x} + (A' - B'x)\, y = 0,</mrow>
+            </md>
+            in welcher <m>A</m>, <m>B</m>, <m>A'</m>, <m>B'</m>, noch zu bestimmende Constanten bezeichnen.
+        </p>
+        <p>
+            Nach der Methode der unbestimmten Coefficienten lässt sich eine Lösung dieser Differentialgleichung nach um 1 steigenden oder fallenden Potenzen in eine Reihe
+            <md>
+                <mrow>\Sigma a_n x^n</mrow>
+            </md>
+            entwickeln, und zwar wird der Exponent <m>\mu</m> des Anfangsgliedes im ersten Falle, wo er der niedrigste ist, durch die Gleichung
+            <md>
+                <mrow>\mu\mu - A\mu + A' = 0,</mrow>
+            </md>
+            und im zweiten, wo er der höchste ist, durch die Gleichung
+            <md>
+                <mrow>\mu\mu + B\mu + B' = 0</mrow>
+            </md>
+            bestimmt. Die Wurzeln der ersteren Gleichung müssen <m>\alpha</m> und <m>\alpha'</m>, die der letztern <m>-\beta</m> und <m>-\beta'</m> sein und folglich ist
+            <md>
+                <mrow>A = \alpha + \alpha',\ A' = \alpha\alpha',</mrow>
+                <mrow>B = \beta + \beta',\ B' = \beta\beta',</mrow>
+            </md>
+            <!-- page 81 (PDF 97) -->
+            und es genügt die Function <m>P\begin{pmatrix} \alpha \amp \beta \amp 0 \amp \\ \alpha' \amp \beta' \amp \gamma', \amp x \end{pmatrix} = y</m> der Differentialgleichung
+            <md>
+                <mrow>(1 - x) \frac{d^2 y}{d\log x^2} - (\alpha + \alpha' + (\beta + \beta')\, x) \frac{dy}{d\log x} + (\alpha\alpha' - \beta\beta' x)\, y = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Es bestimmen sich ferner die Coefficienten aus einem von ihnen mittelst der Recursionsformel
+            <md>
+                <mrow>\frac{a_{n+1}}{a_n} = \frac{(n + \beta)\,(n + \beta')}{(n + 1 - \alpha)\,(n + 1 - \alpha')},</mrow>
+            </md>
+            welcher
+            <md>
+                <mrow>a_n = \frac{\text{Const.}}{\Pi(n - \alpha)\, \Pi(n - \alpha')\, \Pi(-n - \beta)\, \Pi(-n - \beta')}</mrow>
+            </md>
+            genügt.
+        </p>
+        <p>
+            Demnach bildet die Reihe
+            <md>
+                <mrow>y = \text{Const.}\ \Sigma \frac{x^n}{\Pi(n - \alpha)\, \Pi(n - \alpha')\, \Pi(-n - \beta)\, \Pi(-n - \beta')},</mrow>
+            </md>
+            sowohl wenn die Exponenten von <m>\alpha</m> oder <m>\alpha'</m> an um die Einheit steigen, als auch wenn sie von <m>-\beta</m> oder <m>-\beta'</m> an um die Einheit fallen, eine Lösung der Differentialgleichung und zwar bezw. diejenigen particularen Lösungen, welche oben durch <m>P^{\alpha}</m>, <m>P^{\alpha'}</m>, <m>P^{\beta}</m>, <m>P^{\beta'}</m> bezeichnet worden sind.
+        </p>
+        <p>
+            Nach Gauss, welcher durch <m>F(a, b, c, x)</m> eine Reihe bezeichnet, in welcher der Quotient des <m>(n + 1)</m>ten Gliedes in das folgende <m>= \frac{(n + a)\,(n + b)}{(n + 1)\,(n + c)}\, x</m> und das erste Glied <m>= 1</m> ist, lässt sich dieses Resultat für den einfachsten Fall, für <m>\alpha = 0</m>, so ausdrücken
+            <md>
+                <mrow>P^{\alpha}\begin{pmatrix} 0 \amp \beta \amp 0 \amp \\ \alpha' \amp \beta' \amp \gamma', \amp x \end{pmatrix} = \text{Const. } F(\beta, \beta', 1 - \alpha', x)</mrow>
+            </md>
+            oder
+            <md>
+                <mrow>F(a, b, c, x) = P^{\alpha}\begin{pmatrix} 0 \amp a \amp 0 \amp \\ 1 - c \amp b \amp c - a - b \amp x \end{pmatrix}.</mrow>
+            </md>
+        </p>
+        <p>
+            Aus demselben erhält man auch leicht einen Ausdruck der P-function durch ein bestimmtes Integral, indem man in dem allgemeinen Gliede der Reihe für die <m>\Pi</m>-functionen ein Euler'sches Integral zweiter Gattung einführt und dann die Ordnung der Summation und Integration vertauscht. Auf diese Weise findet man, dass das Integral
+            <md>
+                <!-- As printed: the exponent of (1 - xs) begins with a Latin a (compared on a zoom with the alpha of x^\alpha in the same line); \alpha is meant (PDF 97). -->
+                <mrow>x^{\alpha}\,(1 - x)^{\gamma} \int s^{-\alpha' - \beta' - \gamma'}\, (1 - s)^{-\alpha' - \beta - \gamma}\, (1 - xs)^{-a - \beta' - \gamma}\, ds</mrow>
+            </md>
+            von einem der vier Werthe <m>0, 1, \frac{1}{x}, \infty</m> bis zu einem dieser vier Werthe auf beliebigem Wege erstreckt eine Function <m>P\begin{pmatrix} \alpha \amp \beta \amp \gamma \amp \\ \alpha' \amp \beta' \amp \gamma', \amp x \end{pmatrix}</m> bildet und bei passender Wahl dieser Grenzwerthe und des Weges von einem zum andern jede der sechs Functionen <m>P^{\alpha}, P^{\beta}, \ldots, P^{\gamma'}</m> darstellt. (2)<!-- XREF: ch5, Anmerkungen zur Abhandlung IV, (2) --> Es
+            <!-- page 82 (PDF 98) -->
+            lässt sich aber auch direct zeigen, dass das Integral die charakteristischen Eigenschaften einer solchen Function besitzt. Es wird dies in der Folge geschehen, wo dieser Ausdruck der P-function durch ein bestimmtes Integral zur Bestimmung der in <m>P^{\alpha}, P^{\alpha'}, .\,.</m><!-- Two dots as printed (PDF 98). --> noch willkürlich gebliebenen Factoren benutzt werden soll; und ich bemerke hier nur noch, dass es, um diesen Ausdruck allgemein anwendbar zu machen, einer Modification des Weges der Integration bedarf, wenn die Function unter dem Integralzeichen für einen der Werthe <m>0, 1, \frac{1}{x}, \infty</m> so unendlich wird, dass sie die Integration bis an denselben nicht zulässt. (3)<!-- XREF: ch5, Anmerkungen zur Abhandlung IV, (3) -->
+        </p>
+    </section>
+
+    <!-- Original: Art. 8 -->
+    <section xml:id="ch4-art-8">
+        <title/>
+        <p>
+            Zufolge der im <xref ref="ch4-art-2" text="custom">Art. 2</xref> und dem vorigen erhaltenen Gleichungen
+            <md>
+                <mrow>P^{\alpha}\begin{pmatrix} \alpha \amp \beta \amp \gamma \amp \\ \alpha' \amp \beta' \amp \gamma', \amp x \end{pmatrix} = x^{\alpha}\,(1 - x)^{\gamma}\, P^{\alpha}\begin{pmatrix} 0 \amp \beta + \alpha + \gamma \amp 0 \amp \\ \alpha' - \alpha \amp \beta' + \alpha + \gamma \amp \gamma' - \gamma \amp x \end{pmatrix} =</mrow>
+                <mrow>\text{Const. } x^{\alpha}\,(1 - x)^{\gamma}\, F(\beta + \alpha + \gamma, \beta' + \alpha + \gamma, \alpha - \alpha' + 1, x)</mrow>
+            </md>
+            fliesst aus jedem Ausdrucke einer Function durch eine P-function eine Entwicklung derselben in eine hypergeometrische Reihe, welche nach steigenden Potenzen der Veränderlichen in dieser P-function fortschreitet. Nach <xref ref="ch4-art-5" text="custom">Art. 5</xref> giebt es 8 Darstellungen einer Function durch P-functionen mit derselben Veränderlichen, welche durch Vertauschung zusammengehöriger Exponenten aus einander erhalten werden, also z. B. 8 Darstellungen mit der Veränderlichen <m>x</m>. Von diesen liefern aber je zwei, welche durch Vertauschung ihres zweiten Paares, <m>\beta</m> und <m>\beta'</m>, aus einander entstehen, dieselbe Entwicklung; man erhält also vier Entwicklungen nach steigenden Potenzen von <m>x</m>, von denen zwei, welche durch Vertauschung von <m>\gamma</m> und <m>\gamma'</m> aus einander erhalten werden, die Function <m>P^{\alpha}</m>, die beiden andern die Function <m>P^{\alpha'}</m> darstellen. Diese vier Entwicklungen convergiren, so lange der Modul von <m>x \lt 1</m>, und divergiren, wenn er grösser als 1 ist, während die vier Reihen nach fallenden Potenzen von <m>x</m>, welche <m>P^{\beta}</m> und <m>P^{\beta'}</m> darstellen, sich umgekehrt verhalten. Für den Fall, wenn der Modul von <m>x</m> gleich 1 ist, folgt aus der Fourier'schen Reihe, dass die Reihen zu convergiren aufhören, wenn die Function für <m>x = 1</m> unendlich von einer höhern Ordnung als der ersten wird, aber convergent bleiben, wenn sie nur unendlich von einer niedrigern Ordnung als 1 wird oder endlich bleibt. (4)<!-- XREF: ch5, Anmerkungen zur Abhandlung IV, (4) --> Es convergirt also auch in diesem Falle nur die Hälfte der 8 Entwicklungen nach Potenzen von <m>x</m>, so lange der reelle Theil von <m>\gamma' - \gamma</m> nicht zwischen <m>-1</m> und <m>+1</m> liegt, und sie convergiren sämmtlich, sobald dieses stattfindet.
+        </p>
+        <!-- page 83 (PDF 99) -->
+        <p>
+            Demnach hat man zur Darstellung einer P-function im Allgemeinen 24 verschiedene hypergeometrische Reihen, welche nach steigenden oder fallenden Potenzen von drei verschiedenen Grössen fortschreiten, und von denen für einen gegebenen Werth von <m>x</m> jedenfalls die Hälfte, also zwölf convergiren. Im Falle <xref ref="ch4-fall-I" text="custom">I.</xref> <xref ref="ch4-art-5" text="custom">Art. 5</xref> sind alle diese Anzahlen mit 3, im Falle <xref ref="ch4-fall-II" text="custom">II.</xref> mit 10, im Falle <xref ref="ch4-fall-III" text="custom">III.</xref> mit 5 zu multipliciren. Am geeignetsten zur numerischen Rechnung werden von diesen Reihen meistens diejenigen sein, deren viertes Element den kleinsten Modul hat.
+        </p>
+        <p>
+            Was die Ausdrücke einer P-function durch bestimmte Integrale betrifft, die sich durch die am Schlusse des vorigen Art. aus den Transformationen des <xref ref="ch4-art-5" text="custom">Art. 5</xref> ableiten lassen, so sind diese Ausdrücke sämmtlich von einander verschieden. Man erhält also im Allgemeinen 48, im Falle <xref ref="ch4-fall-I" text="custom">I.</xref> 144, im Falle <xref ref="ch4-fall-II" text="custom">II.</xref> 480, im Falle <xref ref="ch4-fall-III" text="custom">III.</xref> 240 bestimmte Integrale, welche dasselbe Glied einer P-function darstellen und also zu einander ein von <m>x</m> unabhängiges Verhältniss haben. Von diesen lassen sich je 24, welche durch eine gerade Anzahl von Vertauschungen der Exponenten aus einander hervorgehen, auch in einander transformiren durch eine solche Substitution ersten Grades, dass für irgend drei von den Werthen <m>0, 1, \infty, \frac{1}{x}</m> der Integrationsveränderlichen <m>s</m> die neue Veränderliche die Werthe <m>0, 1, \infty</m> annimmt. Die übrigen Gleichungen erfordern, soweit ich sie untersucht habe, zu ihrer Bestätigung durch Methoden der Integralrechnung die Transformation von vielfachen Integralen.
+        </p>
+        <!-- Original: a short rule closes the paper (PDF 99). -->
+    </section>
 </chapter>
