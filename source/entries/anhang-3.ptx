@@ -1,8 +1,708 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: III. Naturphilosophie -->
 <chapter xml:id="anhang-3" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 526 (PDF 542) -->
     <title>Naturphilosophie</title>
-    <p>
-        Not yet transcribed (printed pages 526-538).
-    </p>
+
+    <!-- Original: I. Molecularmechanik. (printed with a Roman "I." although the next
+         divisions are numbered "2." and "3."; kept in this comment as printed) -->
+    <section xml:id="anhang-3-molecularmechanik">
+        <title>Molecularmechanik</title>
+        <p>
+            Die freie Bewegung eines Systems materieller Punkte <m>m_1, m_2 \ldots</m>
+            <!-- The page shows a speck after the comma of "m_1," (looks like ",."); read as a comma. -->
+            mit den rechtwinkligen Coordinaten <m>x_1, y_1, z_1;\ x_2, y_2, z_2;\ \ldots</m>, auf welche
+            parallel den drei Axen die Kräfte <m>X_1, Y_1, Z_1;\ X_2, Y_2, Z_2;\ \ldots</m> wirken,
+            geschieht den Gleichungen gemäss:
+            <!-- Original: (1) -->
+            <md xml:id="anhang-3-eq-1">
+                m_\iota \frac{d^2 x_\iota}{dt^2} = X_\iota, \quad m_\iota \frac{d^2 y_\iota}{dt^2} = Y_\iota, \quad m_\iota \frac{d^2 z_\iota}{dt^2} = Z_\iota. \tag{1}
+            </md>
+            Dies Gesetz kann auch so ausgesprochen werden: die Beschleunigungen
+            bestimmen sich so, dass
+            <md>
+                \sum m_\iota \left( \left( \frac{d^2 x_\iota}{dt^2} - \frac{X_\iota}{m_\iota} \right)^2 + \left( \frac{d^2 y_\iota}{dt^2} - \frac{Y_\iota}{m_\iota} \right)^2 + \left( \frac{d^2 z_\iota}{dt^2} - \frac{Z_\iota}{m_\iota} \right)^2 \right)
+            </md>
+            ein Minimum wird; denn diese Function der Beschleunigungen nimmt
+            ihren kleinsten Werth 0 an, wenn die Beschleunigungen sämmtlich
+            den Gleichungen <xref ref="anhang-3-eq-1" text="custom">(1)</xref> gemäss bestimmt werden, d. h. die Grössen
+            <m>\frac{d^2 x_\iota}{dt^2} - \frac{X_\iota}{m_\iota} \cdots</m> sämmtlich <m>= 0</m> sind, und sie nimmt auch nur dann einen
+            Minimumwerth an; denn wäre eine dieser Grössen, z. B. <m>\frac{d^2 x_\iota}{dt^2} - \frac{X_\iota}{m_\iota}</m>
+            nicht gleich Null, so könnte man <m>\frac{d^2 x_\iota}{dt^2}</m> immer stetig so ändern, dass
+            der absolute Werth dieser Grösse und folglich ihr Quadrat abnähme.
+            Die Function würde also dann kleiner werden, wenn man zugleich
+            alle übrigen Beschleunigungen ungeändert liesse.
+        </p>
+        <p>
+            Diese Function der Beschleunigungen unterscheidet sich von
+            <!-- As printed: the third term (d^2 z / dt^2) has no exponent 2, unlike the first two;
+                 the square appears to be missing. -->
+            <md>
+                <mrow>\sum m_\iota \left( \left( \frac{d^2 x_\iota}{dt^2} \right)^2 + \left( \frac{d^2 y_\iota}{dt^2} \right)^2 + \left( \frac{d^2 z_\iota}{dt^2} \right) \right)</mrow>
+                <mrow>- 2 \sum \left( X_\iota \frac{d^2 x_\iota}{dt^2} + Y_\iota \frac{d^2 y_\iota}{dt^2} + Z_\iota \frac{d^2 z_\iota}{dt^2} \right)</mrow>
+            </md>
+            nur um eine Constante, d. h. eine von den Beschleunigungen unabhängige
+            Grösse.
+        </p>
+        <!-- page 527 (PDF 543) -->
+        <p>
+            Wenn die Kräfte nur von Anziehungen und Abstossungen zwischen
+            den Punkten herrühren, welche Functionen der Entfernung sind, und
+            der <m>\iota</m>te Punkt und der <m>\iota'</m>te Punkt sich in der Entfernung <m>r</m> mit der
+            Kraft <m>f_{\iota,\iota'}(r)</m> abstossen oder mit der Kraft <m>- f_{\iota,\iota'}(r)</m> anziehen, lassen
+            sich bekanntlich die Componenten der Kräfte ausdrücken durch die partiellen
+            Derivirten einer Function von den Coordinaten sämmtlicher Punkte
+            <md>
+                P = \sum_{\iota,\iota'} F_{\iota,\iota'} (r_{\iota,\iota'}),
+            </md>
+            worin <m>F_{\iota,\iota'}(r)</m> eine Function bedeutet, deren Derivirte <m>f_{\iota,\iota'}(r)</m>, und für
+            <!-- The comma in the subscript of the second f looks like a point on the page (worn); read as a comma. -->
+            <m>\iota</m> und <m>\iota'</m> je zwei verschiedene Indices zu setzen sind.
+        </p>
+        <p>
+            Substituirt man diese Werthe der Componenten
+            <md>
+                X_\iota = \frac{\partial P}{\partial x_\iota}, \qquad Y_\iota = \frac{\partial P}{\partial y_\iota}, \qquad Z_\iota = \frac{\partial P}{\partial z_\iota}
+            </md>
+            in obiger Function der Beschleunigungen und multiplicirt dieselbe mit
+            <m>\frac{dt^2}{4}</m>, wodurch die Lage ihrer Maxima und Minima nicht geändert wird,
+            so erhält man einen Ausdruck, der sich von
+            <md>
+                \tfrac{1}{4} \sum \left( \left( d \frac{dx_\iota}{dt} \right)^2 + \left( d \frac{dy_\iota}{dt} \right)^2 + \left( d \frac{dz_\iota}{dt} \right)^2 \right) - P_{(t+dt)}
+            </md>
+            nur um eine von den Beschleunigungen unabhängige Grösse unterscheidet.
+            Wenn die Lage und die Geschwindigkeiten der Punkte zur
+            Zeit <m>t</m> gegeben sind, so bestimmt sich diese Lage zur Zeit <m>t + dt</m> so,
+            dass diese Grösse möglichst klein wird. Es findet demnach ein Streben
+            statt, diese Grösse möglichst klein zu machen.
+        </p>
+        <p>
+            Dieses Gesetz kann man nun aus Actionen erklären, welche die
+            einzelnen Glieder dieses Ausdrucks möglichst klein zu machen streben,
+            wenn man annimmt, dass <em>einander widerstreitende Bestrebungen
+            sich so ausgleichen, dass die Summe der Grössen, welche die
+            einzelnen Actionen möglichst klein zu erhalten streben, ein
+            Minimum wird</em>.
+        </p>
+        <p>
+            Nimmt man an, dass die Massen der Punkte <m>m_1, m_2, \ldots, m_n</m> sich
+            verhalten wie die ganzen Zahlen <m>k_1, k_2, \ldots, k_n</m>, so dass <m>m_\iota = k_\iota \mu</m>, so
+            besteht der Ausdruck, welcher möglichst klein wird, aus der Summe
+            der Grössen
+            <md>
+                \tfrac{\mu}{4} \left( \left( d \frac{dx_\iota}{dt} \right)^2 + \left( d \frac{dy_\iota}{dt} \right)^2 + \left( d \frac{dz_\iota}{dt} \right)^2 \right)
+            </md>
+            für sämmtliche Massentheilchen <m>\mu</m> und der Grösse <m>- P_{t+dt}</m>. Wenn man
+            also mit Gauss die Grösse
+            <md>
+                \left( d \frac{dx_\iota}{dt} \right)^2 + \left( d \frac{dy_\iota}{dt} \right)^2 + \left( d \frac{dz_\iota}{dt} \right)^2
+            </md>
+            <!-- page 528 (PDF 544) -->
+            als Maass der Abweichung des Bewegungszustandes der Masse <m>\mu</m> zur
+            Zeit <m>t + dt</m> von ihrem Bewegungszustand zur Zeit <m>t</m> betrachtet, so ergiebt
+            die Zerlegung der Gesammtaction in Bezug auf jede Masse eine
+            Action, welche die Abweichung ihres Bewegungszustandes zur Zeit
+            <m>t + dt</m> von ihrem Bewegungszustande zur Zeit <m>t</m> möglichst klein zu
+            machen strebt, oder ein Streben ihres Bewegungszustandes, sich zu
+            erhalten, und ausserdem eine Action, welche die Grösse <m>- P</m> möglichst
+            klein zu erhalten strebt.
+        </p>
+        <p>
+            Diese letztere Action lässt sich zerlegen in Bestrebungen, die einzelnen
+            Glieder der Summe <m>\sum_{\iota,\iota'} F_{\iota,\iota'} (r_{\iota,\iota'})</m> möglichst klein zu erhalten,
+            d. h. in Anziehungen und Abstossungen zwischen je zwei Punkten,
+            und dies würde zu der gewöhnlichen Erklärung der Bewegungsgesetze
+            aus dem Gesetz der Trägheit und Anziehungen und Abstossungen
+            zurückführen; sie lässt sich aber bei allen uns bekannten Naturkräften
+            auch auf Kräfte, welche zwischen benachbarten Raumelementen thätig
+            sind, zurückführen, wie im folgenden Artikel an der Gravitation erläutert
+            werden soll.
+            <!-- The page shows a small raised mark after "soll." (a speck, like an apostrophe); not transcribed. -->
+        </p>
+        <!-- Original: a short centred rule closes the section. -->
+    </section>
+
+    <!-- Original: 2. Neue mathematische Principien der Naturphilosophie.*) -->
+    <section xml:id="anhang-3-principien">
+        <title>Neue mathematische Principien der Naturphilosophie</title>
+        <p>
+            <!-- Original: footnote *) on the section heading, moved to the first words of the section. -->
+            Obgleich<fn>Gefunden am 1. März 1853.</fn> die Ueberschrift dieses Aufsatzes bei den meisten Lesern
+            schwerlich ein günstiges Vorurtheil erwecken wird, so schien sie mir
+            doch die Tendenz desselben am besten auszudrücken. Sein Zweck ist,
+            jenseits der von Galiläi und Newton gelegten Grundlagen der Astronomie
+            und Physik ins Innere der Natur zu dringen. Für die Astronomie
+            kann diese Speculation freilich unmittelbar keinen praktischen Nutzen
+            haben, aber ich hoffe, dass dieser Umstand auch in den Augen der
+            Leser dieses Blattes dem Interesse keinen Eintrag thun wird. . . . .
+        </p>
+        <p>
+            Der Grund der allgemeinen Bewegungsgesetze für Ponderabilien,
+            welche sich im Eingange zu Newton's Principien zusammengestellt
+            finden, liegt in dem inneren Zustande derselben. Versuchen wir aus
+            unserer eigenen inneren Wahrnehmung nach der Analogie auf denselben
+            zu schliessen. Es treten in uns fortwährend neue Vorstellungsmassen
+            auf, welche sehr rasch aus unserm Bewusstsein wieder verschwinden.
+            Wir beobachten eine stetige Thätigkeit unserer Seele.
+            Jedem Act derselben liegt etwas Bleibendes zu Grunde, welches sich
+            bei besonderen Anlässen (durch die Erinnerung) als solches kundgiebt,
+            ohne einen dauernden Einfluss auf die Erscheinungen auszuüben. Es
+            tritt also fortwährend (mit jedem Denkact) etwas Bleibendes in unsere
+            Seele ein, welches aber auf die Erscheinungswelt keinen dauernden
+            <!-- page 529 (PDF 545) -->
+            Einfluss ausübt. Jedem Act unserer Seele liegt also etwas Bleibendes
+            zu Grunde, welches mit diesem Act in unsere Seele eintritt, aber in
+            demselben Augenblick aus der Erscheinungswelt völlig verschwindet.
+        </p>
+        <p>
+            Von dieser Thatsache geleitet, mache ich die Hypothese, dass
+            der Weltraum mit einem Stoff erfüllt ist, welcher fortwährend in die
+            ponderablen Atome strömt und dort aus der Erscheinungswelt (Körperwelt)
+            verschwindet.
+        </p>
+        <p>
+            Beide Hypothesen lassen sich durch die Eine ersetzen, dass in allen
+            ponderablen Atomen beständig Stoff aus der Körperwelt in die Geisteswelt
+            eintritt. Die Ursache, weshalb der Stoff dort verschwindet, ist
+            zu suchen in der unmittelbar vorher dort gebildeten Geistessubstanz,
+            und die ponderablen Körper sind hiernach der Ort, wo die Geisteswelt
+            in die Körperwelt eingreift<!-- Original: footnote *); it prints two paragraphs, joined here since a footnote holds no paragraphs. --><fn>In jedes ponderable Atom tritt in jedem Augenblick eine bestimmte, der
+            Gravitationskraft proportionale Stoffmenge ein und verschwindet dort.
+            Es ist die Consequenz der auf Herbart'schem Boden stehenden Psychologie,
+            dass nicht der Seele, sondern jeder einzelnen in uns gebildeten Vorstellung
+            Substantialität zukomme.</fn>.
+        </p>
+        <p>
+            Die Wirkung der allgemeinen Gravitation, welche nun zunächst
+            aus dieser Hypothese erklärt werden soll, ist bekanntlich in jedem
+            Theil des Raumes völlig bestimmt, wenn die Potentialfunction <m>P</m>
+            sämmtlicher ponderablen Massen für diesen Theil des Raumes gegeben
+            ist, oder was dasselbe ist, eine solche Function <m>P</m> des Ortes, dass die
+            im Innern einer geschlossenen Fläche <m>S</m> enthaltenen ponderablen Massen
+            <m>\frac{1}{4\pi} \int \frac{\partial P}{\partial p} \, dS</m> sind.
+        </p>
+        <p>
+            Nimmt man nun an, dass der raumerfüllende Stoff eine incompressible
+            homogene Flüssigkeit ohne Trägheit sei, und dass in jedes
+            ponderable Atom in gleichen Zeiten stets gleiche, seiner Masse proportionale
+            Mengen einströmen, so wird offenbar der Druck, den das
+            ponderable Atom erfährt, (der Geschwindigkeit der Stoffbewegung an
+            dem Orte des Atoms proportional sein(?))
+        </p>
+        <p>
+            Es kann also die Wirkung der allgemeinen Gravitation auf ein
+            ponderables Atom durch den Druck des raumerfüllenden Stoffes in der
+            unmittelbaren Umgebung desselben ausgedrückt und von demselben
+            abhängig gedacht werden.
+        </p>
+        <p>
+            Aus unserer Hypothese folgt nothwendig, dass der raumerfüllende
+            Stoff die Schwingungen fortpflanzen muss, welche wir als Licht und
+            Wärme wahrnehmen.
+        </p>
+        <p>
+            Betrachten wir einen einfach polarisirten Strahl, bezeichnen durch
+            <m>x</m> die Entfernung eines unbestimmten Punktes desselben von einem
+            <!-- page 530 (PDF 546) -->
+            festen Anfangspunkte, durch <m>y</m> dessen Elongation zur Zeit <m>t</m>, so muss,
+            weil die Fortpflanzungsgeschwindigkeit der Schwingungen im von
+            Ponderabilien freien Raum unter allen Umständen sehr nahe constant
+            (gleich <m>\alpha</m>) ist, die Gleichung:
+            <md>
+                y = f(x + \alpha t) + \varphi(x - \alpha t)
+            </md>
+            wenigstens sehr nahe erfüllt werden.
+        </p>
+        <p>
+            Wäre sie streng erfüllt, so müsste
+            <!-- The upper limit of this integral is broken on the page (a short stroke); read as t,
+                 as in the next display. -->
+            <md>
+                \frac{\partial y}{\partial t} = \alpha\alpha \int^{t} \frac{\partial^2 y}{\partial x^2} \, d\tau
+            </md>
+            sein; offenbar kann aber unserer Erfahrung auch durch die Gleichung:
+            <md>
+                \frac{\partial y}{\partial t} = \alpha\alpha \int^{t} \frac{\partial^2 y}{\partial x^2} \varphi(t - \tau) \, d\tau
+            </md>
+            genügt werden, wenn auch <m>\varphi(t - \tau)</m> nicht für alle positiven Werthe
+            von <m>t - \tau</m> gleich 1 ist (mit wachsendem <m>t - \tau</m> ins Unendliche abnimmt),
+            wofern es nur für einen hinreichend grossen Zeitraum sehr wenig von
+            1 verschieden bleibt. . . . .
+        </p>
+        <p>
+            Man drücke die Lage der Stoffpunkte zu einer bestimmten Zeit <m>t</m>
+            durch ein rechtwinkliges Coordinatensystem aus, und es seien die Coordinaten
+            eines unbestimmten Punktes <m>O</m> <m>x, y, z</m>. Aehnlicher Weise
+            seien, ebenfalls in Bezug auf ein rechtwinkliges Coordinatensystem, die
+            Coordinaten des Punktes <m>O'</m> <m>x', y', z'</m>. Es sind dann <m>x', y', z'</m> Functionen
+            von <m>x, y, z</m> und <m>ds'^2 = dx'^2 + dy'^2 + dz'^2</m> wird gleich einem homogenen
+            Ausdruck zweiten Grades von <m>dx</m>, <m>dy</m>, <m>dz</m>. Nach einem bekannten
+            Theorem lassen sich nun die linearen Ausdrücke von <m>dx</m>, <m>dy</m>, <m>dz</m>
+            <md>
+                <mrow>\alpha_1 \, dx + \beta_1 \, dy + \gamma_1 \, dz = ds_1</mrow>
+                <mrow>\alpha_2 \, dx + \beta_2 \, dy + \gamma_2 \, dz = ds_2</mrow>
+                <mrow>\alpha_3 \, dx + \beta_3 \, dy + \gamma_3 \, dz = ds_3</mrow>
+            </md>
+            stets und nur auf Eine Weise so bestimmen, dass
+            <md>
+                dx'^2 + dy'^2 + dz'^2 = G_1^2 \, ds_1^2 + G_2^2 \, ds_2^2 + G_3^2 \, ds_3^2
+            </md>
+            wird, während
+            <md>
+                ds^2 = dx^2 + dy^2 + dz^2 = ds_1^2 + ds_2^2 + ds_3^2.
+            </md>
+            Die Grössen <m>G_1 - 1</m>, <m>G_2 - 1</m>, <m>G_3 - 1</m> heissen dann die <term>Hauptdilatationen</term>
+            des Stofftheilchens in <m>O</m> beim Uebergange von der ersteren Form
+            zur letzteren; ich bezeichne sie durch <m>\lambda_1</m>, <m>\lambda_2</m>, <m>\lambda_3</m>.
+        </p>
+        <p>
+            Ich nehme nun an, dass aus der Verschiedenheit der früheren
+            Formen des Stofftheilchens von seiner Form zur Zeit <m>t</m> eine Kraft resultirt,
+            welche diese zu verändern strebt, dass der Einfluss einer früheren
+            Form (caeteris paribus) desto geringer wird, je länger vor <m>t</m> sie
+            <!-- page 531 (PDF 547) -->
+            stattfand, und zwar so, dass von einer gewissen Grenze an alle früheren
+            vernachlässigt werden können. Ich nehme ferner an, dass diejenigen
+            Zustände, welche noch einen merklichen Einfluss äussern, so wenig
+            von demjenigen zur Zeit <m>t</m> verschieden sind, dass die Dilatationen als
+            unendlich klein betrachtet werden können. Die Kräfte, welche <m>\lambda_1</m>, <m>\lambda_2</m>, <m>\lambda_3</m>
+            zu verkleinern streben, können dann als lineare Functionen von <m>\lambda_1</m>, <m>\lambda_2</m>, <m>\lambda_3</m>
+            angesehen werden; und zwar erhält man wegen der Homogeneität des
+            Aethers für das Gesammtmoment dieser Kräfte (die Kraft, welche <m>\lambda_1</m>
+            zu verkleinern strebt, muss eine Function von <m>\lambda_1</m>, <m>\lambda_2</m>, <m>\lambda_3</m> sein, welche
+            unverändert bleibt, wenn man <m>\lambda_2</m> mit <m>\lambda_3</m> vertauscht, und die übrigen
+            Kräfte müssen aus ihr hervorgehen, wenn <m>\lambda_2</m> mit <m>\lambda_1</m>, <m>\lambda_3</m> mit <m>\lambda_1</m>
+            vertauscht wird) folgenden Ausdruck:
+            <md>
+                \delta\lambda_1 (a\lambda_1 + b\lambda_2 + b\lambda_3) + \delta\lambda_2 (b\lambda_1 + a\lambda_2 + b\lambda_3) + \delta\lambda_3 (b\lambda_1 + b\lambda_2 + a\lambda_3)
+            </md>
+            oder mit etwas veränderter Bedeutung der Constanten
+            <md>
+                <mrow>\delta\lambda_1 \bigl( a(\lambda_1 + \lambda_2 + \lambda_3) + b\lambda_1 \bigr) + \delta\lambda_2 \bigl( a(\lambda_1 + \lambda_2 + \lambda_3) + b\lambda_2 \bigr)</mrow>
+                <mrow>+ \delta\lambda_3 \bigl( a(\lambda_1 + \lambda_2 + \lambda_3) + b\lambda_3 \bigr)</mrow>
+                <mrow>= \tfrac{1}{2} \, \delta \bigl( a(\lambda_1 + \lambda_2 + \lambda_3)^2 + b(\lambda_1^2 + \lambda_2^2 + \lambda_3^2) \bigr).</mrow>
+            </md>
+        </p>
+        <p>
+            Man kann nun das Kraftmoment, welches die Form des unendlich
+            kleinen Stofftheilchens in <m>O</m> zu verändern strebt, als resultirend betrachten
+            aus Kräften, welche die Länge der in <m>O</m> endenden Linienelemente
+            zu verändern streben. Man gelangt dann zu folgendem
+            Wirkungsgesetz: Bezeichnet <m>dV</m> das Volumen eines unendlich kleinen
+            Stofftheilchens in <m>O</m> zur Zeit <m>t</m>, <m>dV'</m> das Volumen desselben Stofftheilchens
+            zur Zeit <m>t'</m>, so wird die aus der Verschiedenheit beider Stoffzustände
+            herrührende Kraft, welche <m>ds</m> zu verlängern strebt, durch
+            <md>
+                a \frac{dV - dV'}{dV} + b \frac{ds - ds'}{ds}
+            </md>
+            ausgedrückt.
+        </p>
+        <p>
+            Der erste Theil dieses Ausdrucks rührt von der Kraft her, mit
+            welcher ein Stofftheilchen einer Volumänderung ohne Formänderung,
+            der zweite von der Kraft, mit welcher ein physisches Linienelement
+            einer Längenänderung widerstrebt.
+        </p>
+        <p>
+            Es ist nun kein Grund vorhanden, anzunehmen, dass die Wirkungen
+            beider Ursachen nach demselben Gesetz mit der Zeit sich änderten;
+            fassen wir also die Wirkungen sämmtlicher früheren Formen eines
+            Stofftheilchens auf die Aenderung des Linienelements <m>ds</m> zur Zeit <m>t</m> zusammen,
+            so wird der Werth von <m>\frac{\delta ds}{dt}</m>, welchen sie zu bewirken streben,
+            <!-- The lower limit of the first integral is worn (it looks like "−α"); read as −∞,
+                 as printed under the second integral. -->
+            <md>
+                = \int_{-\infty}^{t} \frac{dV' - dV}{dV} \psi(t - t') \, \delta t' + \int_{-\infty}^{t} \frac{ds' - ds}{ds} \varphi(t - t') \, \delta t'.
+            </md>
+        </p>
+        <!-- page 532 (PDF 548) -->
+        <p>
+            Wie müssen nun die Functionen <m>\psi</m> und <m>\varphi</m> beschaffen sein, damit Gravitation,
+            Licht und strahlende Wärme durch den Raumstoff vermittelt
+            werde?
+        </p>
+        <!-- Original: a short centred rule separates the fragments here. -->
+        <p>
+            Die Wirkungen ponderabler Materie auf ponderable Materie sind:
+            <ol marker="1)">
+                <li>
+                    Anziehungs- und Abstossungskräfte umgekehrt proportional dem
+                    Quadrat der Entfernung.
+                </li>
+                <li>
+                    Licht und strahlende Wärme.
+                </li>
+            </ol>
+        </p>
+        <p>
+            Beide Classen von Erscheinungen lassen sich erklären, wenn man
+            annimmt, dass den ganzen unendlichen Raum ein gleichartiger Stoff
+            erfüllt, und jedes Stofftheilchen unmittelbar nur auf seine Umgebung
+            einwirkt.
+        </p>
+        <p>
+            Das mathematische Gesetz, nach welchem dies geschieht, kann
+            zerfällt gedacht werden
+            <ol marker="1)">
+                <li>
+                    in den <em>Widerstand</em>, mit welchem ein Stofftheilchen einer Volumänderung,
+                    und
+                </li>
+                <li>
+                    in den <em>Widerstand</em>, mit welchem ein physisches Linienelement
+                    einer Längenänderung widerstrebt.
+                </li>
+            </ol>
+        </p>
+        <p>
+            Auf dem ersten Theil beruht die Gravitation und die electrostatische
+            Anziehung und Abstossung, auf dem zweiten die Fortpflanzung des
+            Lichts und der Wärme und die electrodynamische oder magnetische
+            Anziehung und Abstossung.
+        </p>
+        <!-- Original: a short centred rule closes the section. -->
+    </section>
+
+    <!-- Original: 3. Gravitation und Licht. -->
+    <section xml:id="anhang-3-gravitation-licht">
+        <title>Gravitation und Licht</title>
+        <introduction>
+            <p>
+                Die Newton'sche Erklärung der Fallbewegungen und der Bewegungen
+                der Himmelskörper besteht in der Annahme folgender Ursachen:
+            </p>
+            <p>
+                1. Es existirt ein unendlicher Raum mit den Eigenschaften, welche
+                die Geometrie ihm beilegt, und ponderable Körper, welche in ihm
+                ihren Ort nur stetig verändern.
+            </p>
+            <p>
+                2. In jedem ponderablen Punkte existirt in jedem Augenblicke
+                eine nach Grösse und Richtung bestimmte Ursache, vermöge der er
+                eine bestimmte Bewegung hat (Materie in bestimmtem Bewegungszustande).
+                Das Maass dieser Ursache ist die Geschwindigkeit<!-- Original: footnote *); it prints two paragraphs, joined here. It ends with a comma on the page ("gesucht werden kann,"). --><fn>Jeder materielle Körper würde, wenn er sich im Raum allein befände,
+                entweder seinen Ort in demselben nicht verändern oder mit unveränderlicher
+                Geschwindigkeit in gerader Linie durch denselben sich bewegen.
+                Dieses Bewegungsgesetz kann nicht aus dem Princip des zureichenden Grundes
+                erklärt werden. Dass der Körper seine Bewegung fortsetzt, muss eine Ursache
+                haben, welche nur in dem inneren Zustand der Materie gesucht werden kann,</fn>.
+            </p>
+            <!-- page 533 (PDF 549) -->
+            <p>
+                Die hier zu erklärenden Erscheinungen führen noch nicht auf die
+                Annahme verschiedener Massen der ponderablen Körper.
+            </p>
+            <p xml:id="anhang-3-ursache-3">
+                3. In jedem Punkt des Raumes existirt in jedem Augenblicke
+                eine nach Grösse und Richtung bestimmte Ursache (<term>beschleunigende
+                Kraft</term>), welche jedem dort befindlichen ponderablen Punkte eine bestimmte,
+                und zwar allen dieselbe Bewegung mittheilt, die sich mit der
+                Bewegung, die er schon hat, geometrisch zusammensetzt.
+            </p>
+            <p>
+                4. In jedem ponderablen Punkt existirt eine der Grösse nach
+                bestimmte Ursache (<term>absolute Schwerkraft</term>), vermöge welcher in jedem
+                Punkte des Raumes eine dem Quadrat der Entfernung von diesem
+                ponderablen Punkte umgekehrt und seiner Schwerkraft direct proportionale
+                beschleunigende Kraft stattfindet, die sich mit allen andern dort
+                stattfindenden beschleunigenden Kräften geometrisch zusammensetzt<!-- Original: footnote *); it prints two paragraphs, joined here. --><fn>Derselbe ponderable Punkt würde an zwei verschiedenen Orten Bewegungsänderungen
+                erleiden, deren Richtung mit der Richtung der Kräfte zusammenfällt,
+                und deren Grössen sich verhalten wie die Kräfte.
+                Die Kraft, dividirt durch die Bewegungsänderung, giebt daher bei demselben
+                ponderablen Punkt stets denselben Quotienten. Dieser Quotient ist bei verschiedenen
+                ponderablen Punkten verschieden und heisst ihre <term>Masse</term>.</fn>.
+                <!-- The full stop after the footnote mark is printed raised (a worn point). -->
+            </p>
+            <p>
+                Die nach Grösse und Richtung bestimmte Ursache (<term>beschleunigende
+                Schwerkraft</term>), welche nach <xref ref="anhang-3-ursache-3" text="custom">3.</xref> in jedem Punkte des Raumes stattfindet,
+                suche ich in der Bewegungsform eines durch den ganzen unendlichen
+                Raum stetig verbreiteten Stoffes, und zwar nehme ich an, dass die
+                Richtung der Bewegung der Richtung der aus ihr zu erklärenden Kraft
+                gleich, und ihre Geschwindigkeit der Grösse der Kraft proportional sei.
+                Dieser Stoff kann also vorgestellt werden als ein physischer Raum,
+                dessen Punkte sich in dem geometrischen bewegen.
+            </p>
+            <p>
+                Nach dieser Annahme müssen alle von ponderablen Körpern durch
+                den leeren Raum auf ponderable Körper ausgeübte Wirkungen durch
+                diesen Stoff fortgepflanzt werden. Es müssen also auch die Bewegungsformen,
+                in denen das Licht und die Wärme besteht, welche die
+                Himmelskörper einander zusenden, Bewegungsformen dieses Stoffes sein.
+                Diese beiden Erscheinungen, Gravitation und Lichtbewegung durch den
+                leeren Raum, aber sind die einzigen, welche <em>bloss</em> aus Bewegungen
+                dieses Stoffes erklärt werden müssten.
+            </p>
+            <p>
+                Ich nehme nun an, dass die wirkliche Bewegung des Stoffes im
+                leeren Raum zusammengesetzt ist aus der Bewegung, welche zur Erklärung
+                der Gravitation, und aus der, welche zur Erklärung des Lichtes
+                angenommen werden muss.
+            </p>
+            <p>
+                Die weitere Entwicklung dieser Hypothese zerfällt in zwei Theile,
+                insofern aufzusuchen sind
+            </p>
+            <!-- page 534 (PDF 550) -->
+            <p>
+                1. Die Gesetze der Stoffbewegungen, welche zur Erklärung der
+                Erscheinungen angenommen werden müssen.
+            </p>
+            <p>
+                2. Die Ursachen, aus welchen diese Bewegungen erklärt werden
+                können.
+            </p>
+            <p>
+                Das erste Geschäft ist ein mathematisches, das zweite ein metaphysisches.
+                In Bezug auf letzteres bemerke ich im Voraus, dass als
+                Ziel desselben nicht die Erklärung aus Ursachen, welche die Entfernung
+                zweier Stoffpunkte zu verändern streben, zu betrachten sein wird.
+                Diese Erklärungsmethode durch Anziehungs- und Abstossungskräfte
+                verdankt ihre allgemeine Anwendung in der Physik nicht einer unmittelbaren
+                Evidenz (besonderen Vernunftgemässheit), noch, von Electricität
+                und Schwere abgesehen, ihrer besonderen Leichtigkeit, sondern
+                vielmehr dem Umstande, dass das Newton'sche Anziehungsgesetz gegen
+                die Meinung des Entdeckers so lange für ein nicht weiter zu erklärendes
+                gegolten hat<!-- Original: footnote *) --><fn>Newton says: <q><foreign xml:lang="en">That gravity should be innate, inherent, and essential
+                to matter, so that one body may act upon another at a distance through a vacuum,
+                without the mediation of anything else, by and through which their action
+                and force may be conveyed from one to another, is to me so great an absurdity,
+                that I believe no man who has in philosophical matters a competent faculty of
+                thinking can ever fall into it.</foreign></q> See the third letter to Bentley.</fn>.
+            </p>
+        </introduction>
+
+        <!-- Original: I. Gesetze der Stoffbewegung, welche nach unserer Annahme die
+             Gravitations- und Lichterscheinungen verursacht. -->
+        <subsection xml:id="anhang-3-gesetze-stoffbewegung">
+            <title>Gesetze der Stoffbewegung, welche nach unserer Annahme die Gravitations- und Lichterscheinungen verursacht</title>
+            <introduction>
+                <p>
+                    Indem ich die Lage eines Raumpunktes durch rechtwinklige Coordinaten
+                    <m>x_1</m>, <m>x_2</m>, <m>x_3</m> ausdrücke, bezeichne ich die dort parallel denselben
+                    zur Zeit <m>t</m> stattfindenden Geschwindigkeitscomponenten der Bewegung,
+                    welche die Gravitationserscheinungen verursacht, durch <m>u_1, u_2, u_3</m>,
+                    der Bewegung, welche die Lichterscheinungen verursacht, durch <m>w_1, w_2, w_3</m>,
+                    der wirklichen Bewegung durch <m>v_1</m>, <m>v_2</m>, <m>v_3</m>, so dass <m>v = u + w</m>. Wie
+                    sich aus den Bewegungsgesetzen selbst ergeben wird, behält der Stoff,
+                    wenn er in Einem Zeitpunkte überall gleich dicht ist, stets allenthalben
+                    dieselbe Dichtigkeit, ich werde diese daher zur Zeit <m>t</m> überall <m>= 1</m>
+                    annehmen.
+                </p>
+            </introduction>
+
+            <!-- Original: a. Bewegung, welche nur Gravitationserscheinungen verursacht. -->
+            <subsubsection xml:id="anhang-3-bewegung-gravitation">
+                <title>Bewegung, welche nur Gravitationserscheinungen verursacht</title>
+                <p>
+                    Die Schwerkraft ist in jedem Punkte durch die Potentialfunction
+                    <m>V</m> bestimmt, deren partielle Differentialquotienten <m>\frac{\partial V}{\partial x_1}, \frac{\partial V}{\partial x_2}, \frac{\partial V}{\partial x_3}</m> die Componenten
+                    der Schwerkraft sind, und dieses <m>V</m> ist wieder bestimmt durch
+                    folgende Bedingungen (abgesehen von einer hinzufügbaren Constanten):
+                </p>
+                <!-- page 535 (PDF 551) -->
+                <p>
+                    1. <m>dx_1 \, dx_2 \, dx_3 \left( \frac{\partial^2 V}{\partial x_1^2} + \frac{\partial^2 V}{\partial x_2^2} + \frac{\partial^2 V}{\partial x_3^2} \right)</m> ist ausserhalb der anziehenden
+                    Körper <m>= 0</m> und hat für jedes ponderable Körperelement einen unveränderlichen
+                    Werth. Dieser ist das Product aus <m>- 4\pi</m> in die absolute
+                    Grösse der Anziehungskraft, welche nach der Attractionstheorie
+                    demselben beigelegt werden muss, und durch <m>dm</m> bezeichnet werden soll.
+                </p>
+                <p>
+                    2. Wenn alle anziehenden Körper sich innerhalb eines endlichen
+                    Raumes befinden, sind in unendlicher Entfernung <m>r</m> von einem Punkt
+                    dieses Raumes <m>r \frac{\partial V}{\partial x_1}, r \frac{\partial V}{\partial x_2}, r \frac{\partial V}{\partial x_3}</m> unendlich klein.
+                </p>
+                <p>
+                    Nach unserer Hypothese ist nun <m>\frac{\partial V}{\partial x} = u</m> und folglich
+                    <md>
+                        dV = u_1 \, dx_1 + u_2 \, dx_2 + u_3 \, dx_3.
+                    </md>
+                    Dieses schliesst die Bedingungen ein:
+                    <md>
+                        <mrow xml:id="anhang-3-eq-a-1">\frac{\partial u_2}{\partial x_3} - \frac{\partial u_3}{\partial x_2} = 0, \quad \frac{\partial u_3}{\partial x_1} - \frac{\partial u_1}{\partial x_3} = 0, \quad \frac{\partial u_1}{\partial x_2} - \frac{\partial u_2}{\partial x_1} = 0, \tag{1}</mrow>
+                        <mrow xml:id="anhang-3-eq-a-2">\left( \frac{\partial u_1}{\partial x_1} + \frac{\partial u_2}{\partial x_2} + \frac{\partial u_3}{\partial x_3} \right) dx_1 \, dx_2 \, dx_3 = - 4\pi \, dm, \tag{2}</mrow>
+                        <mrow xml:id="anhang-3-eq-a-3">r u_1 = 0, \quad r u_2 = 0, \quad r u_3 = 0, \quad \text{für } r = \infty. \tag{3}</mrow>
+                    </md>
+                </p>
+                <p>
+                    Umgekehrt sind auch die Grössen <m>u</m>, wenn sie diesen Bedingungen genügen,
+                    den Componenten der Schwerkraft gleich. Denn die Bedingungen <xref ref="anhang-3-eq-a-1" text="custom">(1)</xref>
+                    enthalten die Möglichkeit einer Function <m>U</m>, von welcher das Differential
+                    <m>dU = u_1 \, dx_1 + u_2 \, dx_2 + u_3 \, dx_3</m> und also die Differentialquotienten
+                    <m>\frac{\partial U}{\partial x} = u</m>, und die übrigen ergeben dann <m>U = V + \text{const.}</m><!-- Original: footnote *); it prints two paragraphs and a run of three numbered remarks, which continue on PDF 552 below the text; joined here since a footnote holds no paragraphs. --><fn>Diese Function <m>U</m> ist also durch die Erfahrung (aus den relativen
+                    Bewegungen) mittelst der allgemeinen Bewegungsgesetze gegeben, aber nur abgesehen
+                    von einer linearen Function der Coordinaten, weil wir nur relative
+                    Bewegungen beobachten können.
+                    Die Bestimmung dieser Function gründet sich auf folgenden mathematischen
+                    Satz: Eine Function <m>V</m> des Ortes ist innerhalb eines endlichen Raumes bestimmt
+                    (abgesehen von einer Constanten), wenn sie nicht längs einer Fläche unstetig
+                    sein soll und für alle Elemente desselben <m>\left( \frac{\partial^2 V}{\partial x_1^2} + \frac{\partial^2 V}{\partial x_2^2} + \frac{\partial^2 V}{\partial x_3^2} \right) dx_1 \, dx_2 \, dx_3</m>, an
+                    der Grenze entweder <m>V</m> oder deren Differentialquotient für eine Ortsänderung nach
+                    Innen senkrecht auf die Begrenzung gegeben ist. Wobei zu bemerken:
+                    1. Wird dieser Differentalquotient<!-- As printed: "Differentalquotient" (an i missing; "Differentialquotient" meant). --> im Begrenzungselement <m>ds</m> durch <m>\frac{\partial V}{\partial p}</m>
+                    bezeichnet, so muss in letzterem Falle <m>\int \sum \frac{\partial^2 V}{\partial x^2} \, dx_1 \, dx_2 \, dx_3</m> durch den ganzen
+                    Raum <m>= - \int \frac{\partial V}{\partial p} \, ds</m> durch dessen Begrenzung sein; übrigens aber können in
+                    beiden Fällen sämmtliche Bestimmungsstücke willkürlich angenommen werden
+                    und sind daher zur Bestimmung nothwendig.
+                    <!-- page 536 (PDF 552): the footnote continues at the foot of the page. -->
+                    2. Für ein Raumelement, wo <m>\sum \frac{\partial^2 V}{\partial x^2}</m> unendlich gross wird, ist das Product
+                    beider durch <m>- \int \frac{\partial V}{\partial p} \, ds</m> in Bezug auf die Begrenzung dieses Elements zu ersetzen.
+                    3. Wenn nur innerhalb eines endlichen Raumes <m>\sum \frac{\partial^2 V}{\partial x^2}</m> einen von 0 verschiedenen
+                    Werth hat, so kann die Grenzbedingung dadurch ersetzt werden, dass
+                    in unendlicher Entfernung <m>R</m> von einem Punkte dieses Raumes <m>R \frac{\partial V}{\partial x}</m> unendlich
+                    klein sein soll.</fn>.
+                </p>
+            </subsubsection>
+
+            <!-- page 536 (PDF 552) -->
+            <!-- Original: b. Bewegung, welche nur Lichterscheinungen verursacht. -->
+            <subsubsection xml:id="anhang-3-bewegung-licht">
+                <title>Bewegung, welche nur Lichterscheinungen verursacht</title>
+                <p>
+                    Die Bewegung, welche im leeren Raum zur Erklärung der Lichterscheinungen
+                    angenommen werden muss, kann betrachtet werden
+                    (zufolge eines Theorems) als zusammengesetzt aus ebenen Wellen, d. h.
+                    aus solchen Bewegungen, wo längs jeder Ebene einer Schaar paralleler
+                    Ebenen (<term>Wellenebenen</term>) die Bewegungsform constant ist. Jedes dieser
+                    Wellensysteme besteht dann (der Erfahrung nach) aus Bewegungen
+                    parallel der Wellenebene, die sich mit einer für alle Bewegungsformen
+                    (Arten des Lichts) gleichen constanten Geschwindigkeit <m>c</m> senkrecht
+                    zur Wellenebene fortpflanzen.
+                </p>
+                <p>
+                    Sind für ein solches Wellensystem <m>\xi_1</m>, <m>\xi_2</m>, <m>\xi_3</m> rechtwinklige Coordinaten
+                    eines Raumpunktes, die erste senkrecht, die andern parallel
+                    zur Wellenebene, <m>\omega_1</m>, <m>\omega_2</m>, <m>\omega_3</m> die ihnen parallelen Geschwindigkeitscomponenten
+                    in diesem Punkte zur Zeit <m>t</m>, so hat man:
+                    <md>
+                        \frac{\partial \omega}{\partial \xi_2} = 0, \quad \frac{\partial \omega}{\partial \xi_3} = 0.
+                    </md>
+                    Der Erfahrung nach ist erstlich:
+                    <md>
+                        \omega_1 = 0,
+                    </md>
+                    zweitens ist die Bewegung zusammengesetzt aus einer nach der positiven
+                    und einer nach der negativen Seite der Wellenebene mit der Geschwindigkeit
+                    <m>c</m> fortschreitenden Bewegung. Sind <m>\omega'</m> die Geschwindigkeitscomponenten
+                    der ersteren, <m>\omega''</m> die der letzteren, so bleiben die <m>\omega'</m> ungeändert,
+                    wenn <m>t</m> um <m>dt</m> und <m>\xi_1</m> um <m>c\,dt</m> wächst, die <m>\omega''</m>, wenn <m>t</m> um <m>dt</m>
+                    und <m>\xi_1</m> um <m>- c\,dt</m> wächst, und man hat <m>\omega = \omega' + \omega''</m>. Hieraus folgt:
+                    <md>
+                        <mrow>\left( \frac{\partial \omega'}{\partial t} + c \frac{\partial \omega'}{\partial \xi_1} \right) dt = 0, \qquad \left( \frac{\partial \omega''}{\partial t} - c \frac{\partial \omega''}{\partial \xi_1} \right) dt = 0,</mrow>
+                        <mrow>\frac{\partial^2 \omega'}{\partial t^2} = - c \frac{\partial^2 \omega'}{\partial \xi_1 \, \partial t} = cc \frac{\partial^2 \omega'}{\partial \xi_1^2}, \qquad \frac{\partial^2 \omega''}{\partial t^2} = c \frac{\partial^2 \omega''}{\partial \xi_1 \, \partial t} = cc \frac{\partial^2 \omega''}{\partial \xi_1^2}</mrow>
+                    </md>
+                    also
+                    <md>
+                        \frac{\partial^2 \omega}{\partial t^2} = cc \frac{\partial^2 \omega}{\partial \xi_1^2}.
+                    </md>
+                </p>
+                <!-- page 537 (PDF 553) -->
+                <p>
+                    Diese Gleichungen geben folgende symmetrische:
+                    <md>
+                        <mrow>\frac{\partial \omega_1}{\partial \xi_1} + \frac{\partial \omega_2}{\partial \xi_2} + \frac{\partial \omega_3}{\partial \xi_3} = 0,</mrow>
+                        <mrow>\frac{\partial^2 \omega}{\partial t^2} = cc \left( \frac{\partial^2 \omega}{\partial \xi_1^2} + \frac{\partial^2 \omega}{\partial \xi_2^2} + \frac{\partial^2 \omega}{\partial \xi_3^2} \right),</mrow>
+                    </md>
+                    welche, ausgedrückt durch das ursprüngliche Coordinatensystem, in
+                    Gleichungen von derselben Form übergehen, d. h. in
+                    <md>
+                        <mrow xml:id="anhang-3-eq-b-1">\frac{\partial w_1}{\partial x_1} + \frac{\partial w_2}{\partial x_2} + \frac{\partial w_3}{\partial x_3} = 0, \tag{1}</mrow>
+                        <mrow xml:id="anhang-3-eq-b-2">\frac{\partial^2 w}{\partial t^2} = cc \left( \frac{\partial^2 w}{\partial x_1^2} + \frac{\partial^2 w}{\partial x_2^2} + \frac{\partial^2 w}{\partial x_3^2} \right). \tag{2}</mrow>
+                    </md>
+                    Diese Gleichungen gelten für jede den Punkt <m>(x_1, x_2, x_3)</m> zur Zeit <m>t</m>
+                    durchschreitende ebene Welle und folglich auch für die aus allen zusammengesetzte
+                    Bewegung.
+                </p>
+            </subsubsection>
+
+            <!-- Original: c. Bewegung, welche beiderlei Erscheinungen verursacht. -->
+            <subsubsection xml:id="anhang-3-bewegung-beiderlei">
+                <title>Bewegung, welche beiderlei Erscheinungen verursacht</title>
+                <p>
+                    Aus den gefundenen Bedingungen für <m>u</m> und <m>w</m> fliessen folgende
+                    Bedingungen für <m>v</m> oder Gesetze der Stoffbewegung im leeren Raume:
+                    <md xml:id="anhang-3-eq-I">
+                        \frac{\partial v_1}{\partial x_1} + \frac{\partial v_2}{\partial x_2} + \frac{\partial v_3}{\partial x_3} = 0, \tag{I}
+                    </md>
+                    <!-- Original: the label (II) stands beside the middle line of the three. -->
+                    <md>
+                        <mrow>\left( \partial_t^2 - cc \left( \partial_{x_1}^2 + \partial_{x_2}^2 + \partial_{x_3}^2 \right) \right) \left( \frac{\partial v_2}{\partial x_3} - \frac{\partial v_3}{\partial x_2} \right) = 0</mrow>
+                        <mrow xml:id="anhang-3-eq-II">\left( \partial_t^2 - cc \left( \partial_{x_1}^2 + \partial_{x_2}^2 + \partial_{x_3}^2 \right) \right) \left( \frac{\partial v_3}{\partial x_1} - \frac{\partial v_1}{\partial x_3} \right) = 0 \tag{II}</mrow>
+                        <mrow>\left( \partial_t^2 - cc \left( \partial_{x_1}^2 + \partial_{x_2}^2 + \partial_{x_3}^2 \right) \right) \left( \frac{\partial v_1}{\partial x_2} - \frac{\partial v_2}{\partial x_1} \right) = 0,</mrow>
+                    </md>
+                    wie sich leicht ergiebt, wenn man die Operationen ausführt.
+                </p>
+                <p>
+                    Diese Gleichungen zeigen, dass die Bewegung eines Stoffpunktes
+                    nur abhängt von den Bewegungen in den angrenzenden Raum- und
+                    Zeittheilen, und ihre (vollständigen) Ursachen in den Einwirkungen
+                    der Umgebung gesucht werden können.
+                </p>
+                <p>
+                    Die Gleichung <xref ref="anhang-3-eq-I" text="custom">(I)</xref> beweist unsere frühere Behauptung, dass bei
+                    der Stoffbewegung die Dichtigkeit ungeändert bleibe; denn
+                    <md>
+                        \left( \frac{\partial v_1}{\partial x_1} + \frac{\partial v_2}{\partial x_2} + \frac{\partial v_3}{\partial x_3} \right) dx_1 \, dx_2 \, dx_3 \, dt,
+                    </md>
+                    welches zufolge dieser Gleichung <m>= 0</m> ist, drückt die in das Raumelement
+                    <m>dx_1 \, dx_2 \, dx_3</m> im Zeitelement <m>dt</m> einströmende Stoffmenge aus,
+                    und die in ihm enthaltene Stoffmenge bleibt daher constant.
+                </p>
+                <p>
+                    Die Bedingungen <xref ref="anhang-3-eq-II" text="custom">(II)</xref> sind identisch mit der Bedingung, dass
+                    <md>
+                        \left( \partial_t^2 - cc \left( \partial_{x_1}^2 + \partial_{x_2}^2 + \partial_{x_3}^2 \right) \right) \left( v_1 \, dx_1 + v_2 \, dx_2 + v_3 \, dx_3 \right)
+                    </md>
+                    <!-- page 538 (PDF 554) -->
+                    gleich einem vollständigen Differential <m>dW</m> sei. Nun ist:
+                    <md>
+                        \left( \partial_t^2 - cc \left( \partial_{x_1}^2 + \partial_{x_2}^2 + \partial_{x_3}^2 \right) \right) \left( w_1 \, dx_1 + w_2 \, dx_2 + w_3 \, dx_3 \right) = 0
+                    </md>
+                    und folglich
+                    <md>
+                        <mrow>dW \amp = \left( \partial_t^2 - cc \left( \partial_{x_1}^2 + \partial_{x_2}^2 + \partial_{x_3}^2 \right) \right) \left( u_1 \, dx_1 + u_2 \, dx_2 + u_3 \, dx_3 \right)</mrow>
+                        <mrow>\amp = \left( \partial_t^2 - cc \left( \partial_{x_1}^2 + \partial_{x_2}^2 + \partial_{x_3}^2 \right) \right) dV</mrow>
+                    </md>
+                    oder, da <m>\left( \partial_{x_1}^2 + \partial_{x_2}^2 + \partial_{x_3}^2 \right) dV = 0</m>,
+                    <md>
+                        = d \frac{\partial^2 V}{\partial t^2}.
+                    </md>
+                </p>
+                <!-- Original: a row of spaced dots follows here. -->
+            </subsubsection>
+
+            <!-- Original: d. Gemeinschaftlicher Ausdruck für die Gesetze der Stoffbewegung und
+                 der Einwirkung der Schwerkraft auf die Bewegung der ponderablen Körper. -->
+            <subsubsection xml:id="anhang-3-gemeinschaftlicher-ausdruck">
+                <title>Gemeinschaftlicher Ausdruck für die Gesetze der Stoffbewegung und der Einwirkung der Schwerkraft auf die Bewegung der ponderablen Körper</title>
+                <p>
+                    Die Gesetze dieser Erscheinungen lassen sich zusammenfassen in
+                    der Bedingung, dass die Variation des Integrals
+                    <!-- As printed: two square brackets are opened (after the first integral sign and
+                         after "cc") and only one is closed (before dx_1 dx_2 dx_3 dt). -->
+                    <md>
+                        <mrow>\tfrac{1}{2} \int \left[ \sum \left( \frac{\partial \eta_\iota}{\partial t} \right)^2 - cc \left[ \left( \frac{\partial \eta_2}{\partial x_3} - \frac{\partial \eta_3}{\partial x_2} \right)^2 + \left( \frac{\partial \eta_3}{\partial x_1} - \frac{\partial \eta_1}{\partial x_3} \right)^2 + \left( \frac{\partial \eta_1}{\partial x_2} - \frac{\partial \eta_2}{\partial x_1} \right)^2 \right] \right. dx_1 \, dx_2 \, dx_3 \, dt</mrow>
+                        <mrow>+ \int V \left( \sum \frac{\partial^2 \eta_\iota}{\partial x_\iota \, \partial t} \, dx_1 \, dx_2 \, dx_3 + 4\pi \, dm \right) dt + 2\pi \int dm \sum \left( \frac{\partial x_\iota}{\partial t} \right)^2 dt</mrow>
+                    </md>
+                    unter geeigneten Grenzbedingungen 0 werde.
+                </p>
+                <p>
+                    In diesem Ausdrucke sind die beiden ersten Integrale über den
+                    ganzen geometrischen Raum, die letzteren über alle ponderablen Körperelemente
+                    auszudehnen, die Coordinaten jedes ponderablen Körperelements
+                    aber als Functionen der Zeit, und <m>\eta_1, \eta_2, \eta_3</m>, <m>V</m> als Functionen von <m>x_1, x_2, x_3</m>
+                    und <m>t</m> so zu bestimmen, dass eine den Grenzbedingungen genügende
+                    Variation derselben nur eine Variation zweiter Ordnung des Integrals
+                    hervorbringt.
+                </p>
+                <p>
+                    Alsdann sind die Grössen <m>\frac{\partial \eta}{\partial t} (= v)</m> gleich den Geschwindigkeitscomponenten
+                    der Stoffbewegung, und <m>V</m> gleich dem Potential zur Zeit
+                    <m>t</m> im Punkte <m>(x_1, x_2, x_3)</m>.
+                </p>
+                <!-- Original: a short centred rule closes the entry. -->
+            </subsubsection>
+        </subsection>
+    </section>
 </chapter>
