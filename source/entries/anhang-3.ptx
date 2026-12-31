@@ -34,11 +34,9 @@
             alle übrigen Beschleunigungen ungeändert liesse.
         </p>
         <p>
-            Diese Function der Beschleunigungen unterscheidet sich von
-            <!-- As printed: the third term (d^2 z / dt^2) has no exponent 2, unlike the first two;
-                 the square appears to be missing. -->
+            Diese Function der Beschleunigungen unterscheidet sich von<fn xml:id="anhang-3-corrected-1">The original prints <m>\left(\frac{d^2 z_\iota}{dt^2}\right)</m> with no exponent <m>2</m> on the third term, an apparent misprint for <m>\left(\frac{d^2 z_\iota}{dt^2}\right)^2</m>. Expanding the sum of squares displayed just before gives this expression plus a constant only if all three acceleration terms are squared, as the <m>x</m> and <m>y</m> terms are.</fn>
             <md>
-                <mrow>\sum m_\iota \left( \left( \frac{d^2 x_\iota}{dt^2} \right)^2 + \left( \frac{d^2 y_\iota}{dt^2} \right)^2 + \left( \frac{d^2 z_\iota}{dt^2} \right) \right)</mrow>
+                <mrow>\sum m_\iota \left( \left( \frac{d^2 x_\iota}{dt^2} \right)^2 + \left( \frac{d^2 y_\iota}{dt^2} \right)^2 + \left( \frac{d^2 z_\iota}{dt^2} \right)^2 \right)</mrow>
                 <mrow>- 2 \sum \left( X_\iota \frac{d^2 x_\iota}{dt^2} + Y_\iota \frac{d^2 y_\iota}{dt^2} + Z_\iota \frac{d^2 z_\iota}{dt^2} \right)</mrow>
             </md>
             nur um eine Constante, d. h. eine von den Beschleunigungen unabhängige
@@ -540,7 +538,7 @@
                     sein soll und für alle Elemente desselben <m>\left( \frac{\partial^2 V}{\partial x_1^2} + \frac{\partial^2 V}{\partial x_2^2} + \frac{\partial^2 V}{\partial x_3^2} \right) dx_1 \, dx_2 \, dx_3</m>, an
                     der Grenze entweder <m>V</m> oder deren Differentialquotient für eine Ortsänderung nach
                     Innen senkrecht auf die Begrenzung gegeben ist. Wobei zu bemerken:
-                    1. Wird dieser Differentalquotient<!-- As printed: "Differentalquotient" (an i missing; "Differentialquotient" meant). --> im Begrenzungselement <m>ds</m> durch <m>\frac{\partial V}{\partial p}</m>
+                    1. Wird dieser Differentialquotient im Begrenzungselement <m>ds</m> durch <m>\frac{\partial V}{\partial p}</m>
                     bezeichnet, so muss in letzterem Falle <m>\int \sum \frac{\partial^2 V}{\partial x^2} \, dx_1 \, dx_2 \, dx_3</m> durch den ganzen
                     Raum <m>= - \int \frac{\partial V}{\partial p} \, ds</m> durch dessen Begrenzung sein; übrigens aber können in
                     beiden Fällen sämmtliche Bestimmungsstücke willkürlich angenommen werden
@@ -551,7 +549,7 @@
                     3. Wenn nur innerhalb eines endlichen Raumes <m>\sum \frac{\partial^2 V}{\partial x^2}</m> einen von 0 verschiedenen
                     Werth hat, so kann die Grenzbedingung dadurch ersetzt werden, dass
                     in unendlicher Entfernung <m>R</m> von einem Punkte dieses Raumes <m>R \frac{\partial V}{\partial x}</m> unendlich
-                    klein sein soll.</fn>.
+                    klein sein soll.</fn><fn xml:id="anhang-3-corrected-2">The original prints <q>Differentalquotient</q>, an apparent typo for <q>Differentialquotient</q>.</fn>.
                 </p>
             </subsubsection>
 
@@ -679,8 +677,6 @@
                 <p>
                     Die Gesetze dieser Erscheinungen lassen sich zusammenfassen in
                     der Bedingung, dass die Variation des Integrals
-                    <!-- As printed: two square brackets are opened (after the first integral sign and
-                         after "cc") and only one is closed (before dx_1 dx_2 dx_3 dt). -->
                     <md>
                         <mrow>\tfrac{1}{2} \int \left[ \sum \left( \frac{\partial \eta_\iota}{\partial t} \right)^2 - cc \left[ \left( \frac{\partial \eta_2}{\partial x_3} - \frac{\partial \eta_3}{\partial x_2} \right)^2 + \left( \frac{\partial \eta_3}{\partial x_1} - \frac{\partial \eta_1}{\partial x_3} \right)^2 + \left( \frac{\partial \eta_1}{\partial x_2} - \frac{\partial \eta_2}{\partial x_1} \right)^2 \right] \right. dx_1 \, dx_2 \, dx_3 \, dt</mrow>
                         <mrow>+ \int V \left( \sum \frac{\partial^2 \eta_\iota}{\partial x_\iota \, \partial t} \, dx_1 \, dx_2 \, dx_3 + 4\pi \, dm \right) dt + 2\pi \int dm \sum \left( \frac{\partial x_\iota}{\partial t} \right)^2 dt</mrow>
