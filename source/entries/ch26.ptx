@@ -2,7 +2,135 @@
 <!-- Original: XXVI. Gleichgewicht der Electricität auf Cylindern mit kreisförmigem Querschnitt und parallelen Axen. Conforme Abbildung von durch Kreise begrenzten Figuren -->
 <chapter xml:id="ch26" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Gleichgewicht der Electricität auf Cylindern mit kreisförmigem Querschnitt und parallelen Axen. Conforme Abbildung von durch Kreise begrenzten Figuren</title>
+    <!-- No byline is printed; the survey lists no authors. -->
+    <!-- Equations: the printed (1) to (7) are number="yes" here, so PreTeXt prints 26.1 to 26.7; each keeps its printed label in an Original comment. -->
+    <!-- The sign \conjeq (an equals sign crossed by a vertical stroke) is the author's sign for "conjugate imaginary", defined in words on PDF 458. -->
+    <!-- page 440 (PDF 456) -->
     <p>
-        Not yet transcribed (printed pages 440-444).
+        Das Problem<!-- Original: footnote *) on the title; PreTeXt allows no footnote in a title, so it hangs on the first words of the text. --><fn xml:id="ch26-fn-1">Von dieser und den folgenden Abhandlungen liegen ausgeführte Manuscripte von Riemann nicht vor. Sie sind aus Blättern zusammengestellt, welche ausser wenigen Andeutungen nur Formeln enthalten. <!-- The footnote prints two paragraphs; joined here, since a footnote holds no paragraphs. --> Der zweite Theil der Ueberschrift bezeichnet wohl besser die allgemeine Bedeutung des Fragmentes, als die in der ersten Auflage allein genannte specielle Anwendung. W.</fn>, die Vertheilung der statischen Electricität oder der Temperatur im stationären Zustand in unendlichen cylindrischen Leitern mit parallelen Erzeugenden zu bestimmen, vorausgesetzt, dass im ersteren Fall die vertheilenden Kräfte, im letzteren die Temperaturen der Oberflächen constant sind längs geraden Linien, die zu den Erzeugenden parallel sind, ist gelöst, sobald eine Lösung der folgenden mathematischen Aufgabe gefunden ist:
+    </p>
+    <p>
+        In einer ebenen, zusammenhängenden, einfach ausgebreiteten, aber von beliebigen Curven begrenzten Fläche <m>S</m> eine Function <m>u</m> der rechtwinkligen Coordinaten <m>x</m>, <m>y</m> so zu bestimmen, dass sie im Innern der Fläche <m>S</m> der Differentialgleichung genügt:
+        <!-- The first ∂ (in ∂x²) is broken in the print and looks like a c; read as ∂. -->
+        <md>
+            <mrow>\frac{\partial^2 u}{\partial x^2} + \frac{\partial^2 u}{\partial y^2} = 0</mrow>
+        </md>
+        und an den Grenzen beliebige vorgeschriebene Werthe annimmt.
+    </p>
+    <p>
+        Diese Aufgabe lässt sich zunächst auf eine einfachere zurückführen:
+    </p>
+    <p>
+        Man bestimme eine Function <m>\zeta = \xi + \eta i</m> des complexen Arguments <m>z = x + yi</m>, welche an sämmtlichen Grenzcurven von <m>S</m> nur reell ist, in je einem Punkt einer jeden dieser Grenzcurven unendlich von der ersten Ordnung wird, übrigens aber in der ganzen Fläche <m>S</m> endlich und stetig bleibt. Es lässt sich von dieser Function leicht zeigen,
+        <!-- page 441 (PDF 457) -->
+        dass sie jeden beliebigen reellen Werth auf jeder der Grenzcurven ein und nur einmal annimmt, und dass sie im Innern der Fläche <m>S</m> jeden complexen Werth mit positiv imaginärem Theil <m>n</m>mal annimmt, wenn <m>n</m> die Anzahl der Grenzcurven von <m>S</m> ist, vorausgesetzt, dass bei einem positiven Umgang um eine der Grenzcurven <m>\zeta</m> von <m>-\infty</m> bis <m>+\infty</m> geht. Durch diese Function erhält man auf der obern Hälfte der Ebene, welche die complexe Variable <m>\zeta</m> repräsentirt, eine <m>n</m>fach ausgebreitete Fläche <m>T</m>, welche ein conformes Abbild der Fläche <m>S</m> liefert, und welche durch die Linien begrenzt ist, die in den <m>n</m> Blättern mit der reellen Axe zusammenfallen. Da die Flächen <m>S</m> und <m>F</m><!-- As printed: F; T is meant (the surface T of the sentence before and after). --> gleich vielfach zusammenhängend sein müssen, nämlich <m>n</m>-fach, so hat <m>T</m> in seinem Innern <m>2n - 2</m> einfache Verzweigungspunkte (vgl. <xref ref="ch6" text="custom">Theorie der Abel'schen Functionen</xref>, Art. 7<!-- XREF: ch6, Art. 7 -->. S. 113<!-- XREF: ch6, Art. 7, page 113 (PDF 129), the place cited -->) und unsere Aufgabe ist zurückgeführt auf die folgende:
+    </p>
+    <p>
+        Eine wie <m>T</m> verzweigte Function des complexen Arguments <m>\zeta</m> zu finden, deren reeller Theil <m>u</m> im Innern von <m>T</m> stetig ist und an den <m>n</m> Begrenzungslinien beliebige vorgeschriebene Werthe hat.
+    </p>
+    <p>
+        Kennt man nun eine wie <m>T</m> verzweigte Function <m>\varpi = h + ig</m> von <m>\zeta</m>, welche in einem beliebigen Punkt <m>\varepsilon</m><!-- A speck between "Punkt" and ε: noise. --> im Innern von <m>T</m> logarithmisch unendlich ist, deren imaginärer Theil <m>ig</m> ausser in <m>\varepsilon</m> in <m>T</m> stetig ist und an der Grenze von <m>T</m> verschwindet, so hat man nach dem Green'schen Satze (<xref ref="ch1" text="custom">Grundlagen für eine allgemeine Theorie der Functionen einer veränderlichen complexen Grösse</xref> <xref ref="ch1-art-10" text="custom">Art. 10</xref>. <xref ref="ch1-art-10" text="custom">S. 18 f.</xref>):
+        <md>
+            <mrow>u_\varepsilon = -\frac{1}{2\pi}\int u \frac{\partial g}{\partial \eta}\, d\xi,</mrow>
+        </md>
+        wo die Integration über die <m>n</m> Begrenzungslinien von <m>T</m> erstreckt ist.
+    </p>
+    <p>
+        Die Function <m>g</m> aber lässt sich auf folgende Art bestimmen. Man setze die Fläche <m>T</m> über die ganze Ebene <m>\zeta</m> fort, indem man auf der unteren Hälfte (wo <m>\zeta</m> einen negativ imaginären Theil besitzt) das Spiegelbild der oberen Hälfte hinzufügt. Dadurch erhält man eine die ganze Ebene <m>\zeta</m> <m>n</m>fach bedeckende Fläche, welche <m>4n - 4</m> einfache Verzweigungspunkte besitzt und welche sonach zu einer Klasse algebraischer Functionen gehört, für welche die Zahl <m>p = n - 1</m> ist. (<xref ref="ch6" text="custom">Theorie der Abel'schen Functionen</xref> Art. 7<!-- XREF: ch6, Art. 7 --> und 12<!-- XREF: ch6, Art. 12 -->, S. 113<!-- XREF: ch6, Art. 7, page 113 (PDF 129), the place cited -->, 119<!-- XREF: ch6, Art. 12, page 119 (PDF 135), the place cited -->.)
+    </p>
+    <p>
+        Die Function <m>ig</m> ist nun der imaginäre Theil eines Integrals dritter Gattung, dessen Unstetigkeitspunkte in dem Punkt <m>\varepsilon</m> und in dem dazu conjugirten <m>\varepsilon'</m> liegen, und dessen Periodicitätsmoduln sämmtlich reell sind. Eine solche Function ist bis auf eine additive Constante völlig bestimmt und unsere Aufgabe ist somit gelöst, sobald es gelungen ist, die Function <m>\zeta</m> von <m>z</m> zu finden.
+    </p>
+    <!-- page 442 (PDF 458) -->
+    <p>
+        Wir werden diese letztere Aufgabe unter der Voraussetzung weiter behandeln, dass die Begrenzung von <m>S</m> aus <m>n</m> Kreisen gebildet ist. Es können dabei entweder sämmtliche Kreise ausser einander liegen, so dass sich die Fläche <m>S</m> ins Unendliche erstreckt, oder es kann ein Kreis alle übrigen einschliessen, wobei <m>S</m> endlich bleibt. Der eine Fall kann durch Abbildung mittelst reciproker Radien leicht auf den andern zurückgeführt werden.
+    </p>
+    <p>
+        Ist die Function <m>\zeta</m> von <m>z</m> in <m>S</m> bestimmt, so lässt sich dieselbe über die Begrenzung von <m>S</m> stetig fortsetzen, dadurch dass man zu jedem Punkt von <m>S</m> in Bezug auf jeden der Grenzkreise den harmonischen Pol nimmt und in diesem der Function <m>\zeta</m> den conjugirt imaginären Werth ertheilt. Dadurch wird das Gebiet <m>S</m> für die Function <m>\zeta</m> erweitert, seine Begrenzung besteht aber wieder aus Kreisen, mit denen man ebenso verfahren kann, und diese Operation lässt sich ins Unendliche fortsetzen, wodurch das Gebiet der Function <m>\zeta</m> mehr und mehr über die ganze <m>z</m>-Ebene ausgedehnt wird.
+    </p>
+    <p>
+        Im Folgenden bedienen wir uns, um auszudrücken, dass zwei Grössen <m>a</m>, <m>a'</m> conjugirt imaginär sind, des Zeichens:
+        <!-- A dark blot over the first a: not a printed mark. -->
+        <md>
+            <mrow>a \conjeq a',</mrow>
+        </md>
+        die dadurch ausgedrückte Verknüpfung zweier Grössen bleibt bestehen, wenn beiderseits conjugirt imaginäre Grössen addirt werden, oder wenn mit solchen multiplicirt oder dividirt wird; auch kann beiderseits die Wurzel gezogen werden, wenn dieselbe richtig erklärt wird.
+    </p>
+    <p>
+        Ist nun <m>\zeta \conjeq \zeta'</m> und entsprechen den Werthen <m>\zeta</m>, <m>\zeta'</m> die Werthe <m>z</m>, <m>z'</m>, so ist, wenn <m>r</m> der Radius eines der Grenzkreise von <m>S</m> ist, und <m>z</m> im Mittelpunkt desselben den Werth <m>p</m> hat:
+        <md>
+            <mrow>\frac{z - p}{r} \conjeq \frac{r}{z' - p},</mrow>
+        </md>
+        woraus sich ergiebt:
+        <!-- The fourth constant is printed with the glyph ∂ here and below, the same glyph as the partial-derivative sign on PDF 456. -->
+        <md>
+            <mrow>z \conjeq \frac{az' + b}{cz' + \partial},</mrow>
+        </md>
+        wenn <m>a</m>, <m>b</m>, <m>c</m>, <m>\partial</m> Constanten bedeuten. Hieraus:
+        <!-- A speck before cz' + ∂ in the second line: noise. -->
+        <md>
+            <mrow>\frac{dz}{d\zeta} \amp \conjeq \frac{a\partial - bc}{(cz' + \partial)^2}\, \frac{dz'}{d\zeta'}</mrow>
+            <mrow>\frac{1}{\sqrt{\frac{dz}{d\zeta}}} \amp \conjeq \frac{1}{\sqrt{a\partial - bc}}\, \frac{cz' + \partial}{\sqrt{\frac{dz'}{d\zeta'}}}</mrow>
+            <mrow>\frac{z}{\sqrt{\frac{dz}{d\zeta}}} \amp \conjeq \frac{1}{\sqrt{a\partial - bc}}\, \frac{az' + b}{\sqrt{\frac{dz'}{d\zeta'}}}.</mrow>
+        </md>
+    </p>
+    <!-- page 443 (PDF 459) -->
+    <p>
+        Setzt man also:
+        <md>
+            <mrow>\frac{1}{\sqrt{\frac{dz}{d\zeta}}} = y, \quad \frac{z}{\sqrt{\frac{dz}{d\zeta}}} = y_1</mrow>
+        </md>
+        und bezeichnet die Werthe, welche <m>y</m>, <m>y_1</m> für <m>\zeta'</m> annehmen, mit <m>y'</m>, <m>y'_1</m>, so ergiebt sich:
+        <!-- Original: (1), one label for the two lines -->
+        <md xml:id="ch26-eq-1" number="yes">
+            \begin{aligned}
+            y \amp \conjeq \frac{cy'_1 + \partial y'}{\sqrt{a\partial - bc}}\\
+            y_1 \amp \conjeq \frac{ay'_1 + by'}{\sqrt{a\partial - bc}},
+            \end{aligned}
+        </md>
+        woraus:
+        <!-- Original: (2), one label for the two lines -->
+        <md xml:id="ch26-eq-2" number="yes">
+            \begin{aligned}
+            \frac{d^2 y}{d\zeta^2} \amp \conjeq \frac{c\,\frac{d^2 y'_1}{d\zeta'^2} + \partial\,\frac{d^2 y'}{d\zeta'^2}}{\sqrt{a\partial - bc}}\\
+            \frac{d^2 y_1}{d\zeta^2} \amp \conjeq \frac{a\,\frac{d^2 y'_1}{d\zeta'^2} + b\,\frac{d^2 y'}{d\zeta'^2}}{\sqrt{a\partial - bc}}.
+            \end{aligned}
+        </md>
+        Nun folgt aus
+        <!-- Original: (3) -->
+        <md xml:id="ch26-eq-3" number="yes">
+            z = \frac{y_1}{y}
+        </md>
+        durch Differentiation:
+        <md>
+            <mrow>y\, \frac{dy_1}{d\zeta} - y_1\, \frac{dy}{d\zeta} \amp = 1</mrow>
+            <mrow>y\, \frac{d^2 y_1}{d\zeta^2} - y_1\, \frac{d^2 y}{d\zeta^2} \amp = 0</mrow>
+        </md>
+        oder
+        <!-- Original: (4) -->
+        <md xml:id="ch26-eq-4" number="yes">
+            \frac{1}{y}\, \frac{d^2 y}{d\zeta^2} = \frac{1}{y_1}\, \frac{d^2 y_1}{d\zeta^2}
+        </md>
+        und ebenso:
+        <!-- Original: (5) -->
+        <md xml:id="ch26-eq-5" number="yes">
+            \frac{1}{y'}\, \frac{d^2 y'}{d\zeta'^2} = \frac{1}{y'_1}\, \frac{d^2 y'_1}{d\zeta'^2}.
+        </md>
+    </p>
+    <p>
+        Hieraus und aus <xref ref="ch26-eq-1"/>, <xref ref="ch26-eq-2"/> folgt weiter:
+        <!-- Original: (6) -->
+        <!-- As printed: the last denominator is dζ'_1^2, with a subscript 1 on ζ'; dζ'^2 is meant, as in (5). -->
+        <md xml:id="ch26-eq-6" number="yes">
+            \frac{1}{y}\, \frac{d^2 y}{d\zeta^2} = \frac{1}{y_1}\, \frac{d^2 y_1}{d\zeta^2} \conjeq \frac{1}{y'}\, \frac{d^2 y'}{d\zeta'^2} = \frac{1}{y'_1}\, \frac{d^2 y'_1}{d\zeta'^2_1}.
+        </md>
+        Setzen wir also
+        <!-- Original: (7) -->
+        <md xml:id="ch26-eq-7" number="yes">
+            \frac{d^2 y}{d\zeta^2} = sy,
+        </md>
+        so ist <m>s</m> eine Function von <m>\zeta</m>, die für conjugirt imaginäre Werthe von <m>\zeta</m> selbst conjugirt imaginäre Werthe erhält, und die sich also nicht ändert, wenn man in der Fläche <m>T</m> und ihrer symmetrischen Fortsetzung
+        <!-- page 444 (PDF 460) -->
+        auf beliebigem Weg zum Ausgangspunkt zurückkehrt. Mithin ist <m>s</m> eine wie <m>T</m> verzweigte algebraische Function von <m>\zeta</m>; <m>y</m> und <m>y_1</m> sind particuläre Lösungen der linearen Differentialgleichung <xref ref="ch26-eq-7"/> und <m>z</m> ist das Verhältniss derselben. Nimmt man umgekehrt die algebraische Function <m>s</m> in <m>T</m> beliebig an, jedoch so, dass sie in conjugirten Punkten conjugirt imaginäre Werthe erhält und mithin für reelle Werthe von <m>\zeta</m> reell wird, und nimmt irgend zwei particuläre Lösungen von <xref ref="ch26-eq-7"/>, so liefert die Function <m>z = \frac{y_1}{y}</m> ein conformes Abbild der Fläche <m>T</m>, welches durch Kreise begrenzt wird. Die dabei auftretenden unbestimmten Constanten hat man dadurch zu bestimmen, dass dieses Abbild in seinem Innern von singulären Punkten frei und mithin in der <m>z</m>-Ebene einfach ausgebreitet ist, und dass die Grenzkreise gegebene Lagen erhalten.
     </p>
 </chapter>
