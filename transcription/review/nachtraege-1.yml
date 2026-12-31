@@ -1,0 +1,165 @@
+entry: nachtraege-1
+decisions:
+  - pdf_page: 584
+    where: "Prinzip der Zerlegung, display after 'Es möge für irgend eine dieser Funktionen sein:'"
+    reviewers: []
+    severity: meaning
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: '\varphi(2v, \cdots, 2v_\nu, \cdots, 2v_p)'
+    corrected: '\varphi(2v_1, \cdots, 2v_\nu, \cdots, 2v_p)'
+    prints: '$2v$ as the first argument on the right'
+    means: '$2v_1$'
+    reason: 'The left side and every other argument list in the passage begin with $2v_1$, and the second argument of the right-hand side, $2v_\nu$, runs over the same indices.'
+    note: "notes.md slip; the page prints 2v with no subscript; the left side has 2v_1 in that place. Old 'As printed' comment removed."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 589
+    where: "Die 2^{2p} Thetareihen, display defining the theta series with characteristic, first factor of the exponent"
+    reviewers: []
+    severity: meaning
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: '\left(m_\mu - \frac{\varepsilon_\mu}{1}\right)'
+    corrected: '\left(m_\mu - \frac{\varepsilon_\mu}{2}\right)'
+    prints: '$\varepsilon_\mu/1$ in the first factor of the exponent'
+    means: '$\varepsilon_\mu/2$'
+    reason: 'The series arises from the substitution $n_\mu = m_\mu - \varepsilon_\mu/2$ given just above, and the second factor and the linear term both have $m - \varepsilon/2$.'
+    note: "notes.md slip; old 'As printed' comment removed."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 590
+    where: "Die 2^{2p} Thetareihen, second line of the display after 'hieraus, da α_1 = 3, β_1 = 1:'"
+    reviewers: []
+    severity: meaning
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: '\alpha_p - \beta_p = 2(\alpha_{p-1} + \beta_{p-1})'
+    corrected: '\alpha_p - \beta_p = 2(\alpha_{p-1} - \beta_{p-1})'
+    prints: '$2(\alpha_{p-1} + \beta_{p-1})$ in the line for $\alpha_p - \beta_p$'
+    means: '$2(\alpha_{p-1} - \beta_{p-1})$'
+    reason: 'Subtracting the two recursions $\alpha_p = 3\alpha_{p-1} + \beta_{p-1}$, $\beta_p = 3\beta_{p-1} + \alpha_{p-1}$ gives the difference, and only the difference yields $2^p$ from $\alpha_1 - \beta_1 = 2$.'
+    note: "Not reported by the reviewer or the worker. The page (150 dpi; the zoom command was not available to me) prints a plus in both lines; with a plus the second line would equal half the first, i.e. 2^{2p-1}, not 2^p. The final formulas for α_p, β_p are right, so nothing later depends on the slip."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 593
+    where: "Hyperelliptische Funktion, 'nur für zwei Punkte vor T unendlich'"
+    reviewers: []
+    severity: minor
+    verdict: misprint
+    correction: 4
+    source: page
+    printed: 'zwei Punkte vor'
+    corrected: 'zwei Punkte von'
+    prints: '"vor"'
+    means: '"von"'
+    note: "notes.md slip, confirmed at 500 dpi by the worker; old 'As printed' comment removed."
+  - pdf_page: 598
+    where: "Die quadratischen Relationen, 'lineare Ausdrücke in den den φ'"
+    reviewers: []
+    severity: minor
+    verdict: misprint
+    correction: 5
+    source: page
+    printed: 'in den den'
+    corrected: 'in den'
+    prints: '"in den den"'
+    means: '"in den"'
+    note: "notes.md slip: doubled article; old 'As printed' comment removed."
+  - pdf_page: 600
+    where: "Die quadratischen Relationen, case (B), 'gibt die Substition'"
+    reviewers: []
+    severity: minor
+    verdict: misprint
+    correction: 6
+    source: page
+    printed: 'Substition'
+    corrected: 'Substitution'
+    prints: '"Substition"'
+    means: '"Substitution"'
+    note: "notes.md slip; old 'As printed' comment removed."
+  - pdf_page: 608
+    where: "Algebraische Ausdrücke von einfachen Thetaquotienten, first display on the page, denominator determinant"
+    reviewers: []
+    severity: meaning
+    verdict: misprint
+    correction: 7
+    source: page
+    printed: 'X_1 X_2^{(2)}'
+    corrected: 'X_1 X_2^{(1)}'
+    prints: '$X_2^{(2)}$ in the denominator'
+    means: '$X_2^{(1)}$'
+    reason: 'The determinant is that of $f_1$ just defined, $\sum \pm X_1 X_2^{(1)} \cdots X_{2p-2}^{(2p-3)}$, whose rows run through the points $\alpha_1, \ldots, \alpha_{2p-3}$ in order, as in the numerator and in [[nachtraege-1-tq-eq-5]].'
+    note: "notes.md slip, zoomed at 600 dpi by the worker; old 'As printed' comment removed."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 610
+    where: "Algebraische Ausdrücke von einfachen Thetaquotienten, bracketed passage '[Da ϑ(ε ε')(v_1 − (c)_1, ···) = e^{...}', quadratic term of the exponent"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: 'a_{\mu,\mu''} - \frac{1}{2}\sum \varepsilon_\mu^{(c)}'
+    corrected: 'a_{\mu,\mu''} \varepsilon_\mu^{(c)} \varepsilon_{\mu''}^{(c)} - \frac{1}{2}\sum \varepsilon_\mu^{(c)}'
+    prints: 'no factors $\varepsilon_\mu^{(c)} \varepsilon_{\mu''}^{(c)}$ after $a_{\mu,\mu''}$ in the quadratic term'
+    reason: 'Shifting the argument by the half period $(c)$ produces the quadratic form of the characteristic of $(c)$, $\frac{1}{4}(\sum)^2 a_{\mu,\mu''} \varepsilon_\mu \varepsilon_{\mu''}$, exactly as in the same formula on page 8.'
+    note: "The page prints the double sum (Σ)² a_{μ,μ'} with no factors; the same transformation on PDF 590 has a_{μ,μ'} ε_μ ε_{μ'}. The exponent cancels in the quotient (10'), so nothing later depends on it. Left as printed: the decision does not say what the note should give."
+    number: 1
+    printed_page: '28'
+    asked: https://github.com/Porism-library/riemann-gesammelte-mathematische-werke-1892/issues/57
+  - pdf_page: 622
+    where: "Fortsetzung 3, display defining the group characteristic (a_ν)"
+    reviewers: []
+    severity: meaning
+    verdict: question
+    source: page
+    printed: '\frac{1}{2}\varepsilon''^{a_\nu}_1 + '
+    corrected: '\frac{1}{2}\varepsilon''^{a_\nu}_1\pi i + '
+    prints: 'no factor $\pi i$ after $\frac{1}{2}\varepsilon''^{a_\nu}_1$'
+    reason: 'A half period is $\frac{1}{2}\varepsilon''\pi i + \frac{1}{2}\sum \varepsilon a$, as in the formula for $(n)$ just above and on page 50.'
+    note: "notes.md slip; checked on the page image: the (n) formula above prints πi, the (a_ν) formula does not. Old 'As printed' comment removed. Left as printed: the decision does not say what the note should give."
+    number: 2
+    printed_page: '40'
+    asked: https://github.com/Porism-library/riemann-gesammelte-mathematische-werke-1892/issues/57
+  - pdf_page: 632
+    where: "Fortsetzung 7, display after 'durch Integralsummen:'"
+    reviewers: []
+    severity: meaning
+    verdict: misprint
+    correction: 10
+    source: page
+    printed: '\varepsilon^{a_\nu}_{\mu,\mu''} a_{\mu,\mu''}'
+    corrected: '\varepsilon^{a_\nu}_{\mu''} a_{\mu,\mu''}'
+    prints: '$\varepsilon^{a_\nu}_{\mu,\mu''}$'
+    means: '$\varepsilon^{a_\nu}_{\mu''}$'
+    reason: 'The characteristic has one index per element and the sum runs over $\mu''$, as in the definition of $(a_\nu)$ on page 40.'
+    note: "notes.md slip; old 'As printed' comment removed."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 640
+    where: "Folgerung, 'die fünf Systeme von Charakteristiken (k'), (l), (m')'"
+    reviewers: []
+    severity: meaning
+    verdict: misprint
+    correction: 11
+    source: page
+    printed: '(k''), (l), (m'')'
+    corrected: '(k''), (l''), (m'')'
+    prints: '$(l)$ between $(k'')$ and $(m'')$'
+    means: '$(l'')$'
+    reason: 'The five systems are the triples $(k''), (l''), (m'')$ built on page 56, and the second member of each listed triple differs from $(l) = (n) + (q)$.'
+    note: "notes.md slip; old 'As printed' comment removed."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 645
+    where: "Anmerkungen, Anm. (19), 'mit 9 Moduln explicite.'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: markup
+    note: "the page sets 'explicite' upright, in the small type around it; em removed"
+  - pdf_page: 648
+    where: "Anmerkungen, Anm. (31), '(auch Bogen 50, ibid.)'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: markup
+    note: "the page sets 'ibid.' upright; em removed"
+summary: "The reviewer's three findings are right: two upright words in the Anmerkungen had been marked em (removed), and the theta-shift exponent on PDF 610 drops the factors ε^(c)_μ ε^(c)_μ' (decided misprint). Nine of the slips listed in notes.md are passed on as misprints, plus one nobody reported (a + for − in α_p − β_p on PDF 590). The missing commas on PDF 619 '(s_ν z_ν)' and PDF 642 \"e' f'\" are missing punctuation, not slips, so they keep their comments and get no decision."

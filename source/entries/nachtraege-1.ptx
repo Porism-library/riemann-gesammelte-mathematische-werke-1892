@@ -80,9 +80,9 @@
             von <m>2v_2</m> betrachtet, wieder in zwei Teile; etc. Im ganzen zerlegt sich
             also das Produkt <m>f(2v_1, 2v_2, \cdots, 2v_p)</m> in eine Summe von <m>2^p</m> Funktionen
             <m>\varphi</m>, welche alle bei Änderung der <m>2v_1, 2v_2, \cdots, 2v_p</m> um <m>\pi i</m> nur Faktoren
-            <m>\pm 1</m> annehmen. Es möge für irgend eine dieser Funktionen sein:
+            <m>\pm 1</m> annehmen. Es möge für irgend eine dieser Funktionen sein:<fn xml:id="nachtraege-1-corrected-1">The original prints <m>2v</m> as the first argument on the right, an apparent misprint for <m>2v_1</m>. The left side and every other argument list in the passage begin with <m>2v_1</m>, and the second argument of the right-hand side, <m>2v_\nu</m>, runs over the same indices.</fn>
             <md>
-                \varphi(2v_1, 2v_2, \cdots, 2v_\nu + \pi i, \cdots, 2v_p) = e^{\varepsilon_\nu i\pi} \cdot \varphi(2v, \cdots, 2v_\nu, \cdots, 2v_p),<!-- As printed: "2v" without a subscript as the first argument on the right; 2v_1 is meant. -->
+                \varphi(2v_1, 2v_2, \cdots, 2v_\nu + \pi i, \cdots, 2v_p) = e^{\varepsilon_\nu i\pi} \cdot \varphi(2v_1, \cdots, 2v_\nu, \cdots, 2v_p),
             </md>
             wo die <m>\varepsilon_1, \varepsilon_2, \cdots, \varepsilon_p</m> die Werte <m>\genfrac{}{}{0pt}{1}{0}{1}</m> vorstellen. Dann hat die Funktion
             <md>
@@ -346,11 +346,11 @@
             </md>
             substituiert, also den Index <m>n_\mu</m> alle ganzen Zahlen oder halben ungeraden
             Zahlen durchlaufen läßt, je nachdem <m>\varepsilon_\mu = 0</m> oder 1 ist. Wir bezeichnen
-            sie durch
+            sie durch<fn xml:id="nachtraege-1-corrected-2">The original prints <m>\varepsilon_\mu/1</m> in the first factor of the exponent, an apparent misprint for <m>\varepsilon_\mu/2</m>. The series arises from the substitution <m>n_\mu = m_\mu - \varepsilon_\mu/2</m> given just above, and the second factor and the linear term both have <m>m - \varepsilon/2</m>.</fn>
             <!-- page 7 (PDF 589) -->
             <md>
                 <mrow xml:id="nachtraege-1-md-thetachar">\vartheta\Kar{\varepsilon}{\varepsilon'}(v) = \vartheta\Kar{\varepsilon_1, \varepsilon_2, \cdots, \varepsilon_p}{\varepsilon'_1, \varepsilon'_2, \cdots, \varepsilon'_p}(v_1, v_2, \cdots, v_p)</mrow>
-                <mrow>= \mathop{\Bigl(\sum\limits_{-\infty}^{+\infty}\Bigr)^p}\limits_{m_1, \cdots, m_p} e^{\left(\sum\limits_1^p\right)^2 a_{\mu,\mu'} \left(m_\mu - \frac{\varepsilon_\mu}{1}\right)\left(m_{\mu'} - \frac{\varepsilon_{\mu'}}{2}\right) + 2\sum\limits_1^p \left(m_\mu - \frac{\varepsilon_\mu}{2}\right)\left(v_\mu - \frac{\varepsilon'_\mu}{2}\pi i\right)},<!-- As printed: the first factor of the exponent has the denominator 1, "(m_μ − ε_μ/1)"; 2 is meant, as in the second factor and in the substitution above. --></mrow>
+                <mrow>= \mathop{\Bigl(\sum\limits_{-\infty}^{+\infty}\Bigr)^p}\limits_{m_1, \cdots, m_p} e^{\left(\sum\limits_1^p\right)^2 a_{\mu,\mu'} \left(m_\mu - \frac{\varepsilon_\mu}{2}\right)\left(m_{\mu'} - \frac{\varepsilon_{\mu'}}{2}\right) + 2\sum\limits_1^p \left(m_\mu - \frac{\varepsilon_\mu}{2}\right)\left(v_\mu - \frac{\varepsilon'_\mu}{2}\pi i\right)},</mrow>
             </md>
             nämlich als <term>Thetareihe mit der Charakteristik</term><!-- Original: set in italic --> <m>\Kar{\varepsilon}{\varepsilon'} = \Kar{\varepsilon_1, \varepsilon_2, \cdots, \varepsilon_p}{\varepsilon'_1, \varepsilon'_2, \cdots, \varepsilon'_p}</m>.
         </p>
@@ -397,10 +397,10 @@
                 <mrow>\alpha_p = 3\alpha_{p-1} + \beta_{p-1},</mrow>
                 <mrow>\beta_p = 3\beta_{p-1} + \alpha_{p-1};</mrow>
             </md>
-            hieraus, da <m>\alpha_1 = 3</m>, <m>\beta_1 = 1</m>:
+            hieraus, da <m>\alpha_1 = 3</m>, <m>\beta_1 = 1</m>:<fn xml:id="nachtraege-1-corrected-3">The original prints <m>2(\alpha_{p-1} + \beta_{p-1})</m> in the line for <m>\alpha_p - \beta_p</m>, an apparent misprint for <m>2(\alpha_{p-1} - \beta_{p-1})</m>. Subtracting the two recursions <m>\alpha_p = 3\alpha_{p-1} + \beta_{p-1}</m>, <m>\beta_p = 3\beta_{p-1} + \alpha_{p-1}</m> gives the difference, and only the difference yields <m>2^p</m> from <m>\alpha_1 - \beta_1 = 2</m>.</fn>
             <md>
                 <mrow>\alpha_p + \beta_p = 4(\alpha_{p-1} + \beta_{p-1}) = 2^{2p},</mrow>
-                <mrow>\alpha_p - \beta_p = 2(\alpha_{p-1} + \beta_{p-1}) = 2^p,</mrow>
+                <mrow>\alpha_p - \beta_p = 2(\alpha_{p-1} - \beta_{p-1}) = 2^p,</mrow>
             </md>
             und somit
             <md>
@@ -595,9 +595,9 @@
             </p>
             <p>
                 Was zunächst die Wahl von <m>\zeta</m> betrifft, so führen wir, wenn eine
-                Funktion <m>\zeta</m> existiert, die nur für zwei Punkte vor <m>T</m> unendlich von der
+                Funktion <m>\zeta</m> existiert, die nur für zwei Punkte von<fn xml:id="nachtraege-1-corrected-4">The original prints <q>vor</q>, an apparent typo for <q>von</q>.</fn> <m>T</m> unendlich von der
                 ersten Ordnung wird, d. h. im Falle der <term>hyperelliptischen Funktion</term>,
-                diese ein.<!-- As printed: "zwei Punkte vor T"; "von T" is meant. -->
+                diese ein.
             </p>
             <p>
                 Sei dann <m>\sigma</m> irgend eine andere rationale Funktion von <m>(s, z)</m>, welche
@@ -894,7 +894,7 @@
             <md>
                 z_1 z_3 = z_2 z_4,
             </md>
-            wo auch die <m>z_i</m> lineare Ausdrücke in den den <m>\varphi</m> sind.<!-- As printed: "in den den φ", the article doubled. -->
+            wo auch die <m>z_i</m> lineare Ausdrücke in den<fn xml:id="nachtraege-1-corrected-5">The original prints <q>in den den</q>, an apparent typo for <q>in den</q>.</fn> <m>\varphi</m> sind.
         </p>
         <p>
             Hieraus würde nur folgen, daß, wenn <m>z_2 = 0</m> ist, auch <m>z_1</m>, oder <m>z_3</m>,
@@ -1017,7 +1017,7 @@
             <md>
                 z_1 z_3 = z_2^2.
             </md>
-            In diesem Falle gibt die Substition<!-- As printed: "Substition"; "Substitution" is meant. -->
+            In diesem Falle gibt die Substitution<fn xml:id="nachtraege-1-corrected-6">The original prints <q>Substition</q>, an apparent typo for <q>Substitution</q>.</fn>
             <md>
                 s = \frac{z_2}{z_3} = \frac{z_1}{z_2}, \quad z = \frac{z_2}{z_1} = \frac{z_3}{z_2}
             </md>
@@ -1468,10 +1468,10 @@
             <md>
                 f = \sum \pm \Pi_1 \Pi_2^{(1)} \cdots \Pi_{2p-2}^{(2p-3)}, \quad f_1 = \sum \pm X_1 X_2^{(1)} \cdots X_{2p-2}^{(2p-3)},
             </md>
-            und somit (nach Th. A. F. <xref ref="ch6-art-27" text="custom">Art. 27</xref>):
+            und somit (nach Th. A. F. <xref ref="ch6-art-27" text="custom">Art. 27</xref>):<fn xml:id="nachtraege-1-corrected-7">The original prints <m>X_2^{(2)}</m> in the denominator, an apparent misprint for <m>X_2^{(1)}</m>. The determinant is that of <m>f_1</m> just defined, <m>\sum \pm X_1 X_2^{(1)} \cdots X_{2p-2}^{(2p-3)}</m>, whose rows run through the points <m>\alpha_1, \ldots, \alpha_{2p-3}</m> in order, as in the numerator and in <xref ref="nachtraege-1-tq-eq-5"/>.</fn>
             <!-- page 26 (PDF 608) -->
             <md>
-                <mrow>B \cdot \sqrt{\frac{\eta}{\xi}} \cdot \frac{\sum \pm \Pi_1 \Pi_2^{(1)} \cdots \Pi_{2p-2}^{(2p-3)}}{\sum \pm X_1 X_2^{(2)} \cdots X_{2p-2}^{(2p-3)}}<!-- As printed: X_2^(2) in the denominator; (1) is meant, as for Π_2^(1) above it and on the preceding page. --></mrow>
+                <mrow>B \cdot \sqrt{\frac{\eta}{\xi}} \cdot \frac{\sum \pm \Pi_1 \Pi_2^{(1)} \cdots \Pi_{2p-2}^{(2p-3)}}{\sum \pm X_1 X_2^{(1)} \cdots X_{2p-2}^{(2p-3)}}</mrow>
                 <mrow>= \frac{\vartheta\Bigl(u_1 + \sum\limits_1^{2p-3} u_1^{(\varkappa)} + (a)_1, \cdots\Bigr)}{\vartheta\Bigl(u_1 + \sum\limits_1^{2p-3} u_1^{(\varkappa)} + (b)_1, \cdots\Bigr)} e^{\sum\limits_1^p (\xi_\mu - \eta_\mu)\left(u_\mu + \sum\limits_1^{2p-3} u_\mu^{(\varkappa)}\right)}</mrow>
                 <mrow>= C \cdot \frac{\vartheta(a)\Bigl(u_1 + \sum\limits_1^{2p-3} u_1^{(\varkappa)}, \cdots\Bigr)}{\vartheta(b)\Bigl(u_1 + \sum\limits_1^{2p-3} u_1^{(\varkappa)}, \cdots\Bigr)}.</mrow>
             </md>
@@ -1586,7 +1586,7 @@
         </p>
         <!-- Original: the bracket opened here closes after "bestimmt ist." on page 30 (PDF 612). -->
         <p>
-            [Da
+            [Da<!-- CORRECTED 8 -->
             <md>
                 <mrow>\vartheta\Kar{\varepsilon}{\varepsilon'}(v_1 - (c)_1, \cdots)</mrow>
                 <mrow>= e^{-\frac{1}{4}\left(\sum\right)^2 a_{\mu,\mu'} - \frac{1}{2}\sum \varepsilon_\mu^{(c)}\left(\varepsilon'_\mu + \varepsilon'^{(c)}_\mu\right)\pi i + \sum \varepsilon_\nu^{(c)} v_\nu} \cdot \vartheta\Kar{\varepsilon + \varepsilon^{(c)}}{\varepsilon' + \varepsilon'^{(c)}}(v_1, \cdots),</mrow>
@@ -2243,9 +2243,9 @@
                     \sqrt{\frac{z - a_\nu}{z - a_0}}
                 </md>
                 die Gruppencharakteristik <m>(a_\nu)</m> zu, indem entweder ihr Faktorensystem
-                an den Querschnitten bestimmt wird, oder
+                an den Querschnitten bestimmt wird, oder<!-- CORRECTED 9 -->
                 <md>
-                    \Bigl(\frac{1}{2}\varepsilon'^{a_\nu}_1 + \frac{1}{2}\sum \varepsilon^{a_\nu}_\mu a_{\mu,1}, \cdots\Bigr) \equiv \bigl(u_1(a_\nu) - u_1(a_0), \cdots\bigr)<!-- As printed: no factor πi after ε'_1^(a_ν), which the formula for (n) just above has. -->
+                    \Bigl(\frac{1}{2}\varepsilon'^{a_\nu}_1 + \frac{1}{2}\sum \varepsilon^{a_\nu}_\mu a_{\mu,1}, \cdots\Bigr) \equiv \bigl(u_1(a_\nu) - u_1(a_0), \cdots\bigr)
                 </md>
                 sei; beidemal ist die Zuordnung für eine bestimmte Zerschneidung
                 von <m>T</m> gefunden.
@@ -2786,9 +2786,9 @@
             </p>
             <p>
                 Wir benutzen zunächst die Definition der Gruppencharakteristiken
-                durch Integralsummen:
+                durch Integralsummen:<fn xml:id="nachtraege-1-corrected-8">The original prints <m>\varepsilon^{a_\nu}_{\mu,\mu'}</m>, an apparent misprint for <m>\varepsilon^{a_\nu}_{\mu'}</m>. The characteristic has one index per element and the sum runs over <m>\mu'</m>, as in the definition of <m>(a_\nu)</m> on page 40.</fn>
                 <md>
-                    u_\mu(a_\nu) - u_\mu(a_0) = \frac{1}{2}\varepsilon'^{a_\nu}_\mu \pi i + \frac{1}{2}\sum_{\mu'} \varepsilon^{a_\nu}_{\mu,\mu'} a_{\mu,\mu'}.<!-- As printed: the second ε has the double subscript μ,μ'; elsewhere (PDF 628) it is ε_{μ'}. -->
+                    u_\mu(a_\nu) - u_\mu(a_0) = \frac{1}{2}\varepsilon'^{a_\nu}_\mu \pi i + \frac{1}{2}\sum_{\mu'} \varepsilon^{a_\nu}_{\mu'} a_{\mu,\mu'}.
                 </md>
                 Wendet man diese Definition auf ein beliebiges Integral erster Gattung
                 <md>
@@ -3230,7 +3230,7 @@
                         <mrow>(p) + (q) \equiv (n + p + r) + (n + q + r)</mrow>
                         <mrow>\equiv (n + p + d') + (n + q + d') \equiv \cdots \equiv (n + p + g') + (n + q + g'),</mrow>
                     </md>
-                    wonach die fünf Systeme von Charakteristiken <m>(k'), (l), (m')</m><!-- As printed: "(l)" without the prime, between (k') and (m'); (l') is meant. --> bezw.
+                    wonach die fünf Systeme von Charakteristiken <m>(k'), (l'), (m')</m><fn xml:id="nachtraege-1-corrected-9">The original prints <m>(l)</m> between <m>(k')</m> and <m>(m')</m>, an apparent misprint for <m>(l')</m>. The five systems are the triples <m>(k'), (l'), (m')</m> built on page 56, and the second member of each listed triple differs from <m>(l) = (n) + (q)</m>.</fn> bezw.
                     werden:
                     <!-- Original: four numbered lines (1., 2., a row of dots, 5.); lines 2 and 5 each continue
                          with "mit Summe ..." on a second line. -->
@@ -3620,7 +3620,7 @@
                     <mrow>(s - z)s^2 z^2 + sz[\alpha(s^2 - z^2) + \beta z(s - z) + cz^2] + [\gamma(s^3 - z^3) + \delta z(s^2 - z^2)</mrow>
                     <mrow>\qquad + \varepsilon z^2(s - z) - 2cz^3] + [\zeta(s^2 - z^2) + \eta z(s - z) + cz^2] + \vartheta(s - z) = 0,</mrow>
                 </md>
-                mit 9 Moduln <em>explicite</em>.
+                mit 9 Moduln explicite.
             </p>
             <p>
                 Dazu kommen noch einige Rechnungen, um die allenthalben endlichen
@@ -3850,7 +3850,7 @@
                 <m>p + 2</m> geraden <m>\vartheta(0)</m>, für <m>p = 3, 4, \cdots, 7</m>; so als einfaches Produkt für <m>p = 3</m>,
                 als Summe von 2 Produkten für <m>p = 4</m>; die Spezialisierung auf ein einfaches
                 Produkt im hyperelliptischen Fall: Bogen 14, Ansätze auf Bogen 30 (auch
-                Bogen 50, <em>ibid.</em>). Endlich kommen für den allgemeinen Fall <m>p = 3</m> auch
+                Bogen 50, ibid.). Endlich kommen für den allgemeinen Fall <m>p = 3</m> auch
                 dreigliedrige Additionsformeln zwischen Produkten von je 4 geraden <m>\vartheta(0)</m> vor
                 (cf. Webers Schrift, pag. 44): Akt Nr. 19, Konv. <m>19_5</m>, b), Bogen 34, aus der
                 italienischen Zeit 1862<ndash/>63 stammend; und 6-gliedrige Relationen zwischen geraden
