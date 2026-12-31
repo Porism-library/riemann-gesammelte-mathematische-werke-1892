@@ -1,0 +1,22 @@
+entry: ch13
+decisions:
+  - pdf_page: 292
+    where: "I, art. 3, last line: 'die möglichen Gestalten ein erräumlichen Figur'"
+    reviewers: []
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'ein erräumlichen'
+    corrected: 'einer räumlichen'
+    prints: '"ein erräumlichen"'
+    means: '"einer räumlichen"'
+    note: "the page clearly prints 'ein erräumlichen': the word space is set one letter too early. Only 'einer räumlichen' makes sense (and agrees with 'Figur'). The 'As printed' comment is replaced by the CORRECTED marker. Listed in notes.md."
+  - pdf_page: 303
+    where: "Uebersicht, II §. 2, first line: 'ausgedehnten'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "a close 300-dpi zoom shows an h with a worn foot (an ascender, then an arch that comes down to the baseline), not a clear b. Notes.md says the h of 'Dehnung' on PDF 298 is worn the same way. The page is not clear enough to call it a misprint, so 'ausgedehnten' stays, with its comment about the wear."
+summary: "The single reviewer finding (a possible b for h in 'ausgedehnten', PDF 303) is rejected: the zoom shows a worn h. One slip of the original from notes.md, 'ein erräumlichen' for 'einer räumlichen' (PDF 292), is marked for correction."

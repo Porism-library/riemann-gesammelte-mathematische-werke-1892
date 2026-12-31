@@ -2,7 +2,250 @@
 <!-- Original: XIII. Ueber die Hypothesen, welche der Geometrie zu Grunde liegen -->
 <chapter xml:id="ch13" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Ueber die Hypothesen, welche der Geometrie zu Grunde liegen</title>
-    <p>
-        Not yet transcribed (printed pages 272-287).
-    </p>
+    <!-- page 272 (PDF 288) -->
+    <!-- No byline: Riemann's own paper, in his collected works. -->
+    <!-- The unnumbered "Plan der Untersuchung" and the three parts I, II, III are sections (13.1-13.4); the articles, numbered afresh from 1 in each part, are paragraphs titled with the printed number, since subsections are not numbered in this book. The entry's own table of contents (Uebersicht) is a fifth section (13.5). -->
+    <!-- Renumbered divisions: I is 13.2 (ch13-sec-I), II is 13.3 (ch13-sec-II), III is 13.4 (ch13-sec-III). -->
+    <introduction>
+        <p>
+            (Aus dem dreizehnten Bande der <pubtitle>Abhandlungen der Königlichen Gesellschaft der Wissenschaften zu Göttingen</pubtitle>.)<!-- Original: footnote *) --><fn>Diese Abhandlung ist am 10. Juni 1854 von dem Verfasser bei dem zum Zweck seiner Habilitation veranstalteten Colloquium mit der philosophischen Facultät zu Göttingen vorgelesen worden. Hieraus erklärt sich die Form der Darstellung, in welcher die analytischen Untersuchungen nur angedeutet werden konnten; einige Ausführungen derselben findet man in der <xref ref="ch22" text="custom">Beantwortung der Pariser Preisaufgabe</xref> nebst den Anmerkungen zu derselben<!-- XREF: ch22, the editors' Anmerkungen to the Commentatio mathematica -->.</fn>
+        </p>
+    </introduction>
+
+    <!-- Original: Plan der Untersuchung. (bold, unnumbered heading) -->
+    <!-- PreTeXt allows no titled block in an introduction, so this unnumbered part is a section (13.1), and the parts I, II, III are numbered 13.2-13.4. -->
+    <section xml:id="ch13-plan">
+        <title>Plan der Untersuchung</title>
+            <p>
+                Bekanntlich setzt die Geometrie sowohl den Begriff des Raumes, als die ersten Grundbegriffe für die Constructionen im Raume als etwas Gegebenes voraus. Sie giebt von ihnen nur Nominaldefinitionen, während die wesentlichen Bestimmungen in Form von Axiomen auftreten. Das Verhältniss dieser Voraussetzungen bleibt dabei im Dunkeln; man sieht weder ein, ob und in wie weit ihre Verbindung nothwendig, noch a priori, ob sie möglich ist.
+            </p>
+            <p>
+                Diese Dunkelheit wurde auch von Euklid bis auf Legendre, um den berühmtesten neueren Bearbeiter der Geometrie zu nennen, weder von den Mathematikern, noch von den Philosophen, welche sich damit beschäftigten, gehoben. Es hatte dies seinen Grund wohl darin, dass der allgemeine Begriff mehrfach ausgedehnter Grössen, unter welchem die Raumgrössen enthalten sind, ganz unbearbeitet blieb. Ich habe mir daher zunächst die Aufgabe gestellt, den Begriff einer mehrfach ausgedehnten Grösse aus allgemeinen Grössenbegriffen zu construiren. Es wird daraus hervorgehen, dass eine mehrfach ausgedehnte Grösse verschiedener Massverhältnisse fähig ist und der Raum also nur einen besonderen Fall einer dreifach ausgedehnten Grösse bildet. Hiervon aber ist eine nothwendige Folge, dass die Sätze der
+                <!-- page 273 (PDF 289) -->
+                Geometrie sich nicht aus allgemeinen Grössenbegriffen ableiten lassen, sondern dass diejenigen Eigenschaften, durch welche sich der Raum von anderen denkbaren dreifach ausgedehnten Grössen unterscheidet, nur aus der Erfahrung entnommen werden können. Hieraus entsteht die Aufgabe, die einfachsten Thatsachen aufzusuchen, aus denen sich die Massverhältnisse des Raumes bestimmen lassen <mdash/> eine Aufgabe, die der Natur der Sache nach nicht völlig bestimmt ist; denn es lassen sich mehrere Systeme einfacher Thatsachen angeben, welche zur Bestimmung der Massverhältnisse des Raumes hinreichen; am wichtigsten ist für den gegenwärtigen Zweck das von Euklid zu Grunde gelegte. Diese Thatsachen sind wie alle Thatsachen nicht nothwendig, sondern nur von empirischer Gewissheit, sie sind Hypothesen; man kann also ihre Wahrscheinlichkeit, welche innerhalb der Grenzen der Beobachtung allerdings sehr gross ist, untersuchen und hienach über die Zulässigkeit ihrer Ausdehnung jenseits der Grenzen der Beobachtung, sowohl nach der Seite des Unmessbargrossen, als nach der Seite des Unmessbarkleinen urtheilen.
+            </p>
+    </section>
+
+    <!-- Original: I. Begriff einer nfach ausgedehnten Grösse. -->
+    <section xml:id="ch13-sec-I">
+        <title>Begriff einer <m>n</m>fach ausgedehnten Grösse</title>
+        <p>
+            Indem ich nun von diesen Aufgaben zunächst die erste, die Entwicklung des Begriffs mehrfach ausgedehnter Grössen, zu lösen versuche, glaube ich um so mehr auf eine nachsichtige Beurtheilung Anspruch machen zu dürfen, da ich in dergleichen Arbeiten philosophischer Natur, wo die Schwierigkeiten mehr in den Begriffen, als in der Construction liegen, wenig geübt bin und ich ausser einigen ganz kurzen Andeutungen, welche Herr Geheimer Hofrath Gauss in der zweiten Abhandlung über die biquadratischen Reste, in den <pubtitle>Göttingenschen gelehrten Anzeigen</pubtitle> und in seiner Jubiläumsschrift darüber gegeben hat, und einigen philosophischen Untersuchungen Herbart's, durchaus keine Vorarbeiten benutzen konnte.
+        </p>
+
+        <!-- Original: 1. -->
+        <paragraphs xml:id="ch13-sec-I-art-1">
+            <title>1.</title>
+            <p>
+                Grössenbegriffe sind nur da möglich, wo sich ein allgemeiner Begriff vorfindet, der verschiedene Bestimmungsweisen zulässt. Je nachdem unter diesen Bestimmungsweisen von einer zu einer andern ein stetiger Uebergang stattfindet oder nicht, bilden sie eine <term>stetige</term> oder <term>discrete Mannigfaltigkeit</term>; die einzelnen Bestimmungsweisen heissen im erstern Falle <term>Punkte</term>, im letztern <term>Elemente</term> dieser Mannigfaltigkeit. Begriffe, deren Bestimmungsweisen eine discrete Mannigfaltigkeit bilden, sind so häufig, dass sich für beliebig gegebene Dinge wenigstens
+                <!-- page 274 (PDF 290) -->
+                in den gebildeteren Sprachen immer ein Begriff auffinden lässt, unter welchem sie enthalten sind (und die Mathematiker konnten daher in der Lehre von den discreten Grössen unbedenklich von der Forderung ausgehen, gegebene Dinge als gleichartig zu betrachten), dagegen sind die Veranlassungen zur Bildung von Begriffen, deren Bestimmungsweisen eine stetige Mannigfaltigkeit bilden, im gemeinen Leben so selten, dass die Orte der Sinnengegenstände und die Farben wohl die einzigen einfachen Begriffe sind, deren Bestimmungsweisen eine mehrfach ausgedehnte Mannigfaltigkeit bilden. Häufigere Veranlassung zur Erzeugung und Ausbildung dieser Begriffe findet sich erst in der höhern Mathematik.
+            </p>
+            <p>
+                Bestimmte, durch ein Merkmal oder eine Grenze unterschiedene Theile einer Mannigfaltigkeit heissen <term>Quanta</term>. Ihre Vergleichung der Quantität nach geschieht bei den discreten Grössen durch Zählung, bei den stetigen durch Messung. Das Messen besteht in einem Aufeinanderlegen der zu vergleichenden Grössen; zum Messen wird also ein Mittel erfordert, die eine Grösse als Massstab für die andere fortzutragen. Fehlt dieses, so kann man zwei Grössen nur vergleichen, wenn die eine ein Theil der andern ist, und auch dann nur das Mehr oder Minder, nicht das Wieviel entscheiden. Die Untersuchungen, welche sich in diesem Falle über sie anstellen lassen, bilden einen allgemeinen von Massbestimmungen unabhängigen Theil der Grössenlehre, wo die Grössen nicht als unabhängig von der Lage existirend und nicht als durch eine Einheit ausdrückbar, sondern als Gebiete in einer Mannigfaltigkeit betrachtet werden. Solche Untersuchungen sind für mehrere Theile der Mathematik, namentlich für die Behandlung der mehrwerthigen analytischen Functionen ein Bedürfniss geworden, und der Mangel derselben ist wohl eine Hauptursache, dass der berühmte Abel'sche Satz und die Leistungen von Lagrange, Pfaff, Jacobi für die allgemeine Theorie der Differentialgleichungen so lange unfruchtbar geblieben sind. Für den gegenwärtigen Zweck genügt es, aus diesem allgemeinen Theile der Lehre von den ausgedehnten Grössen, wo weiter nichts vorausgesetzt wird, als was in dem Begriffe derselben schon enthalten ist, zwei Punkte hervorzuheben, wovon der erste die Erzeugung des Begriffs einer mehrfach ausgedehnten Mannigfaltigkeit, der zweite die Zurückführung der Ortsbestimmungen in einer gegebenen Mannigfaltigkeit auf Quantitätsbestimmungen betrifft und das wesentliche Kennzeichen einer <m>n</m>fachen Ausdehnung deutlich machen wird.
+            </p>
+        </paragraphs>
+
+        <!-- page 275 (PDF 291) -->
+        <!-- Original: 2. -->
+        <paragraphs xml:id="ch13-sec-I-art-2">
+            <title>2.</title>
+            <p>
+                Geht man bei einem Begriffe, dessen Bestimmungsweisen eine stetige Mannigfaltigkeit bilden, von einer Bestimmungsweise auf eine bestimmte Art zu einer andern über, so bilden die durchlaufenen Bestimmungsweisen eine <term>einfach ausgedehnte Mannigfaltigkeit</term>, deren wesentliches Kennzeichen ist, dass in ihr von einem Punkte nur nach zwei Seiten, vorwärts oder rückwärts, ein stetiger Fortgang möglich ist. Denkt man sich nun, dass diese Mannigfaltigkeit wieder in eine andere, völlig verschiedene, übergeht, und zwar wieder auf bestimmte Art, d. h. so, dass jeder Punkt in einen bestimmten Punkt der andern übergeht, so bilden sämmtliche so erhaltene Bestimmungsweisen eine <term>zweifach ausgedehnte Mannigfaltigkeit</term>. In ähnlicher Weise erhält man eine <term>dreifach ausgedehnte Mannigfaltigkeit</term>, wenn man sich vorstellt, dass eine zweifach ausgedehnte in eine völlig verschiedene auf bestimmte Art übergeht, und es ist leicht zu sehen, wie man diese Construction fortsetzen kann. Wenn man, anstatt den Begriff als bestimmbar, seinen Gegenstand als veränderlich betrachtet, so kann diese Construction bezeichnet werden als eine Zusammensetzung einer Veränderlichkeit von <m>n + 1</m> Dimensionen aus einer Veränderlichkeit von <m>n</m> Dimensionen und aus einer Veränderlichkeit von Einer Dimension.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 3. -->
+        <paragraphs xml:id="ch13-sec-I-art-3">
+            <title>3.</title>
+            <p>
+                Ich werde nun zeigen, wie man umgekehrt eine Veränderlichkeit, deren Gebiet gegeben ist, in eine Veränderlichkeit von einer Dimension und eine Veränderlichkeit von weniger Dimensionen zerlegen kann. Zu diesem Ende denke man sich ein veränderliches Stück einer Mannigfaltigkeit von Einer Dimension <mdash/> von einem festen Anfangspunkte an gerechnet, so dass die Werthe desselben unter einander vergleichbar sind <mdash/>, welches für jeden Punkt der gegebenen Mannigfaltigkeit einen bestimmten mit ihm stetig sich ändernden Werth hat, oder mit andern Worten, man nehme innerhalb der gegebenen Mannigfaltigkeit eine stetige Function des Orts an, und zwar eine solche Function, welche nicht längs eines Theils dieser Mannigfaltigkeit constant ist. Jedes System von Punkten, wo die Function einen constanten Werth hat, bildet dann eine stetige Mannigfaltigkeit von weniger Dimensionen, als die gegebene. Diese Mannigfaltigkeiten gehen bei Aenderung der Function stetig in einander über; man wird daher annehmen können, dass aus einer von ihnen die übrigen hervorgehen, und es wird dies, allgemein zu reden, so geschehen können, dass jeder Punkt in einen bestimmten Punkt der andern übergeht; die Ausnahmsfälle, deren
+                <!-- page 276 (PDF 292) -->
+                Untersuchung wichtig ist, können hier unberücksichtigt bleiben. Hierdurch wird die Ortsbestimmung in der gegebenen Mannigfaltigkeit zurückgeführt auf eine Grössenbestimmung und auf eine Ortsbestimmung in einer minderfach ausgedehnten Mannigfaltigkeit. Es ist nun leicht zu zeigen, dass diese Mannigfaltigkeit <m>n - 1</m> Dimensionen hat, wenn die gegebene Mannigfaltigkeit eine <m>n</m>fach ausgedehnte ist. Durch <m>n</m>malige Wiederholung dieses Verfahrens wird daher die Ortsbestimmung in einer <m>n</m>fach ausgedehnten Mannigfaltigkeit auf <m>n</m> Grössenbestimmungen, und also die Ortsbestimmung in einer gegebenen Mannigfaltigkeit, wenn dieses möglich ist, auf eine endliche Anzahl von Quantitätsbestimmungen zurückgeführt. Es giebt indess auch Mannigfaltigkeiten, in welchen die Ortsbestimmung nicht eine endliche Zahl, sondern entweder eine unendliche Reihe oder eine stetige Mannigfaltigkeit von Grössenbestimmungen erfordert. Solche Mannigfaltigkeiten bilden z. B. die möglichen Bestimmungen einer Function für ein gegebenes Gebiet, die möglichen Gestalten einer räumlichen<fn xml:id="ch13-corrected-1">The original prints <q>ein erräumlichen</q>, an apparent typo for <q>einer räumlichen</q>.</fn> Figur u. s. w.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: II. Massverhältnisse, deren eine Mannigfaltigkeit von n Dimensionen fähig ist, unter der Voraussetzung, dass die Linien unabhängig von der Lage eine Länge besitzen, also jede Linie durch jede messbar ist. -->
+    <section xml:id="ch13-sec-II">
+        <title>Massverhältnisse, deren eine Mannigfaltigkeit von <m>n</m> Dimensionen fähig ist, unter der Voraussetzung, dass die Linien unabhängig von der Lage eine Länge besitzen, also jede Linie durch jede messbar ist</title>
+        <p>
+            Es folgt nun, nachdem der Begriff einer <m>n</m>fach ausgedehnten Mannigfaltigkeit construirt und als wesentliches Kennzeichen derselben gefunden worden ist, dass sich die Ortsbestimmung in derselben auf <m>n</m> Grössenbestimmungen zurückführen lässt, als zweite der oben gestellten Aufgaben eine Untersuchung über die Massverhältnisse, deren eine solche Mannigfaltigkeit fähig ist, und über die Bedingungen, welche zur Bestimmung dieser Massverhältnisse hinreichen. Diese Massverhältnisse lassen sich nur in abstracten Grössenbegriffen untersuchen und im Zusammenhange nur durch Formeln darstellen; unter gewissen Voraussetzungen kann man sie indess in Verhältnisse zerlegen, welche einzeln genommen einer geometrischen Darstellung fähig sind, und hiedurch wird es möglich, die Resultate der Rechnung geometrisch auszudrücken. Es wird daher, um festen Boden zu gewinnen, zwar eine abstracte Untersuchung in Formeln nicht zu vermeiden sein, die Resultate derselben aber werden sich im geometrischen Gewande darstellen lassen. Zu Beidem sind die Grundlagen enthalten in der berühmten Abhandlung des Herrn Geheimen Hofraths Gauss über die krummen Flächen.
+        </p>
+
+        <!-- page 277 (PDF 293) -->
+        <!-- Original: 1. -->
+        <paragraphs xml:id="ch13-sec-II-art-1">
+            <title>1.</title>
+            <p>
+                Massbestimmungen erfordern eine Unabhängigkeit der Grössen vom Ort, die in mehr als einer Weise stattfinden kann; die zunächst sich darbietende Annahme, welche ich hier verfolgen will, ist wohl die, dass die Länge der Linien unabhängig von der Lage sei, also jede Linie durch jede messbar sei. Wird die Ortsbestimmung auf Grössenbestimmungen zurückgeführt, also die Lage eines Punktes in der gegebenen <m>n</m>fach ausgedehnten Mannigfaltigkeit durch <m>n</m> veränderliche Grössen <m>x_1</m>, <m>x_2</m>, <m>x_3</m>, und so fort bis <m>x_n</m> ausgedrückt, so wird die Bestimmung einer Linie darauf hinauskommen, dass die Grössen <m>x</m> als Functionen Einer Veränderlichen gegeben werden. Die Aufgabe ist dann, für die Länge der Linien einen mathematischen Ausdruck aufzustellen, zu welchem Zwecke die Grössen <m>x</m> als in Einheiten ausdrückbar betrachtet werden müssen. Ich werde diese Aufgabe nur unter gewissen Beschränkungen behandeln und beschränke mich erstlich auf solche Linien, in welchen die Verhältnisse zwischen den Grössen <m>dx</m> <mdash/> den zusammengehörigen Aenderungen der Grössen <m>x</m> <mdash/> sich stetig ändern; man kann dann die Linien in Elemente zerlegt denken, innerhalb deren die Verhältnisse der Grössen <m>dx</m> als constant betrachtet werden dürfen, und die Aufgabe kommt dann darauf zurück, für jeden Punkt einen allgemeinen Ausdruck des von ihm ausgehenden Linienelements <m>ds</m> aufzustellen, welcher also die Grössen <m>x</m> und die Grössen <m>dx</m> enthalten wird. Ich nehme nun zweitens an, dass die Länge des Linienelements, von Grössen zweiter Ordnung abgesehen, ungeändert bleibt, wenn sämmtliche Punkte desselben dieselbe unendlich kleine Ortsänderung erleiden, worin zugleich enthalten ist, dass, wenn sämmtliche Grössen <m>dx</m> in demselben Verhältnisse wachsen, das Linienelement sich ebenfalls in diesem Verhältnisse ändert. Unter diesen Annahmen wird das Linienelement eine beliebige homogene Function ersten Grades der Grössen <m>dx</m> sein können, welche ungeändert bleibt, wenn sämmtliche Grössen <m>dx</m> ihr Zeichen ändern, und worin die willkürlichen Constanten stetige Functionen der Grössen <m>x</m> sind. Um die einfachsten Fälle zu finden, suche ich zunächst einen Ausdruck für die <m>(n - 1)</m>fach ausgedehnten Mannigfaltigkeiten, welche vom Anfangspunkte des Linienelements überall gleich weit abstehen, d. h. ich suche eine stetige Function des Orts, welche sie von einander unterscheidet. Diese wird vom Anfangspunkt aus nach allen Seiten entweder ab- oder zunehmen müssen; ich will annehmen, dass sie nach allen Seiten zunimmt und also in dem Punkte ein Minimum hat. Es muss<!-- The second s of "muss" is broken on the page. --> dann, wenn ihre ersten und zweiten Differentialquotienten endlich sind, das Differential
+                <!-- page 278 (PDF 294) -->
+                erster Ordnung verschwinden und das zweiter Ordnung darf nie negativ werden; ich nehme an, dass es immer positiv bleibt. Dieser Differentialausdruck zweiter Ordnung bleibt alsdann constant, wenn <m>ds</m> constant bleibt, und wächst im quadratischen Verhältnisse, wenn die Grössen <m>dx</m> und also auch <m>ds</m> sich sämmtlich in demselben Verhältnisse ändern; er ist also <m>= \text{const.}\, ds^2</m> und folglich ist <m>ds =</m> der Quadratwurzel aus einer immer positiven ganzen homogenen Function zweiten Grades der Grössen <m>dx</m>, in welcher die Coefficienten stetige Functionen der Grössen <m>x</m> sind. Für den Raum wird, wenn man die Lage der Punkte durch rechtwinklige Coordinaten ausdrückt, <m>ds = \sqrt{\Sigma (dx)^2}</m>; der Raum ist also unter diesem einfachsten Falle enthalten. Der nächst einfache Fall würde wohl die Mannigfaltigkeiten umfassen, in welchen sich das Linienelement durch die vierte Wurzel aus einem Differentialausdrucke vierten Grades ausdrücken lässt. Die Untersuchung dieser allgemeinern Gattung würde zwar keine wesentlich andere Principien erfordern, aber ziemlich zeitraubend sein und verhältnissmässig auf die Lehre vom Raume wenig neues Licht werfen, zumal da sich die Resultate nicht geometrisch ausdrücken lassen; ich beschränke mich daher auf die Mannigfaltigkeiten, wo das Linienelement durch die Quadratwurzel aus einem Differentialausdruck zweiten Grades ausgedrückt wird. Man kann einen solchen Ausdruck in einen andern ähnlichen transformiren, indem man für die <m>n</m> unabhängigen Veränderlichen Functionen von <m>n</m> neuen unabhängigen Veränderlichen setzt. Auf diesem Wege wird man aber nicht jeden Ausdruck in jeden transformiren können; denn der Ausdruck enthält <m>n\frac{n + 1}{2}</m> Coefficienten, welche willkürliche Functionen der unabhängigen Veränderlichen sind; durch Einführung neuer Veränderlicher wird man aber nur <m>n</m> Relationen genügen und also nur <m>n</m> der Coefficienten gegebenen Grössen gleich machen können. Es sind dann die übrigen <m>n\frac{n - 1}{2}</m> durch die Natur der darzustellenden Mannigfaltigkeit schon völlig bestimmt, und zur Bestimmung ihrer Massverhältnisse also <m>n\frac{n - 1}{2}</m> Functionen des Orts erforderlich. Die Mannigfaltigkeiten, in welchen sich, wie in der Ebene und im Raume, das Linienelement auf die Form <m>\sqrt{\Sigma dx^2}</m> bringen lässt, bilden daher nur einen besondern Fall der hier zu untersuchenden Mannigfaltigkeiten; sie verdienen wohl einen besonderen Namen, und ich will also diese Mannigfaltigkeiten, in welchen sich das Quadrat des Linienelements auf die Summe der Quadrate von selbständigen Differentialien bringen lässt, <term>eben</term> nennen. Um nun die wesentlichen Verschiedenheiten sämmtlicher in der vorausgesetzten Form darstellbarer Mannigfaltigkeiten übersehen
+                <!-- page 279 (PDF 295); the page turns inside "über-sehen" -->
+                zu können, ist es nöthig, die von der Darstellungsweise herrührenden zu beseitigen, was durch Wahl der veränderlichen Grössen nach einem bestimmten Princip erreicht wird.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 2. -->
+        <paragraphs xml:id="ch13-sec-II-art-2">
+            <title>2.</title>
+            <p>
+                Zu diesem Ende denke man sich von einem beliebigen Punkte aus das System der von ihm ausgehenden kürzesten Linien construirt; die Lage eines unbestimmten Punktes wird dann bestimmt werden können durch die Anfangsrichtung der kürzesten Linie, in welcher er liegt, und durch seine Entfernung in derselben vom Anfangspunkte und kann daher durch die Verhältnisse der Grössen <m>dx^0</m>, d. h. der Grössen <m>dx</m> im Anfang dieser kürzesten Linie und durch die Länge <m>s</m> dieser Linie ausgedrückt werden. Man führe nun statt <m>dx^0</m> solche aus ihnen gebildete lineare Ausdrücke <m>d\alpha</m> ein, dass der Anfangswerth des Quadrats des Linienelements gleich der Summe der Quadrate dieser Ausdrücke wird, so dass die unabhängigen Variabeln sind: die Grösse <m>s</m> und die Verhältnisse der Grössen <m>d\alpha</m>; und setze schliesslich statt <m>d\alpha</m> solche ihnen proportionale Grössen <m>x_1, x_2, \ldots, x_n</m>, dass die Quadratsumme <m>= s^2</m> wird. Führt man diese Grössen ein, so wird für unendlich kleine Werthe von <m>x</m> das Quadrat des Linienelements <m>= \Sigma dx^2</m>, das Glied der nächsten Ordnung in demselben aber gleich einem homogenen Ausdruck zweiten Grades der <m>n\frac{n - 1}{2}</m> Grössen <m>(x_1\, dx_2 - x_2\, dx_1)</m>, <m>(x_1\, dx_3 - x_3\, dx_1)</m>, <m>\ldots</m>, also eine unendlich kleine Grösse von der vierten Dimension, so dass man eine endliche Grösse erhält, wenn man sie durch das Quadrat des unendlich kleinen Dreiecks dividirt, in dessen Eckpunkten die Werthe der Veränderlichen sind <m>(0, 0, 0, \ldots)</m>, <m>(x_1, x_2, x_3, \ldots)</m>, <m>(dx_1, dx_2, dx_3, \ldots.)</m>.<!-- The page prints four points in the last group, ". . . .)", against three in the other two. --> Diese Grösse behält denselben Werth, so lange die Grössen <m>x</m> und <m>dx</m> in denselben binären Linearformen enthalten sind, oder so lange die beiden kürzesten Linien von den Werthen 0 bis zu den Werthen <m>x</m> und von den Werthen 0 bis zu den Werthen <m>dx</m> in demselben Flächenelement bleiben, und hängt also nur von Ort und Richtung desselben ab. Sie wird offenbar <m>= 0</m>, wenn die dargestellte Mannigfaltigkeit eben, d. h. das Quadrat des Linienelements auf <m>\Sigma dx^2</m> reducirbar ist, und kann daher als das Mass der in diesem Punkte in dieser Flächenrichtung stattfindenden Abweichung der Mannigfaltigkeit von der Ebenheit angesehen werden. Multiplicirt mit <m>-\frac{3}{4}</m> wird sie der Grösse gleich, welche Herr Geheimer Hofrath Gauss das <term>Krümmungsmass</term> einer Fläche genannt hat. Zur Bestimmung der Massverhältnisse einer <m>n</m>fach ausgedehnten in der vorausgesetzten Form darstellbaren Mannigfaltigkeit wurden vorhin <m>n\frac{n - 1}{2}</m> Functionen des Orts nöthig gefunden;
+                <!-- page 280 (PDF 296) -->
+                wenn also das Krümmungsmass in jedem Punkte in <m>n\frac{n - 1}{2}</m> Flächenrichtungen gegeben wird, so werden daraus die Massverhältnisse der Mannigfaltigkeit sich bestimmen lassen, wofern nur zwischen diesen Werthen keine identischen Relationen stattfinden, was in der That, allgemein zu reden, nicht der Fall ist. Die Massverhältnisse dieser Mannigfaltigkeiten, wo das Linienelement durch die Quadratwurzel aus einem Differentialausdruck zweiten Grades dargestellt wird, lassen sich so auf eine von der Wahl der veränderlichen Grössen völlig unabhängige Weise ausdrücken. Ein ganz ähnlicher Weg lässt sich zu diesem Ziele auch bei den Mannigfaltigkeiten einschlagen, in welchen das Linienelement durch einen weniger einfachen Ausdruck, z. B. durch die vierte Wurzel aus einem Differentialausdruck vierten Grades, ausgedrückt wird. Es würde sich dann das Linienelement, allgemein zu reden, nicht mehr auf die Form der Quadratwurzel aus einer Quadratsumme von Differentialausdrücken bringen lassen und also in dem Ausdrucke für das Quadrat des Linienelements die Abweichung von der Ebenheit eine unendlich kleine Grösse von der zweiten Dimension sein, während sie bei jenen Mannigfaltigkeiten eine unendlich kleine Grösse von der vierten Dimension war. Diese Eigenthümlichkeit der letztern Mannigfaltigkeiten kann daher wohl <term>Ebenheit in den kleinsten Theilen</term> genannt werden. Die für den jetzigen Zweck wichtigste Eigenthümlichkeit dieser Mannigfaltigkeiten, derentwegen sie hier allein untersucht worden sind, ist aber die, dass sich die Verhältnisse der zweifach ausgedehnten geometrisch durch Flächen darstellen und die der mehrfach ausgedehnten auf die der in ihnen enthaltenen Flächen zurückführen lassen, was jetzt noch einer kurzen Erörterung bedarf.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 3. -->
+        <paragraphs xml:id="ch13-sec-II-art-3">
+            <title>3.</title>
+            <p>
+                In die Auffassung der Flächen mischt sich neben den inneren Massverhältnissen, bei welchen nur die Länge der Wege in ihnen in Betracht kommt, immer auch ihre Lage zu ausser ihnen gelegenen Punkten. Man kann aber von den äussern Verhältnissen abstrahiren, indem man solche Veränderungen mit ihnen vornimmt, bei denen die Länge der Linien in ihnen ungeändert bleibt, d. h. sie sich beliebig <mdash/> ohne Dehnung <mdash/> gebogen denkt, und alle so auseinander entstehenden Flächen als gleichartig betrachtet. Es gelten also z. B. beliebige cylindrische oder conische Flächen einer Ebene gleich, weil sie sich durch blosse Biegung aus ihr bilden lassen, wobei die innern Massverhältnisse bleiben, und sämmtliche Sätze über dieselben <mdash/> also die ganze Planimetrie <mdash/> ihre Gültigkeit behalten; dagegen gelten sie
+                <!-- page 281 (PDF 297) -->
+                als wesentlich verschieden von der Kugel, welche sich nicht ohne Dehnung in eine Ebene verwandeln lässt. Nach der vorigen Untersuchung werden in jedem Punkte die innern Massverhältnisse einer zweifach ausgedehnten Grösse, wenn sich das Linienelement durch die Quadratwurzel aus einem Differentialausdruck zweiten Grades ausdrücken lässt, wie dies bei den Flächen der Fall ist, charakterisirt durch das Krümmungsmass. Dieser Grösse lässt sich nun bei den Flächen die anschauliche Bedeutung geben, dass sie das Product aus den beiden Krümmungen der Fläche in diesem Punkte ist, oder auch, dass das Product derselben in ein unendlich kleines aus kürzesten Linien gebildetes Dreieck gleich ist dem halben Ueberschusse seiner Winkelsumme über zwei Rechte in Theilen des Halbmessers. Die erste Definition würde den Satz voraussetzen, dass das Product der beiden Krümmungshalbmesser bei der blossen Biegung einer Fläche ungeändert bleibt, die zweite, dass an demselben Orte der Ueberschuss der Winkelsumme eines unendlich kleinen Dreiecks über zwei Rechte seinem Inhalte proportional ist. Um dem Krümmungsmass einer <m>n</m>fach ausgedehnten Mannigfaltigkeit in einem gegebenen Punkte und einer gegebenen durch ihn gelegten Flächenrichtung eine greifbare Bedeutung zu geben, muss man davon ausgehen, dass eine von einem Punkte ausgehende kürzeste Linie völlig bestimmt ist, wenn ihre Anfangsrichtung gegeben ist. Hienach wird man eine bestimmte Fläche erhalten, wenn man sämmtliche von dem gegebenen Punkte ausgehenden und in dem gegebenen Flächenelement liegenden Anfangsrichtungen zu kürzesten Linien verlängert, und diese Fläche hat in dem gegebenen Punkte ein bestimmtes Krümmungsmass, welches zugleich das Krümmungsmass der <m>n</m>fach ausgedehnten Mannigfaltigkeit in dem gegebenen Punkte und der gegebenen Flächenrichtung ist.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 4. -->
+        <paragraphs xml:id="ch13-sec-II-art-4">
+            <title>4.</title>
+            <p>
+                Es sind nun noch, ehe die Anwendung auf den Raum gemacht wird, einige Betrachtungen über die ebenen Mannigfaltigkeiten im Allgemeinen nöthig, d. h. über diejenigen, in welchen das Quadrat des Linienelements durch eine Quadratsumme vollständiger Differentialien darstellbar ist.
+            </p>
+            <p>
+                In einer ebenen <m>n</m>fach ausgedehnten Mannigfaltigkeit ist das Krümmungsmass in jedem Punkte in jeder Richtung Null; es reicht aber nach der frühern Untersuchung, um die Massverhältnisse zu bestimmen, hin zu wissen, dass es in jedem Punkte in <m>n\frac{n - 1}{2}</m> Flächenrichtungen, deren Krümmungsmasse von einander unabhängig sind,
+                <!-- page 282 (PDF 298) -->
+                Null sei. Die Mannigfaltigkeiten, deren Krümmungsmass überall <m>= 0</m> ist, lassen sich betrachten als ein besonderer Fall derjenigen Mannigfaltigkeiten, deren Krümmungsmass allenthalben constant ist. Der gemeinsame Charakter dieser Mannigfaltigkeiten, deren Krümmungsmass constant ist, kann auch so ausgedrückt werden, dass sich die Figuren in ihnen ohne Dehnung bewegen lassen. Denn offenbar würden die Figuren in ihnen nicht beliebig verschiebbar und drehbar sein können, wenn nicht in jedem Punkte in allen Richtungen das Krümmungsmass dasselbe wäre. Andererseits aber sind durch das Krümmungsmass die Massverhältnisse der Mannigfaltigkeit vollständig bestimmt; es sind daher um einen Punkt nach allen Richtungen die Massverhältnisse genau dieselben, wie um einen andern, und also von ihm aus dieselben Constructionen ausführbar, und folglich kann in den Mannigfaltigkeiten mit constantem Krümmungsmass den Figuren jede beliebige Lage gegeben werden. Die Massverhältnisse dieser Mannigfaltigkeiten hängen nur von dem Werthe des Krümmungsmasses ab, und in Bezug auf die analytische Darstellung mag bemerkt werden, dass, wenn man diesen Werth durch <m>\alpha</m> bezeichnet, dem Ausdruck für das Linienelement die Form
+                <md>
+                    <mrow>\frac{1}{1 + \frac{\alpha}{4} \Sigma x^2} \sqrt{\Sigma dx^2}</mrow>
+                </md>
+                gegeben werden kann.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 5. -->
+        <paragraphs xml:id="ch13-sec-II-art-5">
+            <title>5.</title>
+            <p>
+                Zur geometrischen Erläuterung kann die Betrachtung der <em>Flächen</em> mit constantem Krümmungsmass dienen. Es ist leicht zu sehen, dass sich die Flächen, deren Krümmungsmass positiv ist, immer auf eine Kugel, deren Radius gleich 1 dividirt durch die Wurzel aus dem Krümmungsmass ist, wickeln lassen werden; um aber die ganze Mannigfaltigkeit dieser Flächen zu übersehen, gebe man einer derselben die Gestalt einer Kugel und den übrigen die Gestalt von Umdrehungsflächen, welche sie im Aequator berühren. Die Flächen mit grösserem Krümmungsmass, als diese Kugel, werden dann die Kugel von innen berühren und eine Gestalt annehmen, wie der äussere der Axe abgewandte Theil der Oberfläche eines Ringes; sie würden sich auf Zonen von Kugeln mit kleinerem Halbmesser wickeln lassen, aber mehr als einmal herumreichen. Die Flächen mit kleinerem positiven Krümmungsmass wird man erhalten, wenn man aus Kugelflächen mit grösserem Radius ein von zwei grössten Halbkreisen begrenztes Stück ausschneidet und die Schnittlinien zusammenfügt. Die Fläche mit dem Krümmungsmass
+                <!-- page 283 (PDF 299) -->
+                Null wird eine auf dem Aequator stehende Cylinderfläche sein; die Flächen mit negativem Krümmungsmass aber werden diesen Cylinder von aussen berühren und wie der innere der Axe zugewandte Theil der Oberfläche eines Ringes geformt sein. Denkt man sich diese Flächen als Ort für in ihnen bewegliche Flächenstücke, wie den Raum als Ort für Körper, so sind in allen diesen Flächen die Flächenstücke ohne Dehnung beweglich. Die Flächen mit positivem Krümmungsmass lassen sich stets so formen, dass die Flächenstücke auch ohne Biegung beliebig bewegt werden können, nämlich zu Kugelflächen, die mit negativem aber nicht. Ausser dieser Unabhängigkeit der Flächenstücke vom Ort findet bei der Fläche mit dem Krümmungsmass Null auch eine Unabhängigkeit der Richtung vom Ort statt, welche bei den übrigen Flächen nicht stattfindet.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: III. Anwendung auf den Raum. -->
+    <section xml:id="ch13-sec-III">
+        <title>Anwendung auf den Raum</title>
+
+        <!-- Original: 1. -->
+        <paragraphs xml:id="ch13-sec-III-art-1">
+            <title>1.</title>
+            <p>
+                Nach diesen Untersuchungen über die Bestimmung der Massverhältnisse einer <m>n</m>fach ausgedehnten Grösse lassen sich nun die Bedingungen angeben, welche zur Bestimmung der Massverhältnisse des Raumes hinreichend und nothwendig sind, wenn Unabhängigkeit der Linien von der Lage und Darstellbarkeit des Linienelements durch die Quadratwurzel aus einem Differentialausdrucke<!-- A speck like an opening bracket stands before "Differentialausdrucke" on the page: noise. --> zweiten Grades, also Ebenheit in den kleinsten Theilen vorausgesetzt wird.
+            </p>
+            <p>
+                Sie lassen sich erstens so ausdrücken, dass das Krümmungsmass in jedem Punkte in drei Flächenrichtungen <m>= 0</m> ist, und es sind daher die Massverhältnisse des Raumes bestimmt, wenn die Winkelsumme im Dreieck allenthalben gleich zwei Rechten ist.
+            </p>
+            <p>
+                Setzt man aber zweitens, wie Euklid, nicht bloss eine von der Lage unabhängige Existenz der Linien, sondern auch der Körper voraus, so folgt, dass das Krümmungsmass allenthalben constant ist, und es ist dann in allen Dreiecken die Winkelsumme bestimmt, wenn sie in Einem bestimmt ist.
+            </p>
+            <p>
+                Endlich könnte man drittens, anstatt die Länge der Linien als unabhängig von Ort und Richtung anzunehmen, auch eine Unabhängigkeit ihrer Länge und Richtung vom Ort voraussetzen. Nach dieser Auffassung sind die Ortsänderungen oder Ortsverschiedenheiten complexe in drei unabhängige Einheiten ausdrückbare Grössen.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 2. -->
+        <paragraphs xml:id="ch13-sec-III-art-2">
+            <title>2.</title>
+            <p>
+                Im Laufe der bisherigen Betrachtungen wurden zunächst die Ausdehnungs- oder Gebietsverhältnisse von den Massverhältnissen gesondert,
+                <!-- page 284 (PDF 300); the page turns inside "geson-dert" -->
+                und gefunden, dass bei denselben Ausdehnungsverhältnissen verschiedene Massverhältnisse denkbar sind; es wurden dann die Systeme einfacher Massbestimmungen aufgesucht, durch welche die Massverhältnisse des Raumes völlig bestimmt sind und von welchen alle Sätze über dieselben eine nothwendige Folge sind; es bleibt nun die Frage zu erörtern, wie, in welchem Grade und in welchem Umfange diese Voraussetzungen durch die Erfahrung verbürgt werden. In dieser Beziehung findet zwischen den blossen Ausdehnungsverhältnissen und den Massverhältnissen eine wesentliche Verschiedenheit statt, insofern bei erstern, wo die möglichen Fälle eine discrete Mannigfaltigkeit bilden, die Aussagen der Erfahrung zwar nie völlig gewiss, aber nicht ungenau sind, während bei letztern, wo die möglichen Fälle eine stetige Mannigfaltigkeit bilden, jede Bestimmung aus der Erfahrung immer ungenau bleibt <mdash/> es mag die Wahrscheinlichkeit, dass sie nahe richtig ist, noch so gross sein. Dieser Umstand wird wichtig bei der Ausdehnung dieser empirischen Bestimmungen über die Grenzen der Beobachtung in's Unmessbargrosse und Unmessbarkleine; denn die letztern können offenbar jenseits der Grenzen der Beobachtung immer ungenauer werden, die ersteren aber nicht.
+            </p>
+            <p>
+                Bei der Ausdehnung der Raumconstructionen in's Unmessbargrosse ist Unbegrenztheit und Unendlichkeit zu scheiden; jene gehört zu den Ausdehnungsverhältnissen, diese zu den Massverhältnissen. Dass der Raum eine unbegrenzte dreifach ausgedehnte Mannigfaltigkeit sei, ist eine Voraussetzung, welche bei jeder Auffassung der Aussenwelt angewandt wird, nach welcher in jedem Augenblicke das Gebiet der wirklichen Wahrnehmungen ergänzt und die möglichen Orte eines gesuchten Gegenstandes construirt werden und welche sich bei diesen Anwendungen fortwährend bestätigt. Die Unbegrenztheit des Raumes besitzt daher eine grössere empirische Gewissheit, als irgend eine äussere Erfahrung. Hieraus folgt aber die Unendlichkeit keineswegs; vielmehr würde der Raum, wenn man Unabhängigkeit der Körper vom Ort voraussetzt, ihm also ein constantes Krümmungsmass zuschreibt, nothwendig endlich sein, so bald dieses Krümmungsmass einen noch so kleinen positiven Werth hätte. Man würde, wenn man die in einem Flächenelement liegenden Anfangsrichtungen zu kürzesten Linien verlängert, eine unbegrenzte Fläche mit constantem positiven Krümmungsmass, also eine Fläche erhalten, welche in einer ebenen dreifach ausgedehnten Mannigfaltigkeit die Gestalt einer Kugelfläche annehmen würde und welche folglich endlich ist.
+            </p>
+        </paragraphs>
+
+        <!-- page 285 (PDF 301) -->
+        <!-- Original: 3. -->
+        <paragraphs xml:id="ch13-sec-III-art-3">
+            <title>3.</title>
+            <p>
+                Die Fragen über das Unmessbargrosse sind für die Naturerklärung müssige Fragen. Anders verhält es sich aber mit den Fragen über das Unmessbarkleine. Auf der Genauigkeit, mit welcher wir die Erscheinungen in's Unendlichkleine verfolgen, beruht wesentlich die Erkenntniss ihres Causalzusammenhangs. Die Fortschritte der letzten Jahrhunderte in der Erkenntniss der mechanischen Natur sind fast allein bedingt durch die Genauigkeit der Construction, welche durch die Erfindung der Analysis des Unendlichen und die von Archimed, Galiläi und Newton aufgefundenen einfachen Grundbegriffe, deren sich die heutige Physik bedient, möglich geworden ist. In <em>den</em> Naturwissenschaften aber, wo die einfachen Grundbegriffe zu solchen Constructionen bis jetzt fehlen, verfolgt man, um den Causalzusammenhang zu erkennen, die Erscheinungen in's räumlich Kleine, so weit es das Mikroskop nur gestattet. Die Fragen über die Massverhältnisse des Raumes im Unmessbarkleinen gehören also nicht zu den müssigen.
+            </p>
+            <p>
+                Setzt man voraus, dass die Körper unabhängig vom Ort existiren, so ist das Krümmungsmass überall constant, und es folgt dann aus den astronomischen Messungen, dass es nicht von Null verschieden sein kann; jedenfalls müsste sein reciprocer Werth eine Fläche sein, gegen welche das unsern Teleskopen zugängliche Gebiet verschwinden müsste. Wenn aber eine solche Unabhängigkeit der Körper vom Ort nicht stattfindet, so kann man aus den Massverhältnissen im Grossen nicht auf die im Unendlichkleinen schliessen; es kann dann in jedem Punkte das Krümmungsmass in drei Richtungen einen beliebigen Werth haben, wenn nur die ganze Krümmung jedes messbaren Raumtheils nicht merklich von Null verschieden ist; noch complicirtere Verhältnisse können eintreten, wenn die vorausgesetzte Darstellbarkeit eines Linienelements durch die Quadratwurzel aus einem Differentialausdruck zweiten Grades nicht stattfindet. Nun scheinen aber die empirischen Begriffe, in welchen die räumlichen Massbestimmungen gegründet sind, der Begriff des festen Körpers und des Lichtstrahls, im Unendlichkleinen ihre Gültigkeit zu verlieren; es ist also sehr wohl denkbar, dass die Massverhältnisse des Raumes im Unendlichkleinen den Voraussetzungen der Geometrie nicht gemäss sind, und dies würde man in der That annehmen müssen, sobald sich dadurch die Erscheinungen auf einfachere Weise erklären liessen.
+            </p>
+            <p>
+                Die Frage über die Gültigkeit der Voraussetzungen der Geometrie im Unendlichkleinen hängt zusammen mit der Frage nach dem innern Grunde der Massverhältnisse des Raumes. Bei dieser Frage, welche
+                <!-- page 286 (PDF 302) -->
+                wohl noch zur Lehre vom Raume gerechnet werden darf, kommt die obige Bemerkung zur Anwendung, dass bei einer discreten Mannigfaltigkeit das Princip der Massverhältnisse schon in dem Begriffe dieser Mannigfaltigkeit enthalten ist, bei einer stetigen aber anders woher hinzukommen muss. Es muss also entweder das dem Raume zu Grunde liegende Wirkliche eine discrete Mannigfaltigkeit bilden, oder der Grund der Massverhältnisse ausserhalb, in darauf wirkenden bindenden Kräften, gesucht werden.
+            </p>
+            <p>
+                Die Entscheidung dieser Fragen kann nur gefunden werden, indem man von der bisherigen durch die Erfahrung bewährten Auffassung der Erscheinungen, wozu Newton den Grund gelegt, ausgeht und diese durch Thatsachen, die sich aus ihr nicht erklären lassen, getrieben allmählich umarbeitet; solche Untersuchungen, welche, wie die hier geführte, von allgemeinen Begriffen ausgehen, können nur dazu dienen, dass diese Arbeit nicht durch die Beschränktheit der Begriffe gehindert und der Fortschritt im Erkennen des Zusammenhangs der Dinge nicht durch überlieferte Vorurtheile gehemmt wird.
+            </p>
+            <p>
+                Es führt dies hinüber in das Gebiet einer andern Wissenschaft, in das Gebiet der Physik, welches wohl die Natur der heutigen Veranlassung nicht zu betreten erlaubt.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: a short rule ends the text; then "Uebersicht." (spaced), the entry's own table of contents, with a column "Seite" of printed page numbers -->
+    <section xml:id="ch13-uebersicht">
+        <title>Uebersicht</title>
+        <p>
+            <xref ref="ch13-plan" text="custom">Plan der Untersuchung</xref>. Seite <xref ref="ch13-plan" text="custom">272</xref>
+        </p>
+        <p>
+            <xref ref="ch13-sec-I" text="custom">I.</xref> Begriff einer <m>n</m>fach ausgedehnten Grösse<!-- Original: footnote *) --><fn>Art. <xref ref="ch13-sec-I" text="custom">I.</xref> bildet zugleich die Vorarbeit für Beiträge zur analysis situs<!-- XREF: probably ch29, Fragment aus der Analysis Situs -->.</fn>. Seite <xref ref="ch13-sec-I" text="custom">273</xref>
+        </p>
+        <p>
+            <xref ref="ch13-sec-I-art-1" text="custom">§. 1.</xref> Stetige und discrete Mannigfaltigkeiten. Bestimmte Theile einer Mannigfaltigkeit heissen Quanta. Eintheilung der Lehre von den stetigen Grössen in die Lehre
+            <ol marker="1)">
+                <li>von den blossen Gebietsverhältnissen, bei welcher eine Unabhängigkeit der Grössen vom Ort nicht vorausgesetzt wird,</li>
+                <li>von den Massverhältnissen, bei welcher eine solche Unabhängigkeit vorausgesetzt werden muss. Seite <xref ref="ch13-sec-I-art-1" text="custom">273</xref></li>
+            </ol>
+        </p>
+        <p>
+            <xref ref="ch13-sec-I-art-2" text="custom">§. 2.</xref> Erzeugung des Begriffs einer einfach, zweifach, <m>\ldots</m>, <m>n</m>fach ausgedehnten Mannigfaltigkeit. Seite <xref ref="ch13-sec-I-art-2" text="custom">275</xref>
+        </p>
+        <p>
+            <xref ref="ch13-sec-I-art-3" text="custom">§. 3.</xref> Zurückführung der Ortsbestimmung in einer gegebenen Mannigfaltigkeit auf Quantitätsbestimmungen. Wesentliches Kennzeichen einer <m>n</m>fach ausgedehnten Mannigfaltigkeit. Seite <xref ref="ch13-sec-I-art-3" text="custom">275</xref>
+        </p>
+        <p>
+            <xref ref="ch13-sec-II" text="custom">II.</xref> Massverhältnisse, deren eine Mannigfaltigkeit von <m>n</m> Dimensionen fähig
+            <!-- page 287 (PDF 303) -->
+            ist<!-- Original: footnote *) (on PDF 303) --><fn>Die Untersuchung über die möglichen Massbestimmungen einer <m>n</m>fach ausgedehnten Mannigfaltigkeit ist sehr unvollständig, indess für den gegenwärtigen Zweck wohl ausreichend.</fn>, unter der Voraussetzung, dass die Linien unabhängig von der Lage eine Länge besitzen, also jede Linie durch jede messbar ist. Seite <xref ref="ch13-sec-II" text="custom">276</xref>
+        </p>
+        <p>
+            <xref ref="ch13-sec-II-art-1" text="custom">§. 1.</xref> Ausdruck des Linienelements. Als eben werden solche Mannigfaltigkeiten betrachtet, in denen das Linienelement durch die Wurzel aus einer Quadratsumme vollständiger Differentialien ausdrückbar ist. Seite <xref ref="ch13-sec-II-art-1" text="custom">277</xref>
+        </p>
+        <p>
+            <xref ref="ch13-sec-II-art-2" text="custom">§. 2.</xref> Untersuchung der <m>n</m>fach ausgedehnten<!-- The h of "ausgedehnten" is worn on the page and looks like a b ("ausgedebnten"); read as h. --> Mannigfaltigkeiten, in welchen das Linienelement durch die Quadratwurzel aus einem Differentialausdruck zweiten Grades dargestellt werden kann. Mass ihrer Abweichung von der Ebenheit (Krümmungsmass) in einem gegebenen Punkte und einer gegebenen Flächenrichtung. Zur Bestimmung ihrer Massverhältnisse ist es (unter gewissen Beschränkungen) zulässig und hinreichend, dass das Krümmungsmass in jedem Punkte in <m>n\frac{n - 1}{2}</m> Flächenrichtungen beliebig gegeben wird. Seite <xref ref="ch13-sec-II-art-2" text="custom">279</xref>
+        </p>
+        <p>
+            <xref ref="ch13-sec-II-art-3" text="custom">§. 3.</xref> Geometrische Erläuterung. Seite <xref ref="ch13-sec-II-art-3" text="custom">280</xref>
+        </p>
+        <p>
+            <xref ref="ch13-sec-II-art-4" text="custom">§. 4.</xref> Die ebenen Mannigfaltigkeiten (in denen das Krümmungsmass allenthalben <m>= 0</m> ist) lassen sich betrachten als einen besondern Fall der Mannigfaltigkeiten mit constantem Krümmungsmass. Diese können auch dadurch definirt werden, dass in ihnen Unabhängigkeit der <m>n</m>fach ausgedehnten Grössen vom Ort (Bewegbarkeit derselben ohne Dehnung) stattfindet. Seite <xref ref="ch13-sec-II-art-4" text="custom">281</xref>
+        </p>
+        <p>
+            <xref ref="ch13-sec-II-art-5" text="custom">§. 5.</xref> Flächen mit constantem Krümmungsmasse. Seite <xref ref="ch13-sec-II-art-5" text="custom">282</xref>
+        </p>
+        <p>
+            <xref ref="ch13-sec-III" text="custom">III.</xref> Anwendung auf den Raum. Seite <xref ref="ch13-sec-III" text="custom">283</xref>
+        </p>
+        <p>
+            <xref ref="ch13-sec-III-art-1" text="custom">§. 1.</xref> Systeme von Thatsachen, welche zur Bestimmung der Massverhältnisse des Raumes, wie die Geometrie sie voraussetzt, hinreichen. Seite <xref ref="ch13-sec-III-art-1" text="custom">283</xref>
+        </p>
+        <p>
+            <xref ref="ch13-sec-III-art-2" text="custom">§. 2.</xref> In wie weit ist die Gültigkeit dieser empirischen Bestimmungen wahrscheinlich jenseits der Grenzen der Beobachtung im Unmessbargrossen? Seite <xref ref="ch13-sec-III-art-2" text="custom">283</xref>
+        </p>
+        <p>
+            <xref ref="ch13-sec-III-art-3" text="custom">§. 3.</xref> In wie weit im Unendlichkleinen? Zusammenhang dieser Frage mit der Naturerklärung<!-- Original: footnote **) --><fn>Der <xref ref="ch13-sec-III-art-3" text="custom">§. 3</xref> des <xref ref="ch13-sec-III" text="custom">Art. III</xref> bedarf noch einer Umarbeitung und weiteren Ausführung. (Bemerkungen von Riemann.)<!-- The page sets "(Bemerkungen von Riemann.)" on a line of its own under the two footnotes of PDF 303; it is kept at the end of the second. --></fn>. Seite <xref ref="ch13-sec-III-art-3" text="custom">285</xref>
+        </p>
+        <!-- The page sets the page numbers in a right-hand column headed "Seite", after leader dots, and no full stop after the last words of an item; the word "Seite" before each number and the full stop before it are added here to replace the column, as in ch12. A short rule ends the entry on PDF 303. -->
+    </section>
 </chapter>
