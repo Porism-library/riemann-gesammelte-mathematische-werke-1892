@@ -158,7 +158,7 @@
         </theorem>
 
         <p>
-            Wird eins der <m>n</m>-Strecke <m>a_1</m> durch einen <m>(n - 3)</m>-streckigen Querschnitt in ein anderes verwandelt, so gehört dies zu den <m>a(2)</m>, kann aber entweder zu den <m>a_1</m> gehören oder nicht.
+            Wird eins der <m>n</m>-Strecke <m>a_1</m> durch einen <m>(n - 3)</m>-streckigen Querschnitt in ein anderes verwandelt, so gehört dies zu den <m>a</m> (<xref ref="ch29-thm-2" text="custom">2</xref>), kann aber entweder zu den <m>a_1</m> gehören oder nicht.
         </p>
 
         <p>
@@ -170,7 +170,7 @@
         </p>
 
         <p>
-            Ein <m>n</m>-Streck, welches nicht bis zur <m>(n - 1)</m>ten Dimension einfach zusammenhängend ist, kann durch einen <m>(n - 1)</m>-streckigen Querschnitt zerlegt werden, ohne in Stücke zu zerfallen. Das entstandene <m>n</m>-Streck kann, wenn es nicht bis zur <m>(n - 1)</m>ten Dimension einfach zusammenhängend ist, durch einen ähnlichen Querschnitt weiter zerlegt werden, und offenbar lässt sich dies Verfahren fortsetzen, so lange man nicht zu einem bis zur <m>(n - 1)</m>ten Dimension einfach zusammenhängenden gelangt ist. Die Anzahl der Querschnitte, durch welche eine solche Zerlegung des <m>n</m>-Strecks in ein bis zur ersten Dimension einfach zusammenhängendes bewerkstelligt wird, kann zwar nach der Wahl derselben verschieden ausfallen, offenbar aber muss sie für eine Gattung von Zerlegungen am kleinsten werden<fn xml:id="ch29-fn-3">Zu erwähnen ist zu diesem Fragmente in<!-- As printed: "in Aufsatz"; "ein Aufsatz" is meant. --> Aufsatz von Betti (<articletitle>Sopra gli spazi di un numero qualunque di dimensioni</articletitle>, <pubtitle>Annali di Matematica</pubtitle> ser. 2, vol. IV, 1871) der mir zur Zeit des Erscheinens der ersten Auflage von Riemann's Werken noch nicht bekannt war, und der verwandte Gedanken und Ausführungen enthält. W.</fn>.
+            Ein <m>n</m>-Streck, welches nicht bis zur <m>(n - 1)</m>ten Dimension einfach zusammenhängend ist, kann durch einen <m>(n - 1)</m>-streckigen Querschnitt zerlegt werden, ohne in Stücke zu zerfallen. Das entstandene <m>n</m>-Streck kann, wenn es nicht bis zur <m>(n - 1)</m>ten Dimension einfach zusammenhängend ist, durch einen ähnlichen Querschnitt weiter zerlegt werden, und offenbar lässt sich dies Verfahren fortsetzen, so lange man nicht zu einem bis zur <m>(n - 1)</m>ten Dimension einfach zusammenhängenden gelangt ist. Die Anzahl der Querschnitte, durch welche eine solche Zerlegung des <m>n</m>-Strecks in ein bis zur ersten Dimension einfach zusammenhängendes bewerkstelligt wird, kann zwar nach der Wahl derselben verschieden ausfallen, offenbar aber muss sie für eine Gattung von Zerlegungen am kleinsten werden<fn xml:id="ch29-fn-3">Zu erwähnen ist zu diesem Fragmente ein Aufsatz von Betti (<articletitle>Sopra gli spazi di un numero qualunque di dimensioni</articletitle>, <pubtitle>Annali di Matematica</pubtitle> ser. 2, vol. IV, 1871) der mir zur Zeit des Erscheinens der ersten Auflage von Riemann's Werken noch nicht bekannt war, und der verwandte Gedanken und Ausführungen enthält. W.</fn><fn xml:id="ch29-corrected-1">The original prints <q>in Aufsatz</q>, an apparent typo for <q>ein Aufsatz</q>.</fn>.
         </p>
 
         <!-- Original: a short centred horizontal rule ends the entry. -->
