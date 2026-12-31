@@ -2,7 +2,227 @@
 <!-- Original: XXIV. Ueber das Potential eines Ringes -->
 <chapter xml:id="ch24" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Ueber das Potential eines Ringes</title>
-    <p>
-        Not yet transcribed (printed pages 431-436).
-    </p>
+    <!-- No byline is printed; the survey lists no authors. -->
+    <!-- Structure: the opening text is the introduction; the articles headed "1.", "2.", "3." are sections with empty titles (24.1, 24.2, 24.3). -->
+    <!-- Equations: (1) is numbered by PreTeXt (24.1); (I) and (II) keep their printed labels by \tag. -->
+    <!-- page 431 (PDF 447) -->
+    <introduction>
+        <p>
+            Um die Wirkung eines beliebigen Körpers, dessen Theile eine Anziehung oder Abstossung umgekehrt proportional dem Quadrate der Entfernung ausüben, für jeden Punkt ausserhalb dieses Körpers zu bestimmen, hat man bekanntlich eine Function <m>V</m> der rechtwinkligen Coordinaten <m>x</m>, <m>y</m>, <m>z</m> dieses Punktes zu suchen, welche den Namen des <term>Potentials</term> oder der <term>Potentialfunction</term> der wirkenden Massen führt und deren Differentialquotienten <m>\frac{\partial V}{\partial x}, \frac{\partial V}{\partial y}, \frac{\partial V}{\partial z}</m> den Componenten der beschleunigenden Kraft im Punkte <m>x</m>, <m>y</m>, <m>z</m> gleich oder entgegengesetzt sind, je nachdem die Masseneinheit eine gleiche um die Längeneinheit entfernte Masse mit der Einheit der Kraft anzieht oder abstösst. Zur Bestimmung dieser Function, welche der Bedingung
+            <!-- Original: (1) -->
+            <md xml:id="ch24-eq-1" number="yes">
+                \frac{\partial^2 V}{\partial x^2} + \frac{\partial^2 V}{\partial y^2} + \frac{\partial^2 V}{\partial z^2} = 0
+            </md>
+            genügen muss, ist es hinreichend, wenn in jedem Punkte der Oberfläche des Körpers noch eine Bedingung gegeben ist, und es bietet sich die Aufgabe häufig in der Form dar, dass nicht die Vertheilung der Massen im Körper, sondern gewisse Bedingungen, denen ihre Wirkung in der Oberfläche genügen soll, gegeben sind, z. B. dass <m>V</m> einer willkürlich gegebenen Function gleich werden soll, also in jedem Punkte der Oberfläche die ihr parallele Componente gegeben ist, oder dass in jedem Punkte in Einer gegebenen Richtung die Componente einen gegebenen Werth erhalten soll. Das Verfahren, um diese Aufgabe zu lösen, besteht bekanntlich darin, dass man aus particularen Lösungen der Differentialgleichung <xref ref="ch24-eq-1"/>
+            <md>
+                <mrow>Q_1,\ Q_2,\ \ldots,\ Q_n,\ \ldots</mrow>
+            </md>
+            einen allgemeinen Ausdruck
+            <md>
+                <mrow>a_1 Q_1 + a_2 Q_2 + \cdots + a_n Q_n + \cdots = R</mrow>
+            </md>
+            mit den willkürlichen Constanten <m>a_1, a_2, \ldots, a_n, \ldots</m> zusammensetzt, welcher ebenfalls der Differentialgleichung <xref ref="ch24-eq-1"/> genügt, und dann diese
+            <!-- page 432 (PDF 448) -->
+            Constanten so bestimmt, dass die Grenzbedingungen erfüllt werden. Die Ausdrücke <m>R</m> convergiren im Allgemeinen nur für gewisse Werthe der Coordinaten <m>x</m>, <m>y</m>, <m>z</m>, so dass für jeden bestimmten Ausdruck der ganze unendliche Raum durch eine Fläche <m>s</m> in zwei Theile zerfällt, in deren einem dieser Ausdruck convergirt, während er in dem andern, allgemein zu reden, (d. h. von einzelnen Punkten und Linien abgesehen) divergirt. So z. B. wird der Ausdruck
+            <md>
+                <mrow>\sum a_n e^{z\sqrt{\alpha_n^2 + \beta_n^2}} \cos \alpha_n x \cos \beta_n y</mrow>
+            </md>
+            für eine bestimmte auf der <m>z</m>-Axe senkrechte Ebene zu convergiren aufhören. Führt man statt <m>x</m>, <m>y</m>, <m>z</m> Polarcoordinaten ein und entwickelt <m>V</m> nach Potenzen des Radiusvectors, wo dann bekanntlich die Coefficienten der <m>n</m>ten Potenz sich aus den Kugelfunctionen <m>n</m>ter Ordnung, multiplicirt mit willkürlichen Constanten, zusammensetzen, so erhält man eine Reihe, welche für eine bestimmte Kugelfläche, die den Pol zum Mittelpunkt hat, zu convergiren aufhört. Es ist nun beachtenswerth, dass einer bestimmten Form der Entwicklung <m>R</m> schon eine bestimmte Schaar von Grenzflächen der Convergenz entspricht (im ersteren Falle eine Schaar paralleler Ebenen, im zweiten eine Schaar concentrischer Kugelflächen), während es von den Werthen der Coefficienten abhängt, für welche Fläche dieser Schaar die Divergenz eintritt.
+        </p>
+        <p>
+            Offenbar muss nun der Ausdruck <m>R</m> für das ganze Gebiet, wo die Function <m>V</m> bestimmt werden soll, convergiren, weil man nur dann diesen Ausdruck in die Grenzbedingungen einsetzen kann, um die willkürlichen Constanten in ihm zu bestimmen. Andererseits aber lässt sich leicht zeigen, dass ein Ausdruck, welcher der Differentialgleichung <xref ref="ch24-eq-1"/> genügt, nur da, wo er zu convergiren aufhört, eine willkürlich gegebene Function darstellen kann. Folglich muss die Form des Ausdrucks <m>R</m> so bestimmt werden, dass die Oberfläche des Körpers eine der ihm angehörenden Grenzflächen der Convergenz ist.
+        </p>
+        <p>
+            Es soll zunächst für einen Ring mit kreisförmigem Querschnitte diese Aufgabe gelöst werden, was für manche physikalische Untersuchungen nicht unerwünscht sein dürfte.
+        </p>
+    </introduction>
+
+    <!-- Original: 1. -->
+    <section xml:id="ch24-section-1">
+        <title/>
+        <p>
+            Legt man die <m>z</m>-Axe in die Axe des Ringes und den Anfangspunkt der Coordinaten in den Mittelpunkt des Ringes, so erhält die Gleichung der Ringoberfläche die Form
+            <md>
+                <mrow>\left(\sqrt{x^2 + y^2} \pm a\right)^2 + z^2 = c^2.</mrow>
+            </md>
+        </p>
+        <!-- page 433 (PDF 449) -->
+        <p>
+            Ich suche zunächst statt <m>x</m>, <m>y</m>, <m>z</m> solche Variabeln einzuführen, dass eine derselben in der Oberfläche des Ringes einen constanten Werth erhält und zugleich die Differentialgleichung <xref ref="ch24-eq-1"/> eine möglichst einfache Form behält.
+        </p>
+        <p>
+            Führt man in der <m>(x, y)</m>-Ebene Polarcoordinaten ein, indem man
+            <md>
+                <mrow>x = r \cos \varphi, \quad y = r \sin \varphi</mrow>
+            </md>
+            setzt, so wird die Differentialgleichung <xref ref="ch24-eq-1"/>
+            <!-- Original: (I) -->
+            <md>
+                <mrow xml:id="ch24-eq-I">\frac{\partial^2 V}{\partial r^2} + \frac{\partial V}{r \partial r} + \frac{\partial^2 V}{rr \partial \varphi^2} + \frac{\partial^2 V}{\partial z^2} = 0, \tag{I}</mrow>
+            </md>
+            die Grenzgleichung von <m>\varphi</m> unabhängig, nämlich
+            <md>
+                <mrow>(r + a)^2 + z^2 = c^2</mrow>
+            </md>
+            und
+            <md>
+                <mrow>(r - a)^2 + z^2 = c^2,</mrow>
+            </md>
+            also in der <m>(r, z)</m>-Ebene die Grenze durch zwei mit dem Radius <m>c</m> um die Punkte <m>(-a, 0)</m> und <m>(a, 0)</m> beschriebenen Kreise gebildet.
+        </p>
+        <p>
+            Ich führe nun statt <m>r</m> und <m>z</m> zwei neue Veränderliche <m>\varrho</m> und <m>\psi</m> ein, indem ich für <m>r + zi</m> eine Function einer complexen Grösse <m>\varrho e^{\psi i}</m> setze,
+            <md>
+                <mrow>r + zi = f(\varrho e^{\psi i}),</mrow>
+            </md>
+            und die Grösse <m>\varrho e^{\psi i}</m> als Function von <m>r + zi</m> so bestimme, dass ihr Modul <m>\varrho</m> in jedem der beiden Grenzkreise einen constanten Werth erhält und sie ausserhalb der beiden Kreise allenthalben stetig und endlich bleibt.
+        </p>
+        <p>
+            Diesen Bedingungen wird genügt, wenn man
+            <md>
+                <mrow>r + zi = \frac{\beta + \gamma \varrho e^{\psi i}}{1 + \varrho e^{\psi i}}</mrow>
+            </md>
+            und
+            <md>
+                <mrow>\beta = -\gamma = \sqrt{aa - cc}</mrow>
+            </md>
+            setzt; denn es wird dann<fn xml:id="ch24-corrected-1">The original prints <m>\varrho \varepsilon^{\psi i}</m> in the denominator, an apparent misprint for <m>\varrho e^{\psi i}</m>. The display adds <m>a</m> to <m>r + zi = \frac{\beta + \gamma \varrho e^{\psi i}}{1 + \varrho e^{\psi i}}</m>, so its denominator must stay <m>1 + \varrho e^{\psi i}</m>; <m>\varepsilon</m> is not defined anywhere.</fn>
+            <md>
+                <mrow>a + r + zi = \frac{(a + \beta) + (a + \gamma) \varrho e^{\psi i}}{1 + \varrho e^{\psi i}}</mrow>
+            </md>
+            <md>
+                <mrow>(a + r + zi)(a + r - zi) = \frac{\dfrac{a + \beta}{(a + \gamma) \varrho} + e^{\psi i}}{1 + \varrho e^{\psi i}}\; \frac{\dfrac{a + \beta}{(a + \gamma) \varrho} + e^{-\psi i}}{1 + \varrho e^{-\psi i}} (a + \gamma)^2 \varrho^2.</mrow>
+            </md>
+            Diese Grösse wird von <m>\psi</m> unabhängig, wenn
+            <md>
+                <mrow>\frac{a + \beta}{(a + \gamma) \varrho} = \varrho,</mrow>
+            </md>
+            und zwar
+            <md>
+                <mrow>= (a + \gamma)^2 \varrho^2 = (a + \beta)(a + \gamma).</mrow>
+            </md>
+            Ebenso wird die Grösse
+            <md>
+                <mrow>(-a + r + zi)(-a + r - zi)</mrow>
+            </md>
+            <!-- page 434 (PDF 450) -->
+            von <m>\psi</m> unabhängig und zwar
+            <md>
+                <mrow>= (-a + \beta)(-a + \gamma),</mrow>
+            </md>
+            wenn
+            <md>
+                <mrow>\varrho \varrho = \frac{-a + \beta}{-a + \gamma}.</mrow>
+            </md>
+            Es entsprechen also den Werthen
+            <md>
+                <mrow>\varrho \varrho = \frac{a + \beta}{a + \gamma}, \quad \varrho \varrho = \frac{-a + \beta}{-a + \gamma}</mrow>
+            </md>
+            zwei um die Punkte <m>(-a, 0)</m>, <m>(a, 0)</m> mit den Radien
+            <md>
+                <mrow>\sqrt{(a + \beta)(a + \gamma)}, \quad \sqrt{(-a + \beta)(-a + \gamma)}</mrow>
+            </md>
+            beschriebene Kreise. Sollen beide Radien <m>= c</m> werden, so muss
+            <md>
+                <mrow>(a + \beta)(a + \gamma) - (-a + \beta)(-a + \gamma) = 2a(\beta + \gamma) = 0,</mrow>
+            </md>
+            also <m>\gamma = -\beta</m>, <m>aa - \beta\beta = cc</m>, also <m>\beta = \sqrt{aa - cc}</m> sein.
+        </p>
+    </section>
+
+    <!-- Original: 2. -->
+    <section xml:id="ch24-section-2">
+        <title/>
+        <p>
+            Die Umformung der Differentialgleichung <xref ref="ch24-eq-1"/> kann dadurch erleichtert werden, dass man <m>V = r^{\mu} U</m> setzt, wodurch
+            <!-- A speck after the second line (and one before the last \partial U) on PDF 450; read as dust. -->
+            <md>
+                <mrow>\frac{\partial^2 V}{\partial r^2} + \frac{\partial V}{r \partial r} \amp = r^{\mu} \frac{\partial^2 U}{\partial r^2} + 2\mu r^{\mu - 1} \frac{\partial U}{\partial r} + \mu(\mu - 1) r^{\mu - 2} U</mrow>
+                <mrow>\amp \qquad + r^{\mu - 1} \frac{\partial U}{\partial r} + \mu r^{\mu - 2} U</mrow>
+                <mrow>\amp = r^{\mu} \frac{\partial^2 U}{\partial r^2} + (2\mu + 1) r^{\mu - 1} \frac{\partial U}{\partial r} + \mu\mu r^{\mu - 2} U,</mrow>
+            </md>
+            und <m>\mu</m> so annimmt, dass das zweite Glied wegfällt, also <m>\mu = -\frac{1}{2}</m>. Die Differentialgleichung <xref ref="ch24-eq-I" text="custom">(I)</xref> wird dann
+            <md>
+                <mrow>rr\left(\frac{\partial^2 U}{\partial r^2} + \frac{\partial^2 U}{\partial z^2}\right) + \frac{\partial^2 U}{\partial \varphi^2} + \frac{1}{4} U = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Bezeichnet man nun der Kürze wegen die complexen Grössen <m>r + zi</m> durch <m>y</m> und <m>\varrho e^{\psi i}</m> durch <m>\eta</m> und die conjugirten Grössen durch <m>y'</m> und <m>\eta'</m>, so erhält man
+            <md>
+                <mrow>r = \frac{y + y'}{2}, \quad zi = \frac{y - y'}{2},</mrow>
+                <mrow>\frac{\partial U}{\partial y} = \frac{1}{2}\left(\frac{\partial U}{\partial r} - \frac{\partial U}{\partial z}\, i\right), \quad \frac{\partial^2 U}{\partial y\, \partial y'} = \frac{1}{4}\left(\frac{\partial^2 U}{\partial r^2} + \frac{\partial^2 U}{\partial z^2}\right),</mrow>
+            </md>
+            folglich
+            <md>
+                <mrow>rr\left(\frac{\partial^2 U}{\partial r^2} + \frac{\partial^2 U}{\partial z^2}\right) = (y + y')^2 \frac{\partial^2 U}{\partial y\, \partial y'};</mrow>
+            </md>
+            ferner
+            <md>
+                <mrow>y = \beta \frac{1 - \eta}{1 + \eta}, \quad y' = \beta \frac{1 - \eta'}{1 + \eta'}, \quad y + y' = 2\beta \frac{1 - \eta\eta'}{(1 + \eta)(1 + \eta')},</mrow>
+                <mrow>y = \beta\left(-1 + \frac{2}{1 + \eta}\right), \quad dy = -2\beta \frac{d\eta}{(1 + \eta)^2}, \quad dy' = -2\beta \frac{d\eta'}{(1 + \eta')^2},</mrow>
+            </md>
+            <!-- page 435 (PDF 451) -->
+            <md>
+                <mrow>(y + y')^2 \frac{\partial^2 U}{\partial y\, \partial y'} = (1 - \eta\eta')^2 \frac{\partial^2 U}{\partial \eta\, \partial \eta'} = \frac{(1 - \eta\eta')^2}{\eta\eta'} \frac{\partial^2 U}{\partial \log \eta\, \partial \log \eta'},</mrow>
+            </md>
+            oder (da <m>\eta\eta' = \varrho^2</m>, <m>\log \eta = \log \varrho + \psi i</m>, <m>\log \eta' = \log \varrho - \psi i</m>)
+            <md>
+                <mrow>= \frac{(1 - \varrho^2)^2}{\varrho^2} \frac{1}{4}\left(\frac{\partial^2 U}{\partial \log \varrho^2} + \frac{\partial^2 U}{\partial \psi^2}\right).</mrow>
+            </md>
+            Die partielle Differentialgleichung wird also
+            <md>
+                <mrow>\left(\frac{\varrho - \dfrac{1}{\varrho}}{2}\right)^2 \left(\frac{\partial^2 U}{\partial \log \varrho^2} + \frac{\partial^2 U}{\partial \psi^2}\right) + \frac{\partial^2 U}{\partial \varphi^2} + \frac{1}{4} U = 0.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: 3. -->
+    <section xml:id="ch24-section-3">
+        <title/>
+        <p>
+            Es ist jetzt leicht, <m>U</m> in eine Reihe von particularen Integralen dieser Differentialgleichung zu entwickeln, welche gleichzeitig für alle Werthe von <m>\varphi</m> und <m>\psi</m> convergirt oder divergirt. Zu dem Ende hat man nur diesen particularen Integralen die Form zu geben
+            <!-- Original: "cos" set over "sin" before each of m psi and n phi. -->
+            <md>
+                <mrow>\genfrac{}{}{0pt}{1}{\cos}{\sin} m\psi \genfrac{}{}{0pt}{1}{\cos}{\sin} n\varphi,</mrow>
+            </md>
+            multiplicirt in eine Function <m>P</m> von <m>\varrho</m>, welche der Differentialgleichung
+            <!-- Original: (II) -->
+            <md>
+                <mrow xml:id="ch24-eq-II">\left(\frac{\varrho - \dfrac{1}{\varrho}}{2}\right)^2 \left(\frac{d^2 P}{d \log \varrho^2} - mmP\right) - \left(nn - \frac{1}{4}\right) P = 0 \tag{II}</mrow>
+            </md>
+            genügt. Die Bestimmung der willkürlichen Constanten ergiebt sich dann durch die Fourier'sche Reihe.
+        </p>
+        <p>
+            Setzt man
+            <md>
+                <mrow>\frac{\varrho - \dfrac{1}{\varrho}}{2} = t,</mrow>
+            </md>
+            so wird
+            <!-- A speck after "d^2 P" in the second display, PDF 451; read as dust. -->
+            <md>
+                <mrow>\frac{dP}{d \log \varrho} = \frac{dP}{dt} \frac{\varrho + \dfrac{1}{\varrho}}{2},</mrow>
+            </md>
+            <md>
+                <mrow>\frac{d^2 P}{d \log \varrho^2} = \left(\frac{\varrho + \dfrac{1}{\varrho}}{2}\right)^2 \frac{d^2 P}{dt^2} + \frac{\varrho - \dfrac{1}{\varrho}}{2} \frac{dP}{dt} = (tt + 1) \frac{d^2 P}{dt^2} + t \frac{dP}{dt},</mrow>
+            </md>
+            und die Differentialgleichung <xref ref="ch24-eq-II" text="custom">(II)</xref> geht über in
+            <md>
+                <mrow>tt(tt + 1) \frac{d^2 P}{dt^2} + t^3 \frac{dP}{dt} - \left(mm\, tt + nn - \frac{1}{4}\right) P = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Diese Differentialgleichung enthält nur Glieder von zwei verschiedenen Dimensionen in Bezug auf <m>t</m> und lässt sich folglich nach dem seit Euler bekannten Verfahren durch hypergeometrische Reihen integriren. Die Lösung lässt sich auf sehr mannigfaltige Art durch andere hypergeometrische Reihen ausdrücken, nämlich durch solche,
+            <!-- page 436 (PDF 452) -->
+            deren viertes Element den Werth oder den reciproken Werth folgender neun Grössen hat,
+            <md>
+                <mrow>-\left(\frac{\varrho + \dfrac{1}{\varrho}}{2}\right)^2, \quad \left(\frac{\varrho + \dfrac{1}{\varrho}}{2}\right)^2, \quad \left(\frac{1 - \varrho\varrho}{1 + \varrho\varrho}\right)^2; \quad \varrho\varrho, \quad 1 - \varrho\varrho, \quad 1 - \frac{1}{\varrho\varrho};</mrow>
+                <mrow>\left(\frac{1 - \varrho}{1 + \varrho}\right)^2, \quad -\frac{(1 - \varrho)^2}{4\varrho}, \quad \frac{(1 + \varrho)^2}{4\varrho},</mrow>
+            </md>
+            und zwar giebt es nach jeder dieser achtzehn Grössen vier verschiedene Entwicklungen, welche der Differentialgleichung genügen, von denen indess je zwei dieselbe particulare Lösung darstellen. Im Allgemeinen wird man nach der kleinsten dieser Grössen entwickeln. Entwickelt man nach einer solchen, welche für <m>\varrho = 1</m> verschwindet, so zeigt sich, dass von den beiden particularen Lösungen die eine für <m>\varrho = 1</m> unendlich wird. Da <m>V</m> endlich bleiben soll, so muss in dem Werth von <m>P</m> der Coefficient dieser particularen Lösung verschwinden und <m>P</m> der für <m>\varrho = 1</m> endlich bleibenden proportional sein. Von den verschiedenen Ausdrücken derselben will ich Einen anzuführen mich begnügen und durch <m>P^{n, m}</m> bezeichnen, nämlich
+            <md>
+                <mrow>P^{n, m} = (1 - \varrho\varrho)^{n + \frac{1}{2}} \varrho^{\pm m} F\left(n \pm m + \tfrac{1}{2},\ n + \tfrac{1}{2},\ 2n + 1,\ 1 - \varrho\varrho\right).</mrow>
+            </md>
+            Da sich in den Werthen der <m>P^{n, m}</m> die ersten drei Elemente der hypergeometrischen Reihen nur durch ganze Zahlen unterscheiden, so lassen sich alle <m>P^{n, m}</m> linear in zwei derselben <m>P^{0, 0}</m>, <m>P^{0, 1}</m> ausdrücken (<pubtitle>Comm. Gott. rec.</pubtitle> Vol. II<!-- Original: footnote *) --><fn xml:id="ch24-fn-1"><pubtitle>Gauss' Werke</pubtitle> Bd. III. S. 131. W.<!-- Original: the editor's initial "W." is set flush right on the line. --></fn>,)<!-- As printed: "II*),)", the comma and closing bracket after the footnote mark. --> welche ganze elliptische Integrale erster und zweiter Gattung sind<!-- Original: footnote **) --><fn xml:id="ch24-fn-2">Sämmtliche <m>P^{n, m}</m> lassen sich durch ganze elliptische Integrale im weitern Sinne ausdrücken.</fn> und vielleicht am bequemsten nach dem Princip des arithmetisch-geometrischen Mittels, d. h. durch wiederholte Transformationen zweiter Ordnung, gefunden werden.
+        </p>
+    </section>
 </chapter>
