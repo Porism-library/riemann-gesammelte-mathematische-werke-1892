@@ -2,7 +2,1454 @@
 <!-- Original: XII. Ueber die Darstellbarkeit einer Function durch eine trigonometrische Reihe -->
 <chapter xml:id="ch12" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Ueber die Darstellbarkeit einer Function durch eine trigonometrische Reihe</title>
-    <p>
-        Not yet transcribed (printed pages 227-271).
-    </p>
+    <!-- page 227 (PDF 243) -->
+    <!-- No byline: Riemann's own paper, in his collected works. -->
+    <!-- The articles 1-13 are numbered straight through the three unnumbered part headings. The parts are sections (12.1-12.3); each article is a paragraphs titled with its printed number, since subsections are not numbered in this book. -->
+    <introduction>
+        <p>
+            (Aus dem dreizehnten Bande der <pubtitle>Abhandlungen der Königlichen Gesellschaft der Wissenschaften zu Göttingen</pubtitle>.)<!-- Original: footnote *) --><fn>Diese Abhandlung ist im Jahre 1854 von dem Verfasser behufs seiner Habilitation an der Universität zu Göttingen der philosophischen Facultät eingereicht. Wiewohl der Verfasser ihre Veröffentlichung, wie es scheint, nicht beabsichtigt hat, so wird doch die hiermit erfolgende Herausgabe derselben in gänzlich ungeänderter Form sowohl durch das hohe Interesse des Gegenstandes an sich als durch die in ihr niedergelegte Behandlungsweise der wichtigsten Principien der Infinitesimal-Analysis wohl hinlänglich gerechtfertigt erscheinen. Braunschweig, im Juli 1867. R. Dedekind.</fn>
+        </p>
+        <p>
+            Der folgende Aufsatz über die trigonometrischen Reihen besteht aus zwei wesentlich verschiedenen Theilen. Der erste Theil enthält eine Geschichte der Untersuchungen und Ansichten über die willkürlichen (graphisch gegebenen) Functionen und ihre Darstellbarkeit durch trigonometrische Reihen. Bei ihrer Zusammenstellung war es mir vergönnt, einige Winke des berühmten Mathematikers zu benutzen, welchem man die erste gründliche Arbeit über diesen Gegenstand verdankt. Im zweiten Theile liefere ich über die Darstellbarkeit einer Function durch eine trigonometrische Reihe eine Untersuchung, welche auch die bis jetzt noch unerledigten Fälle umfasst. Es war nöthig, ihr einen kurzen Aufsatz über den Begriff eines bestimmten Integrales und den Umfang seiner Gültigkeit voraufzuschicken.
+        </p>
+    </introduction>
+
+    <!-- Original: unnumbered heading (bold) -->
+    <section xml:id="ch12-geschichte">
+        <title>Geschichte der Frage über die Darstellbarkeit einer willkürlich gegebenen Function durch eine trigonometrische Reihe</title>
+
+        <!-- Original: 1. -->
+        <paragraphs xml:id="ch12-art-1">
+            <title>1.</title>
+            <p>
+                Die von Fourier so genannten <term>trigonometrischen Reihen</term>, d. h. die Reihen von der Form
+                <md>
+                    <mrow>\amp a_1 \sin x + a_2 \sin 2x + a_3 \sin 3x + \cdots</mrow>
+                    <mrow>+ \tfrac{1}{2} b_0 + b_1 \cos x + b_2 \cos 2x + \amp b_3 \cos 3x + \cdots</mrow>
+                </md>
+                <!-- page 228 (PDF 244) -->
+                spielen in demjenigen Theile der Mathematik, wo ganz willkürliche Functionen vorkommen, eine bedeutende Rolle; ja, es lässt sich mit Grund behaupten, dass die wesentlichsten Fortschritte in diesem für die Physik so wichtigen Theile der Mathematik von der klareren Einsicht in die Natur dieser Reihen abhängig gewesen sind. Schon gleich bei den ersten mathematischen Untersuchungen, die auf die Betrachtung willkürlicher Functionen führten, kam die Frage zur Sprache, ob sich eine solche ganz willkürliche Function durch eine Reihe von obiger Form ausdrücken lasse.
+            </p>
+            <p>
+                Es geschah dies in der Mitte des vorigen Jahrhunderts bei Gelegenheit der Untersuchungen über die schwingenden Saiten, mit welchen sich damals die berühmtesten Mathematiker beschäftigten. Ihre Ansichten über unsern Gegenstand lassen sich nicht wohl darstellen, ohne auf dieses Problem einzugehen.
+            </p>
+            <p>
+                Unter gewissen Voraussetzungen, die in der Wirklichkeit näherungsweise zutreffen, wird bekanntlich die Form einer gespannten in einer Ebene schwingenden Saite, wenn <m>x</m> die Entfernung eines unbestimmten ihrer Punkte von ihrem Anfangspunkte, <m>y</m> seine Entfernung aus der Ruhelage zur Zeit <m>t</m> bedeutet, durch die partielle Differentialgleichung
+                <md>
+                    <mrow>\frac{\partial^2 y}{\partial t^2} = \alpha\alpha \frac{\partial^2 y}{\partial x^2}</mrow>
+                </md>
+                bestimmt, wo <m>\alpha</m> von <m>t</m> und bei einer überall gleich dicken Saite von <m>x</m> unabhängig ist.
+            </p>
+            <p>
+                Der erste, welcher eine allgemeine Lösung dieser Differentialgleichung gab, war d'Alembert.
+            </p>
+            <p>
+                Er zeigte<!-- Original: footnote *) --><fn><pubtitle>Mémoires de l'académie de Berlin</pubtitle>. 1747. pag. 214.</fn>, dass jede Function von <m>x</m> und <m>t</m>, welche für <m>y</m> gesetzt, die Gleichung zu einer identischen macht, in der Form
+                <md>
+                    <mrow>f(x + \alpha t) + \varphi(x - \alpha t)</mrow>
+                </md>
+                enthalten sein müsse, wie sich dies durch Einführung der unabhängig veränderlichen Grössen <m>x + \alpha t</m>, <m>x - \alpha t</m> anstatt <m>x</m>, <m>t</m> ergiebt, wodurch
+                <md>
+                    <mrow>\frac{\partial^2 y}{\partial x^2} - \frac{1}{\alpha\alpha}\frac{\partial^2 y}{\partial t^2} \quad\text{in}\quad 4\,\frac{\partial \dfrac{\partial y}{\partial (x + \alpha t)}}{\partial (x - \alpha t)}</mrow>
+                </md>
+                übergeht.
+            </p>
+            <p>
+                Ausser dieser partiellen Differentialgleichung, welche sich aus den allgemeinen Bewegungsgesetzen ergiebt, muss nun <m>y</m> noch die Bedingung erfüllen, in den Befestigungspunkten der Saite stets <m>= 0</m> zu sein; man hat also, wenn in dem einen dieser Punkte <m>x = 0</m>, in dem andern <m>x = l</m> ist,
+                <!-- page 229 (PDF 245) -->
+                <md>
+                    <mrow>f(\alpha t) = -\varphi(-\alpha t), \quad f(l + \alpha t) = -\varphi(l - \alpha t)</mrow>
+                </md>
+                und folglich
+                <md>
+                    <mrow>f(z) = -\varphi(-z) = -\varphi(l - (l + z)) = f(2l + z),</mrow>
+                    <mrow>y = f(\alpha t + x) - f(\alpha t - x).</mrow>
+                </md>
+            </p>
+            <p>
+                Nachdem d'Alembert dies für die allgemeine Lösung des Problems geleistet hatte, beschäftigt er sich in einer Fortsetzung<!-- Original: footnote *) --><fn>Ibid. pag. 220.</fn> seiner Abhandlung mit der Gleichung <m>f(z) = f(2l + z)</m>; d. h. er sucht analytische Ausdrücke, welche unverändert bleiben, wenn <m>z</m> um <m>2l</m> wächst.
+            </p>
+            <p>
+                Es war ein wesentliches Verdienst Euler's, der im folgenden Jahrgange der <pubtitle>Berliner Abhandlungen</pubtitle><!-- Original: footnote **) --><fn><pubtitle>Mémoires de l'académie de Berlin</pubtitle>. 1748. pag. 69.</fn> eine neue Darstellung dieser d'Alembert'schen Arbeiten gab, dass er das Wesen der Bedingungen, welchen die Function <m>f(z)</m> genügen muss, richtiger erkannte. Er bemerkte, dass der Natur des Problems nach die Bewegung der Saite vollständig bestimmt sei, wenn für irgend einen Zeitpunkt die Form der Saite und die Geschwindigkeit jedes Punktes <m>\left(\text{also } y \text{ und } \frac{\partial y}{\partial t}\right)</m> gegeben seien, und zeigte, dass sich, wenn man diese beiden Functionen sich durch willkürlich gezogene Curven bestimmt denkt, daraus stets durch eine einfache geometrische Construction die d'Alembert'sche Function <m>f(z)</m> finden lässt. In der That, nimmt man an, dass für
+                <md>
+                    <mrow>t = 0,\ y = g(x) \text{ und } \frac{\partial y}{\partial t} = h(x)</mrow>
+                </md>
+                sei, so erhält man für die Werthe von <m>x</m> zwischen 0 und <m>l</m>
+                <md>
+                    <mrow>f(x) - f(-x) = g(x), \quad f(x) + f(-x) = \frac{1}{\alpha}\int h(x)\, dx</mrow>
+                </md>
+                und folglich die Function <m>f(z)</m> zwischen <m>-l</m> und <m>l</m>; hieraus aber ergiebt sich ihr Werth für jeden andern Werth von <m>z</m> vermittelst der Gleichung
+                <md>
+                    <mrow>f(z) = f(2l + z).</mrow>
+                </md>
+                Dies ist in abstracten, aber jetzt allgemein geläufigen Begriffen dargestellt, die Euler'sche Bestimmung der Function <m>f(z)</m>.
+            </p>
+            <p>
+                Gegen diese Ausdehnung seiner Methode durch Euler verwahrte sich indess d'Alembert sofort<!-- Original: footnote ***) --><fn><pubtitle>Mémoires de l'académie de Berlin</pubtitle>. 1750. pag. 358. En effet on ne peut ce me semble exprimer <m>y</m> analytiquement d'une manière plus générale, qu'en la supposant une fonction de <m>t</m> et de <m>x</m>. Mais dans cette supposition on ne trouve la solution du problème que pour les cas où les différentes figures de la corde vibrante peuvent être renfermées dans une seule et même équation.</fn>, weil seine Methode nothwendig voraussetze, dass <m>y</m> sich in <m>t</m> und <m>x</m> analytisch ausdrücken lasse.
+            </p>
+            <!-- page 230 (PDF 246) -->
+            <p>
+                Ehe eine Antwort Euler's hierauf erfolgte, erschien eine dritte von diesen beiden ganz verschiedene Behandlung dieses Gegenstandes von Daniel Bernoulli<!-- Original: footnote *) --><fn><pubtitle>Mémoires de l'académie de Berlin</pubtitle>. 1753. p. 147.</fn>. Schon vor d'Alembert hatte Taylor<!-- Original: footnote **) --><fn>Taylor <pubtitle>de methodo incrementorum</pubtitle>.</fn> gesehen, dass <m>\frac{\partial^2 y}{\partial t^2} = \alpha\alpha\frac{\partial^2 y}{\partial x^2}</m> und zugleich <m>y</m> für <m>x = 0</m> und für <m>x = l</m> stets gleich 0 sei, wenn man <m>y = \sin\frac{n\pi x}{l}\cos\frac{n\pi\alpha t}{l}</m> und hierin für <m>n</m> eine ganze Zahl setze. Er erklärte hieraus die physikalische Thatsache, dass eine Saite ausser ihrem Grundtone auch den Grundton einer <m>\frac{1}{2}</m>, <m>\frac{1}{3}</m>, <m>\frac{1}{4}</m>, <m>\ldots</m> so langen (übrigens ebenso beschaffenen) Saite geben könne, und hielt seine particuläre Lösung für allgemein, d. h. er glaubte, die Schwingung der Saite würde stets, wenn die ganze Zahl <m>n</m> der Höhe des Tons gemäss bestimmt würde, wenigstens sehr nahe durch die Gleichung ausgedrückt. Die Beobachtung, dass eine Saite ihre verschiedenen Töne gleichzeitig geben könne, führte nun Bernoulli zu der Bemerkung, dass die Saite (der Theorie nach) auch der Gleichung
+                <md>
+                    <mrow>y = \Sigma a_n \sin\frac{n\pi x}{l}\cos\frac{n\pi\alpha}{l}(t - \beta_n)</mrow>
+                </md>
+                gemäss schwingen könne, und weil sich aus dieser Gleichung alle beobachteten Modificationen der Erscheinung erklären liessen, so hielt er sie für die allgemeinste<!-- Original: footnote ***) --><fn>l. c. p. 157. art. XIII.</fn>. Um diese Ansicht zu stützen, untersuchte er die Schwingungen eines masselosen gespannten Fadens, der in einzelnen Punkten mit endlichen Massen beschwert ist, und zeigte, dass die Schwingungen desselben stets in eine der Zahl der Punkte gleiche Anzahl von solchen Schwingungen zerlegt werden kann, deren jede für alle Massen gleich lange dauert.
+            </p>
+            <p>
+                Diese Arbeiten Bernoulli's veranlassten einen neuen Aufsatz Euler's, welcher unmittelbar nach ihnen unter den Abhandlungen der Berliner Akademie abgedruckt ist<!-- Original: footnote † --><fn><pubtitle>Mémoires de l'académie de Berlin</pubtitle>. 1753. p. 196.</fn>. Er hält darin d'Alembert gegenüber fest<!-- Original: footnote †† --><fn>l. c. p. 214.</fn>, dass die Function <m>f(z)</m> eine zwischen den Grenzen <m>-l</m> und <m>l</m> ganz willkürliche sein könne, und bemerkt<!-- Original: footnote ††† --><fn>l. c. art. III<ndash/>X.</fn>, dass Bernoulli's Lösung (welche er schon früher als eine besondere aufgestellt hatte) dann allgemein sei und zwar nur dann allgemein sei, wenn die Reihe
+                <md>
+                    <mrow>\amp a_1 \sin\frac{x\pi}{l} + a_2 \sin\frac{2x\pi}{l} + \cdots</mrow>
+                    <mrow>+ \tfrac{1}{2} b_0 + b_1 \cos\frac{x\pi}{l} + \amp b_2 \cos\frac{2x\pi}{l} + \cdots</mrow>
+                </md>
+                <!-- page 231 (PDF 247) -->
+                für die Abscisse <m>x</m> die Ordinate einer zwischen den Abscissen 0 und <m>l</m> ganz willkürlichen Curve darstellen könne. Nun wurde es damals von Niemand bezweifelt, dass alle Umformungen, welche man mit einem analytischen Ausdrucke <mdash/> er sei endlich oder unendlich <mdash/> vornehmen könne, für jedwede Werthe der unbestimmten Grössen gültig seien oder doch nur in ganz speciellen Fällen unanwendbar würden. Es schien daher unmöglich, eine algebraische Curve oder überhaupt eine analytisch gegebene nicht periodische Curve durch obigen Ausdruck darzustellen, und Euler glaubte daher, die Frage gegen Bernoulli entscheiden zu müssen.
+            </p>
+            <p>
+                Der Streit zwischen Euler und d'Alembert war indess noch immer unerledigt. Dies veranlasste einen jungen, damals noch wenig bekannten Mathematiker, Lagrange, die Lösung der Aufgabe auf einem ganz neuen Wege zu versuchen, auf welchem er zu Euler's Resultaten gelangte. Er unternahm es<!-- Original: footnote *) --><fn><pubtitle>Miscellanea Taurinensia</pubtitle>. Tom. I. <articletitle>Recherches sur la nature et la propagation du son</articletitle>.</fn>, die Schwingungen eines masselosen Fadens zu bestimmen, welcher mit einer endlichen unbestimmten Anzahl gleich grosser Massen in gleich grossen Abständen beschwert ist, und untersuchte dann, wie sich diese Schwingungen ändern, wenn die Anzahl der Massen in's Unendliche wächst. Mit welcher Gewandtheit, mit welchem Aufwande analytischer Kunstgriffe er aber auch den ersten Theil dieser Untersuchung durchführte, so liess der Uebergang vom Endlichen zum Unendlichen doch viel zu wünschen übrig, so dass d'Alembert in einer Schrift, welche er an die Spitze seiner <pubtitle>opuscules mathématiques</pubtitle> stellte, fortfahren konnte, <em>seiner</em> Lösung den Ruhm der grössten Allgemeinheit zu vindiciren. Die Ansichten der damaligen berühmten Mathematiker waren und blieben daher in dieser Sache getheilt; denn auch in spätern Arbeiten behielt jeder im Wesentlichen seinen Standpunkt bei.
+            </p>
+            <!-- "seiner" before "Lösung" is printed spaced (Sperrsatz), for stress: em, by the conventions. -->
+            <p>
+                Um also schliesslich ihre bei Gelegenheit dieses Problems entwickelten Ansichten über die willkürlichen Functionen und über die Darstellbarkeit derselben durch eine trigonometrische Reihe zusammenzustellen, so hatte Euler zuerst diese Functionen in die Analysis eingeführt und, auf geometrische Anschauung gestützt, die Infinitesimalrechnung auf sie angewandt. Lagrange<!-- Original: footnote **) --><fn><pubtitle>Miscellanea Taurinensia</pubtitle>. Tom. II. Pars math. pag. 18.</fn> hielt Euler's Resultate (seine geometrische Construction des Schwingungsverlaufs) für richtig; aber ihm genügte die Euler'sche geometrische Behandlung dieser
+                <!-- page 232 (PDF 248) -->
+                Functionen nicht. D'Alembert<!-- Original: footnote *) --><fn><pubtitle>Opuscules mathématiques</pubtitle> p. d'Alembert. Tome premier. 1761. pag. 16. art. VII<ndash/>XX.</fn> dagegen ging auf die Euler'sche Auffassungsweise der Differentialgleichung ein und beschränkte sich, die Richtigkeit seiner Resultate anzufechten, weil man bei ganz willkürlichen Functionen nicht wissen könne, ob ihre Differentialquotienten stetig seien. Was die Bernoulli'sche Lösung betraf, so kamen alle drei darin überein, sie nicht für allgemein zu halten; aber während d'Alembert<!-- Original: footnote **) --><fn><pubtitle>Opuscules mathématiques</pubtitle>. Tome I. pag. 42. art. XXIV.</fn>, um Bernoulli's Lösung für minder allgemein, als die seinige, erklären zu können, behaupten musste, dass auch eine analytisch gegebene periodische Function sich nicht immer durch eine trigonometrische Reihe darstellen lasse, glaubte Lagrange<!-- Original: footnote ***) --><fn><pubtitle>Misc. Taur.</pubtitle> Tom. III. Pars math. pag. 221. art. XXV.</fn> diese Möglichkeit beweisen zu können.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 2. -->
+        <paragraphs xml:id="ch12-art-2">
+            <title>2.</title>
+            <p>
+                Fast fünfzig Jahre vergingen, ohne dass in der Frage über die analytische Darstellbarkeit willkürlicher Functionen ein wesentlicher Fortschritt gemacht wurde. Da warf eine Bemerkung Fourier's ein neues Licht auf diesen Gegenstand; eine neue Epoche in der Entwicklung dieses Theils der Mathematik begann, die sich bald auch äusserlich in grossartigen Erweiterungen der mathematischen Physik kund that. Fourier bemerkte, dass in der trigonometrischen Reihe
+                <md>
+                    <mrow>f(x) = \left\{\begin{array}{r} a_1 \sin x + a_2 \sin 2x + \cdots \\ + \tfrac{1}{2} b_0 + b_1 \cos x + b_2 \cos 2x + \cdots \end{array}\right.</mrow>
+                </md>
+                die Coefficienten sich durch die Formeln
+                <md>
+                    <mrow>a_n = \frac{1}{\pi}\int_{-\pi}^{\pi} f(x) \sin nx\, dx, \quad b_n = \frac{1}{\pi}\int_{-\pi}^{\pi} f(x) \cos nx\, dx</mrow>
+                </md>
+                bestimmen lassen. Er sah, dass diese Bestimmungsweise auch anwendbar bleibe, wenn die Function <m>f(x)</m> ganz willkürlich gegeben sei; er setzte für <m>f(x)</m> eine so genannte discontinuirliche Function (die Ordinate einer gebrochenen Linie für die Abscisse <m>x</m>) und erhielt so eine Reihe, welche in der That stets den Werth der Function gab.
+            </p>
+            <p>
+                Als Fourier in einer seiner ersten Arbeiten über die Wärme, welche er der französischen Akademie vorlegte<!-- Original: footnote † --><fn><pubtitle>Bulletin des sciences p. la soc. philomatique</pubtitle>. Tome I. p. 112.</fn>, (21. Dec. 1807) zuerst den Satz aussprach, dass eine ganz willkürlich (graphisch) gegebene Function sich durch eine trigonometrische Reihe ausdrücken lasse,
+                <!-- page 233 (PDF 249) -->
+                war diese Behauptung dem greisen Lagrange so unerwartet, dass er ihr auf das Entschiedenste entgegentrat. Es soll<!-- Original: footnote *) --><fn>Nach einer mündlichen Mittheilung des Herrn Professor Dirichlet.</fn> sich hierüber noch ein Schriftstück im Archiv der Pariser Akademie befinden. Dessenungeachtet verweist<!-- Original: footnote **) --><fn>Unter Andern in dem verbreiteten <pubtitle>Traité de mécanique</pubtitle> Nro. 323. p. 638.</fn> Poisson überall, wo er sich der trigonometrischen Reihen zur Darstellung willkürlicher Functionen bedient, auf eine Stelle in Lagrange's Arbeiten über die schwingenden Saiten, wo sich diese Darstellungsweise finden soll. Um diese Behauptung, die sich nur aus der bekannten Rivalität zwischen Fourier und Poisson erklären lässt<!-- Original: footnote ***) --><fn>Der Bericht im <pubtitle>bulletin des sciences</pubtitle> über die von Fourier der Akademie vorgelegte Abhandlung ist von Poisson.</fn>, zu widerlegen, sehen wir uns genöthigt, noch einmal auf die Abhandlung Lagrange's zurückzukommen; denn über jenen Vorgang in der Akademie findet sich nichts veröffentlicht.
+            </p>
+            <p>
+                Man findet in der That an der von Poisson citirten Stelle<!-- Original: footnote † --><fn><pubtitle>Misc. Taur.</pubtitle> Tom. III. Pars math. pag. 261.<!-- The point after "Misc" looks like a comma on the page: a worn point, read as a point. --></fn> die Formel:
+                <!-- The multiplication sign in this quotation is printed as a flattened cross (an old form of the sign); written \times. -->
+                <!-- The opening quotation mark stands at the start of the display on the page. -->
+                <lq/><md>
+                    <mrow>y = 2\int Y \sin X\pi\, dX \times \sin x\pi + 2\int Y \sin 2X\pi\, dX \times \sin 2x\pi</mrow>
+                    <mrow>+ 2\int Y \sin 3X\pi\, dX \times \sin 3x\pi + \text{etc.} + 2\int Y \sin nX\pi\, dX \times \sin nx\pi,</mrow>
+                </md>
+                de sorte que, lorsque <m>x = X</m>, on aura <m>y = Y</m>, <m>Y</m> étant l'ordonnée qui répond à l'abscisse <m>X</m>.<rq/>
+            </p>
+            <p>
+                Diese Formel sieht nun allerdings ganz so aus wie die Fourier'sche Reihe, so dass bei flüchtiger Ansicht eine Verwechselung leicht möglich ist; aber dieser Schein rührt bloss daher, weil Lagrange das Zeichen <m>\int dX</m> anwandte, wo er heute das Zeichen <m>\Sigma\Delta X</m> angewandt haben würde. Sie giebt die Lösung der Aufgabe, die endliche Sinusreihe
+                <md>
+                    <mrow>a_1 \sin x\pi + a_2 \sin 2x\pi + \cdots + a_n \sin nx\pi</mrow>
+                </md>
+                so zu bestimmen, dass sie für die Werthe
+                <md>
+                    <mrow>\frac{1}{n+1},\ \frac{2}{n+1},\ \ldots,\ \frac{n}{n+1}</mrow>
+                </md>
+                von <m>x</m>, welche Lagrange unbestimmt durch <m>X</m> bezeichnet, gegebene Werthe erhält. Hätte Lagrange in dieser Formel <m>n</m> unendlich gross werden lassen, so wäre er allerdings zu dem Fourier'schen Resultat gelangt. Wenn man aber seine Abhandlung durchliest, so sieht man, dass er weit davon entfernt ist zu glauben, eine ganz willkürliche Function lasse sich wirklich durch eine unendliche Sinusreihe darstellen. Er hatte vielmehr die ganze Arbeit gerade unternommen, weil er glaubte, diese willkürlichen Functionen liessen sich nicht durch eine
+                <!-- page 234 (PDF 250) -->
+                Formel ausdrücken, und von der trigonometrischen Reihe glaubte er, dass sie jede analytisch gegebene periodische Function darstellen könne. Freilich erscheint es uns jetzt kaum denkbar, dass Lagrange von seiner Summenformel nicht zur Fourier'schen Reihe gelangt sein sollte; aber dies erklärt sich daraus, dass durch den Streit zwischen Euler und d'Alembert sich bei ihm im Voraus eine bestimmte Ansicht über den einzuschlagenden Weg gebildet hatte. Er glaubte das Schwingungsproblem für eine unbestimmte endliche Anzahl von Massen erst vollständig absolviren zu müssen, bevor er seine Grenzbetrachtungen anwandte. Diese erfordern eine ziemlich ausgedehnte Untersuchung<!-- Original: footnote *) --><fn><pubtitle>Misc. Taur.</pubtitle> Tom. III. Pars math. S. 251.</fn>, welche unnöthig war, wenn er die Fourier'sche Reihe kannte.
+            </p>
+            <p>
+                Durch Fourier war nun zwar die Natur der trigonometrischen Reihen vollkommen richtig erkannt<!-- Original: footnote **) --><fn><pubtitle>Bulletin d. sc.</pubtitle> Tom. I. p. 115. Les coefficients <m>a</m>, <m>a'</m>, <m>a''</m>, <m>\ldots</m>, étant ainsi déterminés etc.</fn>; sie wurden seitdem in der mathematischen Physik zur Darstellung willkürlicher Functionen vielfach angewandt, und in jedem einzelnen Falle überzeugte man sich leicht, dass die Fourier'sche Reihe wirklich gegen den Werth der Function convergire; aber es dauerte lange, ehe dieser wichtige Satz allgemein bewiesen wurde.
+            </p>
+            <p>
+                Der Beweis, welchen Cauchy in einer der Pariser Akademie am 27. Febr. 1826 vorgelesenen Abhandlung gab<!-- Original: footnote ***) --><fn><pubtitle>Mémoires de l'ac. d. sc. de Paris</pubtitle>. Tom. VI. p. 603.</fn>, ist unzureichend, wie Dirichlet gezeigt hat<!-- Original: footnote † --><fn><pubtitle>Crelle Journal für die Mathematik</pubtitle>. Bd. IV. p. 157 &amp; 158.</fn>. Cauchy setzt voraus, dass, wenn man in der willkürlich gegebenen periodischen Function <m>f(x)</m> für <m>x</m> ein complexes Argument <m>x + yi</m> setzt, diese Function für jeden Werth von <m>y</m> endlich sei. Dies findet aber <em>nur</em> Statt, wenn die Function gleich einer constanten Grösse ist. Man sieht indess leicht, dass diese Voraussetzung für die ferneren Schlüsse nicht nothwendig ist. Es reicht hin, wenn eine Function <m>\varphi(x + yi)</m> vorhanden ist, welche für alle positiven Werthe von <m>y</m> endlich ist und deren reeller Theil für <m>y = 0</m> der gegebenen periodischen Function <m>f(x)</m> gleich wird. Will man diesen Satz, der in der That richtig ist<!-- Original: footnote †† --><fn>Der Beweis findet sich in der <xref ref="ch1" text="custom">Inauguraldissertation</xref> des Verfassers.</fn>, voraussetzen, so führt allerdings der von Cauchy eingeschlagene Weg zum Ziele, wie umgekehrt dieser Satz sich aus der Fourier'schen Reihe ableiten lässt.
+            </p>
+        </paragraphs>
+
+        <!-- page 235 (PDF 251) -->
+        <!-- Original: 3. -->
+        <paragraphs xml:id="ch12-art-3">
+            <title>3.</title>
+            <p>
+                Erst im Januar 1829 erschien im Journal von Crelle<!-- Original: footnote *) --><fn>Bd. IV. pag. 157.</fn> eine Abhandlung von Dirichlet, worin für Functionen, die durchgehends eine Integration zulassen und nicht unendlich viele Maxima und Minima haben, die Frage ihrer Darstellbarkeit durch trigonometrische Reihen in aller Strenge entschieden wurde.
+            </p>
+            <p>
+                Die Erkenntniss des zur Lösung dieser Aufgabe einzuschlagenden Weges ergab sich ihm aus der Einsicht, dass die unendlichen Reihen in zwei wesentlich verschiedene Klassen zerfallen, je nachdem sie, wenn man sämmtliche Glieder positiv macht, convergent bleiben oder nicht. In den ersteren können die Glieder beliebig versetzt werden, der Werth der letzteren dagegen ist von der Ordnung der Glieder abhängig. In der That, bezeichnet man in einer Reihe zweiter Klasse die positiven Glieder der Reihe nach durch
+                <md>
+                    <mrow>a_1,\ a_2,\ a_3,\ \ldots,</mrow>
+                </md>
+                die negativen durch
+                <md>
+                    <mrow>-b_1,\ -b_2,\ -b_3,\ \ldots,</mrow>
+                </md>
+                so ist klar, dass sowohl <m>\Sigma a</m>, als <m>\Sigma b</m> unendlich sein müssen; denn wären beide endlich, so würde die Reihe auch nach Gleichmachung der Zeichen convergiren; wäre aber <em>eine</em> unendlich, so würde die Reihe divergiren. Offenbar kann nun die Reihe durch geeignete Anordnung der Glieder einen beliebig gegebenen Werth <m>C</m> erhalten. Denn nimmt man abwechselnd so lange positive Glieder der Reihe, bis ihr Werth grösser als <m>C</m> wird, und so lange negative, bis ihr Werth kleiner als <m>C</m> wird, so wird die Abweichung von <m>C</m> nie mehr betragen, als der Werth des dem letzten Zeichenwechsel voraufgehenden Gliedes. Da nun sowohl die Grössen <m>a</m>, als die Grössen <m>b</m> mit wachsendem Index zuletzt unendlich klein werden, so werden auch die Abweichungen von <m>C</m>, wenn man in der Reihe nur hinreichend weit fortgeht, beliebig klein werden, d. h. die Reihe wird gegen <m>C</m> convergiren.
+            </p>
+            <p>
+                Nur auf die Reihen erster Klasse sind die Gesetze endlicher Summen anwendbar; nur sie können wirklich als Inbegriff ihrer Glieder betrachtet werden, die Reihen der zweiten Klasse nicht; ein Umstand, welcher von den Mathematikern des vorigen Jahrhunderts übersehen wurde, hauptsächlich wohl aus dem Grunde, weil die Reihen, welche nach steigenden Potenzen einer veränderlichen Grösse fortschreiten, allgemein zu reden (d. h. einzelne Werthe dieser Grösse ausgenommen), zur ersten Klasse gehören.
+            </p>
+            <!-- page 236 (PDF 252) -->
+            <p>
+                Die Fourier'sche Reihe gehört nun offenbar nicht nothwendig zur ersten Klasse; ihre Convergenz konnte also gar nicht, wie Cauchy vergeblich<!-- Original: footnote *) --><fn>Dirichlet in <pubtitle>Crelle's Journal</pubtitle>. Bd. IV. pag. 158. Quoi qu'il en soit de cette première observation, <ellipsis/> à mesure que <m>n</m> croît.<!-- The page prints ", . . ." with a stray point before the dots. --></fn> versucht hatte, aus dem Gesetze, nach welchem die Glieder abnehmen, abgeleitet werden. Es musste vielmehr gezeigt werden, dass die endliche Reihe
+                <md>
+                    <mrow>\frac{1}{\pi}\int_{-\pi}^{\pi} f(\alpha) \sin\alpha\, d\alpha \sin x + \frac{1}{\pi}\int_{-\pi}^{\pi} f(\alpha) \sin 2\alpha\, d\alpha \sin 2x + \cdots</mrow>
+                    <mrow>+ \frac{1}{\pi}\int_{-\pi}^{\pi} f(\alpha) \sin n\alpha\, d\alpha \sin nx</mrow>
+                    <mrow>+ \frac{1}{2\pi}\int_{-\pi}^{\pi} f(\alpha)\, d\alpha + \frac{1}{\pi}\int_{-\pi}^{\pi} f(\alpha) \cos\alpha\, d\alpha \cos x + \frac{1}{\pi}\int_{-\pi}^{\pi} f(\alpha) \cos 2\alpha\, d\alpha \cos 2x + \cdots</mrow>
+                    <mrow>+ \frac{1}{\pi}\int_{-\pi}^{\pi} f(\alpha) \cos n\alpha\, d\alpha \cos nx,</mrow>
+                </md>
+                oder, was dasselbe ist, das Integral
+                <md>
+                    <mrow>\frac{1}{2\pi}\int_{-\pi}^{\pi} f(\alpha) \frac{\sin\dfrac{2n+1}{2}(x - \alpha)}{\sin\dfrac{x - \alpha}{2}}\, d\alpha</mrow>
+                </md>
+                sich, wenn <m>n</m> in's Unendliche wächst, dem Werthe <m>f(x)</m> unendlich annähert.
+            </p>
+            <p>
+                Dirichlet stützt diesen Beweis auf die beiden Sätze:
+                <ol marker="1)">
+                    <li>
+                        <p>
+                            Wenn <m>0 \lt c \leqq \frac{\pi}{2}</m>, nähert sich <m>\displaystyle\int_0^c \varphi(\beta) \frac{\sin(2n+1)\beta}{\sin\beta}\, d\beta</m> mit wachsendem <m>n</m> zuletzt unendlich dem Werth <m>\frac{\pi}{2}\varphi(0)</m>;
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            wenn <m>0 \lt b \lt c \leqq \frac{\pi}{2}</m>, nähert sich <m>\displaystyle\int_b^c \varphi(\beta) \frac{\sin(2n+1)\beta}{\sin\beta}\, d\beta</m> mit wachsendem <m>n</m> zuletzt unendlich dem Werth 0,
+                        </p>
+                    </li>
+                </ol>
+                vorausgesetzt, dass die Function <m>\varphi(\beta)</m> zwischen den Grenzen dieser Integrale entweder immer abnimmt, oder immer zunimmt.
+            </p>
+            <!-- The signs in "0 < c ≦ π/2" and "0 < b < c ≦ π/2" are printed as "<" with two bars above: \leqq, by the conventions. -->
+            <p>
+                Mit Hülfe dieser beiden Sätze lässt sich, wenn die Function <m>f</m> nicht unendlich oft vom Zunehmen zum Abnehmen oder vom Abnehmen zum Zunehmen übergeht, das Integral
+                <!-- page 237 (PDF 253) -->
+                <md>
+                    <mrow>\frac{1}{2\pi}\int_{-\pi}^{\pi} f(\alpha) \frac{\sin\dfrac{2n+1}{2}(x - \alpha)}{\sin\dfrac{x - \alpha}{2}}\, d\alpha</mrow>
+                </md>
+                offenbar in eine <em>endliche</em> Anzahl von Gliedern zerlegen, von denen eins<!-- Original: footnote *) --><fn xml:id="ch12-fn-237">Es ist nicht schwer zu beweisen, dass der Werth einer Function <m>f</m>, welche nicht unendlich viele Maxima und Minima hat, stets, sowohl wenn der Argumentwerth abnehmend, als wenn er zunehmend gleich <m>x</m> wird, entweder festen Grenzwerthen <m>f(x + 0)</m> und <m>f(x - 0)</m> (nach Dirichlet's Bezeichnung in <pubtitle>Dove's Repertorium der Physik</pubtitle>. Bd. 1. pag. 170) sich nähern, oder unendlich gross werden müsse. <xref ref="ch12-anm-1" text="custom">(1)</xref></fn> gegen <m>\frac{1}{2} f(x + 0)</m>, ein anderes gegen <m>\frac{1}{2} f(x - 0)</m>, die übrigen aber gegen 0 convergiren, wenn <m>n</m> ins Unendliche wächst.
+            </p>
+            <p>
+                Hieraus folgt, dass durch eine trigonometrische Reihe <em>jede</em> sich nach dem Intervall <m>2\pi</m> periodisch wiederholende Function darstellbar ist, welche
+                <ol marker="1)">
+                    <li>
+                        <p>
+                            durchgehends eine Integration zulässt,
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            nicht unendlich viele Maxima und Minima hat und
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            wo ihr Werth sich sprungweise ändert, den Mittelwerth zwischen den beiderseitigen Grenzwerthen annimmt.
+                        </p>
+                    </li>
+                </ol>
+            </p>
+            <p>
+                Eine Function, welche die ersten beiden Eigenschaften hat, die dritte aber nicht, kann durch eine trigonometrische Reihe offenbar nicht dargestellt werden; denn die trigonometrische Reihe, die sie ausser den Unstetigkeiten darstellt, würde in den Unstetigkeitspunkten selbst von ihr abweichen. Ob und wann aber eine Function, welche die ersten beiden Bedingungen nicht erfüllt, durch eine trigonometrische Reihe darstellbar sei, bleibt durch diese Untersuchung unentschieden.
+            </p>
+            <p>
+                Durch die Arbeit Dirichlet's ward einer grossen Menge wichtiger analytischer Untersuchungen eine feste Grundlage gegeben. Es war ihm gelungen, indem er den Punkt, wo Euler irrte, in volles Licht brachte, eine Frage zu erledigen, die so viele ausgezeichnete Mathematiker seit mehr als siebzig Jahren (seit dem Jahre 1753) beschäftigt hatte. In der That für alle Fälle der Natur, um welche es sich allein handelte, war sie vollkommen erledigt, denn so gross auch unsere Unwissenheit darüber ist, wie sich die Kräfte und Zustände der Materie nach Ort und Zeit im Unendlichkleinen ändern, so können wir doch sicher annehmen, dass die Functionen, auf welche sich die Dirichlet'sche Untersuchung nicht erstreckt, in der Natur nicht vorkommen.
+            </p>
+            <p>
+                Dessenungeachtet scheinen diese von Dirichlet unerledigten Fälle aus einem zweifachen Grunde Beachtung zu verdienen.
+            </p>
+            <!-- page 238 (PDF 254) -->
+            <p>
+                Erstlich steht, wie Dirichlet selbst am Schlusse seiner Abhandlung bemerkt, dieser Gegenstand mit den Principien der Infinitesimalrechnung in der engsten Verbindung und kann dazu dienen, diese Principien zu grösserer Klarheit und Bestimmtheit zu bringen. In dieser Beziehung hat die Behandlung desselben ein unmittelbares Interesse.
+            </p>
+            <p>
+                Zweitens aber ist die Anwendbarkeit der Fourier'schen Reihen nicht auf physikalische Untersuchungen beschränkt; sie ist jetzt auch in einem Gebiete der reinen Mathematik, der Zahlentheorie, mit Erfolg angewandt, und hier scheinen gerade diejenigen Functionen, deren Darstellbarkeit durch eine trigonometrische Reihe Dirichlet nicht untersucht hat, von Wichtigkeit zu sein.
+            </p>
+            <p>
+                Am Schlusse seiner Abhandlung verspricht freilich Dirichlet, später auf diese Fälle zurückzukommen, aber dieses Versprechen ist bis jetzt unerfüllt geblieben. Auch die Arbeiten von Dirksen und Bessel über die Cosinus- und Sinusreihen leisten diese Ergänzung nicht; sie stehen vielmehr der Dirichlet'schen an Strenge und Allgemeinheit nach. Der mit ihr fast ganz gleichzeitige Aufsatz Dirksen's<!-- Original: footnote *) --><fn><pubtitle>Crelle's Journal</pubtitle>. Bd. IV. p. 170.</fn>, welcher offenbar ohne Kenntniss derselben geschrieben ist, schlägt zwar im Allgemeinen einen richtigen Weg ein, enthält aber im Einzelnen einige Ungenauigkeiten. Denn abgesehen davon, dass er in einem speciellen Falle<!-- Original: footnote **) --><fn>l. c. Formel 22.</fn> für die Summe der Reihe ein falsches Resultat findet, stützt er sich in einer Nebenbetrachtung auf eine nur in besonderen Fällen mögliche Reihenentwicklung<!-- Original: footnote ***) --><fn>l. c. Art. 3.</fn>, so dass sein Beweis nur für Functionen mit überall endlichen ersten Differentialquotienten vollständig ist. Bessel<!-- Original: footnote † --><fn>Schumacher. <pubtitle>Astronomische Nachrichten</pubtitle>. Nro. 374 (Bd. 16. p. 229)<!-- The points after "Bd" and "p" are faint on the page. --></fn> sucht den Dirichlet'schen Beweis zu vereinfachen. Aber die Aenderungen in diesem Beweise gewähren keine wesentliche Vereinfachung in den Schlüssen, sondern dienen höchstens dazu, ihn in geläufigere Begriffe zu kleiden, während seine Strenge und Allgemeinheit beträchtlich darunter leidet.
+            </p>
+            <p>
+                Die Frage über die Darstellbarkeit einer Function durch eine trigonometrische Reihe ist also bis jetzt nur unter den beiden Voraussetzungen entschieden, dass die Function durchgehends eine Integration zulässt und nicht unendlich viele Maxima und Minima hat. Wenn die letztere Voraussetzung nicht gemacht wird, so sind die beiden Integraltheoreme Dirichlet's zur Entscheidung der Frage unzulänglich; wenn aber die erstere wegfällt, so ist schon die Fourier'sche Coefficienten<!-- page 239 (PDF 255) -->bestimmung nicht anwendbar. Der im Folgenden, wo diese Frage ohne besondere Voraussetzungen über die Natur der Function untersucht werden soll, eingeschlagene Weg ist hierdurch, wie man sehen wird, bedingt; ein so directer Weg, wie der Dirichlet's, ist der Natur der Sache nach nicht möglich.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: unnumbered heading (bold) -->
+    <section xml:id="ch12-integral">
+        <title>Ueber den Begriff eines bestimmten Integrals und den Umfang seiner Gültigkeit</title>
+
+        <!-- Original: 4. -->
+        <paragraphs xml:id="ch12-art-4">
+            <title>4.</title>
+            <p>
+                Die Unbestimmtheit, welche noch in einigen Fundamentalpunkten der Lehre von den bestimmten Integralen herrscht, nöthigt uns, Einiges voraufzuschicken über den Begriff eines bestimmten Integrals und den Umfang seiner Gültigkeit.
+            </p>
+            <p>
+                Also zuerst: Was hat man unter <m>\displaystyle\int_a^b f(x)\, dx</m> zu verstehen?
+            </p>
+            <p>
+                Um dieses festzusetzen, nehmen wir zwischen <m>a</m> und <m>b</m> der Grösse nach auf einander folgend, eine Reihe von Werthen <m>x_1, x_2, \ldots, x_{n-1}</m> an und bezeichnen der Kürze wegen <m>x_1 - a</m> durch <m>\delta_1</m>, <m>x_2 - x_1</m> durch <m>\delta_2</m>, <m>\ldots</m>, <m>b - x_{n-1}</m> durch <m>\delta_n</m> und durch <m>\varepsilon</m> einen positiven ächten Bruch. Es wird alsdann der Werth der Summe
+                <md>
+                    <mrow>S = \delta_1 f(a + \varepsilon_1\delta_1) + \delta_2 f(x_1 + \varepsilon_2\delta_2) + \delta_3 f(x_2 + \varepsilon_3\delta_3) + \cdots</mrow>
+                    <mrow>+ \delta_n f(x_{n-1} + \varepsilon_n\delta_n)</mrow>
+                </md>
+                von der Wahl der Intervalle <m>\delta</m> und der Grössen <m>\varepsilon</m> abhängen. Hat sie nun die Eigenschaft, wie auch <m>\delta</m> und <m>\varepsilon</m> gewählt werden mögen, sich einer festen Grenze <m>A</m> unendlich zu nähern, sobald sämmtliche <m>\delta</m> unendlich klein werden, so heisst dieser Werth <m>\displaystyle\int_a^b f(x)\, dx</m>.
+            </p>
+            <p>
+                Hat sie diese Eigenschaft nicht, so hat <m>\displaystyle\int_a^b f(x)\, dx</m> keine Bedeutung. Man hat jedoch in mehreren Fällen versucht, diesem Zeichen auch dann eine Bedeutung beizulegen, und unter diesen Erweiterungen des Begriffs eines bestimmten Integrals ist <em>eine</em> von allen Mathematikern angenommen. Wenn nämlich die Function <m>f(x)</m> bei Annäherung des Arguments an einen einzelnen Werth <m>c</m> in dem Intervalle <m>(a, b)</m> unendlich gross wird, so kann offenbar die Summe <m>S</m>, welchen Grad von Kleinheit man auch den <m>\delta</m> vorschreiben möge, jeden beliebigen
+                <!-- page 240 (PDF 256) -->
+                Werth erhalten; sie hat also keinen Grenzwerth, und <m>\displaystyle\int_a^b f(x)\, dx</m> würde nach dem Obigen keine Bedeutung haben. Wenn aber alsdann
+                <md>
+                    <mrow>\int_a^{c - \alpha_1} f(x)\, dx + \int_{c + \alpha_2}^b f(x)\, dx</mrow>
+                </md>
+                sich, wenn <m>\alpha_1</m> und <m>\alpha_2</m> unendlich klein werden, einer festen Grenze nähert, so versteht man unter <m>\displaystyle\int_a^b f(x)\, dx</m> diesen Grenzwerth.
+            </p>
+            <p>
+                Andere Festsetzungen von Cauchy über den Begriff des bestimmten Integrales in den Fällen, wo es dem Grundbegriffe nach ein solches nicht giebt, mögen für einzelne Klassen von Untersuchungen zweckmässig sein; sie sind indess nicht allgemein eingeführt und dazu, schon wegen ihrer grossen Willkürlichkeit, wohl kaum geeignet.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 5. -->
+        <paragraphs xml:id="ch12-art-5">
+            <title>5.</title>
+            <p>
+                Untersuchen wir jetzt zweitens den Umfang der Gültigkeit dieses Begriffs oder die Frage: in welchen Fällen lässt eine Function eine Integration zu und in welchen nicht?
+            </p>
+            <p>
+                Wir betrachten zunächst den <term>Integralbegriff im engern Sinne</term>, d. h. wir setzen voraus, dass die Summe <m>S</m>, wenn sämmtliche <m>\delta</m> unendlich klein werden, convergirt. Bezeichnen wir also die <term>grösste Schwankung</term> der Function zwischen <m>a</m> und <m>x_1</m>, d. h. den Unterschied ihres grössten und kleinsten Werthes in diesem Intervalle, durch <m>D_1</m>, zwischen <m>x_1</m> und <m>x_2</m> durch <m>D_2</m> <m>\ldots</m>, zwischen <m>x_{n-1}</m> und <m>b</m> durch <m>D_n</m>, so muss
+                <md>
+                    <mrow>\delta_1 D_1 + \delta_2 D_2 + \cdots + \delta_n D_n</mrow>
+                </md>
+                mit den Grössen <m>\delta</m> unendlich klein werden. Wir nehmen ferner an, dass, so lange sämmtliche <m>\delta</m> kleiner als <m>d</m> bleiben, der grösste Werth, den diese Summe erhalten kann, <m>\Delta</m> sei; <m>\Delta</m> wird alsdann eine Function von <m>d</m> sein, welche mit <m>d</m> immer abnimmt und mit dieser Grösse unendlich klein wird. Ist nun die Gesammtgrösse der Intervalle, in welchen die Schwankungen grösser als <m>\sigma</m> sind, <m>= s</m>, so wird der Beitrag dieser Intervalle zur Summe <m>\delta_1 D_1 + \delta_2 D_2 + \cdots + \delta_n D_n</m> offenbar <m>\geqq \sigma s</m>. Man hat daher
+                <md>
+                    <mrow>\sigma s \leqq \delta_1 D_1 + \delta_2 D_2 + \cdots + \delta_n D_n \leqq \Delta, \text{ folglich } s \leqq \frac{\Delta}{\sigma}.</mrow>
+                </md>
+                <m>\frac{\Delta}{\sigma}</m> kann nun, wenn <m>\sigma</m> gegeben ist, immer durch geeignete Wahl von
+                <!-- page 241 (PDF 257) -->
+                <m>d</m> beliebig klein gemacht werden; dasselbe gilt daher von <m>s</m>, und es ergiebt sich also:
+            </p>
+            <!-- The page prints a stray mark like a semicolon after "werden" (PDF 257, first line): read as the semicolon it is. -->
+            <!-- Original: unnumbered statement in roman type, called "Dieser Satz" in the next line -->
+            <theorem xml:id="ch12-satz-integrabilitaet">
+                <statement>
+                    <p>
+                        Damit die Summe <m>S</m>, wenn sämmtliche <m>\delta</m> unendlich klein werden, convergirt, ist ausser der Endlichkeit der Function <m>f(x)</m> noch erforderlich, dass die Gesammtgrösse der Intervalle, in welchen die Schwankungen <m>\gt \sigma</m> sind, was auch <m>\sigma</m> sei, durch geeignete Wahl von <m>d</m> beliebig klein gemacht werden kann.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Dieser Satz lässt sich auch umkehren:
+            </p>
+            <!-- Original: unnumbered statement in roman type, the converse -->
+            <theorem xml:id="ch12-satz-umkehrung">
+                <statement>
+                    <p>
+                        Wenn die Function <m>f(x)</m> immer endlich ist, und bei unendlichem Abnehmen sämmtlicher Grössen <m>\delta</m> die Gesammtgrösse <m>s</m> der Intervalle, in welchen die Schwankungen der Function <m>f(x)</m> grösser, als eine gegebene Grösse <m>\sigma</m>, sind, stets zuletzt unendlich klein wird, so convergirt die Summe <m>S</m>, wenn sämmtliche <m>\delta</m> unendlich klein werden.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Denn diejenigen Intervalle, in welchen die Schwankungen <m>\gt \sigma</m> sind, liefern zur Summe <m>\delta_1 D_1 + \delta_2 D_2 + \cdots + \delta_n D_n</m> einen Beitrag, kleiner als <m>s</m>, multiplicirt in die grösste Schwankung der Function zwischen <m>a</m> und <m>b</m>, welche (n. V.) endlich ist; die übrigen Intervalle einen Beitrag <m>\lt \sigma(b - a)</m>. Offenbar kann man nun erst <m>\sigma</m> beliebig klein annehmen und dann immer noch die Grösse der Intervalle (n. V.) so bestimmen, dass auch <m>s</m> beliebig klein wird, wodurch der Summe <m>\delta_1 D_1 + \cdots + \delta_n D_n</m> jede beliebige Kleinheit gegeben, und folglich der Werth der Summe <m>S</m> in beliebig enge Grenzen eingeschlossen werden kann.
+            </p>
+            <p>
+                Wir haben also Bedingungen gefunden, welche nothwendig und hinreichend sind, damit die Summe <m>S</m> bei unendlichem Abnehmen der Grössen <m>\delta</m> convergire und also im engern Sinne von einem Integrale der Function <m>f(x)</m> zwischen <m>a</m> und <m>b</m> die Rede sein könne. <xref ref="ch12-anm-2" text="custom">(2)</xref>
+            </p>
+            <p>
+                Wird nun der Integralbegriff wie oben erweitert, so ist offenbar, damit die Integration durchgehends möglich sei, die letzte der beiden gefundenen Bedingungen auch dann noch nothwendig; an die Stelle der Bedingung, dass die Function immer endlich sei, aber tritt die Bedingung, dass die Function <em>nur</em> bei Annäherung des Arguments an <em>einzelne</em> Werthe unendlich werde, und dass sich ein bestimmter Grenzwerth ergebe, wenn die Grenzen der Integration diesen Werthen unendlich genähert werden.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 6. -->
+        <paragraphs xml:id="ch12-art-6">
+            <title>6.</title>
+            <p>
+                Nachdem wir die Bedingungen für die Möglichkeit eines bestimmten Integrals im Allgemeinen, d. h. ohne besondere Voraussetzungen über die Natur der zu integrirenden Function, untersucht haben, soll nun diese Untersuchung in besonderen Fällen theils angewandt, theils
+                <!-- page 242 (PDF 258) -->
+                weiter ausgeführt werden, und zwar zunächst für die Functionen, welche zwischen je zwei noch so engen Grenzen unendlich oft unstetig sind.
+            </p>
+            <p>
+                Da diese Functionen noch nirgends betrachtet sind, wird es gut sein, von einem bestimmten Beispiele auszugehen. Man bezeichne der Kürze wegen durch <m>(x)</m> den Ueberschuss von <m>x</m> über die nächste ganze Zahl, oder, wenn <m>x</m> zwischen zweien in der Mitte liegt und diese Bestimmung zweideutig wird, den Mittelwerth aus den beiden Werthen <m>\frac{1}{2}</m> und <m>-\frac{1}{2}</m>, also die Null, ferner durch <m>n</m> eine ganze, durch <m>p</m> eine ungerade Zahl und bilde alsdann die Reihe
+                <md>
+                    <mrow>f(x) = \frac{(x)}{1} + \frac{(2x)}{4} + \frac{(3x)}{9} + \cdots = \sum_{1,\infty} \frac{(nx)}{nn};</mrow>
+                </md>
+                so convergirt, wie leicht zu sehen, diese Reihe für jeden Werth von <m>x</m>; ihr Werth nähert sich, sowohl, wenn der Argumentwerth stetig abnehmend, als wenn er stetig zunehmend gleich <m>x</m> wird, stets einem festen Grenzwerth, und zwar ist, wenn <m>x = \frac{p}{2n}</m> (wo <m>p</m>, <m>n</m> relative Primzahlen)
+                <md>
+                    <mrow>f(x + 0) = f(x) - \frac{1}{2nn}\left(1 + \tfrac{1}{9} + \tfrac{1}{25} + \cdots\right) = f(x) - \frac{\pi\pi}{16nn},</mrow>
+                    <mrow>f(x - 0) = f(x) + \frac{1}{2nn}\left(1 + \tfrac{1}{9} + \tfrac{1}{25} + \cdots\right) = f(x) + \frac{\pi\pi}{16nn},</mrow>
+                </md>
+                sonst aber überall <m>f(x + 0) = f(x)</m>, <m>f(x - 0) = f(x)</m>.
+            </p>
+            <p>
+                Diese Function ist also für jeden rationalen Werth von <m>x</m>, der in den kleinsten Zahlen ausgedrückt ein Bruch mit geradem Nenner ist, unstetig, also zwischen je zwei noch so engen Grenzen unendlich oft, so jedoch, dass die Zahl der Sprünge, welche grösser als eine gegebene Grösse sind, immer endlich ist. Sie lässt durchgehends eine Integration zu. In der That genügen hierzu neben ihrer Endlichkeit die beiden Eigenschaften, dass sie für jeden Werth von <m>x</m> beiderseits einen Grenzwerth <m>f(x + 0)</m> und <m>f(x - 0)</m> hat, und dass die Zahl der Sprünge, welche grösser oder gleich einer gegebenen Grösse <m>\sigma</m> sind, stets endlich ist. Denn wenden wir unsere obige Untersuchung an, so lässt sich offenbar in Folge dieser beiden Umstände <m>d</m> stets so klein annehmen, dass in sämmtlichen Intervallen, welche diese Sprünge nicht enthalten, die Schwankungen kleiner als <m>\sigma</m> sind, und dass die Gesammtgrösse der Intervalle, welche diese Sprünge enthalten, beliebig klein wird.
+            </p>
+            <p>
+                Es verdient bemerkt zu werden, dass die Functionen, welche nicht unendlich viele Maxima und Minima haben (zu welchen übrigens die eben betrachtete nicht gehört), wo sie nicht unendlich werden, stets
+                <!-- page 243 (PDF 259) -->
+                diese beiden Eigenschaften besitzen und daher allenthalben, wo sie nicht unendlich werden, eine Integration zulassen, wie sich auch leicht direct zeigen lässt. <xref ref="ch12-anm-3" text="custom">(3)</xref>
+            </p>
+            <p>
+                Um jetzt den Fall, wo die zu integrirende Function <m>f(x)</m> für einen einzelnen Werth unendlich gross wird, näher in Betracht zu ziehen, nehmen wir an, dass dies für <m>x = 0</m> stattfinde, so dass bei abnehmendem positiven <m>x</m> ihr Werth zuletzt über jede gegebene Grenze wächst.
+            </p>
+            <p>
+                Es lässt sich dann leicht zeigen, dass <m>xf(x)</m> bei abnehmendem <m>x</m> von einer endlichen Grenze <m>a</m> an, nicht fortwährend grösser als eine endliche Grösse <m>c</m> bleiben könne. Denn dann wäre
+                <md>
+                    <mrow>\int_x^a f(x)\, dx \gt c\int_x^a \frac{dx}{x},</mrow>
+                </md>
+                also grösser als <m>c\left(\log\frac{1}{x} - \log\frac{1}{a}\right)</m>, welche Grösse mit abnehmendem <m>x</m> zuletzt in's Unendliche wächst. Es muss also <m>xf(x)</m>, wenn diese Function nicht in der Nähe von <m>x = 0</m> unendlich viele Maxima und Minima hat, nothwendig mit <m>x</m> unendlich klein werden, damit <m>f(x)</m> einer Integration fähig sein könne. Wenn andererseits
+                <md>
+                    <mrow>f(x)\, x^\alpha = \frac{f(x)\, dx\, (1 - \alpha)}{d\left(x^{1-\alpha}\right)}</mrow>
+                </md>
+                bei einem Werth von <m>\alpha \lt 1</m> mit <m>x</m> unendlich klein wird, so ist klar, dass das Integral bei unendlichem Abnehmen der unteren Grenze convergirt.
+            </p>
+            <p>
+                Ebenso findet man, dass im Falle der Convergenz des Integrals die Functionen
+                <md>
+                    <mrow>f(x)\, x\log\frac{1}{x} = \frac{f(x)\, dx}{-d\log\log\dfrac{1}{x}},\ f(x)\, x\log\frac{1}{x}\log\log\frac{1}{x} = \frac{f(x)\, dx}{-d\log\log\log\dfrac{1}{x}}\ \ldots,</mrow>
+                    <mrow>f(x)\, x\log\frac{1}{x}\log\log\frac{1}{x} \cdots \log^{n-1}\frac{1}{x}\log^n\frac{1}{x} = \frac{f(x)\, dx}{-d\log^{1+n}\dfrac{1}{x}}</mrow>
+                </md>
+                nicht bei abnehmendem <m>x</m> von einer endlichen Grenze an fortwährend grösser als eine endliche Grösse bleiben können, und also, wenn sie nicht unendlich viele Maxima und Minima haben, mit <m>x</m> unendlich klein werden müssen; dass dagegen das Integral <m>\int f(x)\, dx</m> bei unendlichem Abnehmen der unteren Grenze convergire, sobald
+                <md>
+                    <mrow>f(x)\, x\log\frac{1}{x} \cdots \log^{n-1}\frac{1}{x}\left(\log^n\frac{1}{x}\right)^\alpha = \frac{f(x)\, dx\, (1 - \alpha)}{-d\left(\log^n\dfrac{1}{x}\right)^{1-\alpha}}</mrow>
+                </md>
+                für <m>\alpha \gt 1</m> mit <m>x</m> unendlich klein wird.
+            </p>
+            <!-- In this paragraph log^n means the n-times repeated logarithm (log log ... log); written as printed. -->
+            <!-- page 244 (PDF 260) -->
+            <p>
+                Hat aber die Function <m>f(x)</m> unendlich viele Maxima und Minima, so lässt sich über die Ordnung ihres Unendlichwerdens nichts bestimmen. In der That, nehmen wir an, die Function sei ihrem absoluten Werthe nach, wovon die Ordnung des Unendlichwerdens allein abhängt, gegeben, so wird man immer durch geeignete Bestimmung des Zeichens bewirken können, dass das Integral <m>\int f(x)\, dx</m> bei unendlichem Abnehmen der unteren Grenze convergire. Als Beispiel einer solchen Function, welche unendlich wird und zwar so, dass ihre Ordnung (die Ordnung von <m>\frac{1}{x}</m> als Einheit genommen) unendlich gross ist, mag die Function
+                <md>
+                    <mrow>\frac{d\left(x\cos e^{\frac{1}{x}}\right)}{dx} = \cos e^{\frac{1}{x}} + \frac{1}{x} e^{\frac{1}{x}} \sin e^{\frac{1}{x}}</mrow>
+                </md>
+                dienen.
+            </p>
+            <p>
+                Das möge über diesen im Grunde in ein anderes Gebiet gehörigen Gegenstand genügen; wir gehen jetzt an unsere eigentliche Aufgabe, eine allgemeine Untersuchung über die Darstellbarkeit einer Function durch eine trigonometrische Reihe.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: unnumbered heading (bold) -->
+    <section xml:id="ch12-untersuchung">
+        <title>Untersuchung der Darstellbarkeit einer Function durch eine trigonometrische Reihe ohne besondere Voraussetzungen über die Natur der Function</title>
+
+        <!-- Original: 7. -->
+        <paragraphs xml:id="ch12-art-7">
+            <title>7.</title>
+            <p>
+                Die bisherigen Arbeiten über diesen Gegenstand hatten den Zweck, die Fourier'sche Reihe für die in der Natur vorkommenden Fälle zu beweisen; es konnte daher der Beweis für eine ganz willkürlich angenommene Function begonnen, und später der Gang der Function behufs des Beweises willkürlichen Beschränkungen unterworfen werden, wenn sie nur jenen Zweck nicht beeinträchtigten. Für unsern Zweck darf derselbe nur den zur Darstellbarkeit der Function nothwendigen Bedingungen unterworfen werden; es müssen daher zunächst zur Darstellbarkeit nothwendige Bedingungen aufgesucht und aus diesen dann zur Darstellbarkeit hinreichende ausgewählt werden. Während also die bisherigen Arbeiten zeigten: wenn eine Function diese und jene Eigenschaften hat, so ist sie durch die Fourier'sche Reihe darstellbar; müssen wir von der umgekehrten Frage ausgehen: Wenn eine Function durch eine trigonometrische Reihe darstellbar ist, was folgt daraus über ihren Gang, über die Aenderung ihres Werthes bei stetiger Aenderung des Arguments?
+            </p>
+            <!-- page 245 (PDF 261) -->
+            <p>
+                Demnach betrachten wir die Reihe
+                <md>
+                    <mrow>a_1 \sin x + a_2 \sin 2x + \cdots</mrow>
+                    <mrow>+ \tfrac{1}{2} b_0 + b_1 \cos x + b_2 \cos 2x + \cdots</mrow>
+                </md>
+                oder, wenn wir der Kürze wegen
+                <md>
+                    <mrow>\tfrac{1}{2} b_0 = A_0,\ a_1 \sin x + b_1 \cos x = A_1,\ a_2 \sin 2x + b_2 \cos 2x = A_2,\ \ldots</mrow>
+                </md>
+                setzen, die Reihe
+                <md>
+                    <mrow>A_0 + A_1 + A_2 + \cdots</mrow>
+                </md>
+                als gegeben. Wir bezeichnen diesen Ausdruck durch <m>\Omega</m> und seinen Werth durch <m>f(x)</m>, so dass diese Function nur für diejenigen Werthe von <m>x</m> vorhanden ist, wo die Reihe convergirt.
+            </p>
+            <p>
+                Zur Convergenz einer Reihe ist nothwendig, dass ihre Glieder zuletzt unendlich klein werden. Wenn die Coefficienten <m>a_n</m>, <m>b_n</m> mit wachsendem <m>n</m> in's Unendliche abnehmen, so werden die Glieder der Reihe <m>\Omega</m> für jeden Werth von <m>x</m> zuletzt unendlich klein; andernfalls kann dies nur für besondere Werthe von <m>x</m> stattfinden. Es ist nöthig, beide Fälle getrennt zu behandeln.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 8. -->
+        <paragraphs xml:id="ch12-art-8">
+            <title>8.</title>
+            <p>
+                Wir setzen also zunächst voraus, dass die Glieder der Reihe <m>\Omega</m> für jeden Werth von <m>x</m> zuletzt unendlich klein werden.
+            </p>
+            <p>
+                Unter dieser Voraussetzung convergirt die Reihe
+                <md>
+                    <mrow>C + C'x + A_0\frac{xx}{2} - A_1 - \frac{A_2}{4} - \frac{A_3}{9} \cdots = F(x),</mrow>
+                </md>
+                welche man aus <m>\Omega</m> durch zweimalige Integration jedes Gliedes nach <m>x</m> erhält, für jeden Werth von <m>x</m>. Ihr Werth <m>F(x)</m> ändert sich mit <m>x</m> stetig, und diese Function <m>F</m> von <m>x</m> lässt folglich allenthalben eine Integration zu.
+            </p>
+            <p>
+                Um Beides <mdash/> die Convergenz der Reihe und die Stetigkeit der Function <m>F(x)</m> <mdash/> einzusehen, bezeichne man die Summe der Glieder bis <m>-\frac{A_n}{nn}</m> einschliesslich durch <m>N</m>, den Rest der Reihe, d. h. die Reihe
+                <md>
+                    <mrow>-\frac{A_{n+1}}{(n+1)^2} - \frac{A_{n+2}}{(n+2)^2} - \cdots</mrow>
+                </md>
+                durch <m>R</m> und den grössten Werth von <m>A_m</m> für <m>m \gt n</m> durch <m>\varepsilon</m>. Alsdann bleibt der Werth von <m>R</m>, wie weit man diese Reihe fortsetzen möge, offenbar abgesehen vom Zeichen
+                <md>
+                    <mrow>\lt \varepsilon\left(\frac{1}{(n+1)^2} + \frac{1}{(n+2)^2} + \cdots\right) \lt \frac{\varepsilon}{n}</mrow>
+                </md>
+                und kann also in beliebig kleine Grenzen eingeschlossen werden, wenn man <m>n</m> nur hinreichend gross annimmt; folglich convergirt die Reihe.
+                <!-- page 246 (PDF 262) -->
+                Ferner ist die Function <m>F(x)</m> stetig; d. h. ihrer Aenderung kann jede Kleinheit gegeben werden, wenn man der entsprechenden Aenderung von <m>x</m> eine hinreichende Kleinheit vorschreibt. Denn die Aenderung von <m>F(x)</m> setzt sich zusammen aus der Aenderung von <m>R</m> und von <m>N</m>; offenbar kann man nun erst <m>n</m> so gross annehmen, dass <m>R</m>, was auch <m>x</m> sei, und folglich auch die Aenderung von <m>R</m> für jede Aenderung von <m>x</m> beliebig klein wird, und dann die Aenderung von <m>x</m> so klein annehmen, dass auch die Aenderung von <m>N</m> beliebig klein wird.
+            </p>
+            <p>
+                Es wird gut sein, einige Sätze über diese Function <m>F(x)</m>, deren Beweise den Faden der Untersuchung unterbrechen würden, voraufzuschicken.
+            </p>
+            <!-- Original: Lehrsatz 1. -->
+            <theorem xml:id="ch12-lehrsatz-1">
+                <statement>
+                    <p>
+                        Falls die Reihe <m>\Omega</m> convergirt, convergirt
+                        <md>
+                            <mrow>\frac{F(x + \alpha + \beta) - F(x + \alpha - \beta) - F(x - \alpha + \beta) + F(x - \alpha - \beta)}{4\alpha\beta},</mrow>
+                        </md>
+                        wenn <m>\alpha</m> und <m>\beta</m> so unendlich klein werden, dass ihr Verhältniss endlich bleibt, gegen denselben Werth wie die Reihe.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                In der That wird
+                <md>
+                    <mrow>\amp \frac{F(x + \alpha + \beta) - F(x + \alpha - \beta) - F(x - \alpha + \beta) + F(x - \alpha - \beta)}{4\alpha\beta}</mrow>
+                    <mrow>\amp = A_0 + A_1\frac{\sin\alpha}{\alpha}\frac{\sin\beta}{\beta} + A_2\frac{\sin 2\alpha}{2\alpha}\frac{\sin 2\beta}{2\beta} + A_3\frac{\sin 3\alpha}{3\alpha}\frac{\sin 3\beta}{3\beta} + \cdots</mrow>
+                </md>
+                oder, um den einfacheren Fall, wo <m>\beta = \alpha</m>, zuerst zu erledigen,
+                <md>
+                    <mrow>\frac{F(x + 2\alpha) - 2F(x) + F(x - 2\alpha)}{4\alpha\alpha} = A_0 + A_1\left(\frac{\sin\alpha}{\alpha}\right)^2 + A_2\left(\frac{\sin 2\alpha}{2\alpha}\right)^2 + \cdots</mrow>
+                </md>
+                Ist die unendliche Reihe
+                <md>
+                    <mrow>A_0 + A_1 + A_2 + \cdots = f(x),</mrow>
+                </md>
+                <!-- The page prints the dots of this ellipsis broken ("+ · ·"). -->
+                die Reihe
+                <md>
+                    <mrow>A_0 + A_1 + \cdots + A_{n-1} = f(x) + \varepsilon_n,</mrow>
+                </md>
+                so muss sich für eine beliebig gegebene Grösse <m>\delta</m> ein Werth <m>m</m> von <m>n</m> angeben lassen, so dass, wenn <m>n \gt m</m>, <m>\varepsilon_n \lt \delta</m> wird. Nehmen wir nun <m>\alpha</m> so klein an, dass <m>m\alpha \lt \pi</m>, setzen wir ferner mittelst der Substitution
+                <md>
+                    <mrow>A_n = \varepsilon_{n+1} - \varepsilon_n,</mrow>
+                </md>
+                <m>\displaystyle\sum_{0,\infty}\left(\frac{\sin n\alpha}{n\alpha}\right)^2 A_n</m> in die Form
+                <md>
+                    <mrow>f(x) + \sum_{1,\infty}\varepsilon_n\left\{\left(\frac{\sin(n-1)\alpha}{(n-1)\alpha}\right)^2 - \left(\frac{\sin n\alpha}{n\alpha}\right)^2\right\},</mrow>
+                </md>
+                und theilen wir diese letztere unendliche Reihe in drei Theile, indem wir
+                <ol marker="1)">
+                    <li>
+                        <p>
+                            die Glieder vom Index 1 bis <m>m</m> einschliesslich,
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            vom Index <m>m + 1</m> bis zur grössten unter <m>\frac{\pi}{\alpha}</m> liegenden ganzen Zahl, welche <m>s</m> sei,
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            von <m>s + 1</m> bis unendlich,
+                        </p>
+                    </li>
+                </ol>
+                <!-- page 247 (PDF 263) -->
+                zusammenfassen, so besteht der erste Theil aus einer endlichen Anzahl stetig sich ändernder Glieder und kann daher seinem Grenzwerth 0 beliebig genähert werden, wenn man <m>\alpha</m> hinreichend klein werden lässt; der zweite Theil ist, da der Factor von <m>\varepsilon_n</m> beständig positiv ist, offenbar abgesehen vom Zeichen
+                <md>
+                    <mrow>\lt \delta\left\{\left(\frac{\sin m\alpha}{m\alpha}\right)^2 - \left(\frac{\sin s\alpha}{s\alpha}\right)^2\right\};</mrow>
+                </md>
+                um endlich den dritten Theil in Grenzen einzuschliessen, zerlege man das allgemeine Glied in
+                <md>
+                    <mrow>\varepsilon_n\left\{\left(\frac{\sin(n-1)\alpha}{(n-1)\alpha}\right) - \left(\frac{\sin(n-1)\alpha}{n\alpha}\right)^2\right\}</mrow>
+                </md>
+                <!-- As printed: the first bracket has no exponent; the square (as in the bracket after it, and in the general term above) seems meant. -->
+                und
+                <md>
+                    <mrow>\varepsilon_n\left\{\left(\frac{\sin(n-1)\alpha}{n\alpha}\right)^2 - \left(\frac{\sin n\alpha}{n\alpha}\right)^2\right\} = -\varepsilon_n\frac{\sin(2n-1)\alpha\sin\alpha}{(n\alpha)^2};</mrow>
+                </md>
+                so leuchtet ein, dass es
+                <md>
+                    <mrow>\lt \delta\left\{\frac{1}{(n-1)^2\alpha\alpha} - \frac{1}{nn\alpha\alpha}\right\} + \delta\frac{1}{nn\alpha}</mrow>
+                </md>
+                und folglich die Summe von <m>n = s + 1</m> bis <m>n = \infty</m>
+                <md>
+                    <mrow>\lt \delta\left\{\frac{1}{(s\alpha)^2} + \frac{1}{s\alpha}\right\},</mrow>
+                </md>
+                welcher Werth für ein unendlich kleines <m>\alpha</m> in
+                <md>
+                    <mrow>\delta\left\{\frac{1}{\pi\pi} + \frac{1}{\pi}\right\} \quad\text{übergeht.}</mrow>
+                </md>
+            </p>
+            <p>
+                Die Reihe
+                <md>
+                    <mrow>\sum\varepsilon_n\left\{\left(\frac{\sin(n-1)\alpha}{(n-1)\alpha}\right)^2 - \left(\frac{\sin n\alpha}{n\alpha}\right)^2\right\}</mrow>
+                </md>
+                nähert sich daher mit abnehmendem <m>\alpha</m> einem Grenzwerth, der nicht grösser als
+                <md>
+                    <mrow>\delta\left\{1 + \frac{1}{\pi} + \frac{1}{\pi\pi}\right\}</mrow>
+                </md>
+                sein kann, also Null sein muss, und folglich convergirt
+                <md>
+                    <mrow>\frac{F(x + 2\alpha) - 2F(x) + F(x - 2\alpha)}{4\alpha\alpha},</mrow>
+                </md>
+                welches
+                <md>
+                    <mrow>= f(x) + \sum\varepsilon_n\left\{\left(\frac{\sin(n-1)\alpha}{(n-1)\alpha}\right)^2 - \left(\frac{\sin n\alpha}{n\alpha}\right)^2\right\},</mrow>
+                </md>
+                mit in's Unendliche abnehmendem <m>\alpha</m> gegen <m>f(x)</m>, wodurch unser Satz für den Fall <m>\beta = \alpha</m> bewiesen ist.
+            </p>
+            <p>
+                Um ihn allgemein zu beweisen, sei
+                <md>
+                    <mrow>F(x + \alpha + \beta) - 2F(x) + F(x - \alpha - \beta) \amp = (\alpha + \beta)^2(f(x) + \delta_1)</mrow>
+                    <mrow>F(x + \alpha - \beta) - 2F(x) + F(x - \alpha + \beta) \amp = (\alpha - \beta)^2(f(x) + \delta_2),</mrow>
+                </md>
+                woraus
+                <!-- page 248 (PDF 264) -->
+                <md>
+                    <mrow>\amp F(x + \alpha + \beta) - F(x + \alpha - \beta) - F(x - \alpha + \beta) + F(x - \alpha - \beta)</mrow>
+                    <mrow>\amp \quad = 4\alpha\beta f(x) + (\alpha + \beta)^2\delta_1 - (\alpha - \beta)^2\delta_2.</mrow>
+                </md>
+                In Folge des eben Bewiesenen werden nun <m>\delta_1</m> und <m>\delta_2</m> unendlich klein, sobald <m>\alpha</m> und <m>\beta</m> unendlich klein werden; es wird also auch
+                <md>
+                    <mrow>\frac{(\alpha + \beta)^2}{4\alpha\beta}\delta_1 - \frac{(\alpha - \beta)^2}{4\alpha\beta}\delta_2</mrow>
+                </md>
+                unendlich klein, wenn dabei die Coefficienten von <m>\delta_1</m> und <m>\delta_2</m> nicht unendlich gross werden, was nicht stattfindet, wenn zugleich <m>\frac{\beta}{\alpha}</m> endlich bleibt; und folglich convergirt alsdann
+                <md>
+                    <mrow>\frac{F(x + \alpha + \beta) - F(x + \alpha - \beta) - F(x - \alpha + \beta) + F(x - \alpha - \beta)}{4\alpha\beta}</mrow>
+                </md>
+                gegen <m>f(x)</m>, w. z. b. w.
+            </p>
+            <!-- Original: Lehrsatz 2. -->
+            <theorem xml:id="ch12-lehrsatz-2">
+                <statement>
+                    <p>
+                        <md>
+                            <mrow>\frac{F(x + 2\alpha) + F(x - 2\alpha) - 2F(x)}{2\alpha}</mrow>
+                        </md>
+                        wird stets mit <m>\alpha</m> unendlich klein.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Um dieses zu beweisen, theile man die Reihe
+                <md>
+                    <mrow>\sum A_n\left(\frac{\sin n\alpha}{n\alpha}\right)^2</mrow>
+                </md>
+                in drei Gruppen, von welchen die erste alle Glieder bis zu einem festen Index <m>m</m> enthält, von dem an <m>A_n</m> immer kleiner als <m>\varepsilon</m> bleibt, die zweite alle folgenden Glieder, für welche <m>n\alpha \leqq</m> als eine feste Grösse <m>c</m> ist, die dritte den Rest der Reihe umfasst. Es ist dann leicht zu sehen, dass, wenn <m>\alpha</m> in's Unendliche abnimmt, die Summe der ersten endlichen Gruppe endlich bleibt, d. h. <m>\lt</m> eine feste Grösse <m>Q</m>; die der zweiten <m>\lt \varepsilon\frac{c}{\alpha}</m>, die der dritten
+                <md>
+                    <mrow>\lt \varepsilon\sum_{c \lt n\alpha}\frac{1}{nn\alpha\alpha} \lt \frac{\varepsilon}{\alpha c}.</mrow>
+                </md>
+                Folglich bleibt
+                <md>
+                    <mrow>\frac{F(x + 2\alpha) + F(x - 2\alpha) - 2F(x)}{2\alpha}, \text{ welches } = 2\alpha\sum A_n\left(\frac{\sin n\alpha}{n\alpha}\right)^2,</mrow>
+                    <mrow>\lt 2\left(Q\alpha + \varepsilon\left(c + \frac{1}{c}\right)\right),</mrow>
+                </md>
+                woraus der z. b. Satz folgt.
+            </p>
+            <!-- Original: Lehrsatz 3. -->
+            <theorem xml:id="ch12-lehrsatz-3">
+                <statement>
+                    <p>
+                        Bezeichnet man durch <m>b</m> und <m>c</m> zwei beliebige Constanten, die grössere durch <m>c</m>, und durch <m>\lambda(x)</m> eine Function, welche nebst ihrem ersten Differentialquotienten zwischen <m>b</m> und <m>c</m> immer stetig ist und an den Grenzen gleich Null wird, und von welcher der zweite Differentialquotient nicht unendlich viele Maxima und Minima hat, so wird das Integral
+                        <!-- page 249 (PDF 265) -->
+                        <md>
+                            <mrow>\mu\mu\int_b^c F(x)\cos\mu(x - a)\,\lambda(x)\, dx,</mrow>
+                        </md>
+                        wenn <m>\mu</m> in's Unendliche wächst, zuletzt kleiner als jede gegebene Grösse.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Setzt man für <m>F(x)</m> seinen Ausdruck durch die Reihe, so erhält man für
+                <md>
+                    <mrow>\mu\mu\int_b^c F(x)\cos\mu(x - a)\,\lambda(x)\, dx</mrow>
+                </md>
+                die Reihe (<m>\Phi</m>) <xref ref="ch12-anm-4" text="custom">(4)</xref>
+                <md>
+                    <mrow xml:id="ch12-reihe-phi">\mu\mu\int_b^c \left(C + C'x + A_0\frac{xx}{2}\right)\cos\mu(x - a)\,\lambda(x)\, dx</mrow>
+                    <mrow>- \sum_{1,\infty}\frac{\mu\mu}{nn}\int_b^c A_n\cos\mu(x - a)\,\lambda(x)\, dx.</mrow>
+                </md>
+                Nun lässt sich <m>A_n\cos\mu(x - a)</m> offenbar als ein Aggregat von <m>\cos(\mu + n)(x - a)</m>, <m>\sin(\mu + n)(x - a)</m>, <m>\cos(\mu - n)(x - a)</m>, <m>\sin(\mu - n)(x - a)</m> ausdrücken, und bezeichnet man in demselben die Summe der beiden ersten Glieder durch <m>B_{\mu+n}</m>, die Summe der beiden letzten Glieder durch <m>B_{\mu-n}</m>, so hat man <m>\cos\mu(x - a)\, A_n = B_{\mu+n} + B_{\mu-n}</m>,
+                <md>
+                    <mrow>\frac{d^2 B_{\mu+n}}{dx^2} = -(\mu + n)^2 B_{\mu+n}, \quad \frac{d^2 B_{\mu-n}}{dx^2} = -(\mu - n)^2 B_{\mu-n},</mrow>
+                </md>
+                und es werden <m>B_{\mu+n}</m> und <m>B_{\mu-n}</m> mit wachsendem <m>n</m>, was auch <m>x</m> sei, zuletzt unendlich klein.
+            </p>
+            <p>
+                Das allgemeine Glied der Reihe <xref ref="ch12-reihe-phi" text="custom">(<m>\Phi</m>)</xref>
+                <md>
+                    <mrow>-\frac{\mu\mu}{nn}\int_b^c A_n\cos\mu(x - a)\,\lambda(x)\, dx</mrow>
+                </md>
+                wird daher
+                <md>
+                    <mrow>= \frac{\mu^2}{n^2(\mu + n)^2}\int_b^c \frac{d^2 B_{\mu+n}}{dx^2}\lambda(x)\, dx + \frac{\mu^2}{n^2(\mu - n)^2}\int_b^c \frac{d^2 B_{\mu-n}}{dx^2}\lambda(x)\, dx</mrow>
+                </md>
+                oder durch zweimalige partielle Integration, indem man zuerst <m>\lambda(x)</m>, dann <m>\lambda'(x)</m> als constant betrachtet,
+                <md>
+                    <mrow>= \frac{\mu^2}{n^2(\mu + n)^2}\int_b^c B_{\mu+n}\lambda''(x)\, dx + \frac{\mu^2}{n^2(\mu - n)^2}\int_b^c B_{\mu-n}\lambda''(x)\, dx,</mrow>
+                </md>
+                da <m>\lambda(x)</m> und <m>\lambda'(x)</m> und daher auch die aus dem Integralzeichen tretenden Glieder an den Grenzen <m>= 0</m> werden.
+            </p>
+            <p>
+                Man überzeugt sich nun leicht, dass <m>\displaystyle\int_b^c B_{\mu\pm n}\lambda''(x)\, dx</m>, wenn <m>\mu</m>
+                <!-- page 250 (PDF 266) -->
+                in's Unendliche wächst, was auch <m>n</m> sei, unendlich klein wird; denn dieser Ausdruck ist gleich einem Aggregat der Integrale
+                <md>
+                    <mrow>\int_b^c \cos(\mu \pm n)(x - a)\,\lambda''(x)\, dx, \quad \int_b^c \sin(\mu \pm n)(x - \alpha)\,\lambda''(x)\, dx,</mrow>
+                </md>
+                <!-- As printed: the second integral has (x - α) with a Greek alpha, clearly so on the zoom; (x - a), as in the first, seems meant. -->
+                und wenn <m>\mu \pm n</m> unendlich gross wird, so werden diese Integrale, wenn aber nicht, weil dann <m>n</m> unendlich gross wird, ihre Coefficienten in diesem Ausdrucke unendlich klein.
+            </p>
+            <p>
+                Zum Beweise unseres Satzes genügt es daher offenbar, wenn von der Summe
+                <md>
+                    <mrow>\sum\frac{\mu^2}{(\mu - n)^2 n^2}</mrow>
+                </md>
+                über alle ganzen Werthe von <m>n</m> ausgedehnt, welche den Bedingungen <m>n \lt -c'</m>, <m>c'' \lt n \lt \mu - c'''</m>, <m>\mu + c^{IV} \lt n</m> genügen, für irgend welche positive Werthe der Grössen <m>c</m> gezeigt wird, dass sie, wenn <m>\mu</m> unendlich gross wird, endlich bleibt. Denn abgesehen von den Gliedern, für welche <m>-c' \lt n \lt c''</m>, <m>\mu - c''' \lt n \lt \mu + c^{IV}</m>, welche offenbar unendlich klein werden und von endlicher Anzahl sind, bleibt die Reihe <xref ref="ch12-reihe-phi" text="custom">(<m>\Phi</m>)</xref> offenbar kleiner als diese Summe, multiplicirt mit dem grössten Werthe von <m>\displaystyle\int_b^c B_{\mu\pm n}\lambda''(x)\, dx</m>, welcher unendlich klein wird.
+            </p>
+            <p>
+                Nun ist aber, wenn die Grössen <m>c \gt 1</m> sind, die Summe
+                <md>
+                    <mrow>\sum\frac{\mu^2}{(\mu - n)^2 n^2} = \frac{1}{\mu}\sum\frac{\dfrac{1}{\mu}}{\left(1 - \dfrac{n}{\mu}\right)^2\left(\dfrac{n}{\mu}\right)^2},</mrow>
+                </md>
+                in den obigen Grenzen, kleiner als
+                <md>
+                    <mrow>\frac{1}{\mu}\int\frac{dx}{(1 - x)^2 x^2},</mrow>
+                </md>
+                ausgedehnt von
+                <md>
+                    <mrow>-\infty \text{ bis } -\frac{c' - 1}{\mu},\ \frac{c'' - 1}{\mu} \text{ bis } 1 - \frac{c''' - 1}{\mu},\ 1 + \frac{c^{IV} - 1}{\mu} \text{ bis } \infty;</mrow>
+                </md>
+                denn zerlegt man das ganze Intervall von <m>-\infty</m> bis <m>+\infty</m> von Null anfangend in Intervalle von der Grösse <m>\frac{1}{\mu}</m>, und ersetzt man überall die Function unter dem Integralzeichen durch den kleinsten Werth in jedem Intervall, so erhält man, da diese Function zwischen den Integrationsgrenzen nirgends ein Maximum hat, sämmtliche Glieder der Reihe.
+            </p>
+            <p>
+                Führt man die Integration aus, so erhält man
+                <md>
+                    <mrow>\frac{1}{\mu}\int\frac{dx}{x^2(1 - x)^2} = \frac{1}{\mu}\left(-\frac{1}{x} + \frac{1}{1 - x} + 2\log x - 2\log(1 - x)\right) + \text{const.}</mrow>
+                </md>
+                <!-- page 251 (PDF 267) -->
+                und folglich zwischen den obigen Grenzen einen Werth, der mit <m>\mu</m> nicht unendlich gross wird. <xref ref="ch12-anm-4" text="custom">(4)</xref>
+            </p>
+        </paragraphs>
+
+        <!-- Original: 9. -->
+        <paragraphs xml:id="ch12-art-9">
+            <title>9.</title>
+            <p>
+                Mit Hülfe dieser Sätze lässt sich über die Darstellbarkeit einer Function durch eine trigonometrische Reihe, deren Glieder für jeden Argumentwerth zuletzt unendlich klein werden, Folgendes feststellen:
+            </p>
+            <!-- Original: I. (statement in roman type, no heading word) -->
+            <theorem xml:id="ch12-art9-satz-1">
+                <title>I</title>
+                <statement>
+                    <p>
+                        Wenn eine nach dem Intervall <m>2\pi</m> periodisch sich wiederholende Function <m>f(x)</m> durch eine trigonometrische Reihe, deren Glieder für jeden Werth von <m>x</m> zuletzt unendlich klein werden, darstellbar sein soll, so muss es eine stetige Function <m>F(x)</m> geben, von welcher <m>f(x)</m> so abhängt, dass
+                        <md>
+                            <mrow>\frac{F(x + \alpha + \beta) - F(x + \alpha - \beta) - F(x - \alpha + \beta) + F(x - \alpha - \beta)}{4\alpha\beta},</mrow>
+                        </md>
+                        wenn <m>\alpha</m> und <m>\beta</m> unendlich klein werden und dabei ihr Verhältniss endlich bleibt, gegen <m>f(x)</m> convergirt.
+                    </p>
+                    <p>
+                        Es muss ferner
+                        <md>
+                            <mrow>\mu\mu\int_b^c F(x)\cos\mu(x - a)\,\lambda(x)\, dx,</mrow>
+                        </md>
+                        wenn <m>\lambda(x)</m> und <m>\lambda'(x)</m> an den Grenzen des Integrals <m>= 0</m> und zwischen denselben immer stetig sind, und <m>\lambda''(x)</m> nicht unendlich viele Maxima und Minima hat, mit wachsendem <m>\mu</m> zuletzt unendlich klein werden.
+                    </p>
+                </statement>
+            </theorem>
+            <!-- Original: II. -->
+            <theorem xml:id="ch12-art9-satz-2">
+                <title>II</title>
+                <statement>
+                    <p>
+                        Wenn umgekehrt diese beiden Bedingungen erfüllt sind, so giebt es eine trigonometrische Reihe, in welcher die Coefficienten zuletzt unendlich klein werden, und welche überall, wo sie convergirt, die Function darstellt.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Denn bestimmt man die Grössen <m>C'</m>, <m>A_0</m> so, dass
+                <md>
+                    <mrow>F(x) - C'x - A_0\frac{xx}{2}</mrow>
+                </md>
+                eine nach dem Intervall <m>2\pi</m> periodisch wiederkehrende Function ist und entwickelt diese nach Fourier's Methode in die trigonometrische Reihe
+                <md>
+                    <mrow>C - \frac{A_1}{1} - \frac{A_2}{4} - \frac{A_3}{9} - \cdots,</mrow>
+                </md>
+                indem man
+                <md>
+                    <mrow>\frac{1}{2\pi}\int_{-\pi}^{\pi}\left(F(t) - C't - A_0\frac{tt}{2}\right) dt = C,</mrow>
+                    <mrow>\frac{1}{\pi}\int_{-\pi}^{\pi}\left(F(t) - C't - A_0\frac{tt}{2}\right)\cos n(x - t)\, dt = -\frac{A_n}{nn}</mrow>
+                </md>
+                <!-- page 252 (PDF 268) -->
+                setzt, so muss (n. V.)
+                <md>
+                    <mrow>A_n = -\frac{nn}{\pi}\int_{-\pi}^{\pi}\left(F(t) - C't - A_0\frac{tt}{2}\right)\cos n(x - t)\, dt</mrow>
+                </md>
+                mit wachsendem <m>n</m> zuletzt unendlich klein werden; woraus nach <xref ref="ch12-lehrsatz-1" text="custom">Satz 1</xref> des vorigen Art. folgt, dass die Reihe
+                <md>
+                    <mrow>A_0 + A_1 + A_2 + \cdots</mrow>
+                </md>
+                überall, wo sie convergirt, gegen <m>f(x)</m> convergirt. <xref ref="ch12-anm-5" text="custom">(5)</xref>
+            </p>
+            <!-- Original: III. -->
+            <theorem xml:id="ch12-art9-satz-3">
+                <title>III</title>
+                <statement>
+                    <p>
+                        Es sei <m>b \lt x \lt c</m>, und <m>\varrho(t)</m> eine solche Function, dass <m>\varrho(t)</m> und <m>\varrho'(t)</m> für <m>t = b</m> und <m>t = c</m> den Werth 0 haben und zwischen diesen Werthen stetig sich ändern, <m>\varrho''(t)</m> nicht unendlich viele Maxima und Minima hat, und dass ferner für <m>t = x</m> <m>\varrho(t) = 1</m>, <m>\varrho'(t) = 0</m>, <m>\varrho''(t) = 0</m>, <m>\varrho'''(t)</m> und <m>\varrho^{IV}(t)</m> aber endlich und stetig sind; so wird der Unterschied zwischen der Reihe
+                        <md>
+                            <mrow>A_0 + A_1 + \cdots + A_n</mrow>
+                        </md>
+                        und dem Integral
+                        <md>
+                            <mrow>\frac{1}{2\pi}\int_b^c F(t)\,\frac{dd\dfrac{\sin\dfrac{2n+1}{2}(x - t)}{\sin\dfrac{(x - t)}{2}}}{dt^2}\,\varrho(t)\, dt</mrow>
+                        </md>
+                        mit wachsendem <m>n</m> zuletzt unendlich klein. Die Reihe
+                        <md>
+                            <mrow>A_0 + A_1 + A_2 + \cdots</mrow>
+                        </md>
+                        wird daher convergiren oder nicht convergiren, je nachdem
+                        <md>
+                            <mrow>\frac{1}{2\pi}\int_b^c F(t)\,\frac{dd\dfrac{\sin\dfrac{2n+1}{2}(x - t)}{\sin\dfrac{x - t}{2}}}{dt^2}\,\varrho(t)\, dt</mrow>
+                        </md>
+                        sich mit wachsendem <m>n</m> zuletzt einer festen Grenze nähert oder dies nicht stattfindet.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                In der That wird
+                <md>
+                    <mrow>A_1 + A_2 + \cdots A_n = \frac{1}{\pi}\int_{-\pi}^{\pi}\left(F(t) - C't - A_0\frac{tt}{2}\right)\sum_{1,n} -nn\cos n(x - t)\, dt,</mrow>
+                </md>
+                <!-- The page prints no "+" before A_n on the left. -->
+                oder, da
+                <md>
+                    <mrow>2\sum_{1,n} -nn\cos n(x - t) = 2\sum_{1,n}\frac{d^2\cos n(x - t)}{dt^2} = \frac{dd\dfrac{\sin\dfrac{2n+1}{2}(x - t)}{\sin\dfrac{x - t}{2}}}{dt^2}</mrow>
+                </md>
+                ist,
+                <!-- page 253 (PDF 269) -->
+                <md>
+                    <mrow>= \frac{1}{2\pi}\int_{-\pi}^{\pi}\left(F(t) - C't - A_0\frac{tt}{2}\right)\frac{dd\dfrac{\sin\dfrac{2n+1}{2}(x - t)}{\sin\dfrac{x - t}{2}}}{dt^2}\, dt.</mrow>
+                </md>
+                Nun wird aber nach <xref ref="ch12-lehrsatz-3" text="custom">Satz 3</xref> des vorigen Art.
+                <md>
+                    <mrow>\frac{1}{2\pi}\int_{-\pi}^{\pi}\left(F(t) - C't - A_0\frac{tt}{2}\right)\frac{dd\dfrac{\sin\dfrac{2n+1}{2}(x - t)}{\sin\dfrac{x - t}{2}}}{dt^2}\,\lambda(t)\, dt</mrow>
+                </md>
+                bei unendlichem Zunehmen von <m>n</m> unendlich klein, wenn <m>\lambda(t)</m> nebst ihrem ersten Differentialquotienten stetig ist, <m>\lambda''(t)</m> nicht unendlich viele Maxima und Minima hat, und für <m>t = x</m> <m>\lambda(t) = 0</m>, <m>\lambda'(t) = 0</m>, <m>\lambda''(t) = 0</m>, <m>\lambda'''(t)</m> und <m>\lambda^{IV}(t)</m> aber endlich und stetig sind. <xref ref="ch12-anm-6" text="custom">(6)</xref>
+            </p>
+            <p>
+                Setzt man hierin <m>\lambda(t)</m> ausserhalb der Grenzen <m>b</m>, <m>c</m> gleich 1 und zwischen diesen Grenzen <m>= 1 - \varrho(t)</m>, was offenbar verstattet ist, so folgt, dass die Differenz zwischen der Reihe <m>A_1 + \cdots + A_n</m> und dem Integral
+                <md>
+                    <mrow>\frac{1}{2\pi}\int_b^c\left(F(t) - C't - A_0\frac{tt}{2}\right)\frac{dd\dfrac{\sin\dfrac{2n+1}{2}(x - t)}{\sin\dfrac{x - t}{2}}}{dt^2}\,\varrho(t)\, dt</mrow>
+                </md>
+                mit wachsendem <m>n</m> zuletzt unendlich klein wird. Man überzeugt sich aber leicht durch partielle Integration, dass
+                <md>
+                    <mrow>\frac{1}{2\pi}\int_b^c\left(C't + A^0\frac{tt}{2}\right)\frac{dd\dfrac{\sin\dfrac{2n+1}{2}(x - t)}{\sin\dfrac{x - t}{2}}}{dt^2}\,\varrho(t)\, dt,</mrow>
+                </md>
+                <!-- As printed: A^0 with the 0 raised; A_0 seems meant, as in the integrals above. -->
+                wenn <m>n</m> unendlich gross wird, gegen <m>A_0</m> convergirt, wodurch man obigen Satz erhält.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 10. -->
+        <paragraphs xml:id="ch12-art-10">
+            <title>10.</title>
+            <p>
+                Aus dieser Untersuchung hat sich also ergeben, dass, wenn die Coefficienten der Reihe <m>\Omega</m> zuletzt unendlich klein werden, dann die Convergenz der Reihe für einen bestimmten Werth von <m>x</m> nur abhängt von dem Verhalten der Function <m>f(x)</m> in unmittelbarer Nähe dieses Werthes.
+            </p>
+            <p>
+                Ob nun die Coefficienten der Reihe zuletzt unendlich klein werden,
+                <!-- page 254 (PDF 270) -->
+                wird in vielen Fällen nicht aus ihrem Ausdrucke durch bestimmte Integrale, sondern auf anderm Wege entschieden werden müssen. Es verdient indess <em>ein</em> Fall hervorgehoben zu werden, wo sich dies unmittelbar aus der Natur der Function entscheiden lässt, wenn nämlich die Function <m>f(x)</m> durchgehends endlich bleibt und eine Integration zulässt.
+            </p>
+            <p>
+                In diesem Falle muss, wenn man das ganze Intervall von <m>-\pi</m> bis <m>\pi</m> der Reihe nach in Stücke von der Grösse
+                <md>
+                    <mrow>\delta_1,\ \delta_2,\ \delta_3,\ \ldots</mrow>
+                </md>
+                zerlegt, und durch <m>D_1</m> die grösste Schwankung der Function im ersten, durch <m>D_2</m> im zweiten, u. s. w. bezeichnet,
+                <md>
+                    <mrow>\delta_1 D_1 + \delta_2 D_2 + \delta_3 D_3 + \cdots</mrow>
+                </md>
+                unendlich klein werden, sobald sämmtliche <m>\delta</m> unendlich klein werden.
+            </p>
+            <p>
+                Zerlegt man aber das Integral <m>\displaystyle\int_{-\pi}^{\pi} f(x)\sin n(x - a)\, dx</m>, in welcher Form von dem Factor <m>\frac{1}{\pi}</m> abgesehen die Coefficienten der Reihe enthalten sind, oder was dasselbe ist, <m>\displaystyle\int_a^{a+2\pi} f(x)\sin n(x - a)\, dx</m> von <m>x = a</m> anfangend in Integrale vom Umfange <m>\frac{2\pi}{n}</m>, so liefert jedes derselben zur Summe einen Beitrag kleiner als <m>\frac{2}{n}</m>, multiplicirt mit der grössten Schwankung in seinem Intervall, und ihre Summe ist also kleiner als eine Grösse, welche n. V. mit <m>\frac{2\pi}{n}</m> unendlich klein werden muss.
+            </p>
+            <p>
+                In der That: diese Integrale haben die Form
+                <md>
+                    <mrow>\int_{a + \frac{s}{n}2\pi}^{a + \frac{s+1}{n}2\pi} f(x)\sin n(x - a)\, dx.</mrow>
+                </md>
+                Der Sinus wird in der ersten Hälfte positiv, in der zweiten negativ. Bezeichnet man also den grössten Werth von <m>f(x)</m> in dem Intervall des Integrals durch <m>M</m>, den kleinsten durch <m>m</m>, so ist einleuchtend, dass man das Integral vergrössert, wenn man in der ersten Hälfte <m>f(x)</m> durch <m>M</m>, in der zweiten durch <m>m</m> ersetzt, dass man aber das Integral verkleinert, wenn man in der ersten Hälfte <m>f(x)</m> durch <m>m</m> und in der zweiten durch <m>M</m> ersetzt. Im ersteren Falle aber erhält man den Werth <m>\frac{2}{n}(M - m)</m>, im letzteren <m>\frac{2}{n}(m - M)</m>. Es ist daher dies
+                <!-- page 255 (PDF 271) -->
+                Integral abgesehen vom Zeichen kleiner als <m>\frac{2}{n}(M - m)</m> und das Integral
+                <md>
+                    <mrow>\int_a^{a+2\pi} f(x)\sin n(x - a)\, dx</mrow>
+                </md>
+                kleiner als
+                <md>
+                    <mrow>\frac{2}{n}(M_1 - m_1) + \frac{2}{n}(M_2 - m_2) + \frac{2}{n}(M_3 - m_3) + \cdots,</mrow>
+                </md>
+                wenn man durch <m>M_s</m> den grössten, durch <m>m_s</m> den kleinsten Werth von <m>f(x)</m> im <m>s</m>ten Intervall bezeichnet; diese Summe aber muss, wenn <m>f(x)</m> einer Integration fähig ist, unendlich klein werden, sobald <m>n</m> unendlich gross und also der Umfang der Intervalle <m>\frac{2\pi}{n}</m> unendlich klein wird.
+            </p>
+            <p>
+                In dem vorausgesetzten Falle werden daher die Coefficienten der Reihe unendlich klein.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 11. -->
+        <paragraphs xml:id="ch12-art-11">
+            <title>11.</title>
+            <p>
+                Es bleibt nun noch der Fall zu untersuchen, wo die Glieder der Reihe <m>\Omega</m> für den Argumentwerth <m>x</m> zuletzt unendlich klein werden, ohne dass dies für jeden Argumentwerth stattfindet. Dieser Fall lässt sich auf den vorigen zurückführen.
+            </p>
+            <p>
+                Wenn man nämlich in den Reihen für den Argumentwerth <m>x + t</m> und <m>x - t</m> die Glieder gleichen Ranges addirt, so erhält man die Reihe
+                <md>
+                    <mrow>2A_0 + 2A_1\cos t + 2A_2\cos 2t + \cdots,</mrow>
+                </md>
+                in welcher die Glieder für jeden Werth von <m>t</m> zuletzt unendlich klein werden und auf welche also die vorige Untersuchung angewandt werden kann.
+            </p>
+            <p>
+                Bezeichnet man zu diesem Ende den Werth der unendlichen Reihe
+                <md>
+                    <mrow>C + C'x + A_0\frac{xx}{2} + A_0\frac{tt}{2} - A_1\frac{\cos t}{1} - A_2\frac{\cos 2t}{4} - A_3\frac{\cos 3t}{9} - \cdots</mrow>
+                </md>
+                durch <m>G(t)</m>, so dass <m>\frac{F(x + t) + F(x - t)}{2}</m> überall, wo die Reihen für <m>F(x + t)</m> und <m>F(x - t)</m> convergiren, <m>= G(t)</m> ist, so ergiebt sich Folgendes:
+            </p>
+            <!-- Original: I. (the point after the numeral is broken on the page, like a colon) -->
+            <theorem xml:id="ch12-art11-satz-1">
+                <title>I</title>
+                <statement>
+                    <p>
+                        Wenn die Glieder der Reihe <m>\Omega</m> für den Argumentwerth <m>x</m> zuletzt unendlich klein werden, so muss
+                        <md>
+                            <mrow>\mu\mu\int_b^c G(t)\cos\mu(t - a)\,\lambda(t)\, dt,</mrow>
+                        </md>
+                        wenn <m>\lambda</m> eine Function wie oben <mdash/> Art. <xref ref="ch12-art-9" text="custom">9</xref> <mdash/> bezeichnet, mit wachsen<!-- page 256 (PDF 272) -->dem <m>\mu</m> zuletzt unendlich klein werden.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Der Werth dieses Integrals setzt sich zusammen aus den beiden Bestandtheilen
+                <md>
+                    <mrow>\mu\mu\int_b^c \frac{F(x + t)}{2}\cos\mu(t - a)\,\lambda(t)\, dt \text{ und } \mu\mu\int_b^c \frac{F(x - t)}{2}\cos\mu(t - a)\,\lambda(t)\, dt,</mrow>
+                </md>
+                wofern diese Ausdrücke einen Werth haben. Das Unendlichkleinwerden desselben wird daher bewirkt durch das Verhalten der Function <m>F</m> an zwei symmetrisch zu beiden Seiten von <m>x</m> gelegenen Stellen. Es ist aber zu bemerken, dass hier Stellen vorkommen müssen, wo jeder Bestandtheil für sich nicht unendlich klein wird; denn sonst würden die Glieder der Reihe für jeden Argumentwerth zuletzt unendlich klein werden. Es müssen also dann die Beiträge der symmetrisch zu beiden Seiten von <m>x</m> gelegenen Stellen einander aufheben, so dass ihre Summe für ein unendliches <m>\mu</m> unendlich klein wird. Hieraus folgt, dass die Reihe <m>\Omega</m> nur für solche Werthe der Grösse <m>x</m> convergiren kann, zu welchen die Stellen, wo nicht
+                <md>
+                    <mrow>\mu\mu\int_b^c F(x)\cos\mu(x - a)\,\lambda(x)\, dx</mrow>
+                </md>
+                für ein unendliches <m>\mu</m> unendlich klein wird, symmetrisch liegen. Offenbar kann daher nur dann, wenn die Anzahl dieser Stellen unendlich gross ist, die trigonometrische Reihe mit nicht in's Unendliche abnehmenden Coefficienten für eine unendliche Anzahl von Argumentwerthen convergiren.
+            </p>
+            <p>
+                Umgekehrt ist
+                <md>
+                    <mrow>A_n = -nn\frac{2}{\pi}\int_0^{\pi}\left(G(t) - A_0\frac{tt}{2}\right)\cos nt\, dt</mrow>
+                </md>
+                und wird also mit wachsendem <m>n</m> zuletzt unendlich klein, wenn
+                <md>
+                    <mrow>\mu\mu\int_b^c G(t)\cos\mu(t - a)\,\lambda(t)\, dt</mrow>
+                </md>
+                für ein unendliches <m>\mu</m> immer unendlich klein wird.
+            </p>
+            <!-- Original: II. -->
+            <theorem xml:id="ch12-art11-satz-2">
+                <title>II</title>
+                <statement>
+                    <p>
+                        Wenn die Glieder der Reihe <m>\Omega</m> für den Argumentwerth <m>x</m> zuletzt unendlich klein werden, so hängt es nur von dem Gange der Function <m>G(t)</m> für ein unendlich kleines <m>t</m> ab, ob die Reihe convergirt oder nicht, und zwar wird der Unterschied zwischen
+                        <md>
+                            <mrow>A_0 + A_1 + \cdots + A_n</mrow>
+                        </md>
+                        und dem Integrale
+                        <!-- page 257 (PDF 273) -->
+                        <md>
+                            <mrow>\frac{1}{\pi}\int_0^b G(t)\,\frac{dd\dfrac{\sin\dfrac{2n+1}{2}t}{\sin\dfrac{t}{2}}}{dt^2}\,\varrho(t)\, dt</mrow>
+                        </md>
+                        mit wachsendem <m>n</m> zuletzt unendlich klein, wenn <m>b</m> eine zwischen 0 und <m>\pi</m> enthaltene noch so kleine Constante und <m>\varrho(t)</m> eine solche Function bezeichnet, dass <m>\varrho(t)</m> und <m>\varrho'(t)</m> immer stetig und für <m>t = b</m> gleich Null sind, <m>\varrho''(t)</m> nicht unendlich viele Maxima und Minima hat, und für <m>t = 0</m>, <m>\varrho(t) = 1</m>, <m>\varrho'(t) = 0</m>, <m>\varrho''(t) = 0</m>, <m>\varrho'''(t)</m> und <m>\varrho''''(t)</m> aber endlich und stetig sind.
+                    </p>
+                </statement>
+            </theorem>
+        </paragraphs>
+
+        <!-- Original: 12. -->
+        <paragraphs xml:id="ch12-art-12">
+            <title>12.</title>
+            <p>
+                Die Bedingungen für die Darstellbarkeit einer Function durch eine trigonometrische Reihe können freilich noch etwas beschränkt und dadurch unsere Untersuchungen ohne besondere Voraussetzungen über die Natur der Function noch etwas weiter geführt werden. So z. B. kann in dem zuletzt erhaltenen Satze die Bedingung, dass <m>\varrho''(0) = 0</m> sei, weggelassen werden, wenn man in dem Integrale
+                <md>
+                    <mrow>\frac{1}{\pi}\int_0^b G(t)\,\frac{dd\dfrac{\sin\dfrac{2n+1}{2}t}{\sin\dfrac{t}{2}}}{dt^2}\,\varrho(t)\, dt</mrow>
+                </md>
+                <m>G(t)</m> durch <m>G(t) - G(0)</m> ersetzt. Es wird aber dadurch nichts Wesentliches gewonnen.
+            </p>
+            <p>
+                Indem wir uns daher zur Betrachtung besonderer Fälle wenden, wollen wir zunächst der Untersuchung für eine Function, welche nicht unendlich viele Maxima und Minima hat, diejenige Vervollständigung zu geben suchen, deren sie nach den Arbeiten Dirichlet's noch fähig ist.
+            </p>
+            <p>
+                Es ist oben bemerkt, dass eine solche Function allenthalben integrirt werden kann, wo sie nicht unendlich wird, und es ist offenbar, dass dies nur für eine endliche Anzahl von Argumentwerthen eintreten kann. Auch lässt der Beweis Dirichlet's, dass in dem Integralausdrucke für das <m>n</m>te Glied der Reihe und für die Summe ihrer <m>n</m> ersten Glieder der Beitrag aller Strecken mit Ausnahme derer, wo die Function unendlich wird, und der dem Argumentwerth der Reihe unendlich nahe liegenden mit wachsendem <m>n</m> zuletzt unendlich klein wird, und dass
+                <!-- page 258 (PDF 274) -->
+                <md>
+                    <mrow>\int_x^{x+b} f(t)\,\frac{\sin\dfrac{2n+1}{2}(x - t)}{\sin\dfrac{x - t}{2}}\, dt,</mrow>
+                </md>
+                wenn <m>0 \lt b \lt \pi</m> und <m>f(t)</m> zwischen den Grenzen des Integrals nicht unendlich wird, für ein unendliches <m>n</m> gegen <m>\pi f(x + 0)</m> convergirt, in der That nichts zu wünschen übrig, wenn man die unnöthige Voraussetzung, dass die Function stetig sei, weglässt. Es bleibt also nur noch zu untersuchen, in welchen Fällen in diesen Integralausdrücken der Beitrag der Stellen, wo die Function unendlich wird, mit wachsendem <m>n</m> zuletzt unendlich klein wird. Diese Untersuchung ist noch nicht erledigt; sondern es ist nur gelegentlich von Dirichlet gezeigt, dass dies stattfindet unter der Voraussetzung, dass die darzustellende Function eine Integration zulässt, was nicht nothwendig ist.
+            </p>
+            <p>
+                Wir haben oben gesehen, dass, wenn die Glieder der Reihe <m>\Omega</m> für jeden Werth von <m>x</m> zuletzt unendlich klein werden, die Function <m>F(x)</m>, deren zweiter Differentialquotient <m>f(x)</m> ist, endlich und stetig sein muss, und dass
+                <md>
+                    <mrow>\frac{F(x + \alpha) - 2F(x) + F(x - \alpha)}{\alpha}</mrow>
+                </md>
+                mit <m>\alpha</m> stets unendlich klein wird. Wenn nun <m>F'(x + t) - F'(x - t)</m> nicht unendlich viele Maxima und Minima hat, so muss es, wenn <m>t</m> Null wird, gegen einen festen Grenzwerth <m>L</m> convergiren oder unendlich gross werden, und es ist offenbar, dass
+                <md>
+                    <mrow>\frac{1}{\alpha}\int_0^\alpha \left(F'(x + t) - F'(x - t)\right) dt = \frac{F(x + \alpha) - 2F(x) + F(x - \alpha)}{\alpha}</mrow>
+                </md>
+                dann ebenfalls gegen <m>L</m> oder gegen <m>\infty</m> convergiren muss und daher nur unendlich klein werden kann, wenn <m>F'(x + t) - F'(x - t)</m> gegen Null convergirt. Es muss daher, wenn <m>f(x)</m> für <m>x = a</m> unendlich gross wird, doch immer <m>f(a + t) + f(a - t)</m> bis an <m>t = 0</m> integrirt werden können. Dies reicht hin, damit
+                <md>
+                    <mrow>\left(\int_b^{a-\varepsilon} + \int_{a+\varepsilon}^c\right) dx\, \left(f(x)\cos n(x - a)\right)</mrow>
+                </md>
+                mit abnehmendem <m>\varepsilon</m> convergire und mit wachsendem <m>n</m> unendlich klein werde. Weil ferner die Function <m>F(x)</m> endlich und stetig ist, so muss <m>F'(x)</m> bis an <m>x = a</m> eine Integration zulassen und <m>(x - a)F'(x)</m> mit <m>(x - a)</m> unendlich klein werden, wenn diese Function nicht unendlich viele Maxima und Minima hat; woraus folgt, dass
+                <md>
+                    <mrow>\frac{d(x - a)F'(x)}{dx} = (x - a)f(x) + F'(x)</mrow>
+                </md>
+                <!-- page 259 (PDF 275) -->
+                und also auch <m>(x - a)f(x)</m> bis an <m>x = a</m> integrirt werden kann. Es kann daher auch <m>\int f(x)\sin n(x - a)\, dx</m> bis an <m>x = a</m> integrirt werden, und damit die Coefficienten der Reihe zuletzt unendlich klein werden, ist offenbar nur noch nöthig, dass
+                <md>
+                    <mrow>\int_b^c f(x)\sin n(x - a)\, dx, \text{ wo } b \lt a \lt c,</mrow>
+                </md>
+                mit wachsendem <m>n</m> zuletzt unendlich klein werde. Setzt man
+                <md>
+                    <mrow>f(x)(x - a) = \varphi(x),</mrow>
+                </md>
+                so ist, wenn diese Function nicht unendlich viele Maxima und Minima hat, für ein unendliches <m>n</m>
+                <md>
+                    <mrow>\int_b^c f(x)\sin n(x - a)\, dx = \int_b^c \frac{\varphi(x)}{x - a}\sin n(x - a)\, dx = \pi\frac{\varphi(a + 0) + \varphi(a - 0)}{2},</mrow>
+                </md>
+                wie Dirichlet gezeigt hat. Es muss daher
+                <md>
+                    <mrow>\varphi(a + t) + \varphi(a - t) = f(a + t)\, t - f(a - t)\, t</mrow>
+                </md>
+                mit <m>t</m> unendlich klein werden, und da
+                <md>
+                    <mrow>f(a + t) + f(a - t)</mrow>
+                </md>
+                bis an <m>t = 0</m> integrirt werden kann und folglich auch
+                <md>
+                    <mrow>f(a + t)\, t + f(a - t)\, t</mrow>
+                </md>
+                mit <m>t</m> unendlich klein wird, so muss sowohl <m>f(a + t)\, t</m>, als <m>f(a - t)\, t</m> mit abnehmendem <m>t</m> zuletzt unendlich klein werden. Von Functionen, welche unendlich viele Maxima und Minima haben, abgesehen, ist es also zur Darstellbarkeit der Function <m>f(x)</m> durch eine trigonometrische Reihe mit in's Unendliche abnehmenden Coefficienten hinreichend und nothwendig, dass, wenn sie für <m>x = a</m> unendlich wird, <m>f(a + t)\, t</m> und <m>f(a - t)\, t</m> mit <m>t</m> unendlich klein werden und <m>f(a + t) + f(a - t)</m> bis an <m>t = 0</m> integrirt werden kann.
+            </p>
+            <p>
+                Durch eine trigonometrische Reihe, deren Coefficienten nicht zuletzt unendlich klein werden, kann eine Function <m>f(x)</m>, welche nicht unendlich viele Maxima und Minima hat, da
+                <md>
+                    <mrow>\mu\mu\int_b^c F(x)\cos\mu(x - a)\,\lambda(x)\, dx</mrow>
+                </md>
+                nur für eine endliche Anzahl von Stellen für ein unendliches <m>\mu</m> nicht unendlich klein wird, auch nur für eine endliche Anzahl von Argumentwerthen dargestellt werden, wobei es unnöthig ist länger zu verweilen.
+            </p>
+        </paragraphs>
+
+        <!-- page 260 (PDF 276) -->
+        <!-- Original: 13. -->
+        <paragraphs xml:id="ch12-art-13">
+            <title>13.</title>
+            <p>
+                Was die Functionen betrifft, welche unendlich viele Maxima und Minima haben, so ist es wohl nicht überflüssig zu bemerken, dass eine Function <m>f(x)</m>, welche unendlich viele Maxima und Minima hat, einer Integration durchgehends fähig sein kann, ohne durch die Fourier'sche Reihe darstellbar zu sein. <xref ref="ch12-anm-7" text="custom">(7)</xref> Dies findet z. B. statt, wenn <m>f(x)</m> zwischen 0 und <m>2\pi</m> gleich
+                <md>
+                    <mrow>\frac{d\left(x^\nu\cos\dfrac{1}{x}\right)}{dx}, \text{ und } 0 \lt \nu \lt \tfrac{1}{2}</mrow>
+                </md>
+                ist. Denn es wird in dem Integral <m>\displaystyle\int_0^{2\pi} f(x)\cos n(x - a)\, dx</m> mit wachsendem <m>n</m> der Beitrag derjenigen Stelle, wo <m>x</m> nahe <m>= \sqrt{\frac{1}{n}}</m> ist, allgemein zu reden, zuletzt unendlich gross, so dass das Verhältniss dieses Integrals zu
+                <md>
+                    <mrow>\tfrac{1}{2}\sin\left(2\sqrt{n} - na + \frac{\pi}{4}\right)\sqrt{\pi}\, n^{\frac{1 - 2\nu}{4}}</mrow>
+                </md>
+                <!-- The radical before "πn" is printed short, with no bar: read as covering π alone, by the book's rule for short radicals. -->
+                gegen 1 convergirt, wie man auf dem gleich anzugebenden Wege finden wird. Um dabei das Beispiel zu verallgemeinern, wodurch das Wesen der Sache mehr hervortritt, setze man
+                <md>
+                    <mrow>\int f(x)\, dx = \varphi(x)\cos\psi(x)</mrow>
+                </md>
+                und nehme an, dass <m>\varphi(x)</m> für ein unendlich kleines <m>x</m> unendlich klein und <m>\psi(x)</m> unendlich gross werde, übrigens aber diese Functionen nebst ihren Differentialquotienten stetig seien und nicht unendlich viele Maxima und Minima haben. Es wird dann
+                <md>
+                    <mrow>f(x) = \varphi'(x)\cos\psi(x) - \varphi(x)\psi'(x)\sin\psi(x)</mrow>
+                </md>
+                und
+                <md>
+                    <mrow>\int f(x)\cos n(x - a)\, dx</mrow>
+                </md>
+                gleich der Summe der vier Integrale
+                <md>
+                    <mrow>\tfrac{1}{2}\int\varphi'(x)\cos\left(\psi(x) \pm n(x - a)\right) dx,</mrow>
+                    <mrow>-\tfrac{1}{2}\int\varphi(x)\psi'(x)\sin\left(\psi(x) \pm n(x - a)\right) dx.</mrow>
+                </md>
+                Man betrachte nun, <m>\psi(x)</m> positiv genommen, das Glied
+                <md>
+                    <mrow>-\tfrac{1}{2}\int\varphi(x)\psi'(x)\sin\left(\psi(x) + n(x - a)\right) dx</mrow>
+                </md>
+                <!-- page 261 (PDF 277) -->
+                und untersuche in diesem Integrale die Stelle, wo die Zeichenwechsel des Sinus sich am langsamsten folgen. Setzt man
+                <md>
+                    <mrow>\psi(x) + n(x - a) = y,</mrow>
+                </md>
+                so geschieht dies, wo <m>\frac{dy}{dx} = 0</m> ist, und also,
+                <md>
+                    <mrow>\psi'(\alpha) + n = 0</mrow>
+                </md>
+                gesetzt, für <m>x = \alpha</m>. Man untersuche also das Verhalten des Integrals
+                <md>
+                    <mrow>-\tfrac{1}{2}\int_{\alpha-\varepsilon}^{\alpha+\varepsilon}\varphi(x)\psi'(x)\sin y\, dx</mrow>
+                </md>
+                für den Fall, dass <m>\varepsilon</m> für ein unendliches <m>n</m> unendlich klein wird, und führe hiezu <m>y</m> als Variable ein. Setzt man
+                <md>
+                    <mrow>\psi(\alpha) + n(\alpha - a) = \beta,</mrow>
+                </md>
+                so wird für ein hinreichend kleines <m>\varepsilon</m>
+                <md>
+                    <mrow>y = \beta + \psi''(\alpha)\frac{(x - \alpha)^2}{2} + \cdots</mrow>
+                </md>
+                und zwar ist <m>\psi''(\alpha)</m> positiv, da <m>\psi(x)</m> für ein unendlich kleines <m>x</m> positiv unendlich wird; es wird ferner
+                <md>
+                    <mrow>\frac{dy}{dx} = \psi''(\alpha)(x - \alpha) = \pm\sqrt{2\psi''(\alpha)(y - \beta)},</mrow>
+                </md>
+                je nachdem <m>x - \alpha \gtrless 0</m>, und
+                <md>
+                    <mrow>\amp -\tfrac{1}{2}\int_{\alpha-\varepsilon}^{\alpha+\varepsilon}\varphi(x)\psi'(x)\sin y\, dx</mrow>
+                    <mrow>\amp = \tfrac{1}{2}\left(\int_{\beta + \psi''(\alpha)\frac{\varepsilon\varepsilon}{2}}^{\beta} - \int_{\beta}^{\beta + \psi''(\alpha)\frac{\varepsilon\varepsilon}{2}}\right)\left(\sin y\frac{dy}{\sqrt{y - \beta}}\right)\frac{\varphi(\alpha)\psi'(\alpha)}{\sqrt{2\psi''(\alpha)}}</mrow>
+                    <mrow>\amp = -\int_0^{\psi''(\alpha)\frac{\varepsilon\varepsilon}{2}}\sin(y + \beta)\frac{dy}{\sqrt{y}}\,\frac{\varphi(\alpha)\psi'(\alpha)}{\sqrt{2\psi''(a)}}.</mrow>
+                </md>
+                <!-- As printed: the last denominator has ψ''(a) with a Latin a (clear at 600 dpi); ψ''(α), as in the line above, seems meant. -->
+                Lässt man also mit wachsendem <m>n</m> die Grösse <m>\varepsilon</m> so abnehmen, dass <m>\psi''(\alpha)\varepsilon\varepsilon</m> unendlich gross wird, so wird, falls
+                <md>
+                    <mrow>\int_0^\infty\sin(y + \beta)\frac{dy}{\sqrt{y}},</mrow>
+                </md>
+                welches bekanntlich gleich ist <m>\sin\left(\beta + \frac{\pi}{4}\right)\sqrt{\pi}</m>, nicht Null ist, von Grössen niederer Ordnung abgesehen
+                <!-- page 262 (PDF 278) -->
+                <md>
+                    <mrow>-\tfrac{1}{2}\int_{\alpha-\varepsilon}^{\alpha+\varepsilon}\varphi(x)\psi'(x)\sin\left(\psi(x) + n(x - a)\right) dx = -\sin\left(\beta + \frac{\pi}{4}\right)\frac{\sqrt{\pi}\,\varphi(\alpha)\psi'(\alpha)}{\sqrt{2\psi''(\alpha)}}.</mrow>
+                </md>
+                Es wird daher, wenn diese Grösse nicht unendlich klein wird, das Verhältniss von
+                <md>
+                    <mrow>\int_0^{2\pi} f(x)\cos n(x - a)\, dx</mrow>
+                </md>
+                zu dieser Grösse, da dessen übrige Bestandtheile unendlich klein werden, bei unendlichem Zunehmen von <m>n</m> gegen 1 convergiren.
+            </p>
+            <p>
+                Nimmt man an, dass <m>\varphi(x)</m> und <m>\psi'(x)</m> für ein unendlich kleines <m>x</m> mit Potenzen von <m>x</m> von gleicher Ordnung sind und zwar <m>\varphi(x)</m> mit <m>x^\nu</m> und <m>\psi'(x)</m> mit <m>x^{-\mu-1}</m>, so dass <m>\nu \gt 0</m> und <m>\mu \geqq 0</m> sein muss, so wird für ein unendliches <m>n</m>
+                <md>
+                    <mrow>\frac{\varphi(\alpha)\psi'(\alpha)}{\sqrt{2\psi''(\alpha)}}</mrow>
+                </md>
+                von gleicher Ordnung mit <m>\alpha^{\nu - \frac{\mu}{2}}</m> und daher nicht unendlich klein, wenn <m>\mu \geqq 2\nu</m>. Ueberhaupt aber wird, wenn <m>x\psi'(x)</m> oder, was damit identisch ist, wenn <m>\frac{\psi(x)}{\log x}</m> für ein unendlich kleines <m>x</m> unendlich gross ist, sich <m>\varphi(x)</m> immer so annehmen lassen, dass für ein unendlich kleines <m>x</m> <m>\varphi(x)</m> unendlich klein,
+                <md>
+                    <mrow>\varphi(x)\frac{\psi'(x)}{\sqrt{2\psi''(x)}} = \frac{\varphi(x)}{\sqrt{-2\dfrac{d}{dx}\dfrac{1}{\psi'(x)}}} = \frac{\varphi(x)}{\sqrt{-2\lim\dfrac{1}{x\psi'(x)}}}</mrow>
+                </md>
+                aber unendlich gross wird, und folglich <m>\displaystyle\int_x f(x)\, dx</m> bis an <m>x = 0</m> erstreckt werden kann, während
+                <md>
+                    <mrow>\int_0^{2\pi} f(x)\cos n(x - a)\, dx</mrow>
+                </md>
+                für ein unendliches <m>n</m> nicht unendlich klein wird. Wie man sieht, heben sich in dem Integrale <m>\displaystyle\int_x f(x)\, dx</m> bei unendlichem Abnehmen von <m>x</m> die Zuwachse des Integrals, obwohl ihr Verhältniss zu den Aenderungen von <m>x</m> sehr rasch wächst, wegen des raschen Zeichenwechsels der Function <m>f(x)</m> einander auf; durch das Hinzutreten des Factors <m>\cos n(x - a)</m> aber wird hier bewirkt, dass diese Zuwachse sich summiren.
+            </p>
+            <p>
+                Ebenso wohl aber, wie hienach für eine Function trotz der durchgängigen Möglichkeit der Integration die Fourier'sche Reihe nicht convergiren und selbst ihr Glied zuletzt unendlich gross werden kann,
+                <!-- page 263 (PDF 279) -->
+                <mdash/> ebenso wohl können trotz der durchgängigen Unmöglichkeit der Integration von <m>f(x)</m> zwischen je zwei noch so nahen Werthen unendlich viele Werthe von <m>x</m> liegen, für welche die Reihe <m>\Omega</m> convergirt.
+            </p>
+            <p>
+                Ein Beispiel liefert, <m>(nx)</m> in der Bedeutung, wie oben (Art. <xref ref="ch12-art-6" text="custom">6</xref>.) genommen, die durch die Reihe
+                <md>
+                    <mrow>\sum_{1,\infty}\frac{(nx)}{n}</mrow>
+                </md>
+                gegebene Function, welche für jeden rationalen Werth von <m>x</m> vorhanden ist und sich durch die trigonometrische Reihe
+                <md>
+                    <mrow>\sum_{1,\infty}\frac{{}^{n}\Sigma^{\theta} - (-1)^{\theta}}{n\pi}\sin 2nx\pi,</mrow>
+                </md>
+                <!-- The editors' mark (8) stands at the end of the display line on the page. -->
+                <xref ref="ch12-anm-8" text="custom">(8)</xref> wo für <m>\theta</m> alle Theiler von <m>n</m> zu setzen sind, darstellen lässt, welche aber in keinem noch so kleinen Grössenintervall zwischen endlichen Grenzen enthalten ist und folglich nirgends eine Integration zulässt.
+            </p>
+            <p>
+                Ein anderes Beispiel erhält man, wenn man in den Reihen
+                <md>
+                    <mrow>\sum_{0,\infty} c_n\cos nnx, \quad \sum_{1,\infty} c_n\sin nnx</mrow>
+                </md>
+                für <m>c_0, c_1, c_2, \ldots</m> positive Grössen setzt, welche immer abnehmen und zuletzt unendlich klein werden, während <m>\displaystyle\sum_{1,n}^{s} c_s</m> mit <m>n</m> unendlich gross wird. Denn wenn das Verhältniss von <m>x</m> zu <m>2\pi</m> rational und in den kleinsten Zahlen ausgedrückt, ein Bruch mit dem Nenner <m>m</m> ist, so werden offenbar diese Reihen convergiren oder in's Unendliche wachsen, je nachdem
+                <md>
+                    <mrow>\sum_{0,m-1}\cos nnx, \quad \sum_{0,m-1}\sin nnx</mrow>
+                </md>
+                gleich Null oder nicht gleich Null sind. Beide Fälle aber treten nach einem bekannten Theoreme der Kreistheilung<!-- Original: footnote *) --><fn><pubtitle>Disquis. ar.</pubtitle> pag. 636 art. 356. (<pubtitle>Gauss Werke</pubtitle> Bd. I. pag. 442.)</fn> zwischen je zwei noch so engen Grenzen für unendlich viele Werthe von <m>x</m> ein.
+            </p>
+            <p>
+                In einem eben so grossen Umfange kann die Reihe <m>\Omega</m> auch convergiren, ohne dass der Werth der Reihe
+                <md>
+                    <mrow>C' + A_0 x - \sum\frac{1}{nn}\frac{dA_n}{dx},</mrow>
+                </md>
+                welche man durch Integration jedes Gliedes aus <m>\Omega</m> erhält, durch ein noch so kleines Grössenintervall integrirt werden könnte.
+            </p>
+            <p>
+                Wenn man z. B. den Ausdruck
+                <!-- page 264 (PDF 280) -->
+                <md>
+                    <mrow>\sum_{1,\infty}\frac{1}{n^3}(1 - q^n)\log\left(\frac{-\log(1 - q^n)}{q^n}\right),</mrow>
+                </md>
+                wo die Logarithmen so zu nehmen sind, dass sie für <m>q = 0</m> verschwinden, nach steigenden Potenzen von <m>q</m> entwickelt und darin <m>q = e^{xi}</m> setzt, so bildet der imaginäre Theil eine trigonometrische Reihe, welche zweimal nach <m>x</m> differentiirt in jedem Grössenintervall unendlich oft convergirt, während ihr erster Differentialquotient unendlich oft unendlich wird.
+            </p>
+            <p>
+                In demselben Umfange, d. h. zwischen je zwei noch so nahen Argumentwerthen unendlich oft, kann die trigonometrische Reihe auch selbst dann convergiren, wenn ihre Coefficienten nicht zuletzt unendlich klein werden. Ein einfaches Beispiel einer solchen Reihe bildet die unendliche Reihe <m>\displaystyle\sum_{1,\infty}\sin(n!\,x\pi)</m>, wo <m>n!</m>, wie gebräuchlich,
+                <md>
+                    <mrow>= 1.2.3\ldots n,</mrow>
+                </md>
+                welche nicht bloss für jeden rationalen Werth von <m>x</m> convergirt, indem sie sich in eine endliche verwandelt, sondern auch für eine unendliche Anzahl von irrationalen, von denen die einfachsten sind <m>\sin 1</m>, <m>\cos 1</m>, <m>\frac{2}{e}</m> und deren Vielfache, ungerade Vielfache von <m>e</m>, <m>\frac{e - \frac{1}{e}}{4}</m>, u. s. w. <xref ref="ch12-anm-9" text="custom">(9)</xref>
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- page 265 (PDF 281) -->
+    <!-- Original: Inhalt. (the entry's own table of contents, with a column "Seite" of printed page numbers) -->
+    <section xml:id="ch12-inhalt">
+        <title>Inhalt</title>
+        <p>
+            Geschichte der Frage über die Darstellbarkeit einer Function durch eine trigonometrische Reihe.
+        </p>
+        <p>
+            <xref ref="ch12-art-1" text="custom">§. 1.</xref> Von Euler bis Fourier. Ursprung der Frage in dem Streite über die Tragweite der d'Alembert'schen und Bernoulli'schen Lösung des Problems der schwingenden Saiten im Jahre 1753. Ansichten von Euler, d'Alembert, Lagrange. Seite <xref ref="ch12-art-1" text="custom">227</xref>
+        </p>
+        <p>
+            <xref ref="ch12-art-2" text="custom">§. 2.</xref> Von Fourier bis Dirichlet. Richtige Ansicht Fourier's, bekämpft von Lagrange. 1807. Cauchy. 1826. Seite <xref ref="ch12-art-2" text="custom">232</xref>
+        </p>
+        <p>
+            <xref ref="ch12-art-3" text="custom">§. 3.</xref> Seit Dirichlet. Erledigung der Frage durch Dirichlet für die in der Natur vorkommenden Functionen. 1829. Dirksen. Bessel. 1839. Seite <xref ref="ch12-art-3" text="custom">235</xref>
+        </p>
+        <p>
+            Ueber den Begriff eines bestimmten Integrals und den Umfang seiner Gültigkeit.
+        </p>
+        <p>
+            <xref ref="ch12-art-4" text="custom">§. 4.</xref> Definition eines bestimmten Integrals. Seite <xref ref="ch12-art-4" text="custom">239</xref>
+        </p>
+        <p>
+            <xref ref="ch12-art-5" text="custom">§. 5.</xref> Bedingungen der Möglichkeit eines bestimmten Integrals. Seite <xref ref="ch12-art-5" text="custom">240</xref>
+        </p>
+        <p>
+            <xref ref="ch12-art-6" text="custom">§. 6.</xref> Besondere Fälle. Seite <xref ref="ch12-art-6" text="custom">241</xref>
+        </p>
+        <p>
+            Untersuchung der Darstellbarkeit einer Function durch eine trigonometrische Reihe, ohne besondere Voraussetzungen über die Natur der Function.
+        </p>
+        <p>
+            <xref ref="ch12-art-7" text="custom">§. 7.</xref> Plan der Untersuchung. Seite <xref ref="ch12-art-7" text="custom">244</xref>
+        </p>
+        <p>
+            I. Ueber die Darstellbarkeit einer Function durch eine trigonometrische Reihe, deren Coefficienten zuletzt unendlich klein werden.
+        </p>
+        <p>
+            <xref ref="ch12-art-8" text="custom">§. 8.</xref> Beweise einiger für diese Untersuchung wichtigen Sätze. Seite <xref ref="ch12-art-8" text="custom">245</xref>
+        </p>
+        <p>
+            <xref ref="ch12-art-9" text="custom">§. 9.</xref> Bedingungen für die Darstellbarkeit einer Function durch eine trigonometrische Reihe mit in's Unendliche abnehmenden Coefficienten. Seite <xref ref="ch12-art-9" text="custom">251</xref>
+        </p>
+        <p>
+            <xref ref="ch12-art-10" text="custom">§. 10.</xref> Die Coefficienten der Fourier'schen Reihe werden zuletzt unendlich klein, wenn die darzustellende Function durchgehends endlich bleibt und eine Integration zulässt. Seite <xref ref="ch12-art-10" text="custom">253</xref>
+        </p>
+        <p>
+            II. Ueber die Darstellbarkeit einer Function durch eine trigonometrische Reihe mit nicht in's Unendliche abnehmenden Coefficienten.
+        </p>
+        <p>
+            <xref ref="ch12-art-11" text="custom">§. 11.</xref> Zurückführung dieses Falles auf den vorigen. Seite <xref ref="ch12-art-11" text="custom">255</xref>
+        </p>
+        <p>
+            Betrachtung besonderer Fälle.
+        </p>
+        <p>
+            <xref ref="ch12-art-12" text="custom">§. 12.</xref> Functionen, welche nicht unendlich viele Maxima und Minima haben. Seite <xref ref="ch12-art-12" text="custom">257</xref>
+        </p>
+        <p>
+            <xref ref="ch12-art-13" text="custom">§. 13.</xref> Functionen, welche unendlich viele Maxima und Minima haben. Seite <xref ref="ch12-art-13" text="custom">260</xref>
+        </p>
+        <!-- The page sets the page numbers in a right-hand column headed "Seite", after leader dots, and no full stop after the last words of an item; the word "Seite" before each number and the full stop before it are added here to replace the column. -->
+    </section>
+
+    <!-- page 266 (PDF 282) -->
+    <!-- Original: Anmerkungen. (the editors' notes, keyed (1)-(9) in the text) -->
+    <section xml:id="ch12-anmerkungen">
+        <title>Anmerkungen</title>
+        <!-- Original: (1) -->
+        <paragraphs xml:id="ch12-anm-1">
+            <title>(1)</title>
+            <p>
+                (Zu <xref ref="ch12-fn-237" text="custom">Seite 237. Anmerkung</xref>.) Nehmen wir an, dass die Function <m>f(x)</m> in dem Intervalle <m>\Delta</m> zwischen <m>x</m> und <m>x_1 \gt x</m> nicht wachse, und bezeichnen wir mit <m>g</m> die <term>obere Grenze</term> der Werthe, die <m>f(x + \xi)</m> für <m>0 \lt \xi \lt \Delta</m> annimmt, d. h. einen Werth, der von keinem dieser Functionswerthe überschritten, aber mit jedem beliebigen Grad von Annäherung erreicht wird, so wird <m>g - f(x + \xi)</m> mit wachsendem <m>\xi</m> niemals abnehmen, während es doch beliebig klein werden soll, d. h. es ist <m>\displaystyle\operatorname*{Lim}_{\xi=0}\left(g - f(x + \xi)\right) = 0</m>, <m>g = f(x + 0)</m>. Der Satz, dass ein System reeller Zahlen <m>\mathfrak{S}</m>, dessen in endlicher, oder unendlicher Zahl vorhandene Individuen <m>s</m> einen endlichen Zahlwerth nicht übersteigen, eine obere Grenze hat, ist wohl zuerst von Weierstrass präcis ausgesprochen und bewiesen (vgl. O. Biermann, <pubtitle>Theorie der analytischen Functionen</pubtitle> §. 16. Leipzig, Teubner, 1884). Sehr einfach ist der Beweis auf Grund der Anschauungen von Dedekind über Irrationalzahlen (<pubtitle>Stetigkeit und irrationale Zahlen</pubtitle>, Braunschweig, Vieweg, 1872). Theilt man nämlich die reelle Zahlenreihe in zwei Theile <m>A</m> und <m>B</m> ein, so dass jede Zahl <m>a</m> in <m>A</m> von Zahlen des Systems <m>\mathfrak{S}</m> überschritten, jede Zahl <m>b</m> in <m>B</m> nicht überschritten wird, so werden diese beiden Theile <m>A</m> und <m>B</m> durch eine existirende Zahl <m>g</m> getrennt, der offenbar die charakterischen<!-- As printed: "charakterischen", for "charakteristischen". --> Merkmale der oberen Grenze von <m>\mathfrak{S}</m> zukommen.
+            </p>
+        </paragraphs>
+        <!-- Original: (2) -->
+        <paragraphs xml:id="ch12-anm-2">
+            <title>(2)</title>
+            <p>
+                (Zu <xref ref="ch12-art-5" text="custom">Seite 241</xref>.) Es findet sich hierzu eine fragmentarische handschriftliche Bemerkung von Riemann, die wir folgendermassen herzustellen versuchen, da sie zur Vervollständigung des Beweises nothwendig ist, dass das Verschwinden von <m>\Delta</m> mit <m>d</m> auch die für die Convergenz von <m>S</m> ausreichende Bedingung ist. Es könnte scheinen als ob, wenn auch bei zwei verschiedenen Eintheilungen, in denen die Intervalle <m>\delta'</m>, <m>\delta''</m> kleiner als <m>d</m> und folglich der Unterschied zwischen dem grössten und kleinsten Werthe (oberer und unterer Grenze) der Summe <m>S</m>, die für die beiden Eintheilungen mit <m>S'</m>, <m>S''</m> bezeichnet sei, kleiner als eine gegebene Grösse <m>\varepsilon</m> ist, doch die Summen <m>S'</m>, <m>S''</m> selbst um ein endliches Stück auseinander liegen könnten. Um die Unmöglichkeit hiervon einzusehen, bilde man eine dritte Eintheilung <m>\delta</m>, der die Summe <m>S</m> entspreche, indem man <m>\delta'</m> und <m>\delta''</m> gleichzeitig ausführt. Da nun jedes Element <m>\delta'</m> aus einer ganzen Anzahl von Elementen <m>\delta</m> besteht, so wird, wenn ein beliebiger Werth von <m>S</m> betrachtet wird, die Summe der diesen Elementen <m>\delta</m> entsprechenden Glieder von <m>S</m> zwischen dem grössten und kleinsten Werth des dem Element <m>\delta'</m> entsprechenden Gliedes von <m>S'</m> liegen, und folglich auch die ganze Summe <m>S</m> zwischen dem grössten und kleinsten Werth von <m>S'</m> und ebenso auch zwischen dem grössten und kleinsten Werth von <m>S''</m>; folglich können <m>S</m>, <m>S'</m>, <m>S''</m> nicht um mehr als <m>\varepsilon</m> von einander verschieden sein.
+            </p>
+        </paragraphs>
+        <!-- page 267 (PDF 283) -->
+        <!-- Original: (3) -->
+        <paragraphs xml:id="ch12-anm-3">
+            <title>(3)</title>
+            <p>
+                (Zu <xref ref="ch12-art-6" text="custom">Seite 243</xref>.) Dass jede endliche Function <m>f(x)</m>, die zwischen den Grenzen <m>a</m> und <m>b</m> nicht wächst, und folglich jede Function, die nicht unendlich viele Maxima und Minima hat, einer Integration fähig ist, beweist man so.
+            </p>
+            <p>
+                Sei
+                <md>
+                    <mrow>a = x_1 \lt x_2 \lt x_3 \cdots \lt x_n = b,</mrow>
+                    <mrow>\delta_1 = x_2 - x_1,\ \delta_2 = x_3 - x_2,\ \cdots\ \delta_{n-1} = x_n - x_{n-1},</mrow>
+                    <mrow>D_1 = f(x_1) - f(x_2),\ D_2 = f(x_2) - f(x_3),\ \cdots\ D_{n-1} = f(x_{n-1}) - f(x_n),</mrow>
+                    <mrow>D_1 + D_2 + \cdots + D_{n-1} = f(a) - f(b).</mrow>
+                </md>
+                Da nach Voraussetzung <m>f(x)</m> nicht wächst, so sind die Grössen <m>D_1, D_2, \cdots D_{n-1}</m> die grössten Schwankungen in den Intervallen <m>\delta_1, \delta_2 \ldots, \delta_{n-1}</m> und alle positiv oder wenigstens keines von ihnen negativ. Ist <m>m</m> die Anzahl derjenigen Intervalle, in denen <m>D \gt \sigma</m>, so ist <m>m\sigma \lt f(a) - f(b)</m> oder
+                <md>
+                    <mrow>m \lt \frac{f(a) - f(b)}{\sigma}.</mrow>
+                </md>
+                Sind also die sämmtlichen Intervalle <m>\delta</m> kleiner als <m>d</m>, so ist die Gesammtgrösse der Intervalle, von denen die grösste Schwankung grösser als <m>\sigma</m> ist, <m>\lt \frac{f(a) - f(b)}{\sigma}d</m> und wird also, w. z. b. w., mit <m>d</m> zugleich unendlich klein.
+            </p>
+        </paragraphs>
+        <!-- Original: (4) -->
+        <paragraphs xml:id="ch12-anm-4">
+            <title>(4)</title>
+            <p>
+                (Zu <xref ref="ch12-art-8" text="custom">Seite 251</xref>.) Die hier gebrauchten Grössen <m>B_{\mu\pm n}</m> haben den Ausdruck
+                <md>
+                    <mrow>B_{\mu+n} \amp = \tfrac{1}{2}\cos(\mu + n)(x - a)\left(a_n\sin na + b_n\cos na\right)</mrow>
+                    <mrow>\amp \quad + \tfrac{1}{2}\sin(\mu + n)(x - a)\left(a_n\cos na - b_n\sin na\right),</mrow>
+                    <mrow>B_{\mu-n} \amp = \tfrac{1}{2}\cos(\mu - n)(x - a)\left(a_n\sin na + b_n\cos na\right)</mrow>
+                    <mrow>\amp \quad - \tfrac{1}{2}\sin(\mu - n)(x - a)\left(a_n\cos na - b_n\sin na\right).</mrow>
+                </md>
+                Zur Ergänzung ist noch zu beweisen, dass auch
+                <md>
+                    <mrow>\mu\mu\int_b^c\left(C + C'x + A_0\frac{xx}{2}\right)\cos\mu(x - a)\,\lambda(x)\, dx</mrow>
+                </md>
+                den Grenzwerth 0 hat. Dies erreicht man wohl am einfachsten, wenn man
+                <md>
+                    <mrow>\left(C + C'x + A_0\frac{xx}{2}\right)\cos\mu(x - a) = -\frac{1}{\mu\mu}\frac{d^2 B}{dx^2},</mrow>
+                    <mrow>B = \left(C - \frac{3A_0}{\mu\mu} + C'x + A_0\frac{xx}{2}\right)\cos\mu(x - a) - 2\left(C' + A_0 x\right)\frac{\sin\mu(x - \alpha)}{\mu}</mrow>
+                </md>
+                <!-- As printed: sin μ(x - α) with a Greek alpha (clear at 600 dpi); (x - a), as in the rest of the note, seems meant. -->
+                setzt und eine zweimalige partielle Integration anwendet. Dass Integrale wie
+                <md>
+                    <mrow>\int_b^c\cos\mu(x - a)\,\lambda''(x)\, dx, \quad \int_b^c\sin\mu(x - a)\,\lambda''(x)\, dx</mrow>
+                </md>
+                mit unendlich wachsendem <m>\mu</m> verschwinden, kann man entweder nach der Dirichlet'schen Methode, oder einfacher mittels des du Bois-Reymond'schen Mittelwerthsatzes beweisen, wonach, wenn <m>\varphi(x)</m> eine zwischen den Grenzen <m>b</m> und <m>c</m> nicht wachsende oder nicht abnehmende Function und <m>\xi</m> ein zwischen <m>b</m> und <m>c</m> gelegener Werth ist,
+                <md>
+                    <mrow>\int_b^c f(x)\varphi(x)\, dx = \varphi(b)\int_b^\xi f(x)\, dx + \varphi(c)\int_\xi^c f(x)\, dx.</mrow>
+                </md>
+            </p>
+        </paragraphs>
+        <!-- page 268 (PDF 284) -->
+        <!-- Original: (5) -->
+        <paragraphs xml:id="ch12-anm-5">
+            <title>(5)</title>
+            <p>
+                (Zu <xref ref="ch12-art-9" text="custom">Seite 252</xref>.) Die unter <xref ref="ch12-art9-satz-2" text="custom">II.</xref> aufgestellten Sätze bedürfen einer Erläuterung:
+            </p>
+            <p>
+                Da die Function <m>f(x)</m> um <m>2\pi</m> periodisch angenommen ist, so muss
+                <md>
+                    <mrow>F(x + 2\pi) - F(x) = \varphi(x)</mrow>
+                </md>
+                die Eigenschaft haben, dass
+                <md>
+                    <mrow>\frac{\varphi(x + \alpha + \beta) - \varphi(x + \alpha - \beta) - \varphi(x - \alpha + \beta) + \varphi(x - \alpha - \beta)}{4\alpha\beta}</mrow>
+                </md>
+                unter der im Text gemachten Voraussetzung sich mit <m>\alpha</m> und <m>\beta</m> der Grenze 0 nähert. Es ist daher <m>\varphi(x)</m> eine lineare Function von <m>x</m>, und folglich lassen sich die Constanten <m>C'</m>, <m>A_0</m> so bestimmen, dass
+                <md>
+                    <mrow>\Phi(x) = F(x) - C'x - A_0\frac{xx}{2}</mrow>
+                </md>
+                eine um <m>2\pi</m> periodische Function von <m>x</m> ist.
+            </p>
+            <p>
+                Nun ist über die Function <m>F(x)</m> weiter die Voraussetzung gemacht, dass für beliebige Grenzen <m>b</m>, <m>c</m>
+                <md>
+                    <mrow>\mu\mu\int_b^c F(x)\cos\mu(x - a)\,\lambda(x)\, dx</mrow>
+                </md>
+                mit unendlich wachsendem <m>\mu</m> sich der Grenze 0 nähere, wenn <m>\lambda(x)</m> den im Text angegebenen Bedingungen genügt, woraus folgt, dass unter den gleichen Voraussetzungen
+                <md>
+                    <mrow>\mu\mu\int_b^c \Phi(x)\cos\mu(x - a)\,\lambda(x)\, dx</mrow>
+                </md>
+                sich der Grenze 0 nähert.
+            </p>
+            <p>
+                Es sei nun <m>b \lt -\pi</m>, <m>c \gt \pi</m>, und man nehme, was zulässig ist, <m>\lambda(x)</m> im Intervall von <m>-\pi</m> bis <m>+\pi = 1</m>, so folgt, dass auch:
+                <md>
+                    <mrow>\mu\mu\int_b^{-\pi}\Phi(x)\cos\mu(x - a)\,\lambda(x)\, dx + \mu\mu\int_\pi^c\Phi(x)\cos\mu(x - a)\,\lambda(x)\, dx</mrow>
+                    <mrow>+ \mu\mu\int_{-\pi}^{+\pi}\Phi(x)\cos\mu(x - a)\, dx</mrow>
+                </md>
+                Null zur Grenze hat. Nun kann man, wenn <m>\mu</m> eine ganze Zahl <m>n</m> ist, mit Rücksicht auf die Periodicität von <m>\Phi(x)</m> für diese Summe setzen:
+                <md>
+                    <mrow>nn\int_{b+2\pi}^c\Phi(x)\cos n(x - a)\,\lambda_1(x)\, dx + nn\int_{-\pi}^{+\pi}\Phi(x)\cos n(x - a)\, dx,</mrow>
+                </md>
+                wenn in dem Intervall von <m>b + 2\pi</m> bis <m>\pi</m> <m>\lambda_1(x) = \lambda(x - 2\pi)</m> und in dem Intervall von <m>\pi</m> bis <m>c</m> <m>\lambda_1(x) = \lambda(x)</m> ist, so dass <m>\lambda_1(x)</m> zwischen den Grenzen <m>b + 2\pi</m> und <m>c</m> den Voraussetzungen über die Function <m>\lambda(x)</m> genügt. Demnach hat das erste Glied der obigen Summe für sich den Grenzwerth 0, und folglich ist auch der Grenzwerth von
+                <md>
+                    <mrow>\mu\mu\int_{-\pi}^{+\pi}\Phi(x)\cos\mu(x - a)\, dx</mrow>
+                </md>
+                gleich Null.
+            </p>
+        </paragraphs>
+        <!-- page 269 (PDF 285) -->
+        <!-- Original: (6) -->
+        <paragraphs xml:id="ch12-anm-6">
+            <title>(6)</title>
+            <p>
+                (Zu <xref ref="ch12-art-9" text="custom">Seite 253</xref>.) Hier scheint für die Function <m>\lambda(x)</m> die Bedingung hinzugefügt werden zu müssen, dass sie sich nach dem Intervall <m>2\pi</m> periodisch wiederholt (die mit der nachher gemachten Annahme verträglich ist). In der That würde z. B. das in Rede stehende Integral nicht sich der Grenze 0 nähern, wenn <m>F(t) - C't - A_0\frac{tt}{2} = \text{const.}</m> und <m>\lambda(t) = (x - t)^3</m> gesetzt würde. Dagegen lässt sich unter der Voraussetzung der Periodicität von <m>\lambda(x)</m> das Verschwinden dieses Integrals durch Ausführung der Differentiation
+                <md>
+                    <mrow>\frac{dd\dfrac{\sin\dfrac{2n+1}{2}(x - t)}{\sin\dfrac{x - t}{2}}}{dt^2}</mrow>
+                </md>
+                durch Anwendung des <xref ref="ch12-lehrsatz-3" text="custom">Satzes 3</xref>, Art. <xref ref="ch12-art-8" text="custom">8</xref> und eines ähnlichen Verfahrens wie in der Anmerkung <xref ref="ch12-anm-5" text="custom">(5)</xref> leicht darthun.
+            </p>
+        </paragraphs>
+        <!-- Original: an unnumbered addendum by the editor to the notes (5) and (6), set full width after (6) -->
+        <p>
+            Gegen die Anmerkungen <xref ref="ch12-anm-5" text="custom">(5)</xref> <xref ref="ch12-anm-6" text="custom">(6)</xref>, die in der ersten Auflage dieser Gesammtausgabe die Nummern (1) (2) hatten, hat Ascoli in einer Abhandlung über trigonometrische Reihen (<pubtitle>Accademia dei Lincei</pubtitle> 1880) verschiedene Bedenken erhoben. Sie sollen gleichwohl hier unverändert bleiben; nur möge Folgendes beigefügt werden.
+        </p>
+        <p>
+            Der Beweis des Satzes, nach dem die in der Anmerkung <xref ref="ch12-anm-5" text="custom">(5)</xref> mit <m>\varphi(x)</m> bezeichnete Function eine lineare sein muss (für den ich auf eine Abhandlung von G. Cantor in <pubtitle>Crelle's Journal</pubtitle> Bd. 72, S. 141 verweise), setzt allerdings voraus, dass die Function <m>f(x)</m> für jeden Werth von <m>x</m> existirt (also auch endlich ist). Mir scheinen aber die Nummern <xref ref="ch12-art9-satz-1" text="custom">I</xref>, <xref ref="ch12-art9-satz-2" text="custom">II</xref> des Art. <xref ref="ch12-art-9" text="custom">9</xref> überhaupt nur dann ganz verständlich, wenn diese Existenz vorausgesetzt wird, selbst dann, wenn man wie Ascoli will, die Forderung, durch Hinzufügung eines Ausdrucks <m>-C'x - A_0\frac{xx}{2}</m> in eine periodische Function verwandelt zu werden, unter die Bedingungen für die Function <m>F(x)</m> mit aufnimmt. Lässt man die Voraussetzung der durchgängigen Existenz von <m>f(x)</m> fallen, so kann es unendlich viele verschiedene Functionen <m>F(x)</m> geben, die sich nicht blos um lineare Ausdrücke von einander unterscheiden. Art. <xref ref="ch12-art-9" text="custom">9</xref>, <xref ref="ch12-art9-satz-3" text="custom">III</xref> behält allerdings seine Bedeutung auch dann noch, wenn die durchgehende Existenz von <m>f(x)</m> nicht vorausgesetzt wird, sondern wie in Art. <xref ref="ch12-art-8" text="custom">8</xref> <m>F(x)</m> durch die Reihe <m>C - \frac{A_1}{1} - \frac{A_2}{4} - \frac{A_3}{9} \cdots</m> definirt ist.
+        </p>
+        <p>
+            Bei der Anmerkung <xref ref="ch12-anm-6" text="custom">(6)</xref> ist zuzugeben, dass es genügt, da die Function <m>\lambda(t)</m> in den Formeln des Textes nur in dem Intervall <m>-\pi</m> bis <m>+\pi</m> vorkommt, nicht die Periodicität von <m>\lambda(t)</m> und <m>\lambda'(t)</m>, sondern nur die Formeln <m>\lambda(\pi) = \lambda(-\pi)</m>, <m>\lambda'(\pi) = \lambda'(-\pi)</m> vorauszusetzen, also nicht eigentlich die Periodicität, sondern die Möglichkeit der stetigen periodischen Fortsetzung. Da aber die Function <m>F(t) - C't - \frac{A_0}{2}t^2</m> auf <xref ref="ch12-art-9" text="custom">Seite 251</xref> durch die Reihe <m>C - \frac{A_1}{1} - \frac{A_2}{4} - \frac{A_3}{9} \cdots</m> und nicht wie Ascoli annimmt, durch <m>-\frac{A_1}{1} - \frac{A_2}{4} - \frac{A_3}{9} \cdots</m> definirt ist, so ist die Annahme des Beispiels, dass <m>F(t) - c't - \frac{A_0}{2}t^2</m> eine von Null verschiedene Constante sei, sehr wohl zulässig.
+        </p>
+        <!-- As printed: "c't" with a small c in the last sentence; C't, as elsewhere, seems meant. -->
+        <!-- page 270 (PDF 286) -->
+        <p>
+            Auch das Verfahren, das ich nach Analogie der Note <xref ref="ch12-anm-5" text="custom">(5)</xref> zum Beweis des Verschwindens des Integrals
+            <md>
+                <mrow>\frac{1}{2\pi}\int_{-\pi}^{+\pi}\Phi(t)\,\frac{dd\dfrac{\sin\dfrac{2n+1}{2}(x - t)}{\sin\dfrac{x - t}{2}}}{dt^2}\,\lambda(t)\, dt</mrow>
+            </md>
+            angewandt habe, muss ich etwas genauer darlegen.
+        </p>
+        <p>
+            Führt man die Differentiation unter dem Integral aus, so erhält man einen mehrgliedrigen Ausdruck, dessen einer Term, wenn zur Abkürzung <m>\frac{2n+1}{2} = \mu</m> gesetzt wird, lautet
+            <md>
+                <mrow>-\mu^2\int_{-\pi}^{+\pi}\Phi(t)\,\frac{\lambda(t)}{\sin\dfrac{x - t}{2}}\sin\mu(x - t)\, dt,</mrow>
+            </md>
+            oder wenn <m>\lambda(t) = \lambda_1(t)\sin\frac{x - t}{2}</m> und <m>x = a + \pi</m> gesetzt wird,
+            <md>
+                <mrow>(-1)^n\mu^2\int_{-\pi}^{+\pi}\Phi(t)\,\lambda_1(t)\cos\mu(a - t)\, dt.</mrow>
+            </md>
+        </p>
+        <p>
+            Man wähle nun <m>b</m>, <m>c</m> so, dass das Intervall von <m>b</m> bis <m>c</m> das Intervall von <m>-\pi</m> bis <m>+\pi</m> einschliesst und bestimme im ersteren Intervall eine Function <m>\lambda(t)</m> so, dass zwischen <m>-\pi</m> und <m>+\pi</m> <m>\lambda(t) = \lambda_1(t)</m>, an den Grenzen aber <m>\lambda(t)</m> und <m>\lambda'(t)</m> verschwinden, ferner eine Function <m>\lambda_2(t)</m> in dem Intervall von <m>b + 2\pi</m> bis <m>c</m> so, dass zwischen <m>b + 2\pi</m> und <m>\pi</m> <m>\lambda_2(t) = -\lambda(t - 2\pi)</m> und zwischen <m>\pi</m> und <m>c</m> <m>\lambda_2(t) = \lambda(t)</m> wird, was also voraussetzt, dass <m>\lambda_2(\pi) = -\lambda_1(-\pi)</m>, <m>\lambda_2'(\pi) = \lambda_1'(-\pi)</m> sei. Dann ergiebt sich wie in der Anmerkung <xref ref="ch12-anm-5" text="custom">(5)</xref>
+            <md>
+                <mrow>\mu^2\int_{-\pi}^{+\pi}\Phi(t)\,\lambda_1(t)\cos\mu(a - t)\, dt \amp = \mu^2\int_b^c\Phi(t)\,\lambda(t)\cos\mu(a - t)\, dt</mrow>
+                <mrow>\amp \quad - \mu^2\int_{b+2\pi}^c\Phi(t)\,\lambda_2(t)\cos\mu(a - t)\, dt</mrow>
+            </md>
+            und die beiden Bestandtheile rechts verschwinden nach <xref ref="ch12-lehrsatz-3" text="custom">Satz 3</xref>, Art. <xref ref="ch12-art-8" text="custom">8</xref> mit unendlich wachsendem <m>\mu</m>. Ebenso verfährt man mit den übrigen Bestandtheilen des vorliegenden Integrals.
+        </p>
+        <!-- Original: (7) -->
+        <paragraphs xml:id="ch12-anm-7">
+            <title>(7)</title>
+            <p>
+                (Zu <xref ref="ch12-art-13" text="custom">Seite 260</xref>.) Es möge hier auf die Arbeiten von P. du Bois-Reymond hingewiesen werden, die nach Riemann die Theorie der trigonometrischen Reihen noch wesentlich gefördert haben. Es ist dort durch Beispiele nachgewiesen, dass es selbst durchaus endliche und stetige Functionen mit unendlich vielen Maxima und Minima giebt, die eine Darstellung durch trigonometrische Reihen nicht gestatten.
+            </p>
+        </paragraphs>
+        <!-- Original: (8) -->
+        <paragraphs xml:id="ch12-anm-8">
+            <title>(8)</title>
+            <p>
+                (Zu <xref ref="ch12-art-13" text="custom">Seite 263</xref>.) Das Zeichen <m>\Sigma^{\theta} - (-1)^{\theta}</m> ist als eine Summe von positiven und negativen Einheiten zu verstehen, so dass jedem geraden Theiler von <m>n</m> ein negatives, jedem ungeraden ein positives Glied entspricht. Man findet
+                <!-- page 271 (PDF 287) -->
+                diese Entwicklung (wenn auch auf einem nicht ganz einwurfsfreien Wege), wenn man die Function <m>(x)</m> durch die bekannte Formel
+                <md>
+                    <mrow>-\sum_{1,\infty}^{m}(-1)^m\frac{\sin 2m\pi x}{m\pi}</mrow>
+                </md>
+                ausdrückt, dies in die Summe <m>\Sigma\frac{(nx)}{n}</m> einsetzt und die Ordnung der Summationen vertauscht.
+            </p>
+        </paragraphs>
+        <!-- Original: (9) -->
+        <paragraphs xml:id="ch12-anm-9">
+            <title>(9)</title>
+            <p>
+                (Zu <xref ref="ch12-art-13" text="custom">Seite 264</xref>.) Der Werth <m>x = \frac{1}{4}\left(e - \frac{1}{e}\right)</m> gehört, wie Genochi in einem diese Beispiele betreffenden Aufsatz bemerkt (<articletitle>Intorno ad alcune serie</articletitle>, Torino 1875) nicht zu den Werthen von <m>x</m>, für welche die Reihe <m>\displaystyle\sum_{1,\infty}\sin(n!\,x\pi)</m> convergirt. Aber auch für <m>x = \frac{1}{2}\left(e - \frac{1}{e}\right)</m> ist die Reihe nicht, wie Genochi angiebt, convergent.
+            </p>
+        </paragraphs>
+    </section>
 </chapter>
