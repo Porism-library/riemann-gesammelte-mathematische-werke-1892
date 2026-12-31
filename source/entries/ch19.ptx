@@ -192,7 +192,7 @@
         <md>
             <mrow>z_{(x+h)} = \sum \frac{1^\nu h^\nu}{\Pi(\nu)}\, \partial_x^\nu z = \sum \frac{h^\nu}{\Pi(\nu)}\, \partial_x^\nu z</mrow>
         </md>
-        genügen. Diese Wahl wird am zweckmässigsten auf diejenigen unter ihnen fallen, welche am geschmeidigsten für die Rechnung sind; versucht man aber die Entwicklung einiger Functionen von <m>x + h</m> in Reihen, die nach gebrochenen Potenzen von <m>h</m> fortlaufen, so wird man sehen, dass am leichstesten<!-- As printed: "leichstesten"; "leichtesten" is meant. --> und einfachsten Entwicklungen in solche Reihen sind, in denen der Coefficient von <m>\frac{h^{\nu+1}}{\Pi(\nu + 1)}</m> das Differential des Coefficienten von <m>\frac{h^\nu}{\Pi(\nu)}</m> ist: wir wollen also obige Begrenzung der Ableitungen dahin beschränken, dass das Zeichen <m>\partial_x^\nu z</m> den Coefficienten von <m>\frac{h^\nu}{\Pi(\nu)}</m> nicht in allen möglichen Entwicklungen von <m>z_{(x+h)}</m> bezeichnen
+        genügen. Diese Wahl wird am zweckmässigsten auf diejenigen unter ihnen fallen, welche am geschmeidigsten für die Rechnung sind; versucht man aber die Entwicklung einiger Functionen von <m>x + h</m> in Reihen, die nach gebrochenen Potenzen von <m>h</m> fortlaufen, so wird man sehen, dass am leichtesten<fn xml:id="ch19-corrected-1">The original prints <q>leichstesten</q>, an apparent typo for <q>leichtesten</q>.</fn> und einfachsten Entwicklungen in solche Reihen sind, in denen der Coefficient von <m>\frac{h^{\nu+1}}{\Pi(\nu + 1)}</m> das Differential des Coefficienten von <m>\frac{h^\nu}{\Pi(\nu)}</m> ist: wir wollen also obige Begrenzung der Ableitungen dahin beschränken, dass das Zeichen <m>\partial_x^\nu z</m> den Coefficienten von <m>\frac{h^\nu}{\Pi(\nu)}</m> nicht in allen möglichen Entwicklungen von <m>z_{(x+h)}</m> bezeichnen
         <!-- page 361 (PDF 377) -->
         soll, sondern nur in solchen, in denen der Coefficient von <m>\frac{h^{\nu+1}}{\Pi(\nu + 1)}</m> das Differential des Coefficienten von <m>\frac{h^\nu}{\Pi(\nu)}</m> ist<!-- Original: footnote *) --><fn xml:id="ch19-fn-3">Aus <xref ref="ch19-eq-4" text="custom">(4)</xref> folgt zwar, dass wenn <m>\sum \partial_x^\nu z\, \frac{h^\nu}{\Pi(\nu)}</m> eine Entwicklung von <m>z_{(x+h)}</m> ist, <m>\sum \frac{d\, \partial_x^\nu z}{dx}\, \frac{h^{\nu+1}}{\Pi(\nu + 1)}</m> ebenfalls eine Entwicklung von <m>z_{(x+h)}</m> ist, aber nicht dass diese beiden Entwicklungen identisch sind. Durch die gemachte Annahme erreicht man auch, dass die Ableitungen mit ganzen negativen Indices, die nach dem Bisherigen noch gar keinen Sinn hatten, mit den Integralen zusammenfallen, wie weiter unten bewiesen werden wird.</fn>.
     </p>
@@ -217,11 +217,11 @@
             <mrow>\sum \Big(p_\nu + K\, \frac{x^{-\nu-n}}{\Pi(-\nu - n)}\Big)\, \frac{h^\nu}{\Pi(\nu)} \amp = \sum p_\nu\, \frac{h^\nu}{\Pi(\nu)} + K\, \frac{(x + h)^{-n}}{\Pi(-n)}</mrow>
             <mrow>\amp = \sum p_\nu\, \frac{h^\nu}{\Pi(\nu)} = z_{(x+h)},</mrow>
         </md>
-        und es findet in ihr das Gesetz statt
+        und es findet in ihr das Gesetz statt<fn xml:id="ch19-corrected-2">The original prints <m>\Pi(\nu - n)</m> in the denominator on the left, an apparent misprint for <m>\Pi(-\nu - n)</m>. The term is the one added to <m>p_\nu</m> just above, and only with <m>\Pi(-\nu - n)</m> does its derivative give <m>K x^{-\nu-n-1}/\Pi(-\nu - n - 1)</m> on the right, by <m>\Pi(s) = s\,\Pi(s-1)</m>.</fn>
         <md>
-            <mrow>\frac{d\Big(p_\nu + K\, \frac{x^{-\nu-n}}{\Pi(\nu - n)}\Big)}{dx} = p_{\nu+1} + K\, \frac{x^{-\nu-n-1}}{\Pi(-\nu - n - 1)}.</mrow>
+            <mrow>\frac{d\Big(p_\nu + K\, \frac{x^{-\nu-n}}{\Pi(-\nu - n)}\Big)}{dx} = p_{\nu+1} + K\, \frac{x^{-\nu-n-1}}{\Pi(-\nu - n - 1)}.</mrow>
         </md>
-        <!-- As printed: Π(ν - n) on the left, where Π(-ν - n) is expected (read on a 600-dpi zoom: no minus sign before ν). The bar of the small fraction is too faint to see; read as a fraction. -->
+        <!-- The bar of the small fraction on the left is too faint to see; read as a fraction. -->
     </p>
     <!-- page 362 (PDF 378) -->
     <p>
@@ -252,7 +252,7 @@
         <md>
             <mrow xml:id="ch19-eq-7">\int_x^k -\, z_{(k)}\, \frac{(x - k)^{-\mu-1}}{\Pi(-\mu - 1)}\, dk = \frac{1}{\Pi(-\mu - 1)} \int_k^x (x - t)^{-\mu-1}\, z_{(t)}\, dt \tag{7}</mrow>
         </md>
-        ein Werth von <m>\partial_x^\mu z</m>, sobald <m>z</m> zwischen den Grenzen <m>x</m> und <m>k</m> continuirlich und <m>\mu</m> negativ ist. Der derselben Entwicklnng<!-- As printed: "Entwicklnng" (the u turned, read on a 600-dpi zoom); "Entwicklung" is meant. --> angehörige Werth von <m>\partial_x^{\mu-n} z</m> ist gleich
+        ein Werth von <m>\partial_x^\mu z</m>, sobald <m>z</m> zwischen den Grenzen <m>x</m> und <m>k</m> continuirlich und <m>\mu</m> negativ ist. Der derselben Entwicklung<fn xml:id="ch19-corrected-3">The original prints <q>Entwicklnng</q>, an apparent typo for <q>Entwicklung</q>.</fn> angehörige Werth von <m>\partial_x^{\mu-n} z</m> ist gleich
         <md>
             <mrow>\frac{1}{\Pi(-\mu + n - 1)} \int_k^x (x - t)^{-\mu+n-1}\, z_{(t)}\, dt.</mrow>
         </md>
@@ -276,10 +276,10 @@
         <md>
             <mrow xml:id="ch19-f-1">\partial_x^\nu z = \frac{1}{\Pi(-\nu - 1)} \int_k^x (x - t)^{-\nu-1} z_{(t)}\, dt + \sum_{n=\infty}^{n=1} K_n\, \frac{x^{-\nu-n}}{\Pi(-n - \nu)}, \tag*{1.}</mrow>
         </md>
-        wenn <m>K_n</m> endliche willkürliche Constanten sind<!-- Original: footnote *) --><fn xml:id="ch19-fn-4">Alle diese willkürlichen Functionen wollen wir durch <m>\varphi_\nu</m> bezeichnen; wir machen zugleich darauf aufmerksam, dass (wenn <m>n</m> positiv und ganz) jede Function <m>\varphi_\nu</m> auch eine Function <m>\varphi_{\nu-n}</m> ist.</fn>, <m>\nu</m> negativ, und <m>z</m> zwischen den Grenzen <m>x</m> und <m>k</m> continuirlich ist; für einen Werth von <m>\nu</m> aber, der <m>> 0</m> ist, bezeichnet <m>\partial_x^\nu z</m> dasjenige, was aus <m>\partial_x^{\nu-m} z</m> (wo <m>m > \nu</m>) durch <m>m</m>malige Differentiation nach <m>x</m> hervorgeht<!-- Original: footnote **) --><fn xml:id="ch19-fn-5">Die Definition <m>\displaystyle \partial_x^\nu z = \sum_{n=0}^{n=\infty} \left(\frac{d^n z_{(x)}}{dx^n}\right)_k \frac{(x - k)^{n-\nu}}{\Pi(n - \nu)} + \varphi_\nu,</m><!-- The page sets this formula as a centred display inside the footnote; PreTeXt allows no display in a footnote, so it is an inline formula in display style. --> welche mit der gegebenen identisch ist, würde zwar für alle Werthe von <m>\nu</m> gelten; wir haben ihr aber die gewählte ihrer grösseren Geschmeidigkeit wegen vorgezogen.</fn>, ein Werth, welcher stets auch der Gleichung
+        wenn <m>K_n</m> endliche willkürliche Constanten sind<!-- Original: footnote *) --><fn xml:id="ch19-fn-4">Alle diese willkürlichen Functionen wollen wir durch <m>\varphi_\nu</m> bezeichnen; wir machen zugleich darauf aufmerksam, dass (wenn <m>n</m> positiv und ganz) jede Function <m>\varphi_\nu</m> auch eine Function <m>\varphi_{\nu-n}</m> ist.</fn>, <m>\nu</m> negativ, und <m>z</m> zwischen den Grenzen <m>x</m> und <m>k</m> continuirlich ist; für einen Werth von <m>\nu</m> aber, der <m>> 0</m> ist, bezeichnet <m>\partial_x^\nu z</m> dasjenige, was aus <m>\partial_x^{\nu-m} z</m> (wo <m>m > \nu</m>) durch <m>m</m>malige Differentiation nach <m>x</m> hervorgeht<!-- Original: footnote **) --><fn xml:id="ch19-fn-5">Die Definition <m>\displaystyle \partial_x^\nu z = \sum_{n=0}^{n=\infty} \left(\frac{d^n z_{(x)}}{dx^n}\right)_k \frac{(x - k)^{n-\nu}}{\Pi(n - \nu)} + \varphi_\nu,</m><!-- The page sets this formula as a centred display inside the footnote; PreTeXt allows no display in a footnote, so it is an inline formula in display style. --> welche mit der gegebenen identisch ist, würde zwar für alle Werthe von <m>\nu</m> gelten; wir haben ihr aber die gewählte ihrer grösseren Geschmeidigkeit wegen vorgezogen.</fn>, ein Werth, welcher stets auch der Gleichung<fn xml:id="ch19-corrected-4">The original prints <m>\Pi(n)</m> in the middle term, an apparent misprint for <m>\Pi(\nu)</m>. The middle term is the term <m>n = 0</m> between the sums with <m>h^{\nu-n}/\Pi(\nu-n)</m> and <m>h^{\nu+n}/\Pi(\nu+n)</m>, and the defining series is <m>z_{(x+h)} = \sum h^\nu \partial_x^\nu z/\Pi(\nu)</m>.</fn>
         <!-- page 364 (PDF 380) -->
         <md>
-            <mrow xml:id="ch19-f-2">z_{(x+h)} = \sum_{n=\infty}^{n=1} \frac{h^{\nu-n}}{\Pi(\nu - n)} \int^{(n)} \partial_x^\nu z\, dx^n + \frac{h^\nu}{\Pi(n)}\, \partial_x^\nu z + \sum_{n=1}^{n=\infty} \frac{h^{\nu+n}}{\Pi(\nu + n)}\, \frac{d^n \partial_x^\nu z}{dx^n} \tag*{2.}</mrow>
+            <mrow xml:id="ch19-f-2">z_{(x+h)} = \sum_{n=\infty}^{n=1} \frac{h^{\nu-n}}{\Pi(\nu - n)} \int^{(n)} \partial_x^\nu z\, dx^n + \frac{h^\nu}{\Pi(\nu)}\, \partial_x^\nu z + \sum_{n=1}^{n=\infty} \frac{h^{\nu+n}}{\Pi(\nu + n)}\, \frac{d^n \partial_x^\nu z}{dx^n} \tag*{2.}</mrow>
         </md>
         genügen muss<!-- Original: footnote *) --><fn xml:id="ch19-fn-6">Ob die obige Formel <xref ref="ch19-f-1" text="custom">1.</xref> alle Werthe enthält, die dieser Gleichung genügen, hängt offenbar davon ab, ob die Functionen <m>\varphi_\nu</m> die einzigen sind, welche, statt <m>\partial_x^\nu z</m> substituirt, die Reihe <xref ref="ch19-f-2" text="custom">2.</xref> zu Null machen. Nun lässt sich zwar ohne Schwierigkeit zeigen, dass keine algebraische Function von <m>x</m>, die nicht in <m>\varphi_\nu</m> enthalten ist, dies leistet; ob aber überhaupt keine Function dieser Bedingung genügt, darüber konnte ich bis jetzt zu keinem Resultat gelangen.</fn>. Hieraus folgt
         <md>
@@ -319,11 +319,10 @@
         <md>
             <mrow>\frac{1}{\Pi(-\nu - 1)} \int_0^x (x - t)^{-\nu-1}\, t^\mu\, dt</mrow>
         </md>
-        immer ein Werth von <m>\partial_x^\nu (x^\mu)</m> sein; dies Integral ist aber
+        immer ein Werth von <m>\partial_x^\nu (x^\mu)</m> sein; dies Integral ist aber<fn xml:id="ch19-corrected-5">The original prints <m>\Pi(\mu - \varrho)</m>, an apparent misprint for <m>\Pi(\mu - \nu)</m>. The Beta integral gives <m>\Pi(-\nu-1)\Pi(\mu)/\Pi(\mu-\nu)</m>, and the next lines and formula <xref ref="ch19-f-11" text="custom">11.</xref> have <m>\Pi(\mu - \nu)</m>; no <m>\varrho</m> occurs anywhere else.</fn>
         <md>
-            <mrow>= \frac{1}{\Pi(-\nu - 1)} \int_0^1 x^{\mu-\nu}\, (1 - y)^{-\nu-1}\, y^\mu\, dy = \frac{\Pi(\mu)}{\Pi(\mu - \varrho)}\, x^{\mu-\nu}.</mrow>
+            <mrow>= \frac{1}{\Pi(-\nu - 1)} \int_0^1 x^{\mu-\nu}\, (1 - y)^{-\nu-1}\, y^\mu\, dy = \frac{\Pi(\mu)}{\Pi(\mu - \nu)}\, x^{\mu-\nu}.</mrow>
         </md>
-        <!-- As printed: Π(μ - ϱ) in the last denominator (the glyph has the closed bowl and descender of ϱ on a 600-dpi zoom); Π(μ - ν) is meant, as in the next formulas. -->
         Da das <m>m</m>te Differential hiervon <m>\frac{\Pi(\mu)}{\Pi(\mu - \nu - m)}\, x^{\mu-\nu-m} = \partial_x^{\nu+m} (x^\mu)</m> ist, <xref ref="ch19-eq-4" text="custom">(4)</xref>, so ist für jeden Werth von <m>\nu</m>
         <md>
             <mrow>\partial_x^\nu (x^\mu) = \frac{\Pi(\mu)}{\Pi(\mu - \nu)}\, x^{\mu-\nu} + \varphi_\nu.</mrow>
@@ -344,15 +343,14 @@
         ein Werth von <m>\partial_x^\nu (x^\mu)</m>, wenn <m>-\, \nu > -\, \mu</m>, welches Resultat nach dem Gesetze <m>\partial_x^{\nu+1} z = \frac{d\partial_x^\nu z}{dx}</m> für jedes <m>\nu</m> gelten muss.
     </p>
     <p>
-        Ist aber <m>\mu + m = -\, 1</m>, so ist
+        Ist aber <m>\mu + m = -\, 1</m>, so ist<fn xml:id="ch19-corrected-6">The original prints <m>y^{\mu-\nu} - y</m> in the numerator, an apparent misprint for <m>y^{\mu-\nu} - 1</m>. The substitution <m>t = x(1-y)</m> in the integral of the second line gives this numerator, and only it yields <m>-(\Psi(\mu-\nu) - \Psi(0))</m> in the fourth line; with <m>-y</m> the integral would exceed that by <m>1</m>.</fn><fn xml:id="ch19-corrected-7">The original prints <m>dt</m> in the third line, an apparent misprint for <m>dy</m>. The variable of integration in that line is <m>y</m>.</fn>
         <!-- page 366 (PDF 382) -->
         <md>
             <mrow>\int_k^x (x - t)^{-\nu-1-m}\, t^{\mu+m}\, dt \amp = \log x\, x^{\mu-\nu} - \log k\, x^{\mu-\nu} + \int_k^x \frac{(x - t)^{\mu-\nu} - x^{\mu-\nu}}{t}\, dt</mrow>
             <mrow>\amp = \log x\, x^{\mu-\nu} + \int_0^x \frac{(x - t)^{\mu-\nu} - x^{\mu-\nu}}{t}\, dt + \varphi_\nu</mrow>
-            <mrow>\amp = \log x\, x^{\mu-\nu} + x^{\mu-\nu} \int_0^1 \frac{y^{\mu-\nu} - y}{1 - y}\, dt</mrow>
+            <mrow>\amp = \log x\, x^{\mu-\nu} + x^{\mu-\nu} \int_0^1 \frac{y^{\mu-\nu} - 1}{1 - y}\, dy</mrow>
             <mrow>\amp = \log x\, x^{\mu-\nu} - (\Psi(\mu - \nu) - \Psi(0))\, x^{\mu-\nu}.</mrow>
         </md>
-        <!-- As printed: "dt" in the third line, where the variable of integration is y. -->
         Verallgemeinert man auch das hieraus erhaltene Resultat durch Differentiation, so hat man folgende Werthe für <m>\partial_x^\nu (x^\mu)</m>,
         <md>
             <mrow xml:id="ch19-f-11">\partial_x^\nu (x^\mu) = \frac{\Pi(\mu)}{\Pi(\mu - \nu)}\, x^{\mu-\nu}, \tag*{11.}</mrow>
@@ -361,7 +359,7 @@
         <md>
             <mrow xml:id="ch19-f-12">\partial_x^\nu (x^\mu) = \frac{\Pi(\mu)}{\Pi(-1)}\, \frac{1}{\Pi(\mu - \nu)} \Big[\log x\, x^{\mu-\nu} - (\Psi(\mu - \nu) - \Psi(0))\, x^{\mu-\nu}\Big], \tag*{12.}</mrow>
         </md>
-        wennn<!-- As printed: "wennn"; "wenn" is meant. --> <m>\mu</m> eine ganze negative Zahl ist.
+        wenn<fn xml:id="ch19-corrected-8">The original prints <q>wennn</q>, an apparent typo for <q>wenn</q>.</fn> <m>\mu</m> eine ganze negative Zahl ist.
     </p>
     <p>
         Es ist zu bemerken, dass aus der Formel <xref ref="ch19-f-12" text="custom">12.</xref> die Formel <xref ref="ch19-f-11" text="custom">11.</xref> hervorgeht, sobald man nur die Constanten, die für diesen Fall <m>\frac{\infty}{\infty}</m> werden, einer geeigneten Behandlung unterwirft, was auch in dem Fall geschehen muss, wo <m>(\mu - \nu)</m> und <m>\mu</m> beide ganze negative Zahlen sind. Man übersieht leicht, dass die aus diesen Formeln für verschiedene Werthe von <m>\nu</m> hervorgehenden Werthe correspondirende sind; dies ist auch der Grund, warum wir in <xref ref="ch19-f-12" text="custom">12.</xref> nicht, wie wir es für den Fall <m>\mu =</m> einer negativen ganzen Zahl konnten, den blos <m>x^{\mu-\nu}</m> enthaltenden Theil in die Function <m>\varphi_\nu</m> einschlossen.

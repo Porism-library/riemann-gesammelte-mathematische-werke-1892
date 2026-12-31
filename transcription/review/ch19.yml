@@ -1,0 +1,119 @@
+entry: ch19
+decisions:
+  - pdf_page: 369
+    where: "title footnote, last line, \"Quart. Journ. 1. VI.\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints \"1. VI.\" and the file has it, with its comment. A \"t.\" (tome) may be meant, but that is not certain, and it does not change the reference (vol. VI, p. 45-47). Left as printed, comment kept, no correction."
+  - pdf_page: 376
+    where: "paragraph 'Sollen demnach ...', \"am leichstesten\""
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'leichstesten'
+    corrected: 'leichtesten'
+    prints: '"leichstesten"'
+    means: '"leichtesten"'
+    note: "page clearly prints 'leichstesten'; the 'As printed' comment is replaced by the marker"
+  - pdf_page: 377
+    where: "last display, d(p_ν + K x^{−ν−n}/Π(ν − n))/dx"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: '\frac{x^{-\nu-n}}{\Pi(\nu - n)}'
+    corrected: '\frac{x^{-\nu-n}}{\Pi(-\nu - n)}'
+    prints: '$\Pi(\nu - n)$ in the denominator on the left'
+    means: '$\Pi(-\nu - n)$'
+    reason: 'The term is the one added to $p_\nu$ just above, and only with $\Pi(-\nu - n)$ does its derivative give $K x^{-\nu-n-1}/\Pi(-\nu - n - 1)$ on the right, by $\Pi(s) = s\,\Pi(s-1)$.'
+    note: "the page (and the transcriber's 600-dpi zoom) shows no minus before ν; the 'As printed' part of the comment is removed, the remark on the faint fraction bar kept"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 378
+    where: "after display (7), \"Entwicklnng\""
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: 'Entwicklnng'
+    corrected: 'Entwicklung'
+    prints: '"Entwicklnng"'
+    means: '"Entwicklung"'
+    note: "turned u, clear on the page"
+  - pdf_page: 380
+    pdf_pages: [380, 379]
+    where: "formula 2., middle term"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 4
+    source: page
+    printed: '\frac{h^\nu}{\Pi(n)}'
+    corrected: '\frac{h^\nu}{\Pi(\nu)}'
+    prints: '$\Pi(n)$ in the middle term'
+    means: '$\Pi(\nu)$'
+    reason: 'The middle term is the term $n = 0$ between the sums with $h^{\nu-n}/\Pi(\nu-n)$ and $h^{\nu+n}/\Pi(\nu+n)$, and the defining series is $z_{(x+h)} = \sum h^\nu \partial_x^\nu z/\Pi(\nu)$.'
+    note: "the page clearly prints an upright n, unlike the ν beside it. The marker stands after the words before the display, which are on PDF 379 (the display is at the top of PDF 380)"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 381
+    where: "second display, last fraction Π(μ)/Π(μ − ϱ)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 5
+    source: page
+    printed: '\frac{\Pi(\mu)}{\Pi(\mu - \varrho)}'
+    corrected: '\frac{\Pi(\mu)}{\Pi(\mu - \nu)}'
+    prints: '$\Pi(\mu - \varrho)$'
+    means: '$\Pi(\mu - \nu)$'
+    reason: 'The Beta integral gives $\Pi(-\nu-1)\Pi(\mu)/\Pi(\mu-\nu)$, and the next lines and formula [[ch19-f-11]] have $\Pi(\mu - \nu)$; no $\varrho$ occurs anywhere else.'
+    note: "the glyph looks like ϱ on the page (closed bowl, descender), as both the transcriber and the reviewer found; whether a misprint or a badly struck ν, the correction is the same. 'As printed' comment removed"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 382
+    pdf_pages: [382, 381]
+    where: "first display, third line, numerator y^{μ−ν} − y"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 6
+    source: page
+    printed: '\frac{y^{\mu-\nu} - y}'
+    corrected: '\frac{y^{\mu-\nu} - 1}'
+    prints: '$y^{\mu-\nu} - y$ in the numerator'
+    means: '$y^{\mu-\nu} - 1$'
+    reason: 'The substitution $t = x(1-y)$ in the integral of the second line gives this numerator, and only it yields $-(\Psi(\mu-\nu) - \Psi(0))$ in the fourth line; with $-y$ the integral would exceed that by $1$.'
+    note: "the page prints y after the minus (same shape as the y in 1 − y below). The marker stands after 'so ist', the last words before the display, on PDF 381"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 382
+    pdf_pages: [382, 381]
+    where: "first display, third line, the differential dt"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 7
+    source: page
+    printed: '{1 - y}\, dt'
+    corrected: '{1 - y}\, dy'
+    prints: '$dt$ in the third line'
+    means: '$dy$'
+    reason: 'The variable of integration in that line is $y$.'
+    note: "page prints dt; the 'As printed' comment is removed. Marker after 'so ist' on PDF 381, beside CORRECTED 6"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 382
+    where: "after formula 12., \"wennn\""
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 8
+    source: page
+    printed: 'wennn'
+    corrected: 'wenn'
+    prints: '"wennn"'
+    means: '"wenn"'
+    note: "clear on the page; 'As printed' comment replaced by the marker"
+summary: "The reviewer found no transcription error and I found none on the pages I checked. Eight slips of the original are marked for correction: three misspellings and five formula slips (Π(ν − n) on PDF 377, Π(n) in formula 2., Π(μ − ϱ) on PDF 381, and the numerator y^{μ−ν} − y and the dt on PDF 382). The doubtful \"1. VI.\" in the title footnote stays as printed."
