@@ -1,0 +1,43 @@
+entry: anhang-3
+decisions:
+  - pdf_page: 542
+    where: "Section 1 (Molecularmechanik), display after 'unterscheidet sich von', third term of the first line"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: '\left( \frac{d^2 z_\iota}{dt^2} \right) \right)'
+    corrected: '\left( \frac{d^2 z_\iota}{dt^2} \right)^2 \right)'
+    prints: '$\left(\frac{d^2 z_\iota}{dt^2}\right)$ with no exponent $2$ on the third term'
+    means: '$\left(\frac{d^2 z_\iota}{dt^2}\right)^2$'
+    reason: 'Expanding the sum of squares displayed just before gives this expression plus a constant only if all three acceleration terms are squared, as the $x$ and $y$ terms are.'
+    note: "the page image clearly shows no exponent on the z term while the x and y terms have ^2; expanding Σ m((a − X/m)² + …) forces the square. 'As printed' comment removed."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 542
+    where: "Heading of section 1, 'I. Molecularmechanik.'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "the page does print a Roman 'I.' before '2.' and '3.', but PreTeXt numbers the section itself, so the printed number is not shown; it is recorded only in the Original comment, which stays as printed"
+  - pdf_page: 551
+    where: "Footnote to 'U = V + const.', remark 1."
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: 'Differentalquotient'
+    corrected: 'Differentialquotient'
+    prints: '"Differentalquotient"'
+    means: '"Differentialquotient"'
+    note: "the page clearly prints 'Differentalquotient'; the word is spelt correctly two lines above. The marker stands after the footnote, and the 'As printed' comment is removed."
+  - pdf_page: 554
+    where: "§ d, the variational integral, first line"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the full-size photograph shows two opening square brackets (after the integral sign and after cc) and a single closing one, right before dx_1 dx_2 dx_3 dt; the entry has exactly that. The missing bracket can only close the integrand, so it changes neither the mathematics nor the sense: the text stays as printed, with no question and no reader note."
+summary: "I checked the reviewer's four findings on the page images. All three slips of the original are real, and each is marked for correction: the missing square on the z term (PDF 542), 'Differentalquotient' (PDF 551) and the unclosed square bracket (PDF 554). The Roman 'I.' in the first section heading is rejected because PreTeXt numbers sections itself. The reviewer found no transcription errors, and I saw none."
