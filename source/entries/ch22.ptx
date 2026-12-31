@@ -1,8 +1,1495 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Original: XXII. Commentatio mathematica, qua respondere tentatur quaestioni ab Ill^ma Academia Parisiensi propositae -->
+<!-- Original: XXII. Commentatio mathematica, qua respondere tentatur quaestioni ab Ill^ma Academia Parisiensi propositae: -->
 <chapter xml:id="ch22" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Commentatio mathematica, qua respondere tentatur quaestioni ab Ill^ma Academia Parisiensi propositae</title>
-    <p>
-        Not yet transcribed (printed pages 391-423).
-    </p>
+    <title>Commentatio mathematica, qua respondere tentatur quaestioni ab Illma Academia Parisiensi propositae</title>
+    <!-- The heading prints "Ill" with a raised "ma" (Illustrissima); PreTeXt has no superscript in text, so it is written "Illma", as the running heads print it. The heading ends with a colon that leads into the quoted prize question. -->
+    <!-- No byline: Riemann's own memoir; the survey lists no authors. -->
+    <!-- Structure: the prize question and the motto are the introduction; article 1 (before "Pars prima") is a section with an empty title (22.1, matching the printed "1."); Pars prima and Pars secunda are sections (22.2, 22.3), unnumbered in the original; the articles 2-4 inside Pars prima are paragraphs titled with the printed number; the editor's Anmerkungen are a fourth section (22.4). -->
+    <!-- Displays are labelled afresh in each article ((1), (2), ... restart), with Roman (I), (II), (III) and letters (A), (B) besides; every printed label is therefore written by hand with \tag. -->
+    <!-- page 391 (PDF 407) -->
+    <introduction>
+        <p xml:id="ch22-quaestio">
+            <q>Trouver quel doit être l'état calorifique d'un corps solide homogène indéfini pour qu'un système de courbes isothermes, à un instant donné, restent isothermes après un temps quelconque, de telle sorte que la température d'un point puisse s'exprimer en fonction du temps et de deux autres variables indépendantes.</q><!-- Original: footnote *) --><fn xml:id="ch22-fn-1">Diese Beantwortung der von der Pariser Akademie im Jahre 1858 gestellten und 1868 zurückgezogenen Preisaufgabe wurde von Riemann am 1. Juli 1861 der Akademie eingereicht. Der Preis wurde derselben nicht zuerkannt, weil die Wege, auf denen die Resultate gefunden wurden, nicht vollständig angegeben sind. Von der Ausführung einer beabsichtigten ausführlicheren Bearbeitung des Gegenstandes wurde Riemann durch seinen Gesundheitszustand abgehalten.</fn>
+        </p>
+        <!-- Original: the motto is set flush right in smaller type. -->
+        <p>
+            Et his principiis via sternitur ad majora.
+        </p>
+    </introduction>
+
+    <!-- Original: 1. -->
+    <section xml:id="ch22-art-1">
+        <title/>
+        <p>
+            Quaestionem ab illma Academia propositam ita tractabimus, ut primum quaestionem generaliorem solvamus:
+        </p>
+        <!-- Original: the two questions are set as indented blocks, with "deinde" flush left between them. -->
+        <blockquote>
+            <p>
+                quales esse debeant proprietates corporis motum caloris determinantes et distributio caloris, ut detur systema linearum quae semper isothermae maneant,
+            </p>
+        </blockquote>
+        <p>
+            deinde
+        </p>
+        <blockquote>
+            <p>
+                ex solutione generali hujus problematis eos casus seligamus, in quibus proprietates illae evadant ubique eaedem, sive corpus sit homogeneum.
+            </p>
+        </blockquote>
+    </section>
+
+    <!-- Original: Pars prima. (bold, unnumbered heading) -->
+    <section xml:id="ch22-pars-1">
+        <title>Pars prima</title>
+
+        <!-- Original: 2. -->
+        <paragraphs xml:id="ch22-art-2">
+            <title>2</title>
+            <p>
+                Priorem quaestionem ut aggrediamur, considerandus est motus caloris in corpore qualicunque. Si <m>u</m> denotat temperaturam tempore
+                <!-- page 392 (PDF 408) -->
+                <m>t</m> in puncto <m>(x_1, x_2, x_3)</m> aequationem generalem, secundum quam haec functio <m>u</m> variatur, hujus esse formae constat,
+                <md>
+                    <mrow>\frac{\partial \left(a_{1,1} \frac{\partial u}{\partial x_1} + a_{1,2} \frac{\partial u}{\partial x_2} + a_{1,3} \frac{\partial u}{\partial x_3}\right)}{\partial x_1}</mrow>
+                    <mrow xml:id="ch22-eq-I">+ \frac{\partial \left(a_{2,1} \frac{\partial u}{\partial x_1} + a_{2,2} \frac{\partial u}{\partial x_2} + a_{2,3} \frac{\partial u}{\partial x_3}\right)}{\partial x_2} \tag{I}</mrow>
+                    <mrow>+ \frac{\partial \left(a_{3,1} \frac{\partial u}{\partial x_1} + a_{3,2} \frac{\partial u}{\partial x_2} + a_{3,3} \frac{\partial u}{\partial x_3}\right)}{\partial x_3} = h \frac{\partial u}{\partial t}.</mrow>
+                </md>
+                Qua in aequatione quantitates <m>a</m> conductibilitates resultantes, <m>h</m> calorem specificum pro unitate voluminis, sive productum ex calore specifico in densitatem designant et tanquam functiones pro lubitu datae ipsarum <m>x_1</m>, <m>x_2</m>, <m>x_3</m> spectantur. Disquisitionem nostram ad eum casum restringimus, in quo conductibilitas eadem est in binis directionibus oppositis ideoque inter quantitates <m>a</m> relatio
+                <md>
+                    <mrow>a_{\iota,\iota'} = a_{\iota',\iota}</mrow>
+                </md>
+                intercedit. Praeterea quum calor a loco calidiore in frigidiorem migret necesse est, ut forma secundi gradus
+                <md>
+                    <mrow>\begin{pmatrix} a_{1,1}, \amp a_{2,2}, \amp a_{3,3} \\ a_{2,3}, \amp a_{3,1}, \amp a_{1,2} \end{pmatrix}</mrow>
+                </md>
+                sit positiva.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 3. -->
+        <paragraphs xml:id="ch22-art-3">
+            <title>3</title>
+            <p>
+                Iam in aequatione <xref ref="ch22-eq-I" text="custom">(I)</xref> in locos coordinatarum rectangularium <m>x_1, x_2, x_3</m> tres variabiles independentes quaslibet novas <m>s_1</m>, <m>s_2</m>, <m>s_3</m> introducamus.
+            </p>
+            <p>
+                Haec transformatio aequationis <xref ref="ch22-eq-I" text="custom">(I)</xref> facillime inde peti potest, quod haec aequatio conditio est necessaria et sufficiens, ut, designante <m>\delta u</m> variationem quamcunque infinite parvam ipsius <m>u</m>, integrale
+                <md>
+                    <mrow xml:id="ch22-eq-A">\delta \int\!\!\int\!\!\int \sum_{\iota,\iota'} a_{\iota,\iota'} \frac{\partial u}{\partial x_\iota} \frac{\partial u}{\partial x_{\iota'}}\, dx_1\, dx_2\, dx_3 + \int\!\!\int\!\!\int 2h \frac{\partial u}{\partial t}\, \delta u\, dx_1\, dx_2\, dx_3 \tag{$A$}</mrow>
+                </md>
+                per corpus extensum, solum a valore variationis <m>\delta u</m> in superficie pendeat. Introductis novis variabilibus haec expressio <xref ref="ch22-eq-A" text="custom">(<m>A</m>)</xref> transibit in
+                <md>
+                    <mrow xml:id="ch22-eq-B">\delta \int\!\!\int\!\!\int \sum_{\iota,\iota'} b_{\iota,\iota'} \frac{\partial u}{\partial s_\iota} \frac{\partial u}{\partial s_{\iota'}}\, ds_1\, ds_2\, ds_3 + \int\!\!\int\!\!\int 2k \frac{\partial u}{\partial t}\, \delta u\, ds_1\, ds_2\, ds_3 \tag{$B$}</mrow>
+                </md>
+                posito brevitatis causa
+                <md>
+                    <mrow>\frac{\displaystyle\sum_{\iota,\iota'} a_{\iota,\iota'} \frac{\partial s_\mu}{\partial x_\iota} \frac{\partial s_\nu}{\partial x_{\iota'}}}{\displaystyle\sum \pm \frac{\partial s_1}{\partial x_1} \frac{\partial s_2}{\partial x_2} \frac{\partial s_3}{\partial x_3}} = b_{\mu,\nu}, \qquad \frac{h}{\displaystyle\sum \pm \frac{\partial s_1}{\partial x_1} \frac{\partial s_2}{\partial x_2} \frac{\partial s_3}{\partial x_3}} = k.</mrow>
+                </md>
+            </p>
+            <!-- page 393 (PDF 409) -->
+            <p>
+                Quodsi formarum secundi gradus
+                <!-- Original: the labels (1)-(4) stand inside the lines, each before its form. Several subscript commas in these forms are printed as small raised points (b_{3·3}, b_{2·3}, α_{2·2}, α_{2·3}, β_{1·1}, β_{3·1}); read as the commas of the other subscripts. -->
+                <md>
+                    <mrow xml:id="ch22-eq-3-1">(1)\quad \begin{pmatrix} a_{1,1}, \amp a_{2,2}, \amp a_{3,3} \\ a_{2,3}, \amp a_{3,1}, \amp a_{1,2} \end{pmatrix} \qquad (2)\quad \begin{pmatrix} b_{1,1}, \amp b_{2,2}, \amp b_{3,3} \\ b_{2,3}, \amp b_{3,1}, \amp b_{1,2} \end{pmatrix}</mrow>
+                </md>
+                determinantes sunt <m>A</m>, <m>B</m> et formae adjunctae
+                <md>
+                    <mrow xml:id="ch22-eq-3-3">(3)\quad \begin{pmatrix} \alpha_{1,1}, \amp \alpha_{2,2}, \amp \alpha_{3,3} \\ \alpha_{2,3}, \amp \alpha_{3,1}, \amp \alpha_{1,2} \end{pmatrix} \qquad (4)\quad \begin{pmatrix} \beta_{1,1}, \amp \beta_{2,2}, \amp \beta_{3,3} \\ \beta_{2,3}, \amp \beta_{3,1}, \amp \beta_{1,2} \end{pmatrix}</mrow>
+                </md>
+                invenietur
+                <md>
+                    <mrow>A = B \sum \pm \frac{\partial s_1}{\partial x_1} \frac{\partial s_2}{\partial x_2} \frac{\partial s_3}{\partial x_3}</mrow>
+                </md>
+                et
+                <md>
+                    <mrow>\beta_{\mu,\nu} = \sum_{\iota,\iota'} \alpha_{\iota,\iota'} \frac{\partial x_\iota}{\partial s_\mu} \frac{\partial x_{\iota'}}{\partial s_\nu}</mrow>
+                </md>
+                ideoque
+                <md>
+                    <mrow>\sum_{\iota,\iota'} \alpha_{\iota,\iota'}\, dx_\iota\, dx_{\iota'} = \sum_{\iota,\iota'} \beta_{\iota,\iota'}\, ds_\iota\, ds_{\iota'}</mrow>
+                </md>
+                et
+                <md>
+                    <mrow>\frac{h}{A} = \frac{k}{B}.</mrow>
+                </md>
+            </p>
+            <p>
+                Unde facile perspicitur transformationem aequationis <xref ref="ch22-eq-I" text="custom">(I)</xref> reduci posse ad transformationem expressionis <m>\sum\limits_{\iota,\iota'} \alpha_{\iota,\iota'}\, dx_\iota\, dx_{\iota'}</m>.
+            </p>
+            <p>
+                Quae quum ita sint, problema nostrum generale hoc modo solvere possumus, ut primum quaeramus, quales esse debeant functiones <m>b_{\iota,\iota'}</m> et <m>k</m> ipsarum <m>s_1</m>, <m>s_2</m>, <m>s_3</m>, ut <m>u</m> ab una harum quantitatum non pendere possit. Qua quaestione soluta expressio <m>\Sigma \beta_{\iota,\iota'}\, ds_\iota\, ds_{\iota'}</m> formari poterit. Tum ut, datis valoribus quantitatum <m>a_{\iota,\iota'}</m> et quantitatis <m>h</m>, inveniamus, num <m>u</m> functio temporis et duarum tantum variabilium fieri possit et quibusnam in casibus, quaerendum est, an expressio illa <m>\Sigma \beta_{\iota,\iota'}\, ds_\iota\, ds_{\iota'}</m> in formam datam transformari possit; et hanc quaestionem infra videbimus eadem fere methodo tractari posse, qua Gauss in theoria superficierum curvarum usus est.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 4. -->
+        <paragraphs xml:id="ch22-art-4">
+            <title>4</title>
+            <p>
+                Primum igitur quaeramus, quales esse debeant functiones <m>b_{\iota,\iota'}</m> et <m>k</m> ipsarum <m>s_1</m>, <m>s_2</m>, <m>s_3</m>, ut <m>u</m> ab una harum quantitatum non pendere possit. Ut denotationem simpliciorem reddamus, quantitates <m>s_1</m>, <m>s_2</m>, <m>s_3</m> per <m>\alpha, \beta, \gamma</m> designemus et formam <xref ref="ch22-eq-3-1" text="custom">(2)</xref> per
+                <md>
+                    <mrow>\begin{pmatrix} a, \amp b, \amp c \\ a', \amp b', \amp c' \end{pmatrix}</mrow>
+                </md>
+                si <m>u</m> a <m>\gamma</m> non pendet, aequatio differentialis<fn xml:id="ch22-corrected-1">The original prints <q>differerentialis</q>, an apparent typo for <q>differentialis</q>.</fn> erit formae
+                <md>
+                    <mrow xml:id="ch22-eq-II">a \frac{\partial^2 u}{\partial \alpha^2} + 2c' \frac{\partial^2 u}{\partial \alpha\, \partial \beta} + b \frac{\partial^2 u}{\partial \beta^2} + e \frac{\partial u}{\partial \alpha} + f \frac{\partial u}{\partial \beta} - k \frac{\partial u}{\partial t} = F = 0 \tag{II}</mrow>
+                </md>
+                <!-- page 394 (PDF 410) -->
+                posito
+                <md>
+                    <mrow>\frac{\partial a}{\partial \alpha} + \frac{\partial c'}{\partial \beta} + \frac{\partial b'}{\partial \gamma} = e, \quad \frac{\partial b}{\partial \beta} + \frac{\partial c'}{\partial \alpha} + \frac{\partial a'}{\partial \gamma} = f.</mrow>
+                </md>
+            </p>
+            <p>
+                Tribuendo ipsi <m>\gamma</m> valores determinatos diversos ex aequatione <xref ref="ch22-eq-II" text="custom">(II)</xref> inter sex quotientes differentiales ipsius <m>u</m> obtinebuntur aequationes diversae, quarum coefficientes a <m>\gamma</m> non pendent. Quodsi ex his aequationibus <m>m</m> sunt a se independentes
+                <md>
+                    <mrow>F_1 = 0,\; F_2 = 0, \ldots, F_m = 0,</mrow>
+                </md>
+                ita ut caeterae omnes ex iis sequantur, aequatio <m>F = 0</m> necesse est pro quovis ipsius <m>\gamma</m> valore ex his <m>m</m> aequationibus fluat, unde <m>F</m> formae esse debet
+                <md>
+                    <mrow>c_1 F_1 + c_2 F_2 + \cdots + c_m F_m,</mrow>
+                </md>
+                qua in expressione solae quantitates <m>c</m> a <m>\gamma</m> pendent.
+            </p>
+            <p>
+                Iam casus singulos, quando <m>m</m> est <m>1, 2, 3, 4</m> paulo accuratius examinemus simulque aequationes a <m>\gamma</m> independentes, in quas aequatio <m>F = 0</m> dissolvitur, in formas simpliciores redigere curemus.
+            </p>
+            <p>
+                Casus primus, <m>m = 1</m>.
+            </p>
+            <p>
+                Si <m>m = 1</m>, in aequatione <xref ref="ch22-eq-II" text="custom">(II)</xref> rationes coefficientium a <m>\gamma</m> non pendebunt. At introducendo in locum ipsius <m>\gamma</m> novam variabilem <m>\int k\, d\gamma</m> semper effici potest, ut <m>k</m> fiat <m>= 1</m>, quo pacto coefficientes omnes a <m>\gamma</m> evadent independentes. Porro introducendo in locos ipsarum <m>\alpha</m>, <m>\beta</m> novas variabiles semper effici potest, ut <m>a</m> et <m>b</m> evanescant. Hoc enim eveniet, si expressio <m>b\, d\alpha^2 + 2c'\, d\alpha\, d\beta + a\, d\beta^2</m> (quae quadratum expressionis differentialis linearis esse nequit, si <xref ref="ch22-eq-3-1" text="custom">(2)</xref> est forma positiva) in formam <m>m\, d\alpha'\, d\beta'</m> redigitur et quantitates <m>\alpha'</m>, <m>\beta'</m> tanquam variabiles independentes sumuntur.
+            </p>
+            <p>
+                Aequatio igitur differentialis <xref ref="ch22-eq-II" text="custom">(II)</xref> hoc in casu in formam
+                <md>
+                    <mrow>2c' \frac{\partial^2 u}{\partial \alpha\, \partial \beta} + e \frac{\partial u}{\partial \alpha} + f \frac{\partial u}{\partial \beta} = \frac{\partial u}{\partial t}</mrow>
+                </md>
+                redigi potest et in forma <xref ref="ch22-eq-3-1" text="custom">(2)</xref> <m>a</m>, <m>b</m> tum erunt <m>= 0</m>, <m>a'</m> et <m>b'</m> functiones lineares ipsius <m>\gamma</m>, et <m>c'</m> a <m>\gamma</m> independens. Caeterum patet temperaturam in hoc casu semper a <m>\gamma</m> independentem manere, si temperatura initialis sit functio quaelibet solarum <m>\alpha</m> et <m>\beta</m>.
+            </p>
+            <p>
+                Casus secundus, <m>m = 2</m>.
+            </p>
+            <p>
+                Si aequatio <xref ref="ch22-eq-II" text="custom">(II)</xref> in duas aequationes a <m>\gamma</m> independentes discinditur, ope alterius <m>\frac{\partial u}{\partial t}</m> ex altera ejici potest. Brevitatis causa haec ita exhibeatur
+                <md>
+                    <mrow xml:id="ch22-eq-4-1">\Delta u = 0, \tag{1}</mrow>
+                </md>
+                illa
+                <!-- page 395 (PDF 411) -->
+                <md>
+                    <mrow xml:id="ch22-eq-4-2">\Lambda u = \frac{\partial u}{\partial t}, \tag{2}</mrow>
+                </md>
+                denotantibus <m>\Delta</m> et <m>\Lambda</m> expressiones characteristicas ex <m>\partial_\alpha</m> et <m>\partial_\beta</m> conflatas.
+            </p>
+            <p>
+                Aequationem priorem facile perspicitur mutatis variabilibus independentibus ita transformari posse ut sit <m>\Delta</m>
+                <md>
+                    <mrow>\text{vel} = \partial_\alpha \partial_\beta + e \partial_\alpha + f \partial_\beta</mrow>
+                    <mrow>\text{vel} = \partial_\alpha^2 + e \partial_\alpha + f \partial_\beta</mrow>
+                    <mrow>\text{vel} = \partial_\alpha,</mrow>
+                </md>
+                valoribus <m>e = 0</m>, <m>f = 0</m> non exclusis.
+            </p>
+            <p>
+                Quoniam sit
+                <md>
+                    <mrow>0 = \partial_t \Delta u = \Delta \partial_t u = \Delta \Lambda u,</mrow>
+                </md>
+                ex his duabus aequationibus <xref ref="ch22-eq-4-1" text="custom">(1)</xref> et <xref ref="ch22-eq-4-2" text="custom">(2)</xref> sequitur
+                <md>
+                    <mrow xml:id="ch22-eq-4-3">\Delta \Lambda u = 0. \tag{3}</mrow>
+                </md>
+            </p>
+            <p>
+                Iam duo distinguendi sunt casus, prout haec aequatio <xref ref="ch22-eq-4-3" text="custom">(3)</xref> vel ex aequatione <xref ref="ch22-eq-4-1" text="custom">(1)</xref> fluat, (<m>\alpha</m>), sive sit
+                <md>
+                    <mrow>\Delta \Lambda = \Theta \Delta</mrow>
+                </md>
+                denotante <m>\Theta</m> novam expressionem characteristicam, vel non fluat, (<m>\beta</m>), novamque aequationem a <m>\Delta u</m> independentem sistat.
+            </p>
+            <p>
+                Casum priorem (<m>\alpha</m>) ut saltem pro una forma ipsius <m>\Delta</m> perscrutemur, supponamus
+                <md>
+                    <mrow>\Delta = \partial_\alpha \partial_\beta + e \partial_\alpha + f \partial_\beta.</mrow>
+                </md>
+                Tum <m>\Delta \Lambda u</m> ope aequationis <m>\Delta u = 0</m> ad expressionem reduci potest, quae solas derivationes secundum alteram utram variabilem contineat et coefficientes omnes cifrae aequales habere debeat. Ponamus,<!-- A speck after this comma on the page, read as nothing. --> quum terminus <m>\partial_\alpha \partial_\beta</m> continens ope aequationis <m>\Delta u = 0</m> ejici possit,
+                <md>
+                    <mrow>\Lambda = a \partial_\alpha^2 + b \partial_\beta^2 + c \partial_\alpha + d \partial_\beta</mrow>
+                </md>
+                formemusque expressionem
+                <md>
+                    <mrow>\Delta \Lambda - \Lambda \Delta.</mrow>
+                </md>
+                In hac expressione quum coefficientes ipsarum <m>\partial_\alpha^3</m>, <m>\partial_\beta^3</m> evanescere debeant, invenitur <m>\frac{\partial a}{\partial \beta} = 0</m>, <m>\frac{\partial b}{\partial \alpha} = 0</m>, unde si casus speciales <m>a = 0</m>, <m>b = 0</m> excluduntur, mutatis variabilibus independentibus effici potest, ut sit <m>a = b = 1</m>. Tum autem invenitur ponendo coefficientes ipsarum <m>\partial_\alpha^2</m>, <m>\partial_\beta^2</m> in expressione reducta <m>\Delta \Lambda</m> cifrae aequales
+                <md>
+                    <mrow>\frac{\partial c}{\partial \beta} = 2 \frac{\partial e}{\partial \alpha}, \quad \frac{\partial d}{\partial \alpha} = 2 \frac{\partial f}{\partial \beta},</mrow>
+                </md>
+                unde poni potest
+                <!-- page 396 (PDF 412) -->
+                <md>
+                    <mrow>\Delta = \partial_\alpha \partial_\beta + \frac{\partial m}{\partial \beta} \partial_\alpha + \frac{\partial n}{\partial \alpha} \partial_\beta</mrow>
+                    <!-- Specks beside the n and the β of the last fraction on the page; read as ∂n/∂β. -->
+                    <mrow>\Lambda = \partial_\alpha^2 + \partial_\beta^2 + 2 \frac{\partial m}{\partial \alpha} \partial_\alpha + 2 \frac{\partial n}{\partial \beta} \partial_\beta</mrow>
+                </md>
+                denotantibus <m>m</m>, <m>n</m> functiones ipsarum <m>\alpha</m>, <m>\beta</m>, quae jam duabus aequationibus differentialibus sufficere debent, ut coefficientes ipsarum <m>\partial_\alpha</m>, <m>\partial_\beta</m> in expressione reducta <m>\Delta \Lambda</m> evanescant.
+            </p>
+            <p>
+                Prorsus simili modo in reliquis casibus specialibus formae simplicissimae ipsarum <m>\Delta</m> et <m>\Lambda</m> inveniuntur conditioni
+                <md>
+                    <mrow>\Delta \Lambda = \Theta \Delta</mrow>
+                </md>
+                satisfacientes. Sed huic disquisitioni prolixiori quam difficiliori hic non immoramur.
+            </p>
+            <p>
+                Caeterum patet in hoc casu temperaturam semper a <m>\gamma</m> independentem manere, si temperatura initialis est functio quaelibet ipsarum <m>\alpha</m> et <m>\beta</m> aequationi <m>\Delta u = 0</m> satisfaciens; sequitur enim ex aequationibus
+                <md>
+                    <mrow>\Delta u = 0</mrow>
+                    <mrow>\Lambda u = \frac{\partial u}{\partial t}</mrow>
+                </md>
+                <m>0 = \Theta \Delta u = \Delta \Lambda u = \Delta \partial_t u = \frac{\partial \Delta u}{\partial t}</m> et proin aequatio <m>\Delta u = 0</m> subsistere pergit, si initio valet et functio <m>u</m> secundum aequationem <m>\Lambda u = \frac{\partial u}{\partial t}</m> variatur. Tum autem satisfit legi motus caloris sive aequationi <m>F = 0</m>.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 5. -->
+        <paragraphs xml:id="ch22-art-5">
+            <title>5</title>
+            <p>
+                Restat casus specialis alter (<m>\beta</m>) quando <m>\Delta \Lambda u = 0</m> a <m>\Delta u = 0</m> est independens. Ut simul et casus sequentes <m>m = 3</m>, <m>m = 4</m> amplectemur, suppositionem generaliorem examinemus, praeter aequationem <m>\Delta u = 0</m> haberi aequationem differentialem quamlibet linearem <m>\Theta u = 0</m>, ipsum <m>\frac{\partial u}{\partial t}</m> non continentem et a <m>\Delta u = 0</m> independentem.
+            </p>
+            <p>
+                Si <m>\Delta</m> est formae <m>\partial_\alpha \partial_\beta + e \partial_\alpha + f \partial_\beta</m>, ope aequationis <m>\Delta u = 0</m> expressio <m>\Theta</m> a derivationibus secundum ambas variabiles liberari potest.
+            </p>
+            <p>
+                Iam duo distinguendi sunt casus.
+            </p>
+            <p>
+                Si ex expressione <m>\Theta</m> omnes quotientes differentiales secundum alteram utram variabilem ex. gr. secundum <m>\beta</m> simul excidunt, obtinetur aequatio differentialis solos quotientes differentiales secundum <m>\alpha</m> continens formae
+                <md>
+                    <mrow xml:id="ch22-eq-5-1">\sum_\nu a_\nu \frac{\partial^\nu u}{\partial \alpha^\nu} = 0, \tag{1}</mrow>
+                </md>
+                sin minus, semper elici poterit aequatio differentialis formae
+                <!-- page 397 (PDF 413) -->
+                <md>
+                    <mrow xml:id="ch22-eq-5-2">\sum_\nu a_\nu \frac{\partial^\nu u}{\partial t^\nu} = 0 \tag{2}</mrow>
+                </md>
+                sive solos quotientes differentiales secundum <m>t</m> continens.
+            </p>
+            <p>
+                Nam in hoc casu expressiones <m>\Lambda u, \Lambda^2 u, \Lambda^3 u, \ldots</m>, quibus quotientes differentiales ipsius <m>u</m> secundum <m>t</m> aequales sunt, ope aequationum <m>\Delta u = 0, \Theta u = 0</m> semper ita transformari possunt, ut solos quotientes differentiales secundum alteram utram variabilem contineant eosque non altiores quam <m>\Theta u</m>. Quorum numerus quum sit finitus, eliminando aequationem formae <xref ref="ch22-eq-5-2" text="custom">(2)</xref> obtineri posse manifestum est. Coefficientes <m>a_\nu</m> utriusque aequationis sunt functiones ipsarum <m>\alpha</m>, <m>\beta</m>.
+            </p>
+            <p>
+                Observare conveniet, alteram utram harum aequationum semper valere etiamsi <m>\Delta</m> non sit formae <m>\partial_\alpha \partial_\beta + e \partial_\alpha + f \partial_\beta</m>. Casus specialis, quando <m>\Delta = \partial_\alpha^2 + e \partial_\alpha + f \partial_\beta</m> ad utrumque casum referri potest, quum ope aequationis <m>\Delta u = 0</m> tum ex <m>\Theta u</m>, tum ex <m>\Lambda u</m> omnes derivationes secundum <m>\beta</m> ejici possint, quo facto aequatio utriusque formae facile obtinetur. Si <m>f = 0</m>, hic casus sicuti casus <m>\Delta = \partial_\alpha</m> ad casum priorem referendus est.
+            </p>
+            <p>
+                Iam casum posteriorem accuratius perscrutemur.
+            </p>
+            <p>
+                Solutionem generalem aequationis
+                <md>
+                    <mrow>\sum_\nu a_\nu \frac{\partial^\nu u}{\partial t^\nu} = 0</mrow>
+                </md>
+                e terminis formae <m>f(t) e^{\lambda t}</m> conflatam esse constat, denotante <m>f(t)</m> functionem integram ipsius <m>t</m> et <m>\lambda</m> quantitatem a <m>t</m> non pendentem, facileque perspicitur hos terminos singulos aequationi <xref ref="ch22-eq-I" text="custom">(I)</xref> satisfacere debere. Iam demonstrabimus fieri non posse, ut sit <m>\lambda</m> functio ipsarum <m>x_1, x_2, x_3</m>.
+            </p>
+            <p>
+                Sit <m>k t^n</m> terminus summus functionis <m>f(t)</m> distinguanturque duo casus.
+            </p>
+            <p>
+                <!-- Original: "1" with a raised small 0 (primo), written 1°. -->
+                1<degree/>. Quando <m>\lambda</m> aut realis est aut formae <m>\mu + \nu i</m> et <m>\mu</m>, <m>\nu</m> functiones unius variabilis realis <m>\alpha</m> ipsarum <m>x_1</m>, <m>x_2</m>, <m>x_3</m>, substituendo <m>u = f(t) e^{\lambda t}</m> in parte laeva aequationis <xref ref="ch22-eq-I" text="custom">(I)</xref> coefficiens ipsius <m>t^{n+2} e^{\lambda t}</m> invenitur
+                <md>
+                    <mrow>= k \left(\frac{\partial \lambda}{\partial \alpha}\right)^2 \sum_{\iota,\iota'} a_{\iota,\iota'} \frac{\partial \alpha}{\partial x_\iota} \frac{\partial \alpha}{\partial x_{\iota'}}.</mrow>
+                </md>
+                Sed haec quantitas evanescere nequit, nisi
+                <md>
+                    <mrow>\frac{\partial \alpha}{\partial x_1} = \frac{\partial \alpha}{\partial x_2} = \frac{\partial \alpha}{\partial x_3} = 0</mrow>
+                </md>
+                sive <m>\alpha = \text{const.}</m>, quum forma
+                <md>
+                    <mrow>\begin{pmatrix} a_{1,1}, \amp a_{2,2}, \amp a_{3,3} \\ a_{2,3}, \amp a_{3,1}, \amp a_{1,2} \end{pmatrix}</mrow>
+                </md>
+                ut supra monuimus, sit forma positiva.
+            </p>
+            <!-- page 398 (PDF 414) -->
+            <p>
+                2<degree/>. Quando <m>\lambda</m> est formae <m>\mu + \nu i</m> et <m>\mu</m>, <m>\nu</m> sunt functiones independentes ipsarum <m>x_1</m>, <m>x_2</m>, <m>x_3</m>, quantitates <m>\mu + \nu i</m> et <m>\mu - \nu i</m> pro variabilibus independentibus <m>\alpha</m> et <m>\beta</m> sumi poterunt continebitque ipsum <m>u</m> praeter terminum <m>f(t) e^{\alpha t}</m> etiam terminum complexum conjugatum <m>\varphi(t) e^{\beta t}</m>. Quodsi
+                <md>
+                    <mrow>\Delta u = a \frac{\partial^2 u}{\partial \alpha^2} + b \frac{\partial^2 u}{\partial \alpha\, \partial \beta} + c \frac{\partial^2 u}{\partial \beta^2} + e \frac{\partial u}{\partial \alpha} + f \frac{\partial u}{\partial \beta}</mrow>
+                </md>
+                est, ex aequatione <m>\Delta u = 0</m> substituendo <m>u = f(t) e^{\alpha t}</m> et aequando coefficientem ipsius <m>t^{n+2} e^{\alpha t}</m> cifrae, obtinetur <m>a = 0</m> et perinde <m>c = 0</m> substituendo <m>u = \varphi(t) e^{\beta t}</m>. Unde ope aequationis <m>\Delta u = 0</m> aequatio <m>\Lambda u = \frac{\partial u}{\partial t}</m> ita transformari potest, ut solos quotientes differentiales secundum alteram utram variabilem contineat. Sed substituendo
+                <md>
+                    <mrow>u = f(t) e^{\alpha t}, \quad u = \varphi(t) e^{\beta t}</mrow>
+                </md>
+                coefficiens summi cujusque horum quotientium differentialium invenitur <m>= 0</m>, unde et hi quotientes differentiales ex aequatione <m>\Lambda u = \frac{\partial u}{\partial t}</m> omnes excidere debent, q. e. a., quum <m>u</m> ex hyp. non sit constans.
+            </p>
+            <p>
+                In casu igitur posteriori functio <m>u</m> componitur e numero finito terminorum formae <m>f(t) e^{\lambda t}</m>, in quibus <m>\lambda</m> est constans et <m>f(t)</m> functio integra ipsius <m>t</m>.
+            </p>
+            <p>
+                In casu priori quando habetur aequatio formae
+                <md>
+                    <mrow xml:id="ch22-eq-5-1b">\sum a_\nu \frac{\partial^\nu u}{\partial \alpha^\nu} = 0, \tag{1}</mrow>
+                </md>
+                functio <m>u</m> erit formae
+                <md>
+                    <mrow>u = \sum_\nu q_\nu p_\nu,</mrow>
+                </md>
+                denotantibus <m>p_1, p_2, \ldots</m> solutiones particulares aequationis <xref ref="ch22-eq-5-1b" text="custom">(1)</xref> et <m>q_1, q_2, \ldots</m> constantes arbitrarias sive functiones solarum <m>\beta</m> et <m>t</m>. Quodsi haec expressio in aequatione
+                <md>
+                    <mrow>\Lambda u = \frac{\partial u}{\partial t}</mrow>
+                </md>
+                substituitur, obtinetur aequatio formae
+                <md>
+                    <mrow>\sum PQ = 0,</mrow>
+                </md>
+                in qua quantitates <m>Q</m> sunt quotientes differentiales ipsarum <m>q</m> ideoque functiones solarum <m>\beta</m> et <m>t</m>, quantitates <m>P</m> autem functiones solarum <m>\alpha</m> et <m>\beta</m>. At tali aequationi supra vidimus, si ex <m>n</m> terminis componatur, subjacere <m>\mu</m> aequationes lineares inter functiones <m>Q</m> et <m>n - \mu</m> aequationes inter functiones <m>P</m>, quarum coefficientes sint functiones solius <m>\beta</m>, denotante <m>\mu</m> quempiam numerorum <m>0, 1, 2, \ldots, n</m>. Obtinebuntur
+                <!-- page 399 (PDF 415) -->
+                igitur expressiones ipsarum <m>\frac{\partial q}{\partial t}</m> per quotientes differentiales ipsarum <m>q</m> secundum <m>\beta</m> ab ipsa <m>\alpha</m> liberae.
+            </p>
+            <p>
+                Iam casus singulos problematis nostri ad hunc casum pertinentes perlustremus.
+            </p>
+            <p>
+                Quando <m>m = 2</m> et <m>\Delta</m> est formae <m>\partial_\alpha \partial_\beta + e \partial_\alpha + f \partial_\beta</m>, aequatio reducta <m>\Delta \Lambda u = 0</m>, si a quotientibus differentialibus secundum <m>\beta</m> libera evadit, formam induet:
+                <md>
+                    <mrow>\frac{\partial^3 u}{\partial \alpha^3} + r \frac{\partial^2 u}{\partial \alpha^2} + s \frac{\partial u}{\partial \alpha} = 0,</mrow>
+                </md>
+                unde <m>u</m> erit formae
+                <md>
+                    <mrow>ap + bq + c,</mrow>
+                </md>
+                denotantibus <m>a</m>, <m>b</m>, <m>c</m> functiones solarum <m>\beta</m> et <m>t</m>, <m>p</m> et <m>q</m> autem functiones solarum <m>\alpha</m> et <m>\beta</m>. Iam in locum ipsius <m>\alpha</m> variabilis independens <m>q</m> introduci potest. Quo pacto obtinetur
+                <md>
+                    <mrow>u = ap + b\alpha + c,</mrow>
+                </md>
+                ubi jam sola <m>p</m> est functio ambarum variabilium <m>\alpha</m> et <m>\beta</m>. Substituendo hanc expressionem in aequationibus
+                <md>
+                    <mrow>\Delta u = 0, \qquad \Lambda u = \frac{\partial u}{\partial t}</mrow>
+                </md>
+                coefficientium formae facile eruuntur.
+            </p>
+            <p>
+                Restat casus quando jam una aequationum, in quas aequatio <m>F = 0</m> discinditur, formam <xref ref="ch22-eq-5-1b" text="custom">(1)</xref> habet, ideoque formam
+                <md>
+                    <mrow>r \frac{\partial^2 u}{\partial \alpha^2} + s \frac{\partial u}{\partial \alpha} = 0.</mrow>
+                </md>
+                Tum erit <m>u = ap + b</m>, denotantibus <m>a</m> et <m>b</m> functiones solarum <m>\beta</m> et <m>t</m> et <m>p</m> functionem solarum <m>\alpha</m> et <m>\beta</m>. Si in locum ipsius <m>\alpha</m> variabilis independens <m>p</m> introducitur, prodibit
+                <md>
+                    <mrow>u = a\alpha + b, \quad \frac{\partial^2 u}{\partial \alpha^2} = 0.</mrow>
+                </md>
+            </p>
+            <p>
+                Invenimus igitur, si <m>m</m> sit <m>= 2</m> sive aequatio <m>F = 0</m> in duas aequationes
+                <md>
+                    <mrow>\Delta u = 0</mrow>
+                    <mrow>\Lambda u = \frac{\partial u}{\partial t}</mrow>
+                </md>
+                dissolvatur, esse aut <m>\Delta \Lambda = \Theta \Delta</m>, aut functionem <m>u</m> compositam esse e numero finito terminorum formae <m>f(t) e^{\lambda t}</m>, in quibus <m>\lambda</m> constans et <m>f(t)</m> functio integra ipsius <m>t</m> est, aut formam induere
+                <md>
+                    <mrow>\varphi(\beta, t)\, \chi(\alpha, \beta) + \alpha \varphi_1(\beta, t) + \varphi_2(\beta, t),</mrow>
+                </md>
+                si <m>m = 3</m>, functionem <m>u</m> aut esse e numero finito terminorum <m>f(t) e^{\lambda t}</m> conflatam aut formae
+                <md>
+                    <mrow>\varphi(\beta, t) \alpha + \varphi_1(\beta, t).</mrow>
+                </md>
+            </p>
+            <!-- page 400 (PDF 416) -->
+            <p>
+                Casus denique <m>m = 4</m> nullo negotio penitus absolvi potest.
+            </p>
+            <p>
+                Si enim praeter aequationem <m>\Lambda u = \frac{\partial u}{\partial t}</m> habentur tres aequationes inter
+                <md>
+                    <mrow>\frac{\partial^2 u}{\partial \alpha^2}, \quad \frac{\partial^2 u}{\partial \alpha\, \partial \beta}, \quad \frac{\partial^2 u}{\partial \beta^2}, \quad \frac{\partial u}{\partial \alpha}, \quad \frac{\partial u}{\partial \beta},</mrow>
+                </md>
+                aut prodibit aequatio formae
+                <md>
+                    <mrow>r \frac{\partial u}{\partial \alpha} + s \frac{\partial u}{\partial \beta} = 0</mrow>
+                </md>
+                et proin variabiles independentes ita eligere licebit, ut <m>u</m> fiat functio unius tantum variabilis, aut
+                <md>
+                    <mrow>\frac{\partial^2 u}{\partial \alpha^2}, \quad \frac{\partial^2 u}{\partial \alpha\, \partial \beta}, \quad \frac{\partial^2 u}{\partial \beta^2},</mrow>
+                </md>
+                ideoque etiam <m>\Lambda u</m>, <m>\Lambda^2 u</m>, <m>\Lambda^3 u</m> per <m>\frac{\partial u}{\partial \alpha}</m>, <m>\frac{\partial u}{\partial \beta}</m> exprimi poterunt. Tum autem emerget aequatio formae
+                <md>
+                    <mrow>a \frac{\partial^3 u}{\partial t^3} + b \frac{\partial^2 u}{\partial t^2} + c \frac{\partial u}{\partial t} = 0,</mrow>
+                </md>
+                unde <m>u</m> habebit formam
+                <md>
+                    <mrow>p e^{\lambda t} + q e^{\mu t} + r \text{ vel } (p + qt) e^{\lambda t} + r</mrow>
+                </md>
+                constatque per praecedentia <m>\lambda</m> et <m>\mu</m> esse constantes.
+            </p>
+            <p>
+                Iam sumta <m>p</m> pro variabili independente <m>\alpha</m> et substitutis his expressionibus in aequatione <m>\Lambda u = \frac{\partial u}{\partial t}</m> invenitur fieri non posse, ut <m>q</m> sit functio ipsius <m>\alpha</m>, siquidem <m>\lambda</m> et <m>\mu</m> sint inaequales. Ergo <m>p</m> et <m>q</m> vice variabilium independentium fungi possunt. Praeterea ex aequatione <m>\Lambda u = \frac{\partial u}{\partial t}</m> invenitur <m>r = \text{const.}</m>
+            </p>
+            <p>
+                In hoc igitur casu <m>u</m> aut est functio ipsius <m>t</m> et unius tantum variabilis, aut alteram utram formarum
+                <md>
+                    <mrow>\alpha e^{\lambda t} + \beta e^{\mu t} + \text{const.}, \quad (\alpha + \beta t) e^{\lambda t} + \text{const.}</mrow>
+                </md>
+                induet, valore <m>\mu = 0</m> non excluso.
+            </p>
+            <p>
+                Postquam formae quas functio <m>u</m> induere potest inventae sunt, aequationes <m>F_\nu = 0</m>, quas brevitati consulentes perscribere noluimus, facillimae sunt formatu. Unde in singulis quibusque casibus et forma
+                <md>
+                    <mrow>\begin{pmatrix} b_{1,1}, \amp b_{2,2}, \amp b_{3,3} \\ b_{2,3}, \amp b_{3,1}, \amp b_{1,2} \end{pmatrix}</mrow>
+                </md>
+                et forma adjuncta
+                <md>
+                    <mrow>\begin{pmatrix} \beta_{1,1}, \amp \beta_{2,2}, \amp \beta_{3,3} \\ \beta_{2,3}, \amp \beta_{3,1}, \amp \beta_{1,2} \end{pmatrix}</mrow>
+                </md>
+                innotescet. Si jam in expressionibus <m>\Sigma \beta_{\iota,\iota'}\, ds_\iota\, ds_{\iota'}</m> in locos quantitatum <m>s_1</m>, <m>s_2</m>, <m>s_3</m> functiones quaelibet ipsarum <m>x_1</m>, <m>x_2</m>, <m>x_3</m> substituuntur,
+                <!-- page 401 (PDF 417) -->
+                manifesto obtinebuntur casus omnes, in quibus <m>u</m> functio temporis et duarum tantum variabilium fieri possit. Unde quaestio prior soluta erit.
+            </p>
+            <p>
+                Superest ut quaeramus, quando expressio <m>\Sigma \beta_{\iota,\iota'}\, ds_\iota\, ds_{\iota'}</m> in formam datam <m>\Sigma \alpha_{\iota,\iota'}\, dx\, dx_{\iota'}</m> transformari possit.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: Pars secunda. (bold, unnumbered heading), followed by a heading in spaced type over two lines: "De transformatione expressionis Σb dsds in formam datam Σa dxdx." -->
+    <section xml:id="ch22-pars-2">
+        <!-- A section has no subtitle in PreTeXt, so the two headings are joined in the title. -->
+        <title>Pars secunda. De transformatione expressionis <m>\sum\limits_{\iota,\iota'} b_{\iota,\iota'}\, ds_\iota\, ds_{\iota'}</m> in formam datam <m>\sum\limits_{\iota,\iota'} a_{\iota,\iota'}\, dx_\iota\, dx_{\iota'}</m></title>
+        <p>
+            Quum quaestio ab Illma Academia ad corpora homogenea restricta sit, in quibus conductibilitates resultantes sint constantes, evolvamus primum conditiones, ut expressio <m>\sum\limits_{\iota,\iota'} b_{\iota,\iota'}\, ds_\iota\, ds_{\iota'}</m>, aequando quantitates <m>s</m> functionibus ipsarum <m>x</m>, in formam <m>\sum\limits_{\iota,\iota'} a_{\iota,\iota'}\, dx_\iota\, dx_{\iota'}</m>, constantibus coefficientibus <m>a_{\iota,\iota'}</m> affectam transformari possit. Deinde de transformatione in formam quamlibet datam pauca adjiciemus.<!-- A speck between the j and the i of "adjiciemus" on the page. -->
+        </p>
+        <p>
+            Expressionem <m>\sum\limits_{\iota,\iota'} a_{\iota,\iota'}\, dx_\iota\, dx_{\iota'}</m>, si est, id quod supponimus, forma positiva ipsarum <m>dx</m>, semper in formam <m>\sum\limits_\iota dx_\iota^2</m> redigi posse constat. Unde si <m>\sum\limits_{\iota,\iota'} b_{\iota,\iota'}\, ds_\iota\, ds_{\iota'}</m> in formam <m>\sum\limits_{\iota,\iota'} a_{\iota,\iota'}\, dx_\iota\, dx_{\iota'}</m> transformari potest, redigi etiam potest in formam <m>\sum\limits_\iota dx_\iota^2</m> et vice versa. Quaeramus igitur, quando in formam <m>\sum\limits_\iota dx_\iota^2</m> transformari possit.
+        </p>
+        <p>
+            Sit determinans <m>\Sigma \pm b_{1,1}\, b_{2,2} \ldots b_{n,n} = B</m> et determinantes partiales <m>= \beta_{\iota,\iota'}</m>; quo pacto erit <m>\sum\limits_\iota \beta_{\iota,\iota'}\, b_{\iota,\iota'} = B</m> et <m>\sum\limits_\iota \beta_{\iota,\iota'}\, b_{\iota,\iota''} = 0</m>, si <m>\iota' \gtrless \iota''</m>.
+        </p>
+        <p>
+            Si <m>\sum\limits_{\iota,\iota'} b_{\iota,\iota'}\, ds_\iota\, ds_{\iota'} = \sum\limits_\iota dx_\iota^2</m> pro valoribus quibuslibet ipsarum <m>dx</m>, substituendo <m>d + \delta</m> pro <m>d</m> invenitur etiam <m>\sum\limits_{\iota,\iota'} b_{\iota,\iota'}\, ds_\iota\, \delta s_{\iota'} = \Sigma\, dx_\iota\, \delta x_\iota</m> pro valoribus quibuslibet ipsarum <m>dx</m> et <m>\delta x</m>.
+        </p>
+        <p>
+            Hinc si quantitates <m>ds_\iota</m> per <m>dx_\iota</m> et quantitates <m>\delta x_\iota</m> per quantitates <m>\delta s_\iota</m> exprimuntur, sequitur
+            <md>
+                <mrow xml:id="ch22-eq-p2-1">\frac{\partial x_{\nu'}}{\partial s_\nu} = \sum_\iota b_{\nu,\iota} \frac{\partial s_\iota}{\partial x_{\nu'}} \tag{1}</mrow>
+            </md>
+            et proinde
+            <md>
+                <mrow xml:id="ch22-eq-p2-2">\frac{\partial s_\iota}{\partial x_{\nu'}} = \sum_\nu \frac{\beta_{\nu,\iota}}{B} \frac{\partial x_{\nu'}}{\partial s_\nu}. \tag{2}</mrow>
+            </md>
+            Unde porro deducitur, quoniam sit
+            <md>
+                <!-- The subscript of the last s is broken on the page (a point only); read as ι', as the condition "si ι ≷ ι'" requires. -->
+                <mrow>\sum_\nu \frac{\partial s_\iota}{\partial x_\nu} \frac{\partial x_\nu}{\partial s_\iota} = 1 \text{ et } \sum_\nu \frac{\partial s_\iota}{\partial x_\nu} \frac{\partial x_\nu}{\partial s_{\iota'}} = 0, \text{ si } \iota \gtrless \iota',</mrow>
+            </md>
+            <!-- page 402 (PDF 418) -->
+            <!-- Original: the labels (3) and (4) stand inside one line, each before its formula. -->
+            <md>
+                <mrow xml:id="ch22-eq-p2-3">(3)\quad \sum_\nu \frac{\partial x_\nu}{\partial s_\iota} \frac{\partial x_\nu}{\partial s_{\iota'}} = b_{\iota,\iota'}, \qquad (4)\quad \sum_\nu \frac{\partial s_\iota}{\partial x_\nu} \frac{\partial s_{\iota'}}{\partial x_\nu} = \frac{\beta_{\iota,\iota'}}{B}</mrow>
+            </md>
+            et differentiando formulam <xref ref="ch22-eq-p2-3" text="custom">(3)</xref><fn xml:id="ch22-reading-1">The original prints <m>b_{\iota,\iota}</m>, perhaps a misprint for <m>b_{\iota,\iota'}</m>. The display is the derivative of <xref ref="ch22-eq-p2-3" text="custom">this formula</xref>, whose right-hand side is <m>b_{\iota,\iota'}</m>, and its left-hand side is symmetric in <m>\iota</m> and <m>\iota'</m>. <url href="https://github.com/Porism-library/riemann-gesammelte-mathematische-werke-1892/issues/31" visual="the question on GitHub">See the question on GitHub</url></fn>
+            <md>
+                <!-- As printed: this display is labelled (4) again, after the (4) in the line above. -->
+                <mrow xml:id="ch22-eq-p2-4b">\sum_\nu \frac{\partial^2 x_\nu}{\partial s_\iota\, \partial s_{\iota''}} \frac{\partial x_\nu}{\partial s_{\iota'}} + \sum_\nu \frac{\partial^2 x_\nu}{\partial s_{\iota'}\, \partial s_{\iota''}} \frac{\partial x_\nu}{\partial s_\iota} = \frac{\partial b_{\iota,\iota}}{\partial s_{\iota''}}. \tag{4}</mrow>
+            </md>
+        </p>
+        <p>
+            Iam ex his ipsarum
+            <md>
+                <mrow>\frac{\partial b_{\iota,\iota'}}{\partial s_{\iota''}}, \quad \frac{\partial b_{\iota,\iota''}}{\partial s_{\iota'}}, \quad \frac{\partial b_{\iota',\iota''}}{\partial s_\iota}</mrow>
+            </md>
+            expressionibus eruitur
+            <md>
+                <mrow xml:id="ch22-eq-p2-5">2 \sum_\nu \frac{\partial^2 x_\nu}{\partial s_{\iota'}\, \partial s_{\iota''}} \frac{\partial x_\nu}{\partial s_\iota} = \frac{\partial b_{\iota,\iota'}}{\partial s_{\iota''}} + \frac{\partial b_{\iota,\iota''}}{\partial s_{\iota'}} - \frac{\partial b_{\iota',\iota''}}{\partial s_\iota} \tag{5}</mrow>
+            </md>
+            et si haec quantitas per <m>p_{\iota,\iota',\iota''}</m> designatur
+            <md>
+                <mrow xml:id="ch22-eq-p2-6">2 \frac{\partial^2 x_\nu}{\partial s_{\iota'}\, \partial s_{\iota''}} = \sum_\iota \frac{\partial s_\iota}{\partial x_\nu} p_{\iota,\iota',\iota''}. \tag{6}</mrow>
+            </md>
+            Quantitatibus <m>p_{\iota,\iota',\iota''}</m> iterum differentiatis obtinetur
+            <md>
+                <mrow>\frac{\partial p_{\iota,\iota',\iota''}}{\partial s_{\iota'''}} - \frac{\partial p_{\iota,\iota',\iota'''}}{\partial s_{\iota''}} = 2 \sum_\nu \frac{\partial^2 x_\nu}{\partial s_{\iota'}\, \partial s_{\iota''}} \frac{\partial^2 x_\nu}{\partial s_\iota\, \partial s_{\iota'''}} - 2 \sum_\nu \frac{\partial^2 x_\nu}{\partial s_{\iota'}\, \partial s_{\iota'''}} \frac{\partial^2 x_\nu}{\partial s_\iota\, \partial s_{\iota''}},</mrow>
+            </md>
+            unde tandem prodit, substitutis valoribus modo inventis <xref ref="ch22-eq-p2-6" text="custom">(6)</xref> et <xref ref="ch22-eq-p2-3" text="custom">(4)</xref>
+            <md>
+                <mrow>\frac{\partial^2 b_{\iota,\iota''}}{\partial s_{\iota'}\, \partial s_{\iota'''}} + \frac{\partial^2 b_{\iota',\iota'''}}{\partial s_\iota\, \partial s_{\iota''}} - \frac{\partial^2 b_{\iota,\iota'''}}{\partial s_{\iota'}\, \partial s_{\iota''}} - \frac{\partial^2 b_{\iota',\iota''}}{\partial s_\iota\, \partial s_{\iota'''}}</mrow>
+                <mrow xml:id="ch22-eq-p2-I">+ \frac{1}{2} \sum_{\nu,\nu'} \left(p_{\nu,\iota',\iota'''}\, p_{\nu',\iota,\iota''} - p_{\nu,\iota,\iota'''}\, p_{\nu',\iota',\iota''}\right) \frac{\beta_{\nu,\nu'}}{B} = 0. \tag{I}</mrow>
+            </md>
+        </p>
+        <p>
+            Hujus modi igitur aequationibus functiones <m>b</m> satisfaciant necesse est, quando <m>\sum\limits_{\iota,\iota'} b_{\iota,\iota'}\, ds_\iota\, ds_{\iota'}</m> in formam <m>\sum\limits_\iota dx_\iota^2</m> transformari potest: partes laevas harum aequationum designabimus per
+            <md>
+                <mrow>(\iota\iota', \iota''\iota''').</mrow>
+            </md>
+        </p>
+        <p>
+            Ut indoles harum aequationum melius perspiciatur, formetur expressio
+            <md>
+                <mrow>\delta\delta \sum b_{\iota,\iota'}\, ds_\iota\, ds_{\iota'} - 2 d\delta \sum b_{\iota,\iota'}\, ds_\iota\, \delta s_{\iota'} + dd \sum b_{\iota,\iota'}\, \delta s_\iota\, \delta s_{\iota'}</mrow>
+            </md>
+            determinatis variationibus secundi ordinis <m>d^2</m>, <m>d\delta</m>, <m>\delta^2</m> ita, ut sit
+            <md>
+                <mrow>\delta' \sum b_{\iota,\iota'}\, ds_\iota\, ds_{\iota'} - \delta \sum b_{\iota,\iota'}\, ds_\iota\, \delta' s_{\iota'} - d \sum b_{\iota,\iota'}\, \delta s_\iota\, \delta' s_{\iota'} = 0</mrow>
+                <mrow>\delta' \sum b_{\iota,\iota'}\, ds_\iota\, ds_{\iota'} - 2d \sum b_{\iota,\iota'}\, ds_\iota\, \delta' s_{\iota'} = 0</mrow>
+                <mrow>\delta' \sum b_{\iota,\iota'}\, \delta s_\iota\, \delta s_{\iota'} - 2\delta \sum b_{\iota,\iota'}\, \delta s_\iota\, \delta' s_{\iota'} = 0,</mrow>
+            </md>
+            <!-- page 403 (PDF 419) -->
+            denotante <m>\delta'</m> variationem quamcunque. Quo pacto haec expressio invenietur
+            <md>
+                <mrow xml:id="ch22-eq-p2-II">= \sum (\iota\iota', \iota''\iota''')\, (ds_\iota\, \delta s_{\iota'} - ds_{\iota'}\, \delta s_\iota)\, (ds_{\iota''}\, \delta s_{\iota'''} - ds_{\iota'''}\, \delta s_{\iota''}). \tag{II}</mrow>
+            </md>
+        </p>
+        <p>
+            Iam ex hac formatione hujus expressionis sponte patet, mutatis variabilibus independentibus transmutari eam in expressionem a nova forma ipsius <m>\Sigma b_{\iota,\iota'}\, ds_\iota\, ds_{\iota'}</m> eadem lege dependentem. At si quantitates <m>b</m> sunt constantes, omnes coefficientes expressionis <xref ref="ch22-eq-p2-II" text="custom">(II)</xref> cifrae aequales evadunt. Unde si <m>\Sigma b_{\iota,\iota'}\, ds_\iota\, ds_{\iota'}</m> in expressionem similem constantibus coefficientibus affectam transformari potest, expressio <xref ref="ch22-eq-p2-II" text="custom">(II)</xref> identice evanescat necesse est.
+        </p>
+        <p>
+            Perinde patet, si expressio <xref ref="ch22-eq-p2-II" text="custom">(II)</xref> non evanescat, expressionem
+            <md>
+                <mrow xml:id="ch22-eq-p2-III">-\frac{1}{2} \frac{\sum (\iota\iota', \iota''\iota''')\, (ds_\iota\, \delta s_{\iota'} - ds_{\iota'}\, \delta s_\iota)\, (ds_{\iota''}\, \delta s_{\iota'''} - ds_{\iota'''}\, \delta s_{\iota''})}{\sum b_{\iota,\iota'}\, ds_\iota\, ds_{\iota'} \sum b_{\iota,\iota'}\, \delta s_\iota\, \delta s_{\iota'} - \left(\sum b_{\iota,\iota'}\, ds_\iota\, \delta s_{\iota'}\right)^2} \tag{III}</mrow>
+            </md>
+            mutatis variabilibus independentibus non mutari, insuperque immutatam manere, si in locos variationum <m>ds_\iota</m>, <m>\delta s_\iota</m> expressiones ipsarum lineares quaelibet independentes <m>\alpha\, ds_\iota + \beta\, \delta s_\iota</m>, <m>\gamma\, ds_\iota + \delta\, \delta s_\iota</m> substituantur. Valores autem maximi et minimi hujus functionis <xref ref="ch22-eq-p2-III" text="custom">(III)</xref> ipsarum <m>ds_\iota</m>, <m>\delta s^\iota</m> neque a forma expressionis <m>\Sigma b_{\iota,\iota'}\, ds_\iota\, ds_{\iota'}</m> neque a valoribus variationum <m>ds_\iota</m>, <m>\delta s_\iota</m> pendebunt, unde ex his valoribus dignosci poterit, an duae hujusmodi expressiones in se transformari possint.
+        </p>
+        <p>
+            Disquisitiones haece interpretatione quadam geometrica illustrari possunt, quae quamquam conceptibus inusitatis nitatur, tamen obiter eam addigitavisse juvabit.
+        </p>
+        <p xml:id="ch22-p-anm-1">
+            Expressio <m>\sqrt{\Sigma b_{\iota,\iota'}\, ds_\iota\, ds_{\iota'}}</m> spectari potest tanquam elementum lineare in spatio generaliore <m>n</m> dimensionum nostrum intuitum transcendente. Quodsi in hoc spatio a puncto <m>(s_1, s_2, \ldots s_n)</m> ducantur omnes lineae brevissimae, in quarum elementis initialibus variationes ipsarum <m>s</m> sunt ut <m>\alpha\, ds_1 + \beta\, \delta s_1 : \alpha\, ds_2 + \beta\, \delta s_2 : \ldots : \alpha\, ds_n + \beta\, \delta s_n</m>, denotantibus <m>\alpha</m> et <m>\beta</m> quantitates quaslibet, hae lineae superficiem constituent, quam in spatium vulgare nostro intuitui subjectum evolvere licet. Quo pacto expressio <xref ref="ch22-eq-p2-III" text="custom">(III)</xref> erit mensura curvaturae hujus superficiei in puncto <m>(s_1, s_2, \ldots, s_n)</m> <xref ref="ch22-anm-1" text="custom">(1)</xref>.
+        </p>
+        <p>
+            Si jam ad casum <m>n = 3</m> redimus, expressio <xref ref="ch22-eq-p2-II" text="custom">(II)</xref> est forma secundi gradus ipsarum
+            <md>
+                <!-- The last minus sign is printed doubled (two short rules), a broken rule; read as one minus. -->
+                <mrow>ds_2\, \delta s_3 - ds_3\, \delta s_2, \quad ds_3\, \delta s_1 - ds_1\, \delta s_3, \quad ds_1\, \delta s_2 - ds_2\, \delta s_1,</mrow>
+            </md>
+            unde in hoc casu sex obtinemus aequationes, quibus functiones <m>b</m> satisfacere debent, ut<!-- A speck over the u of "ut" on the page. --> <m>\Sigma b_{\iota,\iota'}\, ds_\iota\, ds_{\iota'}</m> in formam constantibus coefficien<!-- page 404 (PDF 420) -->tibus gaudentem transformari possit. Nec difficile, ope notionum modo traditarum, est demonstratu, has sex conditiones, ut hoc fieri possit, sufficere. Observandum tamen est ternas tantum esse a se independentes.
+        </p>
+        <!-- Original: a short horizontal rule separates this from what follows. -->
+        <p>
+            Iam ut quaestionem ab Illma Academia propositam persolvamus, in his sex aequationibus formae functionum <m>b</m>, methodo supra exposita inventae, sunt substituendae, quo pacto omnes casus invenientur, in quibus temperatura <m>u</m> in corporibus homogeneis functio temporis et duarum tantum variabilium fieri possit.
+        </p>
+        <p>
+            Sed angustia temporis non permisit hos calculos perscribere. Contenti igitur esse debemus, postquam methodos quibus usi sumus exposuimus, solutiones singulas quaestionis propositae enumerasse.
+        </p>
+        <p>
+            Si brevitatis causa casum simplicissimum, quando temperatura <m>u</m> secundum legem
+            <md>
+                <mrow xml:id="ch22-eq-fin-I">\frac{\partial^2 u}{\partial x_1^2} + \frac{\partial^2 u}{\partial x_2^2} + \frac{\partial^2 u}{\partial x_3^2} = aa \frac{\partial u}{\partial t} \tag{I}</mrow>
+            </md>
+            variatur, solum respicimus, ad quem casus reliquos facile reduci posse constat: casus <m>m = 1</m> tum tantum evenire potest, quando <m>u</m> est constans aut in lineis rectis parallelis, aut in circulis helicibusve, ita ut coordinatis rectangularibus <m>z</m>, <m>r \cos \varphi</m>, <m>r \sin \varphi</m> rite electis, poni possit <m>\alpha = r</m>, <m>\beta = z + \varphi \,.\, \text{const.}</m>
+        </p>
+        <p>
+            Casus <m>m = 2</m> locum inveniet si <m>u = f(\alpha) + \varphi(\beta)</m>, casus <m>m = 3</m> si <m>u = \alpha e^{\lambda t} + f(\beta)</m>, denotante <m>\lambda</m> constantem realem, casus denique <m>m = 4</m>, ut jam supra invenimus, si <m>u</m> est aut <m>= \alpha e^{\lambda t} + \beta e^{\mu t} + \text{const.}</m>, aut <m>= (\alpha + \beta t) e^{\lambda t} + \text{const.}</m>, aut <m>= f(\alpha)</m>.
+        </p>
+        <p xml:id="ch22-p-anm-2">
+            Iam ut formae functionis <m>u</m> penitus innotescant, annotari tantum opus est, temperaturam <m>u</m>, nisi sit formae <m>\alpha e^{\lambda t}</m>, tum tantum functionem temporis et unius variabilis esse posse, quando sit constans aut in planis parallelis, aut in cylindris eadem axi gaudentibus, aut in sphaeris concentricis. Si <m>u</m> est formae <m>\alpha e^{\lambda t}</m>, ex aequatione differentiali <xref ref="ch22-eq-fin-I" text="custom">(I)</xref> sequitur
+            <md>
+                <mrow>\frac{\partial^2 \alpha}{\partial x_1^2} + \frac{\partial^2 \alpha}{\partial x_2^2} + \frac{\partial^2 \alpha}{\partial x_3^2} = \lambda aa \alpha</mrow>
+            </md>
+            et perinde in casu quarto substituendo valores ipsius <m>u</m> in aequatione differentiali <xref ref="ch22-eq-fin-I" text="custom">(I)</xref>, functiones <m>\alpha</m> et <m>\beta</m> facile determinantur, dummodo animadvertas, in hoc casu <m>\alpha e^{\lambda t}</m> et <m>\beta e^{\mu t}</m> esse posse quantitates complexas conjugatas. <xref ref="ch22-anm-2" text="custom">(2)</xref>
+        </p>
+    </section>
+
+    <!-- Original: Anmerkungen. (the editor's notes, PDF 421-439, in small type) -->
+    <section xml:id="ch22-anmerkungen">
+        <title>Anmerkungen</title>
+        <!-- page 405 (PDF 421) -->
+        <paragraphs xml:id="ch22-anm-1">
+            <title>(1)</title>
+            <p>
+                (Zu <xref ref="ch22-p-anm-1" text="custom">Seite 403</xref>.) Diese Untersuchungen enthalten die analytischen Ausführungen zu den in der Abhandlung <q><xref ref="ch13" text="custom">Ueber die Hypothesen, welche der Geometrie zu Grunde liegen</xref></q> (<xref ref="ch13" text="custom">S. 272</xref>) angedeuteten Resultaten. Die Frage ist die nach den Bedingungen der Transformirbarkeit eines Differentialausdrucks zweiter Ordnung in einen andern, insbesondere einen mit constanten Coefficienten. Diese Frage ist seit dem ersten Erscheinen der genannten Riemann'schen Abhandlung eingehend von Christoffel und Lipschitz untersucht worden, die auf verschiedenen Wegen zu den gleichen Resultaten wie Riemann gelangen (<pubtitle>Crelle's Journal</pubtitle> Bd. 70, 71, 72, 82). Später hat auch R. Beez sich mit dem Gegenstande beschäftigt (<pubtitle>Schlömilch's Zeitschrift</pubtitle> Bd. 20, 21, 24). Gegen die Bemerkungen, die in der ersten Auflage dieser Ausgabe auf Grund einer älteren (ungedruckten) Untersuchung von R. Dedekind von mir lediglich in der Absicht beigefügt waren, dem Leser die Ausführung der von Riemann gegebenen Rechnungsvorschrift zu erleichtern, sind in der letztgenannten Arbeit Bedenken vorgebracht, die wohl nur in der etwas zu kurzen Ausdrucksweise dieser Bemerkungen ihren Grund haben können. Sie sollen daher hier mit etwas grösserer Ausführlichkeit wiederholt werden.
+            </p>
+            <p>
+                Es sei das Quadrat des Linienelements im Raume von <m>n</m> Dimensionen
+                <md>
+                    <mrow>ds^2 = \sum_{\iota,\iota'} b_{\iota,\iota'}\, ds_\iota\, ds_{\iota'}.</mrow>
+                </md>
+            </p>
+            <p>
+                Dann ergeben sich zur Bestimmung der kürzesten Linien die Differentialgleichungen
+                <md>
+                    <mrow xml:id="ch22-anm1-eq-1">d \sum_\iota b_{\iota,\mu} \frac{ds_\iota}{dr} = \frac{1}{2}\, dr \sum_{\iota,\iota'} \frac{\partial b_{\iota,\iota'}}{\partial s_\mu} \frac{ds_\iota}{dr} \frac{ds_{\iota'}}{dr} \tag{1}</mrow>
+                </md>
+                und
+                <md>
+                    <mrow>\sum_{\iota,\iota'} b_{\iota,\iota'} \frac{ds_\iota}{dr} \frac{ds_{\iota'}}{dr} = 1,</mrow>
+                </md>
+                wenn
+                <md>
+                    <mrow>r = \int \sqrt{\sum_{\iota,\iota'} b_{\iota,\iota'}\, ds_\iota\, ds_{\iota'}}</mrow>
+                </md>
+                die Länge der kürzesten Linie selbst von einem willkürlichen festen Punkt <m>0</m> bis zu einem variablen Punkt bedeutet.
+            </p>
+            <p>
+                Der Punkt <m>0</m> sei der, in dessen Nachbarschaft das Verhalten des Raumes von <m>n</m> Dimensionen untersucht werden soll. Man denke sich von ihm aus in allen Richtungen kürzeste Linien gezogen und führe nun ein System neuer Variablen ein vermittelst der Substitution
+                <md>
+                    <mrow>x_1 = r c_1, \quad x_2 = r c_2, \quad \ldots, \quad x_n = r c_n,</mrow>
+                </md>
+                <!-- page 406 (PDF 422) -->
+                worin die Grössen <m>c_\iota</m> die Bedeutung haben:
+                <md>
+                    <mrow>c_\iota = \left(\frac{ds_\iota}{dr}\right)_0,</mrow>
+                </md>
+                so dass zwischen ihnen die Relation besteht:
+                <md>
+                    <mrow>\sum_{\iota,\iota'} b_{\iota,\iota'}^{(0)} c_\iota c_{\iota'} = 1,</mrow>
+                </md>
+                und dass sie längs einer jeden, vom Punkt <m>0</m> auslaufenden kürzesten Linie constant sind. Die <m>c_\iota</m> treten als Integrationsconstanten der Differentialgleichungen <xref ref="ch22-anm1-eq-1" text="custom">(1)</xref> auf, und um die Variabeln <m>x_\iota</m> als Functionen der ursprünglichen Variabeln <m>s_\iota</m> darzustellen, muss natürlich die vollständige Integration dieser Differentialgleichungen vorausgesetzt werden.
+            </p>
+            <p>
+                Das Charakteristische dieser neuen Variabeln, die man <q><term>Centralcoordinaten</term> eines veränderlichen Punktes <m>m</m> in Bezug auf den Punkt <m>0</m></q> nennen kann, besteht darin, dass sie im Punkt <m>0</m> verschwinden, und dass ihre Werthe beim Fortschreiten längs einer kürzesten Linie der Länge <m>r</m> dieser kürzesten Linie proportional wachsen. Diese Eigenschaften bleiben erhalten, wenn statt <m>x_1, x_2, \ldots, x_n</m> ein System von <m>n</m> von einander unabhängigen linearen homogenen Functionen mit constanten Coefficienten von diesen Variabeln eingeführt wird. Dadurch kann man erreichen, dass, wie Riemann, in der Abhandlung Hypothesen der Geometrie II, 2, <xref ref="ch13-sec-II-art-2" text="custom">S. 279</xref>, verlangt, <m>r^2 = \Sigma x_\iota^2</m> wird. Dies ist aber ganz unwesentlich und soll hier nicht weiter berücksichtigt werden.
+            </p>
+            <p>
+                Ist nun, in den neuen Variabeln ausgedrückt, das Quadrat des Linienelements
+                <md>
+                    <mrow>ds^2 = \sum_{\iota,\iota'} a_{\iota,\iota'}\, dx_\iota\, dx_{\iota'},</mrow>
+                </md>
+                so folgt leicht, indem man längs einer von <m>0</m> auslaufenden kürzesten Linie fortschreitet, also <m>ds^2 = dr^2</m> setzt,
+                <md>
+                    <mrow xml:id="ch22-anm1-eq-2">\sum_{\iota,\iota'} a_{\iota,\iota'} c_\iota c_{\iota'} = \sum_{\iota,\iota'} a_{\iota,\iota'}^{(0)} c_\iota c_{\iota'} = 1. \tag{2}</mrow>
+                </md>
+                Drückt man die Differentialgleichungen der kürzesten Linien in den neuen Variabeln aus, so ergiebt sich für die vom Punkt <m>0</m> auslaufenden kürzesten Linien
+                <md>
+                    <!-- The second subscript of a is broken on the page (a point only); read as ι, the index of the sum. -->
+                    <mrow>d \sum_\iota a_{\mu,\iota} c_\iota = \frac{1}{2}\, dr \sum_{\iota,\iota'} \frac{\partial a_{\iota,\iota'}}{\partial x_\mu} c_\iota c_{\iota'},</mrow>
+                </md>
+                woraus folgt
+                <md>
+                    <mrow xml:id="ch22-anm1-eq-3">\sum_{\iota,\iota'} p_{\mu,\iota,\iota'} x_\iota x_{\iota'} = 0, \tag{3}</mrow>
+                </md>
+                wenn zur Abkürzung gesetzt ist (<xref ref="ch22-eq-p2-5" text="custom">S. 402</xref>)
+                <md>
+                    <mrow>p_{\mu,\iota,\iota'} = \frac{\partial a_{\iota,\mu}}{\partial x_{\iota'}} + \frac{\partial a_{\iota',\mu}}{\partial x_\iota} - \frac{\partial a_{\iota,\iota'}}{\partial x_\mu}.</mrow>
+                </md>
+                Die Gleichung <xref ref="ch22-anm1-eq-3" text="custom">(3)</xref> lässt sich auch so schreiben:
+                <md>
+                    <mrow xml:id="ch22-anm1-eq-3p">\sum_{\iota,\iota'} \frac{\partial a_{\iota,\iota'}}{\partial x_\mu} x_\iota x_{\iota'} = 2 \sum_{\iota,\iota'} \frac{\partial a_{\iota,\mu}}{\partial x_{\iota'}} x_\iota x_{\iota'}. \tag{3'}</mrow>
+                </md>
+                <!-- page 407 (PDF 423) -->
+                Setzen wir nun zur Abkürzung
+                <md>
+                    <mrow>\omega_\mu = \sum_\iota a_{\mu,\iota} x_\iota; \quad \frac{\partial \omega_\mu}{\partial x_\nu} = a_{\mu,\nu} + \sum_\iota \frac{\partial a_{\mu,\iota}}{\partial x_\nu} x_\iota,</mrow>
+                </md>
+                so lässt sich die Gleichung <xref ref="ch22-anm1-eq-3p" text="custom">(3')</xref> schreiben:
+                <md>
+                    <mrow>\omega_\mu + \sum_\iota \frac{\partial \omega_\iota}{\partial x_\mu} x_\iota = 2 \sum_\iota \frac{\partial \omega_\mu}{\partial x_\iota} x_\iota.</mrow>
+                </md>
+                Setzt man ferner
+                <md>
+                    <mrow>2\omega = \sum_\iota \omega_\iota x_\iota; \quad 2 \frac{\partial \omega}{\partial x_\mu} = \omega_\mu + \sum_\iota \frac{\partial \omega_\iota}{\partial x_\mu} x_\iota,</mrow>
+                </md>
+                so folgt hieraus:
+                <md>
+                    <mrow>\frac{\partial \omega}{\partial x_\mu} = \sum_\iota \frac{\partial \omega_\mu}{\partial x_\iota} x_\iota; \quad \frac{\partial^2 \omega}{\partial x_\mu\, \partial x_\nu} = \frac{\partial \omega_\mu}{\partial x_\nu} + \sum_\iota \frac{\partial^2 \omega_\mu}{\partial x_\iota\, \partial x_\nu} x_\iota,</mrow>
+                </md>
+                und hieraus:
+                <md>
+                    <mrow>\frac{\partial \omega_\mu}{\partial x_\nu} - \frac{\partial \omega_\nu}{\partial x_\mu} + \sum_\iota \frac{\partial}{\partial x_\iota} \left(\frac{\partial \omega_\mu}{\partial x_\nu} - \frac{\partial \omega_\nu}{\partial x_\mu}\right) x_\iota = 0,</mrow>
+                </md>
+                woraus hervorgeht, dass die <m>\frac{\partial \omega_\mu}{\partial x_\nu} - \frac{\partial \omega_\nu}{\partial x_\mu}</m> homogene Functionen der <m>(-1)</m>ten Ordnung sind. Bezeichnen wir eine solche Function mit <m>f(x_1, x_2, \ldots x_n)</m>, so hat man
+                <md>
+                    <mrow>f(tx_1, tx_2, \ldots tx_n) = t^{-1} f(x_1, x_2, \ldots x_n).</mrow>
+                </md>
+                Setzt man daher voraus, dass die Coefficienten <m>a_{\iota,\iota'}</m> und ihre Ableitungen im Punkte <m>0</m> bestimmte endliche Werthe haben, so folgt, wenn man <m>t = 0</m> setzt, dass die Function <m>f</m> identisch verschwinden muss, dass also <m>\frac{\partial \omega_\mu}{\partial x_\nu} = \frac{\partial \omega_\nu}{\partial x_\mu}</m> ist. Es ist also auch
+                <md>
+                    <mrow>\sum_\iota \frac{\partial a_{\mu,\iota}}{\partial x_\nu} x_\iota = \sum_\iota \frac{\partial a_{\nu,\iota}}{\partial x_\mu} x_\iota,</mrow>
+                </md>
+                und daraus ergiebt sich mit Hülfe von <xref ref="ch22-anm1-eq-3p" text="custom">(3')</xref>:
+                <md>
+                    <mrow>\sum_{\iota,\iota'} \frac{\partial a_{\mu,\iota}}{\partial x_{\iota'}} x_\iota x_{\iota'} = \sum_{\iota,\iota'} \frac{\partial a_{\iota,\iota'}}{\partial x_\mu} x_\iota x_{\iota'} = 0,</mrow>
+                </md>
+                und durch Integration der Differentialgleichungen der kürzesten Linie:
+                <md>
+                    <mrow xml:id="ch22-anm1-eq-4">\sum_\iota a_{\mu,\iota} c_\iota = \sum_\iota a_{\mu,\iota}^{(0)} c_\iota, \tag{4}</mrow>
+                </md>
+                oder nach Multiplication mit <m>r</m>
+                <md>
+                    <mrow>\sum_\iota a_{\mu,\iota} x_\iota = \sum_\iota a_{\mu,\iota}^{(0)} x_\iota.</mrow>
+                </md>
+                Dies alles sind identische Gleichungen, d. h. sie gelten für jedes Werthsystem der unabhängigen Variabeln <m>x_\iota</m>.
+            </p>
+            <p>
+                Bedeuten nun <m>t_{\iota,\iota'} = t_{\iota',\iota}</m> irgend welche Functionen von <m>x_1, x_2, \ldots, x_n</m>, welche mit ihren Ableitungen bis zur dritten Ordnung einschliesslich im Punkt <m>0</m> bestimmte endliche Werthe haben, und besteht die identische Gleichung
+                <!-- page 408 (PDF 424) -->
+                <md>
+                    <mrow>\sum_{\iota,\iota'} t_{\iota,\iota'} x_\iota x_{\iota'} = 0,</mrow>
+                </md>
+                so folgen daraus, wenn man dreimal differentiirt, und nach der Differentiation <m>x_\iota = 0</m> setzt, die für den Punkt <m>0</m> gültigen Gleichungen:
+                <md>
+                    <mrow>t_{\iota,\iota'} = 0; \qquad \frac{\partial t_{\iota,\iota'}}{\partial x_{\iota''}} + \frac{\partial t_{\iota',\iota''}}{\partial x_\iota} + \frac{\partial t_{\iota,\iota''}}{\partial x_{\iota'}} = 0.</mrow>
+                </md>
+            </p>
+            <p>
+                Setzt man hierin <m>t_{\iota,\iota'} = p_{\mu,\iota,\iota'}</m>, so ergiebt sich für den Punkt <m>0</m>
+                <md>
+                    <mrow>p_{\iota,\iota',\iota''} = 0; \quad \frac{\partial p_{\iota,\iota',\iota''}}{\partial x_{\iota'''}} + \frac{\partial p_{\iota,\iota'',\iota'''}}{\partial x_{\iota'}} + \frac{\partial p_{\iota,\iota',\iota'''}}{\partial x_{\iota''}} = 0.</mrow>
+                </md>
+                Aus der ersten derselben erhält man durch Addition von <m>p_{\iota',\iota,\iota''} = 0</m>
+                <md>
+                    <mrow xml:id="ch22-anm1-eq-5">\frac{\partial a_{\iota,\iota'}}{\partial x_{\iota''}} = 0, \quad \text{im Punkt } 0, \tag{5}</mrow>
+                </md>
+                aus der zweiten
+                <md>
+                    <mrow>2 \left(\frac{\partial^2 a_{\iota,\iota'}}{\partial x_{\iota''}\, \partial x_{\iota'''}} + \frac{\partial^2 a_{\iota,\iota''}}{\partial x_{\iota'''}\, \partial x_{\iota'}} + \frac{\partial^2 a_{\iota,\iota'''}}{\partial x_{\iota'}\, \partial x_{\iota''}}\right) = \frac{\partial^2 a_{\iota'',\iota'''}}{\partial x_\iota\, \partial x_{\iota'}} + \frac{\partial^2 a_{\iota''',\iota'}}{\partial x_\iota\, \partial x_{\iota''}} + \frac{\partial^2 a_{\iota',\iota''}}{\partial x_\iota\, \partial x_{\iota'''}}.</mrow>
+                </md>
+                Vertauscht man hierin <m>\iota</m> und <m>\iota'</m>, addirt und bezeichnet mit <m>S</m> die Summe der sechs Derivirten von der Form <m>\frac{\partial^2 a_{\iota,\iota'}}{\partial x_{\iota''}\, \partial x_{\iota'''}}</m>, so folgt
+                <md>
+                    <mrow>S = 3 \left(\frac{\partial^2 a_{\iota'',\iota'''}}{\partial x_\iota\, \partial x_{\iota'}} - \frac{\partial^2 a_{\iota,\iota'}}{\partial x_{\iota''}\, \partial x_{\iota'''}}\right),</mrow>
+                </md>
+                und da <m>S</m> sich nicht ändert, wenn man <m>\iota'', \iota'''</m> mit <m>\iota, \iota'</m> vertauscht:
+                <md>
+                    <mrow xml:id="ch22-anm1-eq-6">\frac{\partial^2 a_{\iota'',\iota'''}}{\partial x_\iota\, \partial x_{\iota'}} = \frac{\partial^2 a_{\iota,\iota'}}{\partial x_{\iota''}\, \partial x_{\iota'''}}, \tag{6}</mrow>
+                </md>
+                <md>
+                    <mrow xml:id="ch22-anm1-eq-7">\frac{\partial^2 a_{\iota,\iota'}}{\partial x_{\iota''}\, \partial x_{\iota'''}} + \frac{\partial^2 a_{\iota,\iota''}}{\partial x_{\iota'''}\, \partial x_{\iota'}} + \frac{\partial^2 a_{\iota,\iota'''}}{\partial x_{\iota'}\, \partial x_{\iota''}} = \frac{\partial^2 a_{\iota'',\iota'''}}{\partial x_\iota\, \partial x_{\iota'}} + \frac{\partial^2 a_{\iota''',\iota'}}{\partial x_\iota\, \partial x_{\iota''}} + \frac{\partial^2 a_{\iota',\iota''}}{\partial x_\iota\, \partial x_{\iota'''}} = 0, \tag{7}</mrow>
+                    <mrow>\text{im Punkt } 0.</mrow>
+                </md>
+            </p>
+            <p>
+                Wir verstehen nun unter <m>a_{\iota,\iota'}</m>, <m>\frac{\partial a_{\iota,\iota'}}{\partial x_{\iota''}}</m>, <m>\frac{\partial^2 a_{\iota,\iota'}}{\partial x_{\iota''}\, \partial x_{\iota'''}}</m> die Werthe dieser Grössen im Punkt <m>0</m>. Unter dieser Voraussetzung haben wir für ein vom Punkt <m>0</m> auslaufendes Linienelement <m>ds_0</m>
+                <md>
+                    <mrow>ds_0^2 = \sum_{\iota,\iota'} a_{\iota,\iota'}\, dx_\iota\, dx_{\iota'}</mrow>
+                </md>
+                und für ein von einem unendlich benachbarten Punkt mit den (unendlich kleinen) Coordinaten <m>x_1, x_2, \ldots, x_n</m> auslaufendes Linienelement <m>ds</m> bis zu den Gliedern zweiter Ordnung einschliesslich:
+                <md>
+                    <mrow>ds^2 = \sum_{\iota,\iota'} a_{\iota,\iota'}\, dx_\iota\, dx_{\iota'} + \sum_{\iota,\iota',\iota''} \frac{\partial a_{\iota,\iota'}}{\partial x_{\iota''}} x_{\iota''}\, dx_\iota\, dx_{\iota'}</mrow>
+                    <mrow>+ \frac{1}{2} \sum_{\iota,\iota',\iota'',\iota'''} \frac{\partial^2 a_{\iota,\iota'}}{\partial x_{\iota''}\, \partial x_{\iota'''}} x_{\iota''} x_{\iota'''}\, dx_\iota\, dx_{\iota'}.</mrow>
+                </md>
+                <!-- page 409 (PDF 425) -->
+                Hierin verschwindet nach <xref ref="ch22-anm1-eq-5" text="custom">(5)</xref> das zweite Glied und das dritte
+                <md>
+                    <mrow>\Theta = \frac{1}{2} \sum_{\iota,\iota',\iota'',\iota'''} \frac{\partial^2 a_{\iota,\iota'}}{\partial x_{\iota''}\, \partial x_{\iota'''}} x_{\iota''} x_{\iota'''}\, dx_\iota\, dx_{\iota'}</mrow>
+                </md>
+                ist der Ausdruck für die Abweichung des vorliegenden Raumes von <m>n</m> Dimensionen von der Ebenheit in der der durch <m>x_\iota</m>, <m>dx_\iota</m> bestimmten Flächenrichtung; denn mit Hilfe von <xref ref="ch22-anm1-eq-6" text="custom">(6)</xref> und <xref ref="ch22-anm1-eq-7" text="custom">(7)</xref> kann man diesem eine Form geben, aus der ersichtlich ist, dass er nur von den Verbindungen <m>x_\iota\, dx_{\iota'} - x_{\iota'}\, dx_\iota</m> abhängt. Man schreibe nämlich durch Vertauschung der Indices <m>\Theta</m> in folgenden vier Formen
+                <md>
+                    <mrow>\Theta = \frac{1}{2} \sum \frac{\partial^2 a_{\iota,\iota'}}{\partial x_{\iota''}\, \partial x_{\iota'''}} x_{\iota''} x_{\iota'''}\, dx_\iota\, dx_{\iota'}</mrow>
+                    <mrow>= \frac{1}{2} \sum \frac{\partial^2 a_{\iota',\iota''}}{\partial x_\iota\, \partial x_{\iota'''}} x_\iota x_{\iota'''}\, dx_{\iota'}\, dx_{\iota''}</mrow>
+                    <mrow>= \frac{1}{2} \sum \frac{\partial^2 a_{\iota,\iota'''}}{\partial x_{\iota'}\, \partial x_{\iota''}} x_{\iota'} x_{\iota''}\, dx_\iota\, dx_{\iota'''}</mrow>
+                    <mrow>= \frac{1}{2} \sum \frac{\partial^2 a_{\iota'',\iota'''}}{\partial x_\iota\, \partial x_{\iota'}} x_\iota x_{\iota'}\, dx_{\iota''}\, dx_{\iota'''}.</mrow>
+                </md>
+                Auf den vierten dieser Ausdrücke wenden wir <xref ref="ch22-anm1-eq-6" text="custom">(6)</xref> an und auf den zweiten und dritten <xref ref="ch22-anm1-eq-6" text="custom">(6)</xref> und <xref ref="ch22-anm1-eq-7" text="custom">(7)</xref>, wodurch sich nach einer nochmaligen Vertauschung der Indices ergiebt
+                <md>
+                    <mrow>\Theta = \frac{1}{2} \sum \frac{\partial^2 a_{\iota,\iota'}}{\partial x_{\iota''}\, \partial x_{\iota'''}} x_{\iota''} x_{\iota'''}\, dx_\iota\, dx_{\iota'}</mrow>
+                    <mrow>\frac{1}{2} \Theta = -\frac{1}{2} \sum \frac{\partial^2 a_{\iota,\iota'}}{\partial x_{\iota''}\, \partial x_{\iota'''}} x_\iota x_{\iota'''}\, dx_{\iota'}\, dx_{\iota''}</mrow>
+                    <mrow>\frac{1}{2} \Theta = -\frac{1}{2} \sum \frac{\partial^2 a_{\iota,\iota'}}{\partial x_{\iota''}\, \partial x_{\iota'''}} x_{\iota'} x_{\iota''}\, dx_\iota\, dx_{\iota'''}</mrow>
+                    <mrow>\Theta = \frac{1}{2} \sum \frac{\partial^2 a_{\iota,\iota'}}{\partial x_{\iota''}\, \partial x_{\iota'''}} x_\iota x_{\iota'}\, dx_{\iota''}\, dx_{\iota'''}.</mrow>
+                </md>
+                Addirt man diese vier Gleichungen, so folgt
+                <md>
+                    <mrow xml:id="ch22-anm1-eq-8">\Theta = \frac{1}{6} \sum_{\iota,\iota'';\, \iota',\iota'''} \frac{\partial^2 a_{\iota,\iota'}}{\partial x_{\iota''}\, \partial x_{\iota'''}} (x_\iota\, dx_{\iota''} - x_{\iota''}\, dx_\iota) (x_{\iota'}\, dx_{\iota'''} - x_{\iota'''}\, dx_{\iota'}). \tag{8}</mrow>
+                </md>
+                Dieser Ausdruck für <m>\Theta</m> ist aber nur unter der Voraussetzung abgeleitet, dass die Variabeln <m>x_\iota</m> die besondere Bedeutung der Centralcoordinaten haben. Es ist nun noch die Aufgabe, ihn auf beliebige Coordinaten zu transformiren. Dies geschieht nach Riemann's Vorschrift dadurch, dass man ihn in eine Form bringt, deren Unabhängigkeit von den benutzten Variabeln in die Augen fällt.
+            </p>
+            <p>
+                Wir setzen zunächst unter Beibehaltung der Centralcoordinaten an Stelle der unendlich kleinen Coordinaten <m>x_1, x_2, \ldots, x_n</m> die ihnen proportionalen Differentiale <m>\delta x_1, \delta x_2, \ldots, \delta x_n</m>, also
+                <!-- page 410 (PDF 426) -->
+                <md>
+                    <mrow xml:id="ch22-anm1-eq-9">\Theta = \frac{1}{2} \sum \frac{\partial^2 a_{\iota,\iota'}}{\partial x_{\iota''}\, \partial x_{\iota'''}}\, dx_\iota\, dx_{\iota'}\, \delta x_{\iota''}\, \delta x_{\iota'''}. \tag{9}</mrow>
+                </md>
+                Wir wählen die sonst ganz willkürlichen Differentiale <m>dx_\iota</m>, <m>\delta x_\iota</m> so dass
+                <md>
+                    <mrow xml:id="ch22-anm1-eq-10">d\, dx_\iota = 0, \quad d\, \delta x_\iota = 0, \quad \delta\, dx_\iota = 0, \quad \delta\, \delta x_\iota = 0, \tag{10}</mrow>
+                </md>
+                was z. B. durch constante <m>dx_\iota</m>, <m>\delta x_\iota</m> erreicht wird, und was zur Folge hat, dass <m>d</m> und <m>\delta</m> vertauschbar sind, d. h. dass für jede beliebige Ortsfunction <m>\varphi</m>
+                <md>
+                    <mrow xml:id="ch22-anm1-eq-I">d\delta\varphi = \delta d\varphi. \tag{I}</mrow>
+                </md>
+                Unter dieser Voraussetzung kann man aus <xref ref="ch22-anm1-eq-5" text="custom">(5)</xref>, <xref ref="ch22-anm1-eq-6" text="custom">(6)</xref>, <xref ref="ch22-anm1-eq-7" text="custom">(7)</xref> die Formel ableiten
+                <md>
+                    <mrow>dd \sum_{\iota,\iota'} a_{\iota,\iota'}\, \delta x_\iota\, \delta x_{\iota'} = \delta\delta \sum_{\iota,\iota'} a_{\iota,\iota'}\, dx_\iota\, dx_{\iota'} = -2\, d\delta \sum_{\iota,\iota'} a_{\iota,\iota'}\, dx_\iota\, \delta x_{\iota'}</mrow>
+                </md>
+                und mit ihrer Hilfe
+                <md>
+                    <mrow xml:id="ch22-anm1-eq-II">\Theta = \frac{1}{2}\, dd \sum_{\iota,\iota'} a_{\iota,\iota'}\, \delta x_\iota\, \delta x_{\iota'} \tag{II}</mrow>
+                    <mrow>= \frac{1}{6} \left\{dd \sum_{\iota,\iota'} a_{\iota,\iota'}\, \delta x_\iota\, \delta x_{\iota'} - 2\, d\delta \sum_{\iota,\iota'} a_{\iota,\iota'}\, dx_\iota\, \delta x_{\iota'} + \delta\delta \sum_{\iota,\iota'} a_{\iota,\iota'}\, dx_\iota\, dx_{\iota'}\right\}.</mrow>
+                </md>
+            </p>
+            <p>
+                Bedeutet <m>\delta'</m> eine willkürliche, nur mit <m>d</m> und <m>\delta</m> vertauschbare Variation, so ergeben sich aus <xref ref="ch22-anm1-eq-5" text="custom">(5)</xref> und <xref ref="ch22-anm1-eq-10" text="custom">(10)</xref> die Gleichungen
+                <md>
+                    <mrow>\delta' \sum_{\iota,\iota'} a_{\iota,\iota'}\, dx_\iota\, \delta x_{\iota'} = \sum_{\iota,\iota'} a_{\iota,\iota'}\, d\delta' x_\iota\, \delta x_{\iota'} + \sum_{\iota,\iota'} a_{\iota,\iota'}\, dx_\iota\, \delta\delta' x_{\iota'},</mrow>
+                    <mrow>d \sum_{\iota,\iota'} a_{\iota,\iota'}\, \delta' x_\iota\, \delta x_{\iota'} = \sum_{\iota,\iota'} a_{\iota,\iota'}\, d\delta' x_\iota\, \delta x_{\iota'},</mrow>
+                    <mrow>\delta \sum_{\iota,\iota'} a_{\iota,\iota'}\, dx_\iota\, \delta' x_{\iota'} = \sum_{\iota,\iota'} a_{\iota,\iota'}\, dx_\iota\, \delta\delta' x_{\iota'},</mrow>
+                </md>
+                woraus folgt:
+                <md>
+                    <mrow xml:id="ch22-anm1-eq-III">\delta' \sum_{\iota,\iota'} a_{\iota,\iota'}\, dx_\iota\, \delta x_{\iota'} - d \sum_{\iota,\iota'} a_{\iota,\iota'}\, \delta' x_\iota\, \delta x_{\iota'} - \delta \sum_{\iota,\iota'} a_{\iota,\iota'}\, dx_\iota\, \delta' x_{\iota'} = 0, \tag{III}</mrow>
+                </md>
+                und wenn man <m>d = \delta</m> setzt:
+                <md>
+                    <mrow xml:id="ch22-anm1-eq-IV">\delta' \sum_{\iota,\iota'} a_{\iota,\iota'}\, dx_\iota\, dx_{\iota'} - 2d \sum_{\iota,\iota'} a_{\iota,\iota'}\, dx_\iota\, \delta' x_{\iota'} = 0 \tag{IV}</mrow>
+                </md>
+                <md>
+                    <mrow xml:id="ch22-anm1-eq-V">\delta' \sum_{\iota,\iota'} a_{\iota,\iota'}\, \delta x_\iota\, \delta x_{\iota'} - 2\delta \sum_{\iota,\iota'} a_{\iota,\iota'}\, \delta x_\iota\, \delta' x_{\iota'} = 0. \tag{V}</mrow>
+                </md>
+            </p>
+            <p>
+                Wenn nun an Stelle der Variabeln <m>x_\iota</m> andere Variabeln <m>s_\iota</m>, die Functionen von ihnen sind, eingeführt werden, so ergiebt sich für ganz beliebige Differentiale <m>d</m>, <m>\delta</m> eine Umformung
+                <md>
+                    <mrow>\sum_{\iota,\iota'} a_{\iota,\iota'}\, dx_\iota\, \delta x_{\iota'} = \sum_{\iota,\iota'} b_{\iota,\iota'}\, ds_\iota\, \delta s_{\iota'}</mrow>
+                </md>
+                und man erhält also den umgeformten Ausdruck von <m>\Theta</m>, indem man in <xref ref="ch22-anm1-eq-II" text="custom">(II)</xref> <m>b_{\iota,\iota'}</m>, <m>s_\iota</m> an Stelle von <m>a_{\iota,\iota'}</m>, <m>x_\iota</m> setzt, oder mit andern Worten, indem man in <xref ref="ch22-anm1-eq-II" text="custom">(II)</xref> unter den <m>x_\iota</m> nicht mehr die Centralcoordinaten, sondern beliebige Coordinaten versteht. Freilich werden die Bedingungen <xref ref="ch22-anm1-eq-5" text="custom">(5)</xref>, <xref ref="ch22-anm1-eq-6" text="custom">(6)</xref>, <xref ref="ch22-anm1-eq-7" text="custom">(7)</xref>, <xref ref="ch22-anm1-eq-10" text="custom">(10)</xref> dann nicht mehr
+                <!-- page 411 (PDF 427) -->
+                gültig sein, wohl aber werden die Bedingungen <xref ref="ch22-anm1-eq-I" text="custom">(I)</xref>, <xref ref="ch22-anm1-eq-III" text="custom">(III)</xref>, <xref ref="ch22-anm1-eq-IV" text="custom">(IV)</xref>, <xref ref="ch22-anm1-eq-V" text="custom">(V)</xref> für alle Systeme von Coordinaten befriedigt sein, wenn sie es für eines, z. B. das der Centralcoordinaten, sind. Wenn wir also bei der weiteren Umformung von <xref ref="ch22-anm1-eq-II" text="custom">(II)</xref> von keinen andern als den Relationen <xref ref="ch22-anm1-eq-I" text="custom">(I)</xref>, <xref ref="ch22-anm1-eq-III" text="custom">(III)</xref>, <xref ref="ch22-anm1-eq-IV" text="custom">(IV)</xref>, <xref ref="ch22-anm1-eq-V" text="custom">(V)</xref> Gebrauch machen, so werden die Resultate für beliebige Variabeln gültig sein. Die Rechnung ist nun, wenn auch etwas lang, doch ganz ohne Schwierigkeiten. Berechnet man die rechte Seite von <xref ref="ch22-anm1-eq-II" text="custom">(II)</xref>, so heben sich allein schon durch die Vertauschbarkeit der Differentiale die Differentiale dritter Ordnung fort. Die Differentiale zweiter Ordnung kann man mit Hilfe der aus <xref ref="ch22-anm1-eq-III" text="custom">(III)</xref>, <xref ref="ch22-anm1-eq-IV" text="custom">(IV)</xref>, <xref ref="ch22-anm1-eq-V" text="custom">(V)</xref> folgenden Gleichungen<fn xml:id="ch22-reading-2">In the three equations below, the left-hand sides print <m>a_{\iota,\iota'}</m>, although <m>\iota'</m> is summed on the right and the free index there is <m>\nu</m>. Derived from (IV) and (V), they hold with <m>a_{\iota,\nu}</m> on the left, which is evidently meant. <url href="https://github.com/Porism-library/riemann-gesammelte-mathematische-werke-1892/issues/32" visual="the question on GitHub">See the question on GitHub</url></fn>
+                <md>
+                    <mrow>2 \sum_\iota a_{\iota,\iota'}\, d\, dx_\iota = -\sum_{\iota,\iota'} p_{\nu,\iota,\iota'}\, dx_\iota\, dx_{\iota'},</mrow>
+                    <mrow>2 \sum_\iota a_{\iota,\iota'}\, d\, \delta x_\iota = -\sum_{\iota,\iota'} p_{\nu,\iota,\iota'}\, dx_\iota\, \delta x_{\iota'},</mrow>
+                    <mrow>2 \sum_\iota a_{\iota,\iota'}\, \delta\, \delta x_\iota = -\sum_{\iota,\iota'} p_{\nu,\iota,\iota'}\, \delta x_\iota\, \delta x_{\iota'},</mrow>
+                </md>
+                worin <m>p_{\nu,\iota,\iota'}</m> wie auf <xref ref="ch22-eq-p2-5" text="custom">Seite 402</xref> die Bedeutung
+                <md>
+                    <!-- The second subscript of the middle numerator is blotted on the page; read as ι', as in the definition on PDF 422. -->
+                    <mrow>p_{\nu,\iota,\iota'} = \frac{\partial a_{\nu,\iota}}{\partial x_{\iota'}} + \frac{\partial a_{\nu,\iota'}}{\partial x_\iota} - \frac{\partial a_{\iota,\iota'}}{\partial x_\nu}</mrow>
+                </md>
+                hat, herausschaffen, und so erhält man den Ausdruck
+                <md>
+                    <mrow>dd \sum_{\iota,\iota'} a_{\iota,\iota'}\, \delta x_\iota\, \delta x_{\iota'} - 2 d\delta \sum_{\iota,\iota'} a_{\iota,\iota'}\, dx_\iota\, \delta x_{\iota'} + \delta\delta \sum_{\iota,\iota'} a_{\iota,\iota'}\, dx_\iota\, dx_{\iota'}</mrow>
+                    <mrow>= \sum_{\iota\iota',\iota''\iota'''} (\iota\iota', \iota''\iota''')\, (dx_\iota\, \delta x_{\iota'} - \delta x_\iota\, dx_{\iota'})\, (dx_{\iota''}\, \delta x_{\iota'''} - \delta x_{\iota''}\, dx_{\iota'''}),</mrow>
+                </md>
+                wenn <m>(\iota\iota', \iota''\iota''')</m> dieselbe Bedeutung hat, wie im Riemann'schen Text (<xref ref="ch22-eq-p2-I" text="custom">S. 402</xref>), und die Summe so zu nehmen ist, dass von zwei Paaren von Indices <m>\iota</m>, <m>\iota'</m> und <m>\iota'</m>, <m>\iota</m> und ebenso von zwei Paaren <m>\iota''</m>, <m>\iota'''</m> und <m>\iota'''</m>, <m>\iota''</m> nur je das eine beizubehalten ist.
+            </p>
+            <p>
+                Aus diesem Ausdruck erhalten wir nun das Krümmungsmaass unseres allgemeinen Raumes. Es seien nämlich
+                <md>
+                    <mrow>ds = \sqrt{\sum_{\iota,\iota'} a_{\iota,\iota'}\, dx_\iota\, dx_{\iota'}}, \quad \delta s = \sqrt{\sum_{\iota,\iota'} a_{\iota,\iota'}\, \delta x_\iota\, \delta x_{\iota'}}</mrow>
+                </md>
+                zwei Linienelemente in demselben, und
+                <md>
+                    <mrow>\frac{\sum\limits_{\iota,\iota'} a_{\iota,\iota'}\, dx_\iota\, \delta x_{\iota'}}{ds\, \delta s} = \cos \vartheta</mrow>
+                </md>
+                der Cosinus des Winkels, den sie einschliessen.
+            </p>
+            <p>
+                Der Flächeninhalt des von ihnen gebildeten unendlich kleinen Dreiecks ist dann
+                <md>
+                    <mrow>\Delta = \frac{1}{2}\, ds\, \delta s \sin \vartheta</mrow>
+                </md>
+                und es ergiebt sich<fn xml:id="ch22-reading-3">The original prints <m>\delta x_\iota^{\prime}</m> as the last factor of the first numerator, perhaps a misprint for <m>\delta x_{\iota'}</m>. The sum runs over <m>\iota, \iota'</m>, and the same expression in the next numerator reads <m>\delta x_\iota \delta x_{\iota'}</m>. <url href="https://github.com/Porism-library/riemann-gesammelte-mathematische-werke-1892/issues/31" visual="the question on GitHub">See the question on GitHub</url></fn>
+                <md>
+                    <mrow>4 \Delta^2 = \sum_{\iota,\iota'} a_{\iota,\iota'}\, dx_\iota\, dx_{\iota'} \sum_{\iota,\iota'} a_{\iota,\iota'}\, \delta x_\iota\, \delta x_{\iota'} - \left(\sum_{\iota,\iota'} a_{\iota,\iota'}\, dx_\iota\, \delta x_{\iota'}\right)^2</mrow>
+                    <mrow>= \sum_{\iota\iota',\iota''\iota'''} (a_{\iota,\iota''} a_{\iota',\iota'''} - a_{\iota',\iota''} a_{\iota,\iota'''})\, (dx_\iota\, \delta x_{\iota'} - \delta x_\iota\, dx_{\iota'})\, (dx_{\iota''}\, \delta x_{\iota'''} - \delta x_{\iota''}\, dx_{\iota'''}),</mrow>
+                </md>
+                <!-- page 412 (PDF 428) -->
+                <md>
+                    <mrow>-\frac{3}{8} \frac{dd \sum\limits_{\iota,\iota'} a_{\iota,\iota'}\, \delta x_\iota\, \delta x_\iota^{\prime}}{\Delta^2}</mrow>
+                    <mrow>= -\frac{1}{2} \frac{dd \sum\limits_{\iota,\iota'} a_{\iota,\iota'}\, \delta x_\iota\, \delta x_{\iota'} - 2 d\delta \sum\limits_{\iota,\iota'} a_{\iota,\iota'}\, dx_\iota\, \delta x_{\iota'} + \delta\delta \sum\limits_{\iota,\iota'} a_{\iota,\iota'}\, dx_\iota\, dx_{\iota'}}{\sum\limits_{\iota,\iota'} a_{\iota,\iota'}\, dx_\iota\, dx_{\iota'} \sum\limits_{\iota,\iota'} a_{\iota,\iota'}\, \delta x_\iota\, \delta x_{\iota'} - \left(\sum\limits_{\iota,\iota'} a_{\iota,\iota'}\, dx_\iota\, \delta x_{\iota'}\right)^2}</mrow>
+                    <mrow>= -\frac{1}{2} \frac{\sum\limits_{\iota\iota',\iota''\iota'''} (\iota\iota', \iota''\iota''')\, (dx_\iota\, \delta x_{\iota'} - \delta x_\iota\, dx_{\iota'})\, (dx_{\iota''}\, \delta x_{\iota'''} - \delta x_{\iota''}\, dx_{\iota'''})}{\sum\limits_{\iota\iota',\iota''\iota'''} (a_{\iota,\iota''} a_{\iota',\iota'''} - a_{\iota,\iota'''} a_{\iota',\iota''})\, (dx_\iota\, \delta x_{\iota'} - \delta x_\iota\, dx_{\iota'})\, (dx_{\iota''}\, \delta x_{\iota'''} - \delta x_{\iota''}\, dx_{\iota'''})}.</mrow>
+                </md>
+            </p>
+            <p>
+                Es ist nun noch nachzuweisen, dass dieser Ausdruck mit dem übereinstimmt, den Gauss für das Krümmungsmaass einer Fläche aufstellt, wenn wir eine Fläche betrachten, welche von solchen kürzesten Linien gebildet wird, in deren Anfangselementen die Variationen der <m>x</m> sich verhalten wie
+                <md>
+                    <mrow>\alpha\, dx_1 + \beta\, \delta x_1 : \alpha\, dx_2 + \beta\, \delta x_2 : \ldots : \alpha\, dx_n + \beta\, \delta x_n,</mrow>
+                </md>
+                wenn <m>\alpha</m> und <m>\beta</m> beliebige Grössen bedeuten.
+            </p>
+            <p>
+                Wir setzen wie oben <m>x_\iota = r c_\iota</m>, so dass die <m>c_\iota</m> in jeder vom Punkt <m>0</m> auslaufenden kürzesten Linie constant sind, und <m>r</m> die Länge dieser kürzesten Linie bis zu einem unbestimmten Punkt bedeutet. Dann ist, wie oben gezeigt,
+                <md>
+                    <mrow>\sum_{\iota,\iota'} a_{\iota,\iota'} c_\iota c_{\iota'} = \sum_{\iota,\iota'} a_{\iota,\iota'}^{(0)} c_\iota c_{\iota'} = 1.</mrow>
+                </md>
+                Legen wir nun zwei feste Systeme der Grössen <m>c_\iota</m> zu Grunde, <m>c_\iota^{(0)}</m> und <m>c_i'</m> und betrachten ein veränderliches System
+                <md>
+                    <mrow xml:id="ch22-anm1-eq-11">c_\iota = \alpha c_\iota^{(0)} + \beta c_\iota', \tag{11}</mrow>
+                </md>
+                so haben wir hiernach:
+                <md>
+                    <mrow>\alpha^2 + 2\alpha\beta \cos(r^{(0)}, r') + \beta^2 = 1,</mrow>
+                </md>
+                wodurch die Grössen <m>c_\iota</m> in Functionen einer einzigen Variabeln übergehen, für welche wir den Winkel <m>\varphi</m> nehmen können, den das Anfangselement von <m>r</m> mit dem Anfangselement von <m>r^{(0)}</m> bildet, und der sich aus dem Ausdruck ergiebt
+                <md>
+                    <mrow>\cos \varphi = \sum_{\iota,\iota'} a_{\iota,\iota'}^{(0)} c_\iota c_{\iota'}^{(0)}.</mrow>
+                </md>
+            </p>
+            <p>
+                Wenn sich nun die Grössen <m>r</m>, <m>c_\iota</m> um die unendlich kleinen Grössen <m>dr</m>, <m>dc_\iota</m> ändern, welche der Bedingung genügen:
+                <md>
+                    <mrow>\sum_{\iota,\iota'} a_{\iota,\iota'}^{(0)} c_\iota\, dc_{\iota'} = 0,</mrow>
+                </md>
+                so ergiebt sich mit Hülfe der Gleichungen <xref ref="ch22-anm1-eq-4" text="custom">(4)</xref>
+                <md>
+                    <mrow xml:id="ch22-anm1-eq-12">\sum_{\iota,\iota'} a_{\iota,\iota'} c_\iota\, dc_{\iota'} = \sum_{\iota,\iota'} a_{\iota,\iota'}^{(0)} c_\iota\, dc_{\iota'} = 0. \tag{12}</mrow>
+                </md>
+                <!-- page 413 (PDF 429) -->
+                Ferner haben wir
+                <md>
+                    <mrow>dx_\iota = r\, dc_\iota + c_\iota\, dr,</mrow>
+                </md>
+                also:
+                <md>
+                    <mrow>ds^2 = \sum_{\iota,\iota'} a_{\iota,\iota'}\, dx_\iota\, dx_{\iota'} = dr^2 + r^2 \sum_{\iota,\iota'} a_{\iota,\iota'}\, dc_\iota\, dc_{\iota'} = dr^2 + r^2 \mu\, d\varphi^2,</mrow>
+                </md>
+                wenn zur Abkürzung
+                <md>
+                    <mrow>\sum_{\iota,\iota'} a_{\iota,\iota'}\, dc_\iota\, dc_{\iota'} = \mu\, d\varphi^2</mrow>
+                </md>
+                gesetzt wird.
+            </p>
+            <p>
+                Nun haben wir aber:
+                <md>
+                    <mrow xml:id="ch22-anm1-eq-13">\cos \varphi = \sum_{\iota,\iota'} a_{\iota,\iota'}^{(0)} c_\iota c_{\iota'}^{(0)}, \quad -\sin \varphi\, d\varphi = \sum_{\iota,\iota'} a_{\iota,\iota'}^{(0)} c_\iota^{(0)}\, dc_{\iota'}, \tag{13}</mrow>
+                </md>
+                und aus <xref ref="ch22-anm1-eq-11" text="custom">(11)</xref> folgt ein Ausdruck von der Form
+                <md>
+                    <mrow>dc_\iota = a c_\iota^{(0)} + b c_\iota; \quad a = \beta\, d\alpha - \alpha\, d\beta, \quad b = d\beta,</mrow>
+                </md>
+                also aus <xref ref="ch22-anm1-eq-12" text="custom">(12)</xref> und <xref ref="ch22-anm1-eq-13" text="custom">(13)</xref>
+                <md>
+                    <mrow>-\sin \varphi\, d\varphi = a + b \cos \varphi,</mrow>
+                    <mrow>0 = a \cos \varphi + b.</mrow>
+                </md>
+                Hieraus durch Elimination von <m>a</m> und <m>b</m>:
+                <md>
+                    <mrow>\sin \varphi\, dc_\iota = d\varphi \left(c_\iota \cos \varphi - c_\iota^{(0)}\right).</mrow>
+                </md>
+                Daraus folgt weiter
+                <md>
+                    <mrow>d\varphi^2 = \sum_{\iota,\iota'} a_{\iota,\iota'}^{(0)}\, dc_\iota\, dc_{\iota'}</mrow>
+                </md>
+                und mithin
+                <md>
+                    <mrow xml:id="ch22-anm1-eq-14">\mu = \frac{\sum\limits_{\iota,\iota'} a_{\iota,\iota'}\, dc_\iota\, dc_{\iota'}}{\sum\limits_{\iota,\iota'} a_{\iota,\iota'}^{(0)}\, dc_\iota\, dc_{\iota'}}. \tag{14}</mrow>
+                </md>
+                Bezeichnen wir diesen Ausdruck durch <m>\frac{m^2}{r^2}</m>, so erhalten wir die Form, welche Gauss dem Linienelement auf einer beliebigen Fläche gegeben hat, nämlich:
+                <md>
+                    <mrow>ds^2 = dr^2 + m^2\, d\varphi^2</mrow>
+                </md>
+                (<pubtitle>Disquisitiones generales circa superficies curvas</pubtitle> art. 19) und für das Krümmungsmaass ergiebt sich
+                <md>
+                    <mrow>k = -\frac{1}{m} \frac{\partial^2 m}{\partial r^2}.</mrow>
+                </md>
+            </p>
+            <p>
+                Ist nun die Oberfläche im Punkt <m>r = 0</m> stetig gekrümmt, so ist in diesem Punkt
+                <md>
+                    <mrow>m = 0, \quad \frac{\partial m}{\partial r} = 1, \quad \frac{\partial^2 m}{\partial r^2} = 0,</mrow>
+                </md>
+                und daher in diesem Punkt
+                <md>
+                    <mrow>k = -\frac{\partial^3 m}{\partial r^3}.</mrow>
+                </md>
+                <!-- page 414 (PDF 430) -->
+                Für die Function <m>\mu</m> ergiebt sich hieraus für denselben Punkt
+                <md>
+                    <mrow>\mu = 1, \quad \frac{\partial \mu}{\partial r} = 0, \quad k = -\frac{3}{2} \frac{\partial^2 \mu}{\partial r^2}.</mrow>
+                </md>
+                Die beiden ersten dieser Gleichungen sind in Folge von <xref ref="ch22-anm1-eq-14" text="custom">(14)</xref>, <xref ref="ch22-anm1-eq-5" text="custom">(5)</xref> befriedigt; aus der dritten ergiebt sich
+                <md>
+                    <mrow>k = -\frac{3}{2} \frac{\sum\limits_{\iota\iota',\iota''\iota'''} \left(\frac{\partial^2 a_{\iota,\iota'}}{\partial x_{\iota''}\, \partial x_{\iota'''}}\right)_0 c_{\iota''} c_{\iota'''}\, dc_\iota\, dc_{\iota'}}{\sum\limits_{\iota,\iota'} a_{\iota,\iota'}^{(0)}\, dc_\iota\, dc_{\iota'}},</mrow>
+                </md>
+                was mit dem oben gefundenen Ausdruck übereinstimmt.
+            </p>
+            <p>
+                Construirt man die vom Punkt <m>0</m> auslaufenden kürzesten Linien, deren Anfangsrichtung durch die Gleichungen <xref ref="ch22-anm1-eq-11" text="custom">(11)</xref> bestimmt sind, so erhält man eine Fläche im transcendenten Raume. Die Coordinaten eines Punktes dieser Fläche lassen sich durch zwei unabhängige Variabeln ausdrücken, und wenn diese mit <m>p</m>, <m>q</m> bezeichnet werden, so ergiebt sich für das Quadrat des Linienelementes auf dieser Fläche ein Ausdruck der Form
+                <md>
+                    <mrow>ds = E\, dp^2 + 2F\, dp\, dq + G\, dq^2,</mrow>
+                </md>
+                worin <m>E</m>, <m>F</m>, <m>G</m> Functionen von <m>p</m> und <m>q</m> sind. Nimmt man für <m>x</m>, <m>y</m>, <m>z</m> ein System particularer Lösungen der simultanen partiellen Differentialgleichungen
+                <md>
+                    <mrow>\left(\frac{\partial x}{\partial p}\right)^2 + \left(\frac{\partial y}{\partial p}\right)^2 + \left(\frac{\partial z}{\partial p}\right)^2 = E</mrow>
+                    <mrow>\frac{\partial x}{\partial p} \frac{\partial x}{\partial q} + \frac{\partial y}{\partial p} \frac{\partial y}{\partial q} + \frac{\partial z}{\partial p} \frac{\partial z}{\partial q} = F</mrow>
+                    <mrow>\left(\frac{\partial x}{\partial q}\right)^2 + \left(\frac{\partial y}{\partial q}\right)^2 + \left(\frac{\partial z}{\partial q}\right)^2 = G,</mrow>
+                </md>
+                so wird
+                <md>
+                    <mrow>ds^2 = dx^2 + dy^2 + dz^2,</mrow>
+                </md>
+                und wenn man <m>x</m>, <m>y</m>, <m>z</m> als Coordinaten eines Punktes in unserem Raume auffasst, so erhält man eine Fläche, auf die nach Riemann's Ausdruck die Fläche im transcendenten Raume abgewickelt d. h. ohne Aenderung des Linienelementes Punkt für Punkt bezogen werden kann.
+            </p>
+            <p>
+                Man kann aus diesen Formeln leicht den Ausdruck für das Linienelement unter Voraussetzung eines constanten Krümmungsmaasses ableiten, der auf Seite 282<!-- XREF: ch13, II, 4, page 282 (PDF 298), the expression for the line element of a manifold of constant curvature --> angegeben ist. Wenn nämlich <m>k</m> den constanten Werth <m>\alpha</m> hat, so ergiebt sich
+                <md>
+                    <mrow>m = \frac{\sin \sqrt{\alpha}\, r}{\sqrt{\alpha}},</mrow>
+                </md>
+                und wenn man für die <m>c_\iota</m> solche lineare Verbindungen von ihnen eingeführt annimmt, dass
+                <md>
+                    <mrow>\Sigma c_\iota^2 = 1</mrow>
+                </md>
+                wird, also
+                <md>
+                    <mrow>d\varphi^2 = \Sigma\, dc_\iota^2,</mrow>
+                </md>
+                so ergiebt sich für <m>ds^2</m>
+                <md>
+                    <mrow>ds^2 = dr^2 + \frac{\sin^2 \sqrt{\alpha}\, r}{\alpha} \Sigma\, dc_\iota^2.</mrow>
+                </md>
+                <!-- page 415 (PDF 431) -->
+                Setzt man also (was als Specialfall die stereographische Projection der Kugelfläche auf die Ebene enthält)
+                <md>
+                    <mrow>x_\iota = \frac{2 c_\iota}{\sqrt{\alpha}} \operatorname{tang} \frac{\sqrt{\alpha}\, r}{2}, \qquad \sum x_\iota^2 = \frac{4}{\alpha} \operatorname{tg}^2 \frac{\sqrt{\alpha}}{2} r,</mrow>
+                </md>
+                so folgt
+                <md>
+                    <mrow>\sum dx_\iota^2 = \frac{dr^2}{\cos^4 \frac{\sqrt{\alpha}}{2} r} + \frac{4}{\alpha} \operatorname{tg}^2 \frac{\sqrt{\alpha}}{2} r \,.\, \sum dc_\iota^2</mrow>
+                </md>
+                und
+                <md>
+                    <mrow>ds = \cos^2 \frac{\sqrt{\alpha}}{2} r \sqrt{\sum dx_\iota^2}</mrow>
+                    <mrow>= \frac{1}{1 + \frac{\alpha}{4} \sum x_\iota^2} \sqrt{\sum dx_\iota^2}.</mrow>
+                </md>
+            </p>
+        </paragraphs>
+
+        <paragraphs xml:id="ch22-anm-2">
+            <title>(2)</title>
+            <p>
+                (Zu <xref ref="ch22-p-anm-2" text="custom">Seite 404</xref>). Die vollständige Verification der hier aufgestellten Schlussresultate scheint noch verwickelte Rechnungen zu erfordern, die ich aus den sehr unvollständigen vorhandenen Bruchstücken nur zum Theil herstellen konnte. Was sich daraus entziffern liess, theile ich hier mit in der Hoffnung, dass es bei einem erneuten Versuch, die Resultate vollständig herzuleiten, als Grundlage dienen könne.
+            </p>
+            <p>
+                Wir beantworten zunächst die Frage, in welchen Fällen die Temperatur ausser von der Zeit nur von Einer Veränderlichen abhängt. In diesen Fällen hat die Differentialgleichung, nach welcher die Bewegung der Wärme geschieht, die Form
+                <md>
+                    <mrow xml:id="ch22-anm2-eq-1">a \frac{\partial^2 u}{\partial \alpha^2} + b \frac{\partial u}{\partial \alpha} = \frac{\partial u}{\partial t}. \tag{1}</mrow>
+                </md>
+            </p>
+            <p>
+                Wenn nun die Coefficienten <m>a</m>, <m>b</m> nicht Functionen der einzigen Variabeln <m>\alpha</m> sind, so zerfällt diese Differentialgleichung in die beiden folgenden:
+                <md>
+                    <!-- A speck after the last comma on the page. -->
+                    <mrow>a' \frac{\partial^2 u}{\partial \alpha^2} + b' \frac{\partial u}{\partial \alpha} = \frac{\partial u}{\partial t}, \quad a'' \frac{\partial^2 u}{\partial \alpha^2} + b'' \frac{\partial u}{\partial \alpha} = 0,</mrow>
+                </md>
+                worin <m>a'</m>, <m>b'</m>, <m>a''</m>, <m>b''</m> nur von <m>\alpha</m> abhängen.
+            </p>
+            <p>
+                Durch Einführung einer neuen Variablen an Stelle von <m>\alpha</m> lässt sich die zweite dieser Gleichungen in die Form <m>\frac{\partial^2 u}{\partial \alpha^2} = 0</m> bringen, so dass <m>u</m> die Form erhält <m>u_1 \alpha + u_2</m>, wenn <m>u_1</m>, <m>u_2</m> Functionen der Zeit allein sind. Die erste der obigen Gleichungen nimmt dann die Gestalt an
+                <md>
+                    <mrow>(c\alpha + c_1) \frac{\partial u}{\partial \alpha} = \frac{\partial u}{\partial t},</mrow>
+                </md>
+                worin <m>c</m>, <m>c_1</m> Constanten sind. Daraus folgt nun weiter
+                <md>
+                    <mrow>c u_1 = \frac{\partial u_1}{\partial t}, \quad 0 = \frac{\partial u_2}{\partial t},</mrow>
+                </md>
+                also hat <m>u</m> die Form <m>\alpha e^{\lambda t} + \text{const.}</m>
+            </p>
+            <p>
+                Wenn aber in der Differentialgleichung <xref ref="ch22-anm2-eq-1" text="custom">(1)</xref> die Coefficienten <m>a</m>, <m>b</m> schon Functionen von <m>\alpha</m> allein sind, so können wir unbeschadet der Allgemeinheit <m>b = 0</m> annehmen (durch Einführung einer neuen Variablen für <m>\alpha</m>), und da die Differentialgleichung <xref ref="ch22-anm2-eq-1" text="custom">(1)</xref> durch Transformation aus der Gleichung
+                <md>
+                    <mrow>\frac{\partial^2 u}{\partial x^2} + \frac{\partial^2 u}{\partial y^2} + \frac{\partial^2 u}{\partial z^2} = \frac{\partial u}{\partial t}</mrow>
+                </md>
+                <!-- page 416 (PDF 432) -->
+                hervorgegangen sein muss, so kommt unsere Aufgabe auf die folgende zurück:
+            </p>
+            <p>
+                Es sollen alle Functionen <m>\alpha</m> der Coordinaten <m>x</m>, <m>y</m>, <m>z</m> gefunden werden, die den beiden Differentialgleichungen
+                <md>
+                    <mrow>\Delta = \frac{\partial^2 \alpha}{\partial x^2} + \frac{\partial^2 \alpha}{\partial y^2} + \frac{\partial^2 \alpha}{\partial z^2} = 0, \quad D = \left(\frac{\partial \alpha}{\partial x}\right)^2 + \left(\frac{\partial \alpha}{\partial y}\right)^2 + \left(\frac{\partial \alpha}{\partial z}\right)^2 = f(\alpha)</mrow>
+                </md>
+                zugleich genügen.
+            </p>
+            <p>
+                Wir setzen zur Abkürzung:
+                <md>
+                    <mrow>\frac{\partial \alpha}{\partial x} = p, \quad \frac{\partial \alpha}{\partial y} = q, \quad \frac{\partial \alpha}{\partial z} = r, \quad p^2 + q^2 + r^2 = m,</mrow>
+                </md>
+                und haben nun vier Fälle zu unterscheiden:
+            </p>
+            <p>
+                1. Wenn <m>p</m>, <m>q</m>, <m>r</m> von einander unabhängige Functionen der Coordinaten <m>x</m>, <m>y</m>, <m>z</m> sind, so ist <m>\alpha</m> eine Function von <m>m</m>, <m>\varphi(m)</m>, und wir können <m>p</m>, <m>q</m>, <m>r</m> als unabhängige Variable an Stelle von <m>x</m>, <m>y</m>, <m>z</m> einführen. Setzen wir
+                <md>
+                    <mrow>s = \alpha - px - qy - rz, \quad ds = -x\, dp - y\, dq - z\, dr,</mrow>
+                </md>
+                so folgt:<!-- A speck after the colon on the page. -->
+                <md>
+                    <mrow>x = -\frac{\partial s}{\partial p}, \quad y = -\frac{\partial s}{\partial q}, \quad z = -\frac{\partial s}{\partial r},</mrow>
+                    <mrow>\alpha = s - p \frac{\partial s}{\partial p} - q \frac{\partial s}{\partial q} - r \frac{\partial s}{\partial r} = \varphi(m).</mrow>
+                </md>
+                Setzt man
+                <md>
+                    <mrow>s = \psi(m) + t</mrow>
+                </md>
+                und bestimmt die Function <m>\psi(m)</m> aus der Differentialgleichung
+                <md>
+                    <mrow>\psi(m) - 2m\psi'(m) = \varphi(m),</mrow>
+                </md>
+                so ergiebt sich für <m>t</m> die partielle Differentialgleichung erster Ordnung
+                <md>
+                    <mrow>t - p \frac{\partial t}{\partial p} - q \frac{\partial t}{\partial q} - r \frac{\partial t}{\partial r} = 0,</mrow>
+                </md>
+                deren allgemeine Lösung ist:
+                <md>
+                    <mrow>t = p \chi\left(\frac{q}{p}, \frac{r}{p}\right) = p \chi(\beta, \gamma),</mrow>
+                </md>
+                wenn <m>\chi</m> eine willkürliche Function bedeutet und zur Abkürzung
+                <md>
+                    <mrow>\beta = \frac{q}{p}, \quad \gamma = \frac{r}{p}</mrow>
+                </md>
+                gesetzt wird.
+            </p>
+            <p>
+                Wir haben also
+                <md>
+                    <mrow>-x = \frac{\partial s}{\partial p} = 2p\psi'(m) + \chi - \beta\chi'(\beta) - \gamma\chi'(\gamma)</mrow>
+                    <mrow xml:id="ch22-anm2-eq-2">-y = \frac{\partial s}{\partial q} = 2q\psi'(m) + \chi'(\beta) \tag{2}</mrow>
+                    <mrow>-z = \frac{\partial s}{\partial r} = 2r\psi'(m) + \chi'(\gamma).</mrow>
+                </md>
+            </p>
+            <p>
+                Nun folgt aus der Gleichung
+                <md>
+                    <mrow>\Delta = \frac{\partial p}{\partial x} + \frac{\partial q}{\partial y} + \frac{\partial r}{\partial z} = 0</mrow>
+                </md>
+                durch Einführung von <m>p</m>, <m>q</m>, <m>r</m> als unabhängige Variable
+                <md>
+                    <mrow>\frac{\partial y}{\partial q} \frac{\partial z}{\partial r} - \frac{\partial z}{\partial q} \frac{\partial y}{\partial r} + \frac{\partial z}{\partial r} \frac{\partial x}{\partial p} - \frac{\partial x}{\partial r} \frac{\partial z}{\partial p} + \frac{\partial x}{\partial p} \frac{\partial y}{\partial q} - \frac{\partial y}{\partial p} \frac{\partial x}{\partial q} = 0,</mrow>
+                </md>
+                <!-- page 417 (PDF 433) -->
+                oder durch Substitution von <xref ref="ch22-anm2-eq-2" text="custom">(2)</xref>
+                <md>
+                    <mrow>m \left(12 \psi'(m)^2 + 16 m \psi'(m) \psi''(m)\right)</mrow>
+                    <mrow>+ \sqrt{m} \left(4 \psi'(m) + 4 m \psi''(m)\right) \sqrt{1 + \beta^2 + \gamma^2} \left\{(\beta^2 + 1) \frac{\partial^2 \chi}{\partial \beta^2} + 2\beta\gamma \frac{\partial^2 \chi}{\partial \beta\, \partial \gamma} + (\gamma^2 + 1) \frac{\partial^2 \chi}{\partial \gamma^2}\right\}</mrow>
+                    <mrow>+ (1 + \beta^2 + \gamma^2)^2 \left(\frac{\partial^2 \chi}{\partial \beta^2} \frac{\partial^2 \chi}{\partial \gamma^2} - \left(\frac{\partial^2 \chi}{\partial \beta\, \partial \gamma}\right)^2\right) = 0,</mrow>
+                </md>
+                und da <m>m</m>, <m>\beta</m>, <m>\gamma</m> von einander unabhängige Variable sind, so spaltet sich diese Gleichung in die drei folgenden:
+                <md>
+                    <mrow xml:id="ch22-anm2-eq-3">\frac{\partial^2 \chi}{\partial \beta^2} \frac{\partial^2 \chi}{\partial \gamma^2} - \left(\frac{\partial^2 \chi}{\partial \beta\, \partial \gamma}\right)^2 = \frac{k}{(1 + \beta^2 + \gamma^2)^2}, \tag{3}</mrow>
+                </md>
+                <md>
+                    <mrow xml:id="ch22-anm2-eq-4">(\beta^2 + 1) \frac{\partial^2 \chi}{\partial \beta^2} + 2\beta\gamma \frac{\partial^2 \chi}{\partial \beta\, \partial \gamma} + (\gamma^2 + 1) \frac{\partial^2 \chi}{\partial \gamma^2} = \frac{k_1}{\sqrt{1 + \beta^2 + \gamma^2}}, \tag{4}</mrow>
+                </md>
+                <md>
+                    <mrow xml:id="ch22-anm2-eq-5">m \left(12 \psi'(m)^2 + 16 m \psi'(m) \psi''(m)\right) + k_1 \sqrt{m} \left(4 \psi'(m) + 4 m \psi''(m)\right) + k = 0, \tag{5}</mrow>
+                </md>
+                worin <m>k</m>, <m>k_1</m> unbestimmte Constanten bedeuten. Führt man an Stelle der Function <m>\chi</m> eine neue Function <m>\chi_1</m> ein durch die Gleichung
+                <md>
+                    <mrow>\chi = \frac{1}{2} k_1 \sqrt{1 + \beta^2 + \gamma^2} + \chi_1,</mrow>
+                </md>
+                so gehen die Gleichungen <xref ref="ch22-anm2-eq-3" text="custom">(3)</xref>, <xref ref="ch22-anm2-eq-4" text="custom">(4)</xref> in folgende über:
+                <md>
+                    <mrow xml:id="ch22-anm2-eq-6">\frac{\partial^2 \chi_1}{\partial \beta^2} \frac{\partial^2 \chi_1}{\partial \gamma^2} - \left(\frac{\partial^2 \chi_1}{\partial \beta\, \partial \gamma}\right)^2 = \frac{k'}{(1 + \beta^2 + \gamma^2)^2}, \tag{6}</mrow>
+                </md>
+                <md>
+                    <mrow xml:id="ch22-anm2-eq-7">(\beta^2 + 1) \frac{\partial^2 \chi_1}{\partial \beta^2} + 2\beta\gamma \frac{\partial^2 \chi_1}{\partial \beta\, \partial \gamma} + (\gamma^2 + 1) \frac{\partial^2 \chi_1}{\partial \gamma^2} = 0. \tag{7}</mrow>
+                </md>
+                Diese Gleichungen können aber nur dann zusammen bestehen, wenn <m>\chi_1</m> eine lineare Function von <m>\beta</m>, <m>\gamma</m>, und folglich <m>k' = 0</m> ist; denn betrachten wir
+                <md>
+                    <mrow>\chi_1 - \beta \frac{\partial \chi_1}{\partial \beta} - \gamma \frac{\partial \chi_1}{\partial \gamma}, \quad \frac{\partial \chi_1}{\partial \beta}, \quad \frac{\partial \chi_1}{\partial \gamma}</mrow>
+                </md>
+                als rechtwinklige Coordinaten, so ist <xref ref="ch22-anm2-eq-6" text="custom">(6)</xref> die Differentialgleichung einer Fläche mit constantem Krümmungsmaass, <xref ref="ch22-anm2-eq-7" text="custom">(7)</xref> die einer Minimalfläche, zwei Eigenschaften, die bekanntlich nur bei der Ebene zusammentreffen.
+            </p>
+            <p>
+                Hieraus ergiebt sich, wenn <m>a</m>, <m>b</m>, <m>c</m> Constanten bedeuten, für <m>\chi</m> ein Ausdruck von der Form:
+                <md>
+                    <mrow>\chi = a + b\beta + c\gamma + \frac{1}{2} k_1 \sqrt{1 + \beta^2 + \gamma^2},</mrow>
+                </md>
+                und die Gleichungen <xref ref="ch22-anm2-eq-2" text="custom">(2)</xref> gehen in folgende über:
+                <md>
+                    <mrow>x + a = -\frac{\frac{1}{2} k_1 + 2\sqrt{m}\, \psi'(m)}{\sqrt{1 + \beta^2 + \gamma^2}},</mrow>
+                    <mrow>y + b = -\frac{\left(\frac{1}{2} k_1 + 2\sqrt{m}\, \psi'(m)\right) \beta}{\sqrt{1 + \beta^2 + \gamma^2}},</mrow>
+                    <mrow>z + c = -\frac{\left(\frac{1}{2} k_1 + 2\sqrt{m}\, \psi'(m)\right) \gamma}{\sqrt{1 + \beta^2 + \gamma^2}},</mrow>
+                    <mrow>(x + a)^2 + (y + b)^2 + (z + c)^2 = \left(\frac{1}{2} k_1 + 2\sqrt{m}\, \psi'(m)\right)^2,</mrow>
+                </md>
+                woraus folgt, dass die Flächen <m>\alpha = \text{const.}</m> oder <m>m = \text{const.}</m> concentrische Kugeln sind.
+            </p>
+            <!-- page 418 (PDF 434) -->
+            <p>
+                2. Wenn zwischen den Variablen <m>p</m>, <m>q</m>, <m>r</m> eine von den Coordinaten <m>x</m>, <m>y</m>, <m>z</m> freie Gleichung besteht, so kann <m>r</m> als Function von <m>p</m>, <m>q</m> angesehen werden, und wir haben
+                <md>
+                    <mrow>dr = a\, dp + b\, dq,</mrow>
+                </md>
+                wenn
+                <md>
+                    <mrow>a = \frac{\partial r}{\partial p}, \quad b = \frac{\partial r}{\partial q}, \quad \frac{\partial a}{\partial q} = \frac{\partial b}{\partial p}</mrow>
+                </md>
+                gesetzt wird. Hieraus folgt:
+                <md>
+                    <mrow>\frac{\partial p}{\partial z} = a \frac{\partial p}{\partial x} + b \frac{\partial p}{\partial y}, \quad \frac{\partial q}{\partial z} = a \frac{\partial q}{\partial x} + b \frac{\partial q}{\partial y}, \quad \frac{\partial r}{\partial z} = a \frac{\partial r}{\partial x} + b \frac{\partial r}{\partial y}.</mrow>
+                </md>
+                Wenn nun nicht
+                <md>
+                    <mrow xml:id="ch22-anm2-eq-8">p^2 + q^2 + r^2 = \text{const.} \tag{8}</mrow>
+                </md>
+                ist, so wird <m>\alpha</m> von denselben beiden Variablen abhängen wie <m>p</m>, <m>q</m>, <m>r</m>, und daraus geht hervor:
+                <md>
+                    <mrow>r = ap + bq,</mrow>
+                </md>
+                und durch Differentiation:
+                <md>
+                    <mrow>p \frac{\partial a}{\partial p} + q \frac{\partial b}{\partial p} = 0; \quad p \frac{\partial a}{\partial q} + q \frac{\partial b}{\partial q} = 0,</mrow>
+                    <mrow xml:id="ch22-anm2-eq-9">\frac{\partial a}{\partial p} \frac{\partial b}{\partial q} - \frac{\partial a}{\partial q} \frac{\partial b}{\partial p} = 0. \tag{9}</mrow>
+                </md>
+            </p>
+            <p>
+                Setzen wir nun, wie vorhin, auch in dem Fall, wo die Gleichung <xref ref="ch22-anm2-eq-8" text="custom">(8)</xref> besteht,
+                <md>
+                    <mrow>s = \alpha - xp - yq - zr,</mrow>
+                    <mrow>ds = -x\, dp - y\, dq - z\, dr = -(x + az)\, dp - (y + bz)\, dq,</mrow>
+                </md>
+                so folgt, dass auch <m>s</m> nur von <m>p</m>, <m>q</m> abhängt, und es ergiebt sich
+                <md>
+                    <mrow xml:id="ch22-anm2-eq-10">\frac{\partial s}{\partial p} = -(x + az), \quad \frac{\partial s}{\partial q} = -(y + bz). \tag{10}</mrow>
+                </md>
+                Führt man nun in der Gleichung
+                <md>
+                    <mrow>\frac{\partial p}{\partial x} + \frac{\partial q}{\partial y} + \frac{\partial r}{\partial z} = 0</mrow>
+                </md>
+                <m>p</m>, <m>q</m>, <m>z</m> als unabhängige Variable ein, so folgt
+                <md>
+                    <mrow>\frac{\partial x}{\partial p} + \frac{\partial y}{\partial q} - a \left(\frac{\partial y}{\partial q} \frac{\partial x}{\partial z} - \frac{\partial x}{\partial q} \frac{\partial y}{\partial z}\right) - b \left(\frac{\partial x}{\partial p} \frac{\partial y}{\partial z} - \frac{\partial y}{\partial p} \frac{\partial x}{\partial z}\right) = 0,</mrow>
+                </md>
+                und daraus mit Hülfe von <xref ref="ch22-anm2-eq-10" text="custom">(10)</xref>
+                <md>
+                    <mrow>z \left\{\frac{\partial a}{\partial p} (1 + b^2) - ab \left(\frac{\partial a}{\partial q} + \frac{\partial b}{\partial p}\right) + \frac{\partial b}{\partial q} (1 + a^2)\right\}</mrow>
+                    <mrow>+ \frac{\partial^2 s}{\partial p^2} (1 + b^2) - 2ab \frac{\partial^2 s}{\partial p\, \partial q} + \frac{\partial^2 s}{\partial q^2} (1 + a^2) = 0.</mrow>
+                </md>
+                Da nun <m>a</m>, <m>b</m>, <m>s</m> von <m>z</m> unabhängig sind, so zerfällt diese Gleichung in die beiden folgenden:
+                <md>
+                    <mrow xml:id="ch22-anm2-eq-11">\frac{\partial^2 s}{\partial p^2} (1 + b^2) - 2ab \frac{\partial^2 s}{\partial p\, \partial q} + \frac{\partial^2 s}{\partial q^2} (1 + a^2) = 0 \tag{11}</mrow>
+                </md>
+                <md>
+                    <mrow xml:id="ch22-anm2-eq-12">\frac{\partial a}{\partial p} (1 + b^2) - ab \left(\frac{\partial a}{\partial q} + \frac{\partial b}{\partial p}\right) + \frac{\partial b}{\partial q} (1 + a^2) = 0. \tag{12}</mrow>
+                </md>
+                Betrachten wir nun <m>p</m>, <m>q</m>, <m>r</m> als rechtwinklige Coordinaten, so ist <xref ref="ch22-anm2-eq-12" text="custom">(12)</xref> die Differentialgleichung einer Minimalfläche, welche nach <xref ref="ch22-anm2-eq-8" text="custom">(8)</xref> oder <xref ref="ch22-anm2-eq-9" text="custom">(9)</xref> zugleich
+                <!-- page 419 (PDF 435) -->
+                eine Kugel oder eine in die Ebene abwickelbare Fläche sein müsste. Dies kann nur vereinigt sein, wenn die Fläche eine Ebene ist, und daher <m>a</m>, <m>b</m> Constanten sind, die man bei passender Bestimmung der Richtung der <m>z</m>-Axe gleich Null annehmen kann. Demnach ergiebt sich aus <xref ref="ch22-anm2-eq-11" text="custom">(11)</xref>
+                <md>
+                    <mrow xml:id="ch22-anm2-eq-13">\frac{\partial^2 s}{\partial p^2} + \frac{\partial^2 s}{\partial q^2} = 0, \tag{13}</mrow>
+                </md>
+                und ferner wie im ersten Fall
+                <md>
+                    <mrow>s = \psi(m) + p \chi\left(\frac{q}{p}\right),</mrow>
+                    <mrow>m = p^2 + q^2, \quad r = 0,</mrow>
+                    <mrow>-x = \frac{\partial s}{\partial p} = \psi'(m)\, 2p + \chi(\beta) - \beta \chi'(\beta),</mrow>
+                    <mrow>-y = \frac{\partial s}{\partial q} = \psi'(m)\, 2q + \chi'(\beta),</mrow>
+                </md>
+                wenn <m>\beta = \frac{q}{p}</m> gesetzt wird.
+            </p>
+            <p>
+                Aus <xref ref="ch22-anm2-eq-13" text="custom">(13)</xref> folgt daher
+                <md>
+                    <mrow>\sqrt{m} \left(4\psi'(m) + 4m\psi''(m)\right) + (1 + \beta^2)^{\frac{3}{2}} \chi''(\beta) = 0,</mrow>
+                </md>
+                eine Gleichung, die in die beiden folgenden zerfällt:
+                <md>
+                    <mrow>\sqrt{m} \left(4\psi'(m) + 4m\psi''(m)\right) = -k,</mrow>
+                    <!-- The bar of the radical covers 1 + β², and the exponent 3 stands after it. -->
+                    <mrow>\chi''(\beta) = \frac{k}{\sqrt{1 + \beta^2}^{\,3}},</mrow>
+                </md>
+                worin <m>k</m> constant ist. Die Integration dieser letzteren Gleichung ergiebt, wenn <m>a</m>, <m>b</m> willkürliche Constanten sind,
+                <md>
+                    <mrow>\chi(\beta) = k \sqrt{1 + \beta^2} + a + b\beta.</mrow>
+                </md>
+                Demnach haben wir
+                <md>
+                    <mrow>x + a = -\frac{2\psi'(m) \sqrt{m} + k}{\sqrt{1 + \beta^2}},</mrow>
+                    <mrow>y + b = -\frac{\left(2\psi'(m) \sqrt{m} + k\right) \beta}{\sqrt{1 + \beta^2}},</mrow>
+                    <mrow>(x + a)^2 + (y + b)^2 = \left(2\psi'(m) \sqrt{m} + k\right)^2.</mrow>
+                </md>
+                Die isothermen Flächen sind daher in diesem Fall Cylinder mit kreisförmigem Querschnitt und gemeinschaftlicher Axe.
+            </p>
+            <p>
+                Der dritte Fall, in dem <m>p</m>, <m>q</m>, <m>r</m> Functionen einer und derselben Variablen sind, kann nicht vorkommen. Ist nämlich
+                <md>
+                    <mrow>p = \psi_1(\mu), \quad q = \psi_2(\mu), \quad r = \psi_3(\mu),</mrow>
+                </md>
+                so folgt aus den Gleichungen
+                <md>
+                    <mrow>\frac{\partial q}{\partial z} = \frac{\partial r}{\partial y}, \quad \frac{\partial r}{\partial x} = \frac{\partial p}{\partial z}, \quad \frac{\partial p}{\partial y} = \frac{\partial q}{\partial x}:</mrow>
+                    <mrow>\psi_1'(\mu) : \psi_2'(\mu) : \psi_3'(\mu) = \frac{\partial \mu}{\partial x} : \frac{\partial \mu}{\partial y} : \frac{\partial \mu}{\partial z}</mrow>
+                </md>
+                <!-- page 420 (PDF 436) -->
+                und die Gleichung <m>\Delta = 0</m> liefert
+                <md>
+                    <mrow>\psi_1'(\mu) \frac{\partial \mu}{\partial x} + \psi_2'(\mu) \frac{\partial \mu}{\partial y} + \psi_3'(\mu) \frac{\partial \mu}{\partial z} = 0,</mrow>
+                </md>
+                was sich offenbar widerspricht.
+            </p>
+            <p>
+                Es bleibt also nur der vierte Fall, in dem <m>p</m>, <m>q</m>, <m>r</m> constant sind, und daher die Schaar der isothermen Flächen aus parallelen Ebenen besteht.
+            </p>
+            <!-- Original: a short horizontal rule separates this from what follows. -->
+            <p>
+                Von der allgemeineren Frage, wann die Temperatur ausser von der Zeit nur von zwei Variablen abhängig ist, lässt sich der erste Fall, der im Text durch <m>m = 1</m> charakterisirt ist, in folgender Weise beantworten.
+            </p>
+            <p>
+                Wir haben in diesem Fall die quadratische Form
+                <md>
+                    <mrow>\begin{pmatrix} 0, \amp 0, \amp c \\ a', \amp b', \amp c' \end{pmatrix}</mrow>
+                </md>
+                in der <m>a'</m>, <m>b'</m> lineare Functionen von <m>\gamma</m> sind, während <m>c'</m> von <m>\gamma</m> unabhängig ist. Ferner ist die Determinante
+                <md>
+                    <!-- The comma after the 0 of the middle row looks like a semicolon on the page (a speck); read as a comma. -->
+                    <mrow>\begin{vmatrix} 0, \amp c', \amp b' \\ c', \amp 0, \amp a' \\ b', \amp a', \amp c \end{vmatrix} = 2a'b'c' - cc'c'</mrow>
+                </md>
+                constant. Die adjungirte Form zu dieser ist
+                <md>
+                    <mrow>-(a'\, d\alpha + b'\, d\beta - c'\, d\gamma)^2 + 2(2a'b' - cc')\, d\alpha\, d\beta,</mrow>
+                </md>
+                in der <m>2a'b' - cc'</m> von <m>\gamma</m> unabhängig ist.
+            </p>
+            <p>
+                Nun können wir durch Einführung einer neuen Variablen an Stelle von <m>\gamma</m>, welche eine lineare Function von <m>\gamma</m> ist, diese Form in die einfachere transformiren:
+                <md>
+                    <mrow>(a\, d\alpha + c\, d\gamma)^2 + 2m\, d\alpha\, d\beta,</mrow>
+                </md>
+                in der <m>a</m> eine lineare Function von <m>\gamma</m>, <m>c</m> und <m>m</m> von <m>\gamma</m> unabhängig sind. Es sind nun die Fälle aufzufinden, in welchen diese Form in eine andere mit constanten Coefficienten, oder speciell in die Form <m>dx^2 + dy^2 + dz^2</m> transformirbar ist.
+            </p>
+            <p>
+                Zu dem Ende bilden wir die Gleichungen <m>(\iota\iota', \iota''\iota''') = 0</m> (<xref ref="ch22-eq-p2-I" text="custom">S. 402</xref>), welche in diesem Fall die Gestalt annehmen:
+                <md>
+                    <mrow xml:id="ch22-anm2-eq-11b">m \frac{\partial^2 c}{\partial \beta^2} - \frac{\partial c}{\partial \beta} \frac{\partial m}{\partial \beta} = 0, \tag{1,1}</mrow>
+                </md>
+                <md>
+                    <mrow xml:id="ch22-anm2-eq-22">mc \left(\frac{\partial^2 c}{\partial \alpha^2} - \frac{\partial^2 a}{\partial \alpha\, \partial \gamma}\right) + \left(\frac{\partial a}{\partial \gamma} - \frac{\partial c}{\partial \alpha}\right) \left(c \frac{\partial m}{\partial \alpha} + m \frac{\partial a}{\partial \gamma}\right) = 0, \tag{2,2}</mrow>
+                </md>
+                <md>
+                    <mrow xml:id="ch22-anm2-eq-33">2mc \left(\frac{\partial^2 a^2}{\partial \beta^2} - 2 \frac{\partial^2 m}{\partial \alpha\, \partial \beta}\right) + 4c \frac{\partial m}{\partial \beta} \left(\frac{\partial m}{\partial \alpha} - a \frac{\partial a}{\partial \beta}\right) - \frac{m}{c} \left(\frac{\partial ac}{\partial \beta}\right)^2 = 0, \tag{3,3}</mrow>
+                </md>
+                <md>
+                    <mrow>2mc \left(\frac{\partial^2 a^2}{\partial \beta\, \partial \gamma} - \frac{\partial^2 ac}{\partial \alpha\, \partial \beta}\right) + 4m \frac{\partial c}{\partial \beta} \left(a \frac{\partial c}{\partial \alpha} - a \frac{\partial a}{\partial \gamma} + c \frac{\partial a}{\partial \alpha}\right)</mrow>
+                    <mrow xml:id="ch22-anm2-eq-23">+ 2c \left(c \frac{\partial a}{\partial \beta} - a \frac{\partial c}{\partial \beta}\right) \left(\frac{\partial m}{\partial \alpha} - a \frac{\partial a}{\partial \beta}\right) - 2m \frac{\partial c}{\partial \alpha} \frac{\partial ac}{\partial \beta} \tag{2,3}</mrow>
+                    <mrow>+ a \frac{\partial ac}{\partial \beta} \left(c \frac{\partial a}{\partial \beta} - a \frac{\partial c}{\partial \beta}\right) = 0,</mrow>
+                </md>
+                <!-- page 421 (PDF 437) -->
+                <md>
+                    <mrow xml:id="ch22-anm2-eq-31">2mc \frac{\partial^2 ac}{\partial \beta^2} - 2c \frac{\partial ac}{\partial \beta} \frac{\partial m}{\partial \beta} - 2m \frac{\partial c}{\partial \beta} \frac{\partial ac}{\partial \beta} = 0, \tag{3,1}</mrow>
+                </md>
+                <md>
+                    <mrow xml:id="ch22-anm2-eq-12b">2m \left(2c \frac{\partial^2 c}{\partial \alpha\, \partial \beta} - \frac{\partial^2 ac}{\partial \beta\, \partial \gamma}\right) + \left(c \frac{\partial a}{\partial \beta} - a \frac{\partial c}{\partial \beta}\right)^2 = 0. \tag{1,2}</mrow>
+                </md>
+            </p>
+            <p>
+                Aus <xref ref="ch22-anm2-eq-12b" text="custom">(1,2)</xref> folgt, dass <m>c \frac{\partial a}{\partial \beta} - a \frac{\partial c}{\partial \beta}</m>, also auch <m>\frac{\partial \frac{a}{c}}{\partial \beta}</m> von <m>\gamma</m> unabhängig ist; setzt man daher <m>a = a_1 + \gamma a_2</m>, so folgt, dass <m>a_2</m> von der Form ist <m>c f(\alpha)</m>, und <m>f(\alpha)</m> von <m>\beta</m> unabhängig.
+            </p>
+            <p>
+                Wir haben daher
+                <md>
+                    <mrow>(a\, d\alpha + c\, d\gamma)^2 + 2m\, d\alpha\, d\beta = \left(a_1\, d\alpha + c\left(f(\alpha)\, d\alpha + d\gamma\right)\right)^2 + 2m\, d\alpha\, d\beta;</mrow>
+                </md>
+                führt man also statt <m>\gamma</m> eine neue Variable <m>\gamma + \int f(\alpha)\, d\alpha</m> ein, so geht die quadratische Form in eine andere von derselben Gestalt über, in der nun<fn xml:id="ch22-corrected-2">The original prints <q>nur</q>, an apparent typo for <q>nun</q>.</fn> <m>a</m> von <m>\gamma</m> unabhängig ist. Bei dieser Annahme erhält die Gleichung <xref ref="ch22-anm2-eq-22" text="custom">(2,2)</xref> die Form
+                <md>
+                    <mrow>m \frac{\partial^2 c}{\partial \alpha^2} - \frac{\partial c}{\partial \alpha} \frac{\partial m}{\partial \alpha} = 0,</mrow>
+                </md>
+                woraus in Verbindung mit <xref ref="ch22-anm2-eq-11b" text="custom">(1,1)</xref> hervorgeht:
+                <md>
+                    <mrow>\frac{\partial \log \frac{\partial c}{\partial \alpha}}{\partial \alpha} = \frac{\partial \log m}{\partial \alpha}, \quad \frac{\partial \log \frac{\partial c}{\partial \beta}}{\partial \beta} = \frac{\partial \log m}{\partial \beta},</mrow>
+                </md>
+                und daraus
+                <md>
+                    <mrow>\frac{\partial c}{\partial \alpha} = m \varphi(\beta), \quad \frac{\partial c}{\partial \beta} = m \psi(\alpha).</mrow>
+                </md>
+            </p>
+            <p>
+                Es sind nun drei Fälle zu unterscheiden.
+            </p>
+            <p>
+                1) wenn <m>\varphi(\beta) = \psi(\alpha) = 0</m> ist, so ist <m>c = \text{const.}</m> und aus <xref ref="ch22-anm2-eq-12b" text="custom">(1,2)</xref> folgt <m>\frac{\partial a}{\partial \beta} = 0</m>. Führt man also an Stelle von <m>\gamma</m> eine neue Variable <m>c\gamma + \int a\, d\alpha</m> ein, so erreicht man, dass in der quadratischen Form <m>a = 0</m>, <m>c = 1</m> wird, und aus <xref ref="ch22-anm2-eq-33" text="custom">(3,3)</xref> folgt dann
+                <md>
+                    <mrow>\frac{\partial^2 \log m}{\partial \alpha\, \partial \beta} = 0, \qquad 2m = \chi(\alpha) \vartheta(\beta).</mrow>
+                </md>
+                Führt man daher an Stelle von <m>\alpha</m>, <m>\beta</m> die Variablen <m>\int \chi(\alpha)\, d\alpha</m>, <m>\int \vartheta(\beta)\, d\beta</m> ein, so erhält man die quadratische Form
+                <md>
+                    <mrow>d\gamma^2 + d\alpha\, d\beta,</mrow>
+                </md>
+                welche durch die Substitution <m>\alpha = x + iy</m>, <m>\beta = x - iy</m>, <m>\gamma = z</m> übergeht in
+                <md>
+                    <mrow>dx^2 + dy^2 + dz^2.</mrow>
+                </md>
+                Die isothermen Curven <m>\alpha = \text{const.}</m>, <m>\beta = \text{const.}</m> sind also in diesem Fall parallele gerade Linien.
+            </p>
+            <p>
+                2) Wenn <m>\varphi(\beta) = 0</m>, <m>\psi(\alpha)</m> nicht <m>= 0</m> ist, so ist <m>c</m> von <m>\alpha</m> unabhängig, und aus <xref ref="ch22-anm2-eq-12b" text="custom">(1,2)</xref> folgt, dass <m>\frac{a}{c}</m> von <m>\beta</m> unabhängig ist. Auf ähnliche Weise, wie oben erreicht man nun, dass <m>a</m> verschwindet, und ferner ergiebt sich
+                <md>
+                    <mrow>\frac{1}{\psi(\alpha)} \frac{\partial c}{\partial \beta} = m,</mrow>
+                </md>
+                wodurch die Gleichungen <xref ref="ch22-anm2-eq-11b" text="custom">(1,1)</xref> <m>\ldots</m> <xref ref="ch22-anm2-eq-12b" text="custom">(1,2)</xref> sämmtlich befriedigt sind. Führt man
+                <!-- page 422 (PDF 438) -->
+                <m>\int \frac{2\, d\alpha}{\psi(\alpha)}</m>, <m>c</m> als neue Variable an Stelle von <m>\alpha</m>, <m>\beta</m> ein, so erhält man die quadratische Form <m>\beta^2\, d\gamma^2 + d\alpha\, d\beta</m>, welche in <m>dx^2 + dy^2 + dz^2</m> übergeht durch die Substitution
+                <md>
+                    <mrow>x + iy = \beta, \quad x - iy = \alpha - \beta\gamma^2, \quad z = \beta\gamma.</mrow>
+                </md>
+                Hieraus kann man aber mittelst der Gleichungen <m>\alpha = \text{const.}</m>, <m>\beta = \text{const.}</m> keine reellen Curven erhalten. Der Fall <m>\psi(\alpha) = 0</m>, <m>\varphi(\beta)</m> nicht <m>= 0</m> ist von diesem nicht wesentlich verschieden.
+            </p>
+            <p>
+                3) Wenn weder <m>\psi(\alpha)</m> noch <m>\varphi(\beta)</m> verschwindet, so führe man für <m>\alpha</m>, <m>\beta</m> die neuen Variablen <m>\int \frac{d\alpha}{\psi(\alpha)}</m>, <m>\int \frac{d\beta}{\varphi(\beta)}</m> ein, wodurch man erreicht, dass
+                <md>
+                    <mrow>\frac{\partial c}{\partial \alpha} = m, \quad \frac{\partial c}{\partial \beta} = m, \quad \frac{\partial c}{\partial \alpha} - \frac{\partial c}{\partial \beta} = 0,</mrow>
+                </md>
+                also <m>c = f(\alpha + \beta)</m>, <m>m = f'(\alpha + \beta)</m> wird.
+            </p>
+            <p>
+                <!-- No display is labelled (1, 3); the equation labelled (3,1) on PDF 437 is the same condition, since (ιι', ι''ι''') is symmetric in its pairs, and the reference is linked to it. -->
+                Nun folgt aus <xref ref="ch22-anm2-eq-31" text="custom">(1, 3)</xref>
+                <md>
+                    <mrow>\frac{\partial \log \frac{\partial ac}{\partial \beta}}{\partial \beta} = \frac{\partial \log cm}{\partial \beta},</mrow>
+                </md>
+                und daraus durch Integration
+                <md>
+                    <mrow>ac = f^2 \varphi(\alpha) + \psi(\alpha);</mrow>
+                </md>
+                durch Einführung der Variabeln <m>\gamma + \int \varphi(\alpha)\, d\alpha</m> statt <m>\gamma</m> erreicht man, dass <m>\varphi(\alpha) = 0</m> und mithin <m>ac = \psi(\alpha)</m> wird. Dann folgt aus <xref ref="ch22-anm2-eq-12b" text="custom">(1, 2)</xref>:
+                <md>
+                    <mrow>\frac{f^3 f''}{f'} = -\psi(\alpha)^2.</mrow>
+                </md>
+            </p>
+            <p>
+                Da nun die eine Seite dieser Gleichung nur von <m>\alpha</m>, die andere nur von <m>\alpha + \beta</m> abhängt, so muss jede derselben einer Constanten <m>k^2</m> gleich sein, woraus sich für die Function <m>f</m> die Differentialgleichung zweiter Ordnung ergiebt:
+                <md>
+                    <mrow>f'' - \frac{k^2 f'}{f^3} = 0,</mrow>
+                </md>
+                wonach die Gleichungen <xref ref="ch22-anm2-eq-11b" text="custom">(1,1)</xref> <m>\ldots</m> <xref ref="ch22-anm2-eq-12b" text="custom">(1,2)</xref> alle befriedigt sind. Die einmalige Integration dieser Gleichung ergiebt, wenn <m>k_1</m> eine neue Constante bedeutet:
+                <md>
+                    <mrow>2f' = k_1^2 - \frac{k^2}{f^2}.</mrow>
+                </md>
+            </p>
+            <p>
+                Setzen wir nun <m>\alpha = x + iy</m>, <m>\beta = x - iy</m>, und führen für <m>\gamma</m> eine neue Variable <m>\gamma - ik \int \frac{dx}{f^2}</m> ein, so erhalten wir
+                <md>
+                    <mrow>(c\, d\gamma + a\, d\alpha)^2 + 2m\, d\alpha\, d\beta = \left(f\, d\gamma + \frac{k}{f}\, dy\right)^2 + 2f' (dx^2 + dy^2)</mrow>
+                    <mrow>= f^2\, d\gamma^2 + 2k\, d\gamma\, dy + 2f'\, dx^2 + k_1^2\, dy^2.</mrow>
+                </md>
+                Setzen wir ferner
+                <md>
+                    <mrow>2f'\, dx^2 = \frac{df^2}{2f'} = \frac{f^2\, df^2}{k_1^2 f^2 - k^2} = d\xi^2,</mrow>
+                </md>
+                woraus folgt
+                <md>
+                    <mrow>\xi = \frac{1}{k_1^2} \sqrt{k_1^2 f^2 - k^2}, \qquad f^2 = k_1^2 \xi^2 + \frac{k^2}{k_1^2},</mrow>
+                </md>
+                <!-- page 423 (PDF 439) -->
+                so geht unsere quadratische Form über in
+                <md>
+                    <mrow>\left(\frac{k}{k_1}\, d\gamma + k_1\, dy\right)^2 + k_1^2 \xi^2\, d\gamma^2 + d\xi^2.</mrow>
+                </md>
+                Beziehen wir dieselbe auf Polarcoordinaten, indem wir setzen:
+                <md>
+                    <mrow>\xi = r, \quad k_1 \gamma = \varphi, \quad k_1 y + \frac{k}{k_1} \gamma = z,</mrow>
+                </md>
+                so nimmt sie die Form an:
+                <md>
+                    <mrow>dr^2 + r^2\, d\varphi^2 + dz^2.</mrow>
+                </md>
+            </p>
+            <p>
+                Die Curven <m>\alpha = \text{const.}</m>, <m>\beta = \text{const.}</m> werden daher
+                <md>
+                    <mrow>r = \text{const.}, \quad z - \frac{k}{k_1^2} \varphi = \text{const.},</mrow>
+                </md>
+                worin <m>k</m> auch <m>= 0</m> sein kann, also Schraubenlinien oder Kreise.
+            </p>
+            <p>
+                In dem Specialfall <m>k_1 = 0</m> erhalten wir <m>\xi = \frac{if^2}{2k}</m> und die quadratische Form wird
+                <md>
+                    <mrow>-2ki\, \xi\, d\gamma^2 + 2k\, d\gamma\, dy + d\xi^2,</mrow>
+                </md>
+                oder indem wir an Stelle von <m>\xi</m>, <m>\frac{2ky}{\sqrt{-2ki}}</m>, <m>\sqrt{-2ki}\, \gamma</m> wieder <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> schreiben:
+                <md>
+                    <mrow>\alpha\, d\gamma^2 + d\beta\, d\gamma + d\alpha^2,</mrow>
+                </md>
+                welche in die Form <m>dx^2 + dy^2 + dz^2</m> übergeht durch die Substitution
+                <md>
+                    <mrow>x + iy = \beta + \alpha\gamma - \tfrac{1}{12} \gamma^3,</mrow>
+                    <mrow>x - iy = \gamma,</mrow>
+                    <mrow>z = \alpha - \tfrac{1}{4} \gamma^2;</mrow>
+                </md>
+                aber den hieraus sich ergebenden Gleichungen
+                <md>
+                    <mrow>z + \tfrac{1}{4} (x - iy)^2 = \alpha = \text{const.},</mrow>
+                    <!-- The first minus inside the brackets is printed doubled (two short rules), a broken rule; read as one minus. -->
+                    <mrow>(x + iy) - \alpha (x - iy) + \tfrac{1}{12} (x - iy)^3 = \beta = \text{const.}</mrow>
+                </md>
+                entsprechen keine reellen Curven.
+            </p>
+            <p>
+                In den übrigen Fällen ist es mir nicht gelungen, die Rechnung vollständig durchzuführen. W.<!-- Original: the editor's initial "W." is set flush right on the last line. -->
+            </p>
+            <!-- Original: a short horizontal rule ends the entry. -->
+        </paragraphs>
+    </section>
 </chapter>

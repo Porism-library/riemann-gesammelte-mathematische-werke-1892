@@ -1,0 +1,218 @@
+entry: ch22
+decisions:
+  - pdf_page: 409
+    where: "Art. 4, 'aequatio differerentialis erit formae'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'differerentialis'
+    corrected: 'differentialis'
+    prints: '"differerentialis"'
+    means: '"differentialis"'
+    note: "the zoom shows 'differerentialis' clearly; the reviewer gave PDF 410, but the word is on PDF 409 (printed p. 393)"
+  - pdf_page: 417
+    where: "End of Pars prima, 'in formam datam Σα_{ι,ι'} dx dx_{ι'}'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    about: reading
+    source: page
+    printed: '\Sigma \alpha_{\iota,\iota''}\, dx\, dx_{\iota''}'
+    corrected: '\Sigma \alpha_{\iota,\iota''}\, dx_\iota\, dx_{\iota''}'
+    prints: 'no subscript $\iota$ on the first $dx$'
+    reason: 'The form is $\Sigma \alpha_{\iota,\iota''} dx_\iota dx_{\iota''}$, as everywhere else in the memoir and in the heading of Pars secunda.'
+    note: "The full-size photograph shows the first dx plainly without a subscript (no broken or faint sort; the second dx carries its ι'). The same form, five lines lower in the heading of Pars secunda, prints dx_ι dx_ι'. A sure printer's slip; it went back as a question only because no second reviewer checked the correction. A person confirms it."
+    card:
+      ask: "In this line the first $dx$ has no subscript. Is it a printer's slip for $dx_\\iota$, to be corrected with a note giving what was printed?"
+      place: "End of Pars prima"
+      after: "in formam datam"
+      box: [50, 178, 440, 32]
+      marks: [[193, 180, 32, 28]]
+      compare:
+        - pdf_page: 417
+          box: [290, 302, 230, 50]
+          marks: [[426, 308, 36, 26]]
+          shows: "the same form in the heading just below, with $dx_\\iota$"
+          place: "heading of Pars secunda, p. 401"
+      ours: "$\\Sigma \\alpha_{\\iota,\\iota'}\\, dx\\, dx_{\\iota'}$"
+      choices:
+        - "A slip. The text changes to $\\Sigma \\alpha_{\\iota,\\iota'}\\, dx_\\iota\\, dx_{\\iota'}$, with a note that the original has no subscript on the first $dx$."
+        - "Not to be corrected. The text stays as printed, with no note."
+      suggest: A
+      why: "The sum runs over $\\iota$ and $\\iota'$, so the first factor needs its index; the heading a few lines below prints the same form with $dx_\\iota$."
+    number: 1
+    printed_page: '401'
+    asked: https://github.com/Porism-library/riemann-gesammelte-mathematische-werke-1892/issues/31
+  - pdf_page: 418
+    where: "Pars secunda, display after 'et differentiando formulam (3)', right-hand side"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    about: reading
+    source: page
+    printed: '\frac{\partial b_{\iota,\iota}}{\partial s_{\iota''''}}'
+    corrected: '\frac{\partial b_{\iota,\iota''}}{\partial s_{\iota''''}}'
+    prints: '$b_{\iota,\iota}$'
+    means: '$b_{\iota,\iota''}$'
+    reason: 'The display is the derivative of [[ch22-eq-p2-3]], whose right-hand side is $b_{\iota,\iota''}$, and its left-hand side is symmetric in $\iota$ and $\iota''$.'
+    note: "The full-size photograph shows b_{ι,ι} clearly: two plain ι, no prime on the second. Differentiating (3) with respect to s_{ι''} forces b_{ι,ι'}, and (5) uses ∂b_{ι,ι'}/∂s_{ι''}. A sure slip, returned as a question only because no second reviewer checked it; the text stays as printed, with the reader's note, until a person confirms."
+    reading: 2
+    reader_note: 'The original prints $b_{\iota,\iota}$, perhaps a misprint for $b_{\iota,\iota''}$. The display is the derivative of [[ch22-eq-p2-3]], whose right-hand side is $b_{\iota,\iota''}$, and its left-hand side is symmetric in $\iota$ and $\iota''$.'
+    card:
+      ask: "On the right of this equation the page prints $b_{\\iota,\\iota}$. Is it a printer's slip for $b_{\\iota,\\iota'}$, to be corrected with a note giving what was printed?"
+      place: "Pars secunda, the second display labelled (4)"
+      after: "et differentiando formulam (3)"
+      box: [60, 195, 700, 65]
+      marks: [[600, 210, 28, 15]]
+      compare:
+        - pdf_page: 418
+          box: [60, 100, 330, 60]
+          marks: [[325, 118, 50, 20]]
+          shows: "equation (3), which is differentiated here, ends with $b_{\\iota,\\iota'}$"
+          place: "Pars secunda, display (3), p. 402"
+      ours: "$\\frac{\\partial b_{\\iota,\\iota}}{\\partial s_{\\iota''}}$, with a reader's note"
+      choices:
+        - "A slip. The text changes to $\\frac{\\partial b_{\\iota,\\iota'}}{\\partial s_{\\iota''}}$, with a note giving what was printed."
+        - "Not to be corrected. The text stays as printed, and the reader's note is dropped."
+      suggest: A
+      why: "Differentiating (3) gives $b_{\\iota,\\iota'}$ on the right, and the left-hand side is symmetric in $\\iota$ and $\\iota'$; display (5) uses $\\partial b_{\\iota,\\iota'}/\\partial s_{\\iota''}$."
+    number: 2
+    printed_page: '402'
+    asked: https://github.com/Porism-library/riemann-gesammelte-mathematische-werke-1892/issues/31
+  - pdf_page: 418
+    where: "Pars secunda, display after 'et differentiando formulam (3)', its label (4)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the page prints (4) twice; the transcription follows it with a comment. No single correction is forced (another number, (4'), or no label), and nothing refers to the second (4), so it is left as printed"
+  - pdf_page: 419
+    where: "Pars secunda, 'functionis (III) ipsarum ds_ι, δs^ι'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The full-size photograph shows the ι of δs raised above the line, a misplaced sort; the transcription keeps it as printed. It changes neither the mathematics nor the sense: the same sentence names the variations ds_ι, δs_ι twice, before and after, so no reader can take it for anything else. Not a question; text kept as printed, reader's note and its mark removed."
+  - pdf_page: 427
+    where: "Anm. (1), the three displays '2 Σ_ι a_{ι,ι'} d dx_ι = − Σ p_{ν,ι,ι'} dx_ι dx_{ι'}' and the dδ, δδ lines"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    about: mathematics
+    note: "Possible mathematical error: the full-size photograph shows a_{ι,ι'} on the left in all three lines, clearly. The free index on the right is ν, and ι' is summed there, so the left-hand side should be a_{ι,ν} (equal to a_{ν,ι}): from (IV) with δ'x the unit vector ν one gets 2Σ_ι a_{ι,ν} d dx_ι = −Σ p_{ν,ι,ι'} dx_ι dx_{ι'}. The same index in three consecutive lines points to the editor's own slip, not a compositor's, so the text stays as printed with the reader's note; a mathematician decides whether to correct or keep the note."
+    reading: 1
+    reader_note: 'In the three equations below, the left-hand sides print $a_{\iota,\iota''}$, although $\iota''$ is summed on the right and the free index there is $\nu$. Derived from (IV) and (V), they hold with $a_{\iota,\nu}$ on the left, which is evidently meant.'
+    card:
+      ask: "In these three equations the left-hand side has $a_{\\iota,\\iota'}$, but $\\iota'$ is summed on the right and the free index there is $\\nu$. Is $a_{\\iota,\\nu}$ meant, and if so, how should the reader learn it?"
+      place: "Weber's note (1), the three equations after 'folgenden Gleichungen'"
+      after: "aus (III), (IV), (V) folgenden Gleichungen"
+      box: [200, 315, 440, 175]
+      marks: [[289, 332, 28, 18], [289, 390, 28, 18], [289, 447, 28, 18]]
+      ours: "$2 \\sum_\\iota a_{\\iota,\\iota'}\\, d\\, dx_\\iota = -\\sum_{\\iota,\\iota'} p_{\\nu,\\iota,\\iota'}\\, dx_\\iota\\, dx_{\\iota'}$ and the two lines like it, as printed, with a reader's note that $a_{\\iota,\\nu}$ is meant"
+      choices:
+        - "$a_{\\iota,\\nu}$ is meant. Keep the text as printed with the reader's note."
+        - "$a_{\\iota,\\nu}$ is meant. Correct all three lines to $a_{\\iota,\\nu}$, with a note giving what was printed."
+        - "The equations are right as printed. Drop the reader's note."
+      suggest: A
+      why: "Only $a_{\\iota,\\nu}$ makes the indices agree with (IV); but the same index in three lines is the editor's own slip, which is kept as printed with a note."
+    number: 3
+    printed_page: '411'
+    asked: https://github.com/Porism-library/riemann-gesammelte-mathematische-werke-1892/issues/32
+  - pdf_page: 428
+    where: "Anm. (1), first numerator 'dd Σ a_{ι,ι'} δx_ι δx_ι′'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    about: reading
+    source: page
+    printed: '\delta x_\iota\, \delta x_\iota^{\prime}'
+    corrected: '\delta x_\iota\, \delta x_{\iota''}'
+    prints: '$\delta x_\iota^{\prime}$ as the last factor of the first numerator'
+    means: '$\delta x_{\iota''}$'
+    reason: 'The sum runs over $\iota, \iota''$, and the same expression in the next numerator reads $\delta x_\iota \delta x_{\iota''}$.'
+    note: "The full-size photograph shows the last factor as δx with a plain ι below and the prime set high on the x (δx'_ι), not on the ι. Every other such pair in the display, among them the same sum in the next numerator, is δx_ι δx_{ι'}. A sure slip, returned as a question only because no second reviewer checked it; the text stays as printed, with the reader's note, until a person confirms."
+    reading: 4
+    reader_note: 'The original prints $\delta x_\iota^{\prime}$ as the last factor of the first numerator, perhaps a misprint for $\delta x_{\iota''}$. The sum runs over $\iota, \iota''$, and the same expression in the next numerator reads $\delta x_\iota \delta x_{\iota''}$.'
+    card:
+      ask: "In the first numerator the last factor is printed $\\delta x'_\\iota$ (prime on the $x$, not on the subscript). Is it a printer's slip for $\\delta x_{\\iota'}$, to be corrected with a note giving what was printed?"
+      place: "Weber's note (1), top of p. 412, first fraction"
+      after: "und es ergiebt sich"
+      box: [310, 100, 240, 80]
+      marks: [[510, 112, 22, 26]]
+      compare:
+        - pdf_page: 428
+          box: [180, 175, 400, 50]
+          marks: [[322, 186, 44, 28]]
+          shows: "the same sum in the next numerator, ending $\\delta x_{\\iota'}$"
+          place: "p. 412, the next line of the same display"
+      ours: "$dd \\sum_{\\iota,\\iota'} a_{\\iota,\\iota'}\\, \\delta x_\\iota\\, \\delta x_\\iota^{\\prime}$, with a reader's note"
+      choices:
+        - "A slip. The text changes to $\\delta x_\\iota\\, \\delta x_{\\iota'}$, with a note giving what was printed."
+        - "Not to be corrected. The text stays as printed, and the reader's note is dropped."
+      suggest: A
+      why: "The sum runs over $\\iota$ and $\\iota'$ but no factor carries $\\iota'$ as printed; the same sum one line lower ends $\\delta x_{\\iota'}$."
+    number: 4
+    printed_page: '412'
+    asked: https://github.com/Porism-library/riemann-gesammelte-mathematische-werke-1892/issues/31
+  - pdf_page: 428
+    where: "Anm. (1), 'zwei feste Systeme ... c_ι^{(0)} und c_i′'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The full-size photograph shows a dotted Latin i as the subscript, a wrong-font sort for ι; the transcription keeps it as printed. It changes neither the mathematics nor the sense: the next line, (11), defines the system as c'_ι, so the reader takes the two for one. Not a question; text kept as printed, reader's note and its mark removed."
+  - pdf_page: 430
+    where: "Anm. (1), 'ein Ausdruck der Form ds = E dp² + 2F dp dq + G dq²'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    about: reading
+    source: page
+    printed: 'ds = E\, dp^2 + 2F\, dp\, dq + G\, dq^2,'
+    corrected: 'ds^2 = E\, dp^2 + 2F\, dp\, dq + G\, dq^2,'
+    prints: 'no exponent $2$ on $ds$'
+    reason: 'The text introduces it as the square of the line element, and $ds^2 = dx^2 + dy^2 + dz^2$ follows.'
+    note: "The full-size photograph shows plain 'ds' with nothing above the s; the right side is quadratic in dp, dq, the text says 'das Quadrat des Linienelementes', and ds² = dx² + dy² + dz² follows a few lines below. A sure slip; it went back as a question only because the correction step lacked what its note should give. A person confirms it."
+    card:
+      ask: "This line prints $ds$ on the left, though the words before it call it the square of the line element. Is it a printer's slip for $ds^2$, to be corrected with a note giving what was printed?"
+      place: "Weber's note (1), p. 414"
+      after: "auf dieser Fläche ein Ausdruck der Form"
+      box: [280, 512, 330, 34]
+      marks: [[296, 516, 28, 26]]
+      compare:
+        - pdf_page: 430
+          box: [330, 745, 240, 30]
+          marks: [[336, 748, 36, 22]]
+          shows: "the same line element a few lines below, printed $ds^2$"
+          place: "p. 414"
+      ours: "$ds = E\\, dp^2 + 2F\\, dp\\, dq + G\\, dq^2$"
+      choices:
+        - "A slip. The text changes to $ds^2 = E\\, dp^2 + 2F\\, dp\\, dq + G\\, dq^2$, with a note that the original has no exponent $2$ on $ds$."
+        - "Not to be corrected. The text stays as printed, with no note."
+      suggest: A
+      why: "The right side is quadratic in $dp$, $dq$, the sentence calls it the square of the line element, and $ds^2 = dx^2 + dy^2 + dz^2$ follows."
+    number: 5
+    printed_page: '414'
+    asked: https://github.com/Porism-library/riemann-gesammelte-mathematische-werke-1892/issues/31
+  - pdf_page: 437
+    where: "Anm. (2), 'in der nur a von γ unabhängig ist'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 8
+    source: page
+    printed: 'in der nur'
+    corrected: 'in der nun'
+    prints: '"nur"'
+    means: '"nun"'
+    note: "zoom shows 'nur' clearly. Before the substitution c and m are already independent of γ and a = a_1 + γ a_2 is linear in it; the substitution removes a_2, so a is now ('nun') also independent of γ. 'nur' contradicts the preceding sentence; r for n is a one-letter slip"
+  - pdf_page: 438
+    where: "Anm. (2), case 3), 'Nun folgt aus (1, 3)'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the page prints (1, 3); the equation labelled (3,1) is the same condition (ιι', ι''ι''') with the pairs exchanged, so the editor's reference is understandable, not a sure slip. The printed words stay, linked to (3,1), with the existing comment"
+summary: "All eleven findings concern slips of the original, which the transcription kept faithfully. Eight are marked for correction (CORRECTED 1-8, the old 'as printed' comments removed), one (a_{ι,ι'} for a_{ι,ν} in three lines on PDF 427) is a question with a reader note (READING 1), and the doubled label (4) on PDF 418 and the reference '(1, 3)' on PDF 438 are left as printed."
