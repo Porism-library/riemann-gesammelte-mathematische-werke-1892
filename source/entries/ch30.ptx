@@ -127,16 +127,14 @@
         <md>
             <mrow>A = \int\int \cdots \int dx_1\, dx_2 \ldots dx_p,</mrow>
         </md>
-        dessen Begrenzung gegeben ist durch die Ungleichung
+        dessen Begrenzung gegeben ist durch die Ungleichung<fn xml:id="ch30-corrected-1">The original prints <m>\iota</m> as the index of the second sum, an apparent misprint for <m>\iota'</m>. The summand <m>a_{\iota,\iota'} x_\iota x_{\iota'}</m> needs a sum over <m>\iota'</m>, as in the same form on the preceding page and further down this page.</fn>
         <md>
-            <mrow>-\sum\limits_{1}^{p}{}^{\iota} \sum\limits_{1}^{p}{}^{\iota} a_{\iota,\iota'}\, x_\iota\, x_{\iota'} \lt 1.</mrow>
+            <mrow>-\sum\limits_{1}^{p}{}^{\iota} \sum\limits_{1}^{p}{}^{\iota'} a_{\iota,\iota'}\, x_\iota\, x_{\iota'} \lt 1.</mrow>
         </md>
-        <!-- As printed: the second sum's index is ι, not ι' as in the term after it and on page 484; read at 600 dpi. -->
-        Das Integral wird immer, und nur dann einen endlichen Werth haben, wenn die homogene Function zweiten Grades
+        Das Integral wird immer, und nur dann einen endlichen Werth haben, wenn die homogene Function zweiten Grades<fn xml:id="ch30-corrected-2">The original prints <m>\iota</m> as the index of the second sum, an apparent misprint for <m>\iota'</m>. The summand <m>a_{\iota,\iota'} x_\iota x_{\iota'}</m> needs a sum over <m>\iota'</m>, as in the same form on the preceding page and further down this page.</fn>
         <md>
-            <mrow>-\sum\limits_{1}^{p}{}^{\iota} \sum\limits_{1}^{p}{}^{\iota} a_{\iota,\iota'}\, x_\iota\, x_{\iota'}</mrow>
+            <mrow>-\sum\limits_{1}^{p}{}^{\iota} \sum\limits_{1}^{p}{}^{\iota'} a_{\iota,\iota'}\, x_\iota\, x_{\iota'}</mrow>
         </md>
-        <!-- As printed: here too the second sum's index is ι, not ι'; read at 600 dpi. -->
         in eine Summe von <m>p</m> positiven Quadraten zerlegt werden kann. Denn ist
         <md>
             <mrow>-\sum \sum a_{\iota,\iota'}\, x_\iota\, x_{\iota'} = t_1^2 + t_2^2 + \cdots + t_p^2,</mrow>
