@@ -1,0 +1,10 @@
+entry: ch2
+decisions:
+  - pdf_page: 69
+    where: "Ohm's condition 1), last line: 'Einer Function des Orts, der Spannung, sind.'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page sets 'der Spannung' in plain type, not spaced. It is an appositive giving the name Ohm used, inside a report of his conditions, not a term this entry defines. The text matches the page word for word, so no <term> is needed."
+summary: "The single finding (a doubtful <term> on 'der Spannung', PDF 69) is rejected: the page does not set the word off, and the passage reports Ohm's name for the function rather than defining a term. The transcription is unchanged."
