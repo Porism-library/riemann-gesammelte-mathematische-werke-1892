@@ -150,7 +150,6 @@
             <md>
                 <mrow>[(ad) - (ab) - (ac)][(bd) - (ba) - (bc)][(cd) - (ca) - (cb)] - 4(ab)(ac)(bc)</mrow>
                 <mrow>+ (bc)[(ad) - (ab) - (ac)]^2 + (ca)[(bd) - (ba) - (bc)]^2</mrow>
-                <!-- As printed: the last bracket has no exponent 2, unlike the two before it; [(cd) - (ca) - (cb)]^2 seems meant. -->
                 <mrow>+ (ab)[(cd) - (ca) - (cb)] = 0,</mrow>
             </md>
             was mit Gleichung <xref ref="nachtraege-4-a-eq-4"/> übereinstimmt.
@@ -375,7 +374,6 @@
             Die Werte der Funktion <m>s = \sqrt{(z - \alpha)(z - \beta)(z - \gamma)(z - \delta)(z - x)}</m>
             seien auf der doppelt überdeckten <m>z</m>-Ebene derart ausgebreitet, daß die
             beiden Blätter längs der Verzweigungsschnitte <m>\alpha\beta</m>, <m>\gamma\delta</m>, <m>x\infty</m>, zusammenhängen
-            <!-- As printed: no full stop after "zusammenhängen" before "Ist dann". -->
             Ist dann <m>w</m> ein zur Fläche gehöriges Integral erster Gattung,
             so sind
             <!-- page 101 (PDF 683) -->
@@ -632,7 +630,7 @@
             bestehe, deren jedes durch zwei Paare kongruenter Kurven begrenzt
             ist, und <m>2p - 2</m> einfache Verzweigungspunkte habe. Dies Verfahren
             ist aber nicht in allen Fällen das bequemste und zweckmäßigste, so
-            z. B., wie ich schon sagte, nicht für die Integrale, die ich durch <m>u</m><fn>Die transcendent normierten Integrale erster Gattung.</fn>
+            z. B., wie ich schon sagte, nicht für die Integrale, die ich durch <m>u</m><!-- Original: footnote *) --><fn>Die transcendent normierten Integrale erster Gattung.</fn>
             bezeichne, und auch nicht in Ihrem Falle. In diesen beiden Fällen
             kann man eine einblättrige Fläche <m>(S)</m> erhalten.
         </p>
@@ -648,7 +646,7 @@
             Blatt bilden. Außerdem hat sowohl die Fläche <m>(S)</m>, als die ihr
             kongruente ein anderes Blatt, welches für die eine rot, für die andere
             schwarz gezeichnet ist. Die Kreuzungslinien zweier Flächen haben die
-            Farben beider.<fn>In der Figur sind hier die blauen Linien durch Strichelung, die roten
+            Farben beider.<!-- Original: footnote **) --><fn>In der Figur sind hier die blauen Linien durch Strichelung, die roten
             durch Strichpunktierung gegeben.</fn>
         </p>
         <p>
@@ -745,7 +743,7 @@
             für die Deutung der Schlußformeln reicht der Text nicht aus, jedoch
             lassen sie etwa die Richtung erkennen, nach welcher Riemann vorzudringen
             suchte. Der Ansatz Riemanns gibt übrigens auch einen
-            von den Thetafunktionen unabhängigen Existenzbeweis für die Wurzelfunktionen<fn>Vgl. Anm. (18)<!-- XREF: nachtraege-1, Anm. (18) --> zu der in diesen <q>Nachträgen</q> unter <xref ref="nachtraege-1" text="custom">I</xref> publizierten Vorlesung.</fn>.
+            von den Thetafunktionen unabhängigen Existenzbeweis für die Wurzelfunktionen<!-- Original: footnote *) --><fn>Vgl. Anm. (18)<!-- XREF: nachtraege-1, Anm. (18) --> zu der in diesen <q>Nachträgen</q> unter <xref ref="nachtraege-1" text="custom">I</xref> publizierten Vorlesung.</fn>.
         </p>
         <p>
             Man denke sich eine Verzweigungsfläche vom Geschlechte <m>p</m> in
@@ -810,13 +808,11 @@
         <p>
             Man erhält die Perioden der <m>v_\nu^{(\varkappa)}</m> an den Schnitten <m>a_\mu^{(\alpha)}</m> gleich Null,
             wenn <m>\nu</m> von <m>\mu</m> verschieden ist und gleich <m>\pi i \varepsilon^{\alpha\varkappa}</m>, wenn <m>\mu = \nu</m> ist. Setzt
-            man ferner
+            man ferner<fn xml:id="nachtraege-4-corrected-1">The original prints <m>b_{\nu,\nu'}^{(\alpha)}</m>, an apparent misprint for <m>b_{\nu,\nu'}^{(\varkappa)}</m>. The left side is summed over <m>\alpha</m> and depends on <m>\varkappa</m> only, and the next line uses the quantity as <m>b_{\nu,\nu'}^{(\varkappa)}</m>.</fn>
             <md>
-                <!-- As printed: the right side carries the superscript (α), the index of summation;
-                     (ϰ) seems meant, as in b_{ν,ν'}^{(ϰ)} in the next line. -->
-                <mrow>\sum_{\alpha=1}^{\lambda} c_{\nu',\nu}^{(\alpha)} \varepsilon^{\alpha\varkappa} = b_{\nu,\nu'}^{(\alpha)},</mrow>
+                <mrow>\sum_{\alpha=1}^{\lambda} c_{\nu',\nu}^{(\alpha)} \varepsilon^{\alpha\varkappa} = b_{\nu,\nu'}^{(\varkappa)},</mrow>
             </md>
-            so ist die Periode von <m>v_\nu^{(\varkappa)}</m> am Schnitte <m>b_\nu^{(\beta)}</m> gegeben durch <m>\varepsilon^{\beta\varkappa} b_{\nu,\nu'}^{(\varkappa)}</m>.
+            so ist die Periode von <m>v_\nu^{(\varkappa)}</m> am Schnitte <m>b_{\nu'}^{(\beta)}</m> gegeben durch <m>\varepsilon^{\beta\varkappa} b_{\nu,\nu'}^{(\varkappa)}</m>.
         </p>
         <p>
             Nun folgen verschiedene Ansätze und Rechnungen, welche zeigen,
@@ -842,9 +838,8 @@
             Hier bildet er <m>\vartheta(v_1 - e_1, v_2 - e_2, \cdots, v_{p-1} - e_{p-1})</m> und sodann die
             Integrale <m>\int d\log\vartheta</m>, <m>\int \log\vartheta\,du_\nu</m>, <m>\int \log\vartheta\,dv_\nu</m> und erhält so, wenn die
             Werte von <m>v_\nu</m> an den <m>2p - 2</m> Stellen, für welche <m>\vartheta = 0</m> ist, mit
-            <!-- As printed: "ν > 1" in the range of ν below, where "ν = 1" seems meant (compare
-                 "ν = 1, ..., p" after α_ν^(μ)). The letter after the opening bracket is read as μ. -->
-            <m>\beta_\nu^{(\mu)}</m> (<m>\mu = 1, \cdots, 2p - 2</m>, <m>\nu \gt 1, \cdots, p - 1</m>), entsprechend die von <m>u_\nu</m> mit
+            <!-- The letter after the opening bracket below is read as μ. -->
+            <m>\beta_\nu^{(\mu)}</m> (<m>\mu = 1, \cdots, 2p - 2</m>, <m>\nu = 1, \cdots, p - 1</m><fn xml:id="nachtraege-4-corrected-2">The original prints <m>\nu &gt; 1</m>, an apparent misprint for <m>\nu = 1</m>. The bracket lists the range of the indices, as in <m>\mu = 1, \cdots, 2p - 2</m> before it and <m>\nu = 1, \cdots, p</m> in the next line.</fn>), entsprechend die von <m>u_\nu</m> mit
             <m>\alpha_\nu^{(\mu)}</m> (<m>\nu = 1, \cdots, p</m>) bezeichnet werden:
             <md>
                 <mrow>\sum_{\mu=1}^{2p-2} \alpha_\nu^{(\mu)} = (h_\nu' - h_\nu)\pi i + \sum_1^p a_{\nu,\mu}(g_\mu' - g_\mu) - 2a_{\nu,p} g_p,</mrow>
