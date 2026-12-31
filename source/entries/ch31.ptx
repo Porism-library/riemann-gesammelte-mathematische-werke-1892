@@ -2,7 +2,816 @@
 <!-- Original: XXXI. Zur Theorie der Abel'schen Functionen -->
 <chapter xml:id="ch31" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Zur Theorie der Abel'schen Functionen</title>
+    <!-- No byline is printed: the chapter is taken from Riemann's lectures of 1861-62 (see the footnote at the head of ch30). The printed two-dot ellipsis ", . . ," in sequences is written \ldots. A characteristic (two rows of digits in parentheses) is written \Kar{...}{...}. -->
+
+    <!-- page 487 (PDF 503) -->
     <p>
-        Not yet transcribed (printed pages 487-504).
+        Es sei <m>(e_1, e_2, \ldots, e_p)</m> ein Grössensystem, welches die Eigenschaft hat, dass
+        <md>
+            <mrow>\vartheta(e_1, e_2, \ldots, e_p) = 0</mrow>
+        </md>
+        ist. Nach Art. 23<!-- XREF: ch6, Art. 23 --> der Abhandlung über die <xref ref="ch6" text="custom">Theorie der Abel'schen Functionen</xref> (S. 134<!-- XREF: ch6, Art. 23, page 134 (PDF 150), the article cited -->) lässt sich unter dieser Voraussetzung die Congruenz befriedigen
+        <md>
+            <mrow>(e_1, e_2, \ldots, e_p) \equiv \Bigl(\sum\limits_{1}^{p-1} \alpha_1^{(\nu)}, \ldots, \sum\limits_{1}^{p-1} \alpha_p^{(\nu)}\Bigr) \equiv \Bigl(-\sum\limits_{p}^{2p-2} \alpha_1^{(\nu)}, \ldots, -\sum\limits_{p}^{2p-2} \alpha_p^{(\nu)}\Bigr)</mrow>
+        </md>
+        durch gewisse Punkte <m>\eta_1, \eta_2, \ldots, \eta_{2p-2}</m>, welche durch eine Gleichung <m>\varphi = 0</m> verknüpft sind. Sind daher <m>u_\mu</m> und <m>u_\mu'</m> die Werthe, welche die Integrale erster Gattung <m>u_\mu</m> für zwei unbestimmte Werthsysteme <m>s</m>, <m>z</m> und <m>s_1</m>, <m>z_1</m> annehmen, so verschwindet die Function
+        <md>
+            <mrow>\vartheta(u_1 - u_1' - e_1, \ldots, u_p - u_p' - e_p)</mrow>
+        </md>
+        als Function von <m>s, z</m> betrachtet für <m>(s, z) = (s_1, z_1)</m> und in den <m>p - 1</m> Punkten <m>\eta_1, \eta_2, \ldots, \eta_{p-1}</m>, als Function von <m>s_1, z_1</m> betrachtet für <m>(s_1, z_1) = (s, z)</m> und in den Punkten <m>\eta_p, \ldots, \eta_{2p-2}</m>. Ist also <m>(f_1, f_2, \ldots, f_p)</m> ein Grössensystem von denselben Eigenschaften wie <m>(e_1, e_2, \ldots, e_p)</m>, so wird die Function
+        <!-- Original: (1) -->
+        <md xml:id="ch31-eq-1" number="yes">
+            \frac{\vartheta(u_1 - u_1' - e_1, \ldots)\, \vartheta(u_1 - u_1' + e_1, \ldots)}{\vartheta(u_1 - u_1' - f_1, \ldots)\, \vartheta(u_1 - u_1' + f_1, \ldots)},
+        </md>
+        die sowohl in Bezug auf <m>s, z</m> als in Bezug auf <m>s_1, z_1</m> rational ist, in je einem durch eine Gleichung <m>\varphi = 0</m> verknüpften Punktsystem unendlich gross und unendlich klein von der ersten Ordnung werden, und wird daher darstellbar sein in der Form
+        <!-- Original: (2) -->
+        <md xml:id="ch31-eq-2" number="yes">
+            \frac{\sum\limits_{1}^{p} c_\nu \varphi_\nu(s, z) \quad \sum\limits_{1}^{p} c_\nu \varphi_\nu(s_1, z_1)}{\sum\limits_{1}^{p} b_\nu \varphi_\nu(s, z) \quad \sum\limits_{1}^{p} b_\nu \varphi_\nu(s_1, z_1)},
+        </md>
+        worin die Coefficienten <m>b</m>, <m>c</m> von <m>s</m>, <m>z</m> und <m>s_1</m>, <m>z_1</m> unabhängig sind.
     </p>
+
+    <!-- page 488 (PDF 504) -->
+    <p>
+        Wenn nun die Grössensysteme <m>e</m>, <m>f</m> die Eigenschaft haben, dass
+        <!-- Original: (3), one label for the two lines -->
+        <md xml:id="ch31-eq-3" number="yes">
+            \begin{aligned}
+            (e_1, e_2, \ldots, e_p) \amp \equiv (-e_1, -e_2, \ldots, -e_p)\\
+            (f_1, f_2, \ldots, f_p) \amp \equiv (-f_1, -f_2, \ldots, -f_p)
+            \end{aligned}
+        </md>
+        ist, so fallen die Punkte, in denen die Function <xref ref="ch31-eq-1"/> oder <xref ref="ch31-eq-2"/> Null resp. unendlich wird, paarweise zusammen und wir erhalten eine Function, welche nur in <m>p - 1</m> Punkten unendlich gross und unendlich klein von der zweiten Ordnung wird. Hiernach ist die Function
+        <md>
+            <mrow>\sqrt{\frac{\sum\limits_{1}^{p} c_\nu \varphi_\nu(s, z) \quad \sum\limits_{1}^{p} c_\nu \varphi_\nu(s_1, z_1)}{\sum\limits_{1}^{p} b_\nu \varphi_\nu(s, z) \quad \sum\limits_{1}^{p} b_\nu \varphi_\nu(s_1, z_1)}}</mrow>
+        </md>
+        wie die Fläche <m>T'</m> verzweigt und nimmt beim Ueberschreiten der Querschnitte Factoren an, welche <m>= \pm 1</m> sind. Die auf diese Weise bestimmten Functionen
+        <md>
+            <mrow>\sqrt{\sum\limits_{1}^{p} c_\nu \varphi_\nu(s, z)},</mrow>
+        </md>
+        welche in <m>p - 1</m> Punkten unendlich klein in der ersten Ordnung werden, heissen <term>Abel'sche Functionen</term>. Sie entstehen aus den Functionen <m>\varphi</m> durch paarweises Zusammenfallen der 0-Punkte und Wurzelziehen. Die Anzahl dieser Functionen ist im Allgemeinen eine endliche.
+    </p>
+
+    <p>
+        Es verlangt nämlich die Congruenz <xref ref="ch31-eq-3"/>, dass die Grössensysteme <m>e</m>, <m>f</m> von der Form seien
+        <md>
+            <mrow>\Bigl(\varepsilon_1' \frac{\pi i}{2} + \tfrac{1}{2} \varepsilon_1 a_{1,1} + \cdots + \tfrac{1}{2} \varepsilon_p a_{p,1}, \ldots, \varepsilon_p' \frac{\pi i}{2} + \tfrac{1}{2} \varepsilon_1 a_{1,p} + \cdots + \tfrac{1}{2} \varepsilon_p a_{p,p}\Bigr),</mrow>
+        </md>
+        worin die <m>\varepsilon</m>, <m>\varepsilon'</m> ganze Zahlen bedeuten, welche auf ihre kleinsten Reste (modulo 2) reducirt werden können. Die Bedingung <m>\vartheta(e_1, e_2, \ldots, e_p) = 0</m> wird durch ein solches Grössensystem im Allgemeinen nur erfüllt, wenn
+        <!-- Original: (4) -->
+        <md xml:id="ch31-eq-4" number="yes">
+            \varepsilon_1 \varepsilon_1' + \varepsilon_2 \varepsilon_2' + \cdots + \varepsilon_p \varepsilon_p' \equiv 1 \quad (\text{mod. } 2)
+        </md>
+        ist. Solcher Zahlensysteme <m>\varepsilon</m>, <m>\varepsilon'</m> existiren aber <m>2^{p-1}(2^p - 1)</m>, und so gross ist daher auch im Allgemeinen die Zahl der Abel'schen Functionen. Der Zahlencomplex
+        <md>
+            <mrow>\begin{pmatrix} \varepsilon_1, \amp \varepsilon_2, \amp \ldots, \amp \varepsilon_p \\ \varepsilon_1', \amp \varepsilon_2', \amp \ldots, \amp \varepsilon_p' \end{pmatrix}</mrow>
+        </md>
+        heisst die <term>Charakteristik</term> der Function
+        <md>
+            <mrow>\sqrt{\sum\limits_{1}^{p} c_\nu \varphi_\nu(s, z)}</mrow>
+        </md>
+        und wird mit
+        <md>
+            <mrow>\Bigl(\sqrt{\sum\limits_{1}^{p} c_\nu \varphi_\nu(s, z)}\Bigr)</mrow>
+        </md>
+        <!-- page 489 (PDF 505) -->
+        bezeichnet. Man nennt die Charakteristik <term>ungerade</term>, wenn die Congruenz <xref ref="ch31-eq-4"/> erfüllt ist, sonst <term>gerade</term>. Die Anzahl der geraden Charakteristiken beträgt <m>2^{p-1}(2^p + 1)</m><!-- The 1 of 2^p + 1 carries a speck above it on the page. --> und diesen entsprechen im Allgemeinen keine Abel'schen Functionen.
+    </p>
+
+    <p>
+        Unter der <term>Summe zweier Charakteristiken</term> versteht man die Charakteristik, welche durch Addition entsprechender Elemente entsteht, wonach die Elemente immer auf 0 oder 1 reducirt werden können. Summe und Differenz zweier Charakteristiken sind daher identisch.
+    </p>
+
+    <!-- Original: a short horizontal rule separates the paragraphs -->
+
+    <p>
+        Es soll nun zunächst die Gleichung <m>F(s, z) = 0</m> durch Einführung neuer Variablen in eine symmetrische Form gebracht werden. Ist <m>p \geqq 3</m><!-- The sign is printed as > with two bars above it; written \geqq by the book's convention. -->, so existiren mindestens drei von einander linear unabhängige Functionen <m>\varphi</m>, und man kann daher die Gleichung <m>F(s, z) = 0</m> umformen durch Einführung der Variablen
+        <md>
+            <mrow>\xi = \frac{\varphi_1}{\varphi_3}, \quad \eta = \frac{\varphi_2}{\varphi_3}</mrow>
+        </md>
+        (falls zwischen diesen keine identische Gleichung besteht, was im Allgemeinen nicht der Fall ist).
+    </p>
+
+    <p>
+        Genügen die Functionen <m>\varphi_1, \varphi_2, \varphi_3</m> nicht besonderen Bedingungen, so gehören zu jedem Werth von <m>\xi</m> <m>2p - 2</m> Werthe von <m>\eta</m> und umgekehrt, da jede der beiden Functionen
+        <md>
+            <mrow>\varphi_1 - \xi \varphi_3, \quad \varphi_2 - \eta \varphi_3</mrow>
+        </md>
+        für ein constantes <m>\xi</m>, resp. <m>\eta</m> in <m>2p - 2</m> Punkten verschwindet. Die resultirende Gleichung <m>F(\xi, \eta) = 0</m> ist also in Bezug auf jede der Variablen vom Grade <m>2p - 2</m>. Da ausserdem dieser Grad erhalten bleiben muss, wenn für <m>\xi, \eta</m> irgend eine lineare Substitution gemacht wird, so kann in dieser Gleichung kein Glied in Bezug auf <m>\xi, \eta</m> zusammengenommen die <m>(2p - 2)</m>te Dimension übersteigen. Die übrigen Functionen <m>\varphi</m> werden, durch <m>\xi, \eta</m> ausgedrückt, in Functionen übergehen, in denen kein Glied die <m>(2p - 5)</m>te Dimension überschreiten kann, wie man daraus erkennt, dass <m>\int \frac{\varphi}{\frac{\partial F}{\partial \xi}}\, d\eta</m> endlich bleiben muss für unendliche Werthe von <m>\xi</m> und <m>\eta</m>.
+    </p>
+
+    <p>
+        Die Anzahl der Constanten, die in einer solchen Function <m>(2p - 5)</m>ten Grades vorkommen, ist <m>= (p - 2)(2p - 3)</m>. Bestimmt man <m>r</m> von ihnen so, dass die Functionen <m>\varphi</m> für die <m>r</m> Werthepaare <m>(\gamma, \delta)</m>, wo <m>\frac{\partial F}{\partial \xi}</m>, <m>\frac{\partial F}{\partial \eta}</m> zugleich verschwinden, ebenfalls 0 werden, so müssen <m>p</m> Constanten übrig bleiben, da es <m>p</m> linear unabhängige Integrale erster Gattung giebt. Es ist demnach
+        <!-- page 490 (PDF 506) -->
+        <md>
+            <mrow>(p - 2)(2p - 3) = p + r</mrow>
+        </md>
+        und folglich:
+        <md>
+            <mrow>r = 2(p - 1)(p - 3).</mrow>
+        </md>
+    </p>
+
+    <p>
+        Zu demselben Ergebniss gelangt man auf folgendem Wege: Die Function <m>\frac{\partial F}{\partial \xi}</m> wird in <m>(2p - 2)(2p - 3)</m> Punkten unendlich klein von der ersten Ordnung, und diese Zahl ist <m>= \mathrm{w} + 2r</m>, wenn <m>\mathrm{w}</m> die Anzahl der einfachen Verzweigungspunkte ist. Andererseits ist (<xref ref="ch6" text="custom">Theorie der Abel'schen Functionen</xref> Art. 7<!-- XREF: ch6, Art. 7 -->, S. 113<!-- XREF: ch6, Art. 7, page 113 (PDF 129), the article cited -->)
+        <md>
+            <mrow>\mathrm{w} \amp = 2(n + p - 1), \quad n = 2p - 2,</mrow>
+            <mrow>\mathrm{w} \amp = 2(3p - 3),</mrow>
+        </md>
+        mithin:
+        <md>
+            <mrow>r = (p - 1)(2p - 3) - \tfrac{1}{2} \mathrm{w} = 2(p - 1)(p - 3).</mrow>
+        </md>
+    </p>
+
+    <p>
+        Werden nun sämmtliche Functionen <m>\varphi</m> durch <m>\xi, \eta</m> ausgedrückt, so müssen die beiden Gleichungen:
+        <md>
+            <mrow>\xi = \frac{\varphi_1}{\varphi_3}, \quad \eta = \frac{\varphi_2}{\varphi_3}</mrow>
+        </md>
+        identisch werden, also:
+        <md>
+            <mrow>\varphi_1 = \xi \varphi_3, \quad \varphi_2 = \eta \varphi_3.</mrow>
+        </md>
+        Es muss mithin eine Function <m>\varphi_3</m> geben, die in Bezug auf <m>\xi, \eta</m> nur von der <m>(2p - 6)</m>ten Dimension ist. Diese Function <m>\varphi</m> wird also für <m>(2p - 2)(2p - 6) = 2r</m> der Gleichung <m>F = 0</m> genügende Werthepaare von <m>\xi, \eta</m> verschwinden und wird demnach nur in den <m>r</m> Punktpaaren <m>(\gamma, \delta)</m> gleich Null werden können.
+    </p>
+
+    <p>
+        Endlich geht durch Einführung der neuen Variablen <m>\xi = \frac{x}{z}</m>, <m>\eta = \frac{y}{z}</m> und Multiplication mit <m>z^{2p-2}</m> die Gleichung <m>F = 0</m> in eine homogene Gleichung vom Grade <m>2p - 2</m> für die drei Veränderlichen <m>x</m>, <m>y</m>, <m>z</m> über:
+        <md>
+            <mrow>\overset{2p-2}{F(x, y, z)} = 0.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: a short horizontal rule separates the paragraphs -->
+
+    <p>
+        Wie wir gesehen haben, ist unter den Functionen <m>\varphi</m> eine von der <m>(2p - 6)</m>ten Ordnung in Bezug auf <m>\xi, \eta</m>; bezeichnen wir diese mit <m>\psi</m>, so ist <m>\frac{\varphi}{\psi}</m> eine für endliche <m>\xi, \eta</m> immer endliche Function, die für unendliche <m>\xi</m> und <m>\eta</m> unendlich von der ersten Ordnung wird. Umgekehrt kann jede Function, die diese Eigenschaften hat, in der Form <m>\frac{\varphi}{\psi}</m> dargestellt werden. (<xref ref="ch6" text="custom">Theorie der Abel'schen Functionen</xref> Art. 10<!-- XREF: ch6, Art. 10 -->, S. 118<!-- XREF: ch6, Art. 10, page 118 (PDF 134), the article cited -->.)
+    </p>
+
+    <p>
+        Functionen, die für endliche Werthe von <m>\xi, \eta</m> endlich bleiben und
+        <!-- page 491 (PDF 507) -->
+        für unendliche <m>\xi, \eta</m> unendlich in der zweiten Ordnung werden, sind in der Form darstellbar
+        <md>
+            <mrow>\frac{f(\xi, \eta)}{\psi},</mrow>
+        </md>
+        wo <m>f(\xi, \eta)</m> eine ganze Function von der <m>(2p - 4)</m>ten Dimension in <m>\xi, \eta</m> ist, die für die <m>r</m> Werthepaare <m>\gamma, \delta</m> verschwinden muss. Die Function <m>f(\xi, \eta)</m> enthält
+        <md>
+            <mrow>(p - 1)(2p - 3) - r = 3p - 3</mrow>
+        </md>
+        Constanten und kann daher (<xref ref="ch6" text="custom">Abel'sche Functionen</xref> Art. 5<!-- XREF: ch6, Art. 5 -->, S. 107<!-- XREF: ch6, Art. 5, page 107 (PDF 123), the article cited -->) jede Function von diesen Eigenschaften darstellen. Die Function <m>f(\xi, \eta)</m> wird, ausser in den <m>r</m> Werthepaaren <m>\gamma, \delta</m>, in <m>4p - 4</m> Punkten unendlich klein in der ersten Ordnung.
+    </p>
+
+    <p>
+        Zu diesen Functionen gehört jede Function zweiten Grades von den <m>p - 1</m> Variablen <m>\frac{\varphi}{\psi}</m>; eine solche enthält <m>\frac{p \cdot p + 1}{2}</m> Constanten. Da aber die allgemeine Function <m>\frac{f}{\psi}</m> nur <m>3p - 3</m> Constanten enthält, so müssen zwischen den <m>p - 1</m> Variablen <m>\frac{\varphi}{\psi}</m>
+        <md>
+            <mrow>\frac{p \cdot p + 1}{2} - 3p + 3 = \frac{p - 2 \cdot p - 3}{2}</mrow>
+        </md>
+        Gleichungen zweiten Grades bestehen, oder, was dasselbe ist, zwischen den <m>p</m> Functionen <m>\varphi</m> müssen <m>\frac{p - 2 \cdot p - 3}{2}</m> <em>homogene</em> Gleichungen zweiten Grades bestehen.<!-- Original: footnote *) --><fn xml:id="ch31-fn-1">Dieser Abschnitt ist erst in der neuen Auflage hinzugekommen.</fn>
+    </p>
+
+    <!-- Original: a short horizontal rule separates the paragraphs -->
+
+    <p>
+        Für den Fall <m>p = 3</m> ist die Gleichung <m>F(\xi, \eta) = 0</m> oder <m>F(x, y, z) = 0</m> vom vierten Grad; es ist <m>r = 0</m> und die Function <m>\psi</m> reducirt sich auf eine Constante. Keine der Functionen <m>\varphi</m> kann den ersten Grad übersteigen und der allgemeine Ausdruck dieser Functionen ist
+        <md>
+            <mrow>\varphi = c\xi + c'\eta + c'',</mrow>
+        </md>
+        oder, wo es nur auf die Verhältnisse solcher Functionen ankommt,
+        <md>
+            <mrow>\varphi = cx + c'y + c''z,</mrow>
+        </md>
+        worin <m>c, c', c''</m> Constanten sind. Jede Function <m>\varphi</m> wird in vier Punkten unendlich klein von der ersten Ordnung und es giebt 28 solcher Functionen, deren Nullpunkte paarweise zusammenfallen. Die Quadratwurzeln aus diesen sind die Abel'schen Functionen und wir haben zu untersuchen, wie sich die Charakteristiken diesen 28 Functionen zuordnen.
+    </p>
+
+    <!-- page 492 (PDF 508) -->
+    <p xml:id="ch31-p-492">
+        Führen wir als Variable <m>x</m>, <m>y</m>, <m>z</m> drei solche Functionen <m>\varphi</m> ein, welche zweimal unendlich klein in der zweiten Ordnung werden, so dass <m>\sqrt{x}, \sqrt{y}, \sqrt{z}</m> Abel'sche Functionen sind, so hat die daraus hervorgehende Gleichung <m>F(x, y, z) = 0</m> die Eigenschaft, in ein vollständiges Quadrat überzugehen, wenn <m>x</m> oder <m>y</m> oder <m>z = 0</m> gesetzt werden. Es sei daher
+        <md>
+            <mrow>\text{für } x = 0 : F \amp = (y - \alpha z)^2 (y - \alpha' z)^2</mrow>
+            <mrow>\text{für } y = 0 : F \amp = (z - \beta x)^2 (z - \beta' x)^2</mrow>
+            <mrow>\text{für } z = 0 : F \amp = (x - \gamma y)^2 (x - \gamma' y)^2.</mrow>
+        </md>
+        Sind nun <m>a</m>, <m>b</m>, <m>c</m> die Coefficienten von <m>x^4</m>, <m>y^4</m>, <m>z^4</m> in <m>F(x, y, z)</m>, so ist:
+        <md>
+            <mrow>\alpha\alpha' = \pm\sqrt{\frac{c}{b}}, \quad \beta\beta' = \pm\sqrt{\frac{a}{c}}, \quad \gamma\gamma' = \pm\sqrt{\frac{b}{a}}</mrow>
+        </md>
+        und folglich:
+        <!-- Original: (5) -->
+        <md xml:id="ch31-eq-5" number="yes">
+            \alpha\alpha'\beta\beta'\gamma\gamma' = \pm 1.
+        </md>
+    </p>
+
+    <p>
+        Kennt man daher die Grössen <m>\alpha, \alpha', \beta, \beta', \gamma, \gamma'</m>, so kann man alle Glieder der Function <m>F(x, y, z)</m> bilden, welche nicht das Product <m>xyz</m> enthalten, und <m>F</m> enthält ausserdem nur noch ein Glied <m>xyzt</m>, worin <m>t</m> eine lineare homogene Function von <m>x, y, z</m> ist.
+    </p>
+
+    <p>
+        Wenn nun in der Gleichung <xref ref="ch31-eq-5"/> das obere Zeichen gilt, so kann man den ersteren Theil von <m>F</m> immer darstellen als das Quadrat einer homogenen Function zweiten Grades <m>f</m> von <m>x, y, z</m>. Denn setzen wir
+        <md>
+            <mrow>f = a_{1,1} x^2 + a_{2,2} y^2 + a_{3,3} z^2 + 2a_{2,3} yz + 2a_{3,1} zx + 2a_{1,2} xy,</mrow>
+        </md>
+        so ergeben sich zur Bestimmung der Coefficienten <m>a_{i,k}</m> die Gleichungen:
+        <md>
+            <mrow>\alpha\alpha' \amp = \frac{a_{3,3}}{a_{2,2}}, \amp \alpha + \alpha' \amp = -2\frac{a_{2,3}}{a_{2,2}},</mrow>
+            <mrow>\beta\beta' \amp = \frac{a_{1,1}}{a_{3,3}}, \amp \beta + \beta' \amp = -2\frac{a_{3,1}}{a_{3,3}},</mrow>
+            <mrow>\gamma\gamma' \amp = \frac{a_{2,2}}{a_{1,1}}, \amp \gamma + \gamma' \amp = -2\frac{a_{1,2}}{a_{1,1}},</mrow>
+        </md>
+        welche immer befriedigt werden können, wenn <m>\alpha\alpha'\beta\beta'\gamma\gamma' = 1</m> ist. Unter dieser Voraussetzung geht also <m>F = 0</m> über in
+        <!-- Original: (6) -->
+        <md xml:id="ch31-eq-6" number="yes">
+            f^2 - xyzt = 0.
+        </md>
+        Setzt man <m>t = 0</m>, so erhält man aus <m>f^2 = 0</m> wieder zwei Paare einander gleicher Wurzeln und demnach ist auch <m>\sqrt{t}</m> eine Abel'sche Function und zwar eine solche, dass <m>\sqrt{xyzt}</m> eine rationale Function von <m>x, y, z</m> ist. Sind daher <m>(a)</m> <m>(b)</m> <m>(c)</m> <m>(d)</m> die Charakteristiken von <m>\sqrt{x}, \sqrt{y}, \sqrt{z}, \sqrt{t}</m>, so muss
+        <md>
+            <mrow>(a + b + c + d) = \Kar{0\,0\,0}{0\,0\,0}</mrow>
+        </md>
+        <!-- page 493 (PDF 509) -->
+        oder
+        <md>
+            <mrow>(d) = (a + b + c)</mrow>
+        </md>
+        sein. Es muss also die Summe der Charakteristiken der drei Functionen <m>\sqrt{x}, \sqrt{y}, \sqrt{z}</m> eine ungerade Charakteristik sein.
+    </p>
+
+    <p>
+        Ist umgekehrt diese Voraussetzung erfüllt, und ist <m>\sqrt{t}</m> diejenige Abel'sche Function, die zu der Charakteristik <m>(a + b + c)</m> gehört, so ist <m>\sqrt{xyzt}</m> eine Function, die beim Ueberschreiten der Querschnitte sich stetig ändert und mithin rational durch <m>x, y, z</m> darstellbar ist, diese Function kann aber den zweiten Grad nicht übersteigen, und daher ergiebt sich auch immer unter dieser Voraussetzung eine Gleichung von der Form <xref ref="ch31-eq-6"/>. Diese Gleichung kann nicht identisch sein, wenn <m>\sqrt{x}, \sqrt{y}, \sqrt{z}, \sqrt{t}</m> verschiedene Abel'sche Functionen sind.
+    </p>
+
+    <p>
+        Da es 28 Abel'sche Functionen giebt, so kann die Gleichung <m>F = 0</m> auf mehrere Arten in die Form <xref ref="ch31-eq-6"/> gebracht werden. Wir wollen zunächst untersuchen, ob das Paar Abel'scher Functionen <m>\sqrt{z}, \sqrt{t}</m> durch ein anderes Paar <m>\sqrt{p}, \sqrt{q}</m> ersetzt werden kann.
+    </p>
+
+    <p>
+        Es möge also <m>F = 0</m> durch Einführung von <m>x</m>, <m>y</m>, <m>p</m>, <m>q</m> in die Form gebracht werden:
+        <md>
+            <mrow>\psi^2 - xypq = 0;</mrow>
+        </md>
+        dann muss, wenn ein constanter Factor passend bestimmt wird, die identische Gleichung bestehen:
+        <md>
+            <mrow>f^2 - xyzt = \psi^2 - xypq</mrow>
+        </md>
+        oder:
+        <md>
+            <mrow>(f - \psi)(f + \psi) = xy(zt - pq).</mrow>
+        </md>
+    </p>
+
+    <p>
+        Es muss demnach <m>f - \psi</m> oder <m>f + \psi</m> durch <m>xy</m> theilbar sein und kann sich, da beide vom zweiten Grade sind, nur um einen constanten Factor davon unterscheiden. Sei demnach
+        <!-- Original: (7), one label for the two lines -->
+        <md xml:id="ch31-eq-7" number="yes">
+            \begin{gathered}
+            \psi - f = \alpha xy,\\
+            \alpha(\psi + f) = -zt + pq,
+            \end{gathered}
+        </md>
+        woraus:
+        <!-- Original: (8), one label for the two lines -->
+        <md xml:id="ch31-eq-8" number="yes">
+            \begin{gathered}
+            \psi = \alpha xy + f,\\
+            2\alpha f + \alpha^2 xy + zt = pq.
+            \end{gathered}
+        </md>
+    </p>
+
+    <p>
+        Die linke Seite dieser letzteren Gleichung muss also in zwei lineare Factoren zerfallen; denken wir uns diese Function entwickelt in der Form
+        <md>
+            <mrow>a_{1,1} x^2 + a_{2,2} y^2 + a_{3,3} z^2 + 2a_{2,3} yz + 2a_{3,1} zx + 2a_{1,2} xy,</mrow>
+        </md>
+        so sind die Coefficienten <m>a_{i,k}</m> Functionen zweiten Grades von <m>\alpha</m>; da aber die Determinante
+        <md>
+            <mrow>\sum \pm a_{1,1} a_{2,2} a_{3,3}</mrow>
+        </md>
+        <!-- page 494 (PDF 510) -->
+        verschwinden muss, so erhält man eine Gleichung 6ten Grades für <m>\alpha</m>, von der leicht einzusehen ist, dass sie die Wurzeln <m>\alpha = 0</m> und <m>\alpha = \infty</m> hat, entsprechend den beiden Zerlegungen <m>zt</m> und <m>xy</m>.
+    </p>
+
+    <p>
+        Es bleibt also eine Gleichung vierten Grades übrig, deren Wurzeln vier Functionenpaare <m>p</m>, <m>q</m> liefern, welche die verlangte Eigenschaft haben.
+    </p>
+
+    <p>
+        Aus der zweiten Gleichung <xref ref="ch31-eq-8"/> folgt noch mit Hülfe von <xref ref="ch31-eq-6"/>
+        <md>
+            <mrow>pqzt = z^2 t^2 + 2\alpha fzt + \alpha^2 f^2 = (zt + \alpha f)^2,</mrow>
+        </md>
+        so dass man die gewünschte Form der Gleichung <m>F = 0</m> auch durch die Functionen <m>p</m>, <m>q</m>, <m>z</m>, <m>t</m> herstellen kann. Gehen wir demnach von zwei beliebigen Abel'schen Functionen <m>\sqrt{x}, \sqrt{y}</m> aus, so erhalten wir 6 Paare solcher Functionen:
+        <md>
+            <mrow>\sqrt{xy}, \ \sqrt{zt}, \ \sqrt{p_1 q_1}, \ \sqrt{p_2 q_2}, \ \sqrt{p_3 q_3}, \ \sqrt{p_4 q_4},</mrow>
+        </md>
+        welche die Eigenschaft haben, dass durch je zwei derselben die Gleichung <m>F = 0</m> auf die Form gebracht wird:
+        <md>
+            <mrow>f^2 - xyzt = 0.</mrow>
+        </md>
+        Diese 6 Functionen müssen beim Ueberschreiten der Querschnitte dieselben Factoren annehmen, da sonst nicht das Product von zweien derselben rational sein könnte. Solche 6 Producte von je zwei Abel'schen<!-- The page divides the word at the line end as "Abel-" / "schen"; written as the entry spells it elsewhere. --> Functionen nennen wir <term>zu einer Gruppe gehörig</term>. Da die Factorensysteme an den Querschnitten für Producte von Abel'schen Functionen durch die Summen der Charakteristiken bestimmt sind, so folgt, dass die Charakteristiken aller Paare einer Gruppe dieselbe Summe ergeben müssen, welche die <term>Gruppencharakteristik</term> heisst.
+    </p>
+
+    <p>
+        Aus den Gleichungen <xref ref="ch31-eq-8"/> und <xref ref="ch31-eq-6"/> ergiebt sich noch
+        <md>
+            <mrow>2f = \frac{pq - zt}{\alpha} - \alpha xy = 2\sqrt{xy}\,\sqrt{zt},</mrow>
+        </md>
+        woraus:
+        <md>
+            <mrow>pq = \alpha^2 xy + 2\alpha\sqrt{xy}\,\sqrt{zt} + zt</mrow>
+        </md>
+        oder:
+        <!-- Original: (9) -->
+        <md xml:id="ch31-eq-9" number="yes">
+            \sqrt{pq} = \sqrt{zt} + \alpha\sqrt{xy},
+        </md>
+        woraus man den Schluss zieht, dass jedes Product einer Gruppe linear durch zwei Producte derselben Gruppe ausgedrückt werden kann.
+    </p>
+
+    <p>
+        Ordnet man sämmtliche 28 Abel'sche Functionen zu Paaren, so erhält man <m>\frac{28 \cdot 27}{2} = 6 \cdot 63</m> Paare, welche zu 6 und 6 in 63 Gruppen zerfallen. Jede der von <m>\Kar{0\,0\,0}{0\,0\,0}</m> verschiedenen 63 Charakteristiken kann Gruppencharakteristik sein.
+    </p>
+
+    <p>
+        Um die Charakteristiken der 6 Paare einer Gruppe zu erhalten, hat man daher die betreffende Gruppencharakteristik auf 6 Arten in
+        <!-- page 495 (PDF 511) -->
+        zwei ungerade Charakteristiken zu zerlegen. Als Beispiel hierfür diene die Gruppe mit der Gruppencharakteristik <m>\Kar{0\,0\,1}{0\,0\,0}</m>:
+        <md>
+            <mrow>\Kar{0\,0\,1}{0\,0\,0} \amp = \Kar{1\,0\,1}{1\,0\,0} + \Kar{1\,0\,0}{1\,0\,0} = \Kar{0\,1\,1}{0\,1\,0} + \Kar{0\,1\,0}{0\,1\,0} = \Kar{1\,1\,1}{1\,0\,0} + \Kar{1\,1\,0}{1\,0\,0}</mrow>
+            <mrow>\amp = \Kar{1\,1\,1}{0\,1\,0} + \Kar{1\,1\,0}{0\,1\,0} = \Kar{0\,1\,1}{1\,1\,0} + \Kar{0\,1\,0}{1\,1\,0} = \Kar{1\,0\,1}{1\,1\,0} + \Kar{1\,0\,0}{1\,1\,0}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Wenn drei Paare Abel'scher Functionen bekannt sind, so erhält man die übrigen Paare derselben Gruppe durch Auflösung einer cubischen Gleichung, und man kann mit ihrer Hülfe sämmtliche übrigen Abel'schen Functionen mit ihren Charakteristiken bestimmen.
+    </p>
+
+    <p>
+        Um dies durchzuführen, nehmen wir an, es seien <m>\sqrt{x\xi}, \sqrt{y\eta}, \sqrt{z\zeta}</m> drei Paare einer Gruppe, so dass <m>\xi, \eta, \zeta</m> als lineare homogene Functionen von <m>x</m>, <m>y</m>, <m>z</m> gegeben sind.
+    </p>
+
+    <p>
+        Durch passende Bestimmung constanter Factoren kann die Gleichung <xref ref="ch31-eq-9"/> in der Form angenommen werden:
+        <!-- Original: (10) -->
+        <md xml:id="ch31-eq-10" number="yes">
+            \sqrt{x\xi} + \sqrt{y\eta} + \sqrt{z\zeta} = 0,
+        </md>
+        woraus sich ergiebt:
+        <md>
+            <mrow>z\zeta = x\xi + y\eta + 2\sqrt{x\xi y\eta}</mrow>
+        </md>
+        oder
+        <!-- Original: (11) -->
+        <md xml:id="ch31-eq-11" number="yes">
+            4x\xi y\eta = (z\zeta - x\xi - y\eta)^2,
+        </md>
+        so dass
+        <!-- Original: (12) -->
+        <md xml:id="ch31-eq-12" number="yes">
+            f = z\zeta - x\xi - y\eta
+        </md>
+        wird.
+    </p>
+
+    <p>
+        Um alle in die Gruppe <m>\sqrt{x\xi}, \sqrt{y\eta}</m> gehörigen Paare zu finden, hat man nach dem Obigen eine biquadratische Gleichung zu lösen, von der aber eine Wurzel, dem Paare <m>\sqrt{z\zeta}</m> entsprechend, bereits bekannt ist. Die Rechnung wird daher symmetrischer, wenn man zunächst die Paare der Gruppe <m>\sqrt{x\eta}</m>, in welche auch das Paar <m>\sqrt{y\xi}</m> gehört, aufsucht.
+    </p>
+
+    <p>
+        Ist <m>\sqrt{pq}</m> ein weiteres unbekanntes Paar dieser Gruppe, so hat man neben der Gleichung <xref ref="ch31-eq-11"/> eine mit ihr identische:
+        <!-- Original: (13) -->
+        <md xml:id="ch31-eq-13" number="yes">
+            4y\xi pq = \varphi^2,
+        </md>
+        wenn (nach <xref ref="ch31-eq-8" text="custom">8</xref>)
+        <md>
+            <mrow>\varphi = f + 2\lambda y\xi,</mrow>
+        </md>
+        worin <m>\lambda</m> eine noch unbekannte Constante bedeutet. Hieraus erhält man mittelst <xref ref="ch31-eq-11"/> und <xref ref="ch31-eq-12"/>
+        <md>
+            <mrow>\varphi^2 = 4\lambda y\xi\Bigl(x\xi + y\eta - z\zeta + \frac{x\eta}{\lambda} + \lambda y\xi\Bigr),</mrow>
+        </md>
+        und demnach ist (von dem Factor <m>\lambda</m> abgesehen)
+        <md>
+            <mrow>pq \amp = x\xi + y\eta - z\zeta + \frac{x\eta}{\lambda} + \lambda y\xi</mrow>
+            <mrow>\amp = \Bigl(\xi + \frac{\eta}{\lambda}\Bigr)(x + \lambda y) - z\zeta;</mrow>
+        </md>
+        <!-- page 496 (PDF 512) -->
+        für <m>x + \lambda y = 0</m> und <m>z = 0</m> muss eine der beiden Functionen <m>p</m>, <m>q</m>, etwa <m>p</m> verschwinden, woraus, wenn <m>\mu</m> einen weiteren unbekannten Coefficienten bedeutet, folgt:
+        <!-- Original: (14), one label for the two lines -->
+        <md xml:id="ch31-eq-14" number="yes">
+            \begin{aligned}
+            p \amp = x + \lambda y + \mu z,\\
+            pq \amp = p\Bigl(\xi + \frac{\eta}{\lambda}\Bigr) - \mu z\Bigl(\xi + \frac{\eta}{\lambda} + \frac{\zeta}{\mu}\Bigr),
+            \end{aligned}
+        </md>
+        und hieraus weiter, da <m>p</m> und <m>z</m> nicht identisch sind,
+        <!-- Original: (15) -->
+        <md xml:id="ch31-eq-15" number="yes">
+            \xi + \frac{\eta}{\lambda} + \frac{\zeta}{\mu} = -a^2 p,
+        </md>
+        also mit Hülfe von <xref ref="ch31-eq-13"/>:
+        <md>
+            <mrow>ax + a\lambda y + a\mu z + \frac{\xi}{a} + \frac{\eta}{\lambda a} + \frac{\zeta}{\mu a} = 0,</mrow>
+        </md>
+        oder indem man <m>\lambda a</m>, <m>\mu a</m> durch <m>b</m>, <m>c</m> ersetzt:
+        <!-- Original: (16) -->
+        <md xml:id="ch31-eq-16" number="yes">
+            ax + by + cz + \frac{\xi}{a} + \frac{\eta}{b} + \frac{\zeta}{c} = 0,
+        </md>
+        wonach man, da es auf einen constanten Factor bei <m>p</m> und <m>q</m> nicht ankommt, erhält:
+        <md>
+            <mrow>p \amp = ax + by + cz = -\Bigl(\frac{\xi}{a} + \frac{\eta}{b} + \frac{\zeta}{c}\Bigr),</mrow>
+            <mrow>q \amp = \frac{\xi}{a} + \frac{\eta}{b} + cz = -\Bigl(ax + by + \frac{\zeta}{c}\Bigr).</mrow>
+        </md>
+        Da es vier Paare <m>p</m>, <m>q</m> giebt, so müssen sich vier Systeme <m>a</m>, <m>b</m>, <m>c</m> bestimmen lassen.
+    </p>
+
+    <p>
+        Um hierzu zu gelangen berücksichtige man, dass zwischen den 6 Functionen <m>x</m>, <m>y</m>, <m>z</m>, <m>\xi</m>, <m>\eta</m>, <m>\zeta</m> drei homogene lineare Gleichungen bestehen, die wir durch <m>u_1 = 0</m>, <m>u_2 = 0</m>, <m>u_3 = 0</m> bezeichnen. Wir leiten hieraus mit den unbestimmten Coefficienten <m>l_1</m>, <m>l_2</m>, <m>l_3</m> eine lineare Combination her:
+        <md>
+            <mrow>l_1 u_1 + l_2 u_2 + l_3 u_3 = \alpha x + \beta y + \gamma z + \alpha'\xi + \beta'\eta + \gamma'\zeta = 0,</mrow>
+        </md>
+        worin <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m>, <m>\alpha'</m>, <m>\beta'</m>, <m>\gamma'</m> lineare homogene Ausdrücke in <m>l_1</m>, <m>l_2</m>, <m>l_3</m> sind. Diese Relation wird die Form <xref ref="ch31-eq-16"/> haben, wenn die Bedingungen erfüllt sind:
+        <md>
+            <mrow>\alpha\alpha' = \beta\beta' = \gamma\gamma',</mrow>
+        </md>
+        woraus man vier Werthsysteme für die Verhältnisse <m>l_1 : l_2 : l_3</m> erhält.
+    </p>
+
+    <p>
+        Man gelangt am elegantesten zum Ziel, wenn man sich die Functionen <m>\xi</m>, <m>\eta</m>, <m>\zeta</m> durch drei Gleichungen von der Form gegeben denkt:
+        <!-- Original: (17), one label for the three lines -->
+        <md xml:id="ch31-eq-17" number="yes">
+            \begin{aligned}
+            x + y + z + \xi + \eta + \zeta \amp = 0,\\
+            \alpha x + \beta y + \gamma z + \frac{\xi}{\alpha} + \frac{\eta}{\beta} + \frac{\zeta}{\gamma} \amp = 0,\\
+            \alpha' x + \beta' y + \gamma' z + \frac{\xi}{\alpha'} + \frac{\eta}{\beta'} + \frac{\zeta}{\gamma'} \amp = 0.
+            \end{aligned}
+        </md>
+        <!-- page 497 (PDF 513) -->
+        Dass die Coefficienten in den ersten dieser Gleichungen die Werthe 1 haben, kann man durch Hinzufügung constanter Factoren zu <m>x</m>, <m>y</m>, <m>z</m>, <m>\xi</m>, <m>\eta</m>, <m>\zeta</m> bewirken, wobei zugleich die Gleichung <xref ref="ch31-eq-10"/> ihre Form nicht ändert.
+    </p>
+
+    <p>
+        Aus den Gleichungen <xref ref="ch31-eq-17"/> muss als identische Folge eine vierte von der gleichen Form sich ergeben:
+        <!-- Original: (18) -->
+        <md xml:id="ch31-eq-18" number="yes">
+            \alpha'' x + \beta'' y + \gamma'' z + \frac{\xi}{\alpha''} + \frac{\eta}{\beta''} + \frac{\zeta}{\gamma''} = 0.
+        </md>
+        Um also <m>\alpha''</m>, <m>\beta''</m>, <m>\gamma''</m> zu erhalten, hat man die Coefficienten <m>\lambda</m>, <m>\lambda'</m>, <m>\lambda''</m> aus folgenden Gleichungen zu bestimmen:
+        <!-- Original: (19), one label for the three lines -->
+        <md xml:id="ch31-eq-19" number="yes">
+            \begin{aligned}
+            \lambda''\alpha'' \amp = \lambda'\alpha' + \lambda\alpha + 1, \amp \frac{\lambda''}{\alpha''} \amp = \frac{\lambda'}{\alpha'} + \frac{\lambda}{\alpha} + 1,\\
+            \lambda''\beta'' \amp = \lambda'\beta' + \lambda\beta + 1, \amp \frac{\lambda''}{\beta''} \amp = \frac{\lambda'}{\beta'} + \frac{\lambda}{\beta} + 1,\\
+            \lambda''\gamma'' \amp = \lambda'\gamma' + \lambda\gamma + 1, \amp \frac{\lambda''}{\gamma''} \amp = \frac{\lambda'}{\gamma'} + \frac{\lambda}{\gamma} + 1.
+            \end{aligned}
+        </md>
+        Durch Multiplication zweier entsprechender von diesen Gleichungen ergiebt sich
+        <!-- Original: (20), one label for the three lines -->
+        <md xml:id="ch31-eq-20" number="yes">
+            \begin{aligned}
+            \lambda''^2 \amp = \lambda'^2 + \lambda^2 + \lambda\lambda'\Bigl(\frac{\alpha}{\alpha'} + \frac{\alpha'}{\alpha}\Bigr) + \lambda\Bigl(\alpha + \frac{1}{\alpha}\Bigr) + \lambda'\Bigl(\alpha' + \frac{1}{\alpha'}\Bigr) + 1,\\
+            \lambda''^2 \amp = \lambda'^2 + \lambda^2 + \lambda\lambda'\Bigl(\frac{\beta}{\beta'} + \frac{\beta'}{\beta}\Bigr) + \lambda\Bigl(\beta + \frac{1}{\beta}\Bigr) + \lambda'\Bigl(\beta' + \frac{1}{\beta'}\Bigr) + 1,\\
+            \lambda''^2 \amp = \lambda'^2 + \lambda^2 + \lambda\lambda'\Bigl(\frac{\gamma}{\gamma'} + \frac{\gamma'}{\gamma}\Bigr) + \lambda\Bigl(\gamma + \frac{1}{\gamma}\Bigr) + \lambda'\Bigl(\gamma' + \frac{1}{\gamma'}\Bigr) + 1.
+            \end{aligned}
+        </md>
+        Eliminirt man aus je zweien derselben <m>\lambda''</m>, so ergeben sich für <m>\frac{1}{\lambda}</m>, <m>\frac{1}{\lambda'}</m> die folgenden beiden linearen Gleichungen:
+        <md>
+            <mrow>0 \amp = \frac{1}{\lambda'}\Bigl(\alpha + \frac{1}{\alpha} - \beta - \frac{1}{\beta}\Bigr) + \frac{1}{\lambda}\Bigl(\alpha' + \frac{1}{\alpha'} - \beta' - \frac{1}{\beta'}\Bigr)</mrow>
+            <mrow>\amp \qquad + \Bigl(\frac{\alpha'}{\alpha} + \frac{\alpha}{\alpha'} - \frac{\beta'}{\beta} - \frac{\beta}{\beta'}\Bigr),</mrow>
+            <mrow>0 \amp = \frac{1}{\lambda'}\Bigl(\alpha + \frac{1}{\alpha} - \gamma - \frac{1}{\gamma}\Bigr) + \frac{1}{\lambda}\Bigl(\alpha' + \frac{1}{\alpha'} - \gamma' - \frac{1}{\gamma'}\Bigr)</mrow>
+            <mrow>\amp \qquad + \Bigl(\frac{\alpha'}{\alpha} + \frac{\alpha}{\alpha'} - \frac{\gamma'}{\gamma} - \frac{\gamma}{\gamma'}\Bigr),</mrow>
+        </md>
+        woraus <m>\lambda</m>, <m>\lambda'</m> eindeutig berechnet werden können.
+    </p>
+
+    <p>
+        Aus einer der Gleichungen <xref ref="ch31-eq-20"/> erhält man <m>\lambda''</m> abgesehen vom Vorzeichen und aus <xref ref="ch31-eq-19"/> endlich <m>\alpha''</m>, <m>\beta''</m>, <m>\gamma''</m> ebenfalls bis auf das allen gemeinschaftliche Vorzeichen, welches der Natur der Sache nach unbestimmt bleibt<!-- Original: footnote *), running from PDF 513 onto PDF 514 --><fn xml:id="ch31-fn-2">Setzt man zur Abkürzung: <m>\begin{vmatrix} 1, \amp 1, \amp 1 \\ \alpha, \amp \beta, \amp \gamma \\ \alpha', \amp \beta', \amp \gamma' \end{vmatrix} = (\alpha, \beta, \gamma)</m>, <m>\begin{vmatrix} 1, \amp 1, \amp 1 \\ \frac{1}{\alpha}, \amp \beta, \amp \gamma \\ \frac{1}{\alpha'}, \amp \beta', \amp \gamma' \end{vmatrix} = \Bigl(\frac{1}{\alpha}, \beta, \gamma\Bigr)</m> etc., <!-- page 498 (PDF 514) -->so kann man <m>\alpha''</m>, <m>\beta''</m>, <m>\gamma''</m> aus den Gleichungen <m>\alpha\alpha'\alpha'' \cdot \beta\beta'\beta'' = (\alpha, \beta, \gamma)\Bigl(\alpha, \beta, \frac{1}{\gamma}\Bigr) : \Bigl(\frac{1}{\alpha}, \frac{1}{\beta}, \gamma\Bigr)\Bigl(\frac{1}{\alpha}, \frac{1}{\beta}, \frac{1}{\gamma}\Bigr)</m>, <m>\alpha\alpha'\alpha'' : \beta\beta'\beta'' = \Bigl(\alpha, \frac{1}{\beta}, \gamma\Bigr)\Bigl(\alpha, \frac{1}{\beta}, \frac{1}{\gamma}\Bigr) : \Bigl(\frac{1}{\alpha}, \beta, \gamma\Bigr)\Bigl(\frac{1}{\alpha}, \beta, \frac{1}{\gamma}\Bigr)</m> und den analogen Gleichungen bestimmen.<!-- The footnote sets its two determinants (on one line) and its two equations (one line each) as displays; PreTeXt allows no display in a footnote, so they are inline here. The dot between alpha alpha' alpha'' and beta beta' beta'' in the first equation is a low point, read as multiplication. --></fn>.
+    </p>
+
+    <!-- page 498 (PDF 514) -->
+    <p>
+        Hat man auf diese Weise <m>\alpha''</m>, <m>\beta''</m>, <m>\gamma''</m>, so erhält man in der Gruppe <m>\sqrt{x\eta}, \sqrt{y\xi}</m> die folgenden vier Paare Abel'scher Functionen:
+        <md>
+            <mrow>\amp\sqrt{x + y + z}, \amp \amp \sqrt{\xi + \eta + z}</mrow>
+            <mrow>\amp\sqrt{\alpha x + \beta y + \gamma z}, \amp \amp \sqrt{\frac{\xi}{\alpha} + \frac{\eta}{\beta} + \gamma z}</mrow>
+            <mrow>\amp\sqrt{\alpha' x + \beta' y + \gamma' z}, \amp \amp \sqrt{\frac{\xi}{\alpha'} + \frac{\eta}{\beta'} + \gamma' z}</mrow>
+            <mrow>\amp\sqrt{\alpha'' x + \beta'' y + \gamma'' z}, \amp \amp \sqrt{\frac{\xi}{\alpha''} + \frac{\eta}{\beta''} + \gamma'' z}.</mrow>
+        </md>
+        Auf die gleiche Weise ergeben sich in der Gruppe <m>\sqrt{x\zeta}, \sqrt{z\xi}</m> die Paare:
+        <md>
+            <mrow>\amp\sqrt{x + y + z}, \amp \amp \sqrt{\xi + y + \zeta}</mrow>
+            <mrow>\amp\sqrt{\alpha x + \beta y + \gamma z}, \amp \amp \sqrt{\frac{\xi}{\alpha} + \beta y + \frac{\zeta}{\gamma}}</mrow>
+            <mrow>\amp\sqrt{\alpha' x + \beta' y + \gamma' z}, \amp \amp \sqrt{\frac{\xi}{\alpha'} + \beta' y + \frac{\zeta}{\gamma'}}</mrow>
+            <mrow>\amp\sqrt{\alpha'' x + \beta'' y + \gamma'' z}, \amp \amp \sqrt{\frac{\xi}{\alpha''} + \beta'' y + \frac{\zeta}{\gamma''}}</mrow>
+        </md>
+        und in der Gruppe <m>\sqrt{y\zeta}, \sqrt{z\eta}</m> die Paare:
+        <md>
+            <mrow>\amp\sqrt{x + y + z}, \amp \amp \sqrt{x + \eta + \zeta}</mrow>
+            <mrow>\amp\sqrt{\alpha x + \beta y + \gamma z}, \amp \amp \sqrt{\alpha x + \frac{\eta}{\beta} + \frac{\zeta}{\gamma}}</mrow>
+            <mrow>\amp\sqrt{\alpha' x + \beta' y + \gamma' z}, \amp \amp \sqrt{\alpha' x + \frac{\eta}{\beta'} + \frac{\zeta}{\gamma'}}</mrow>
+            <mrow>\amp\sqrt{\alpha'' x + \beta'' y + \gamma'' z}, \amp \amp \sqrt{\alpha'' x + \frac{\eta}{\beta''} + \frac{\zeta}{\gamma''}},</mrow>
+        </md>
+        so dass ausser den gegebenen 6 Abel'schen Functionen 16 weitere bestimmt sind. Um die Charakteristiken derselben zu erhalten, hat man nur zu beachten, dass die drei hier betrachteten Gruppen vier Abel'sche Functionen gemeinschaftlich enthalten. Bildet man also die entsprechenden Gruppen der Charakteristiken, so müssen diese vier Charakteristiken gemeinschaftlich haben und diese hat man den Functionen
+        <md>
+            <mrow>\sqrt{x + y + z}, \ \sqrt{\alpha x + \beta y + \gamma z}, \ \sqrt{\alpha' x + \beta' y + \gamma' z}, \ \sqrt{\alpha'' x + \beta'' y + \gamma'' z}</mrow>
+        </md>
+        <!-- page 499 (PDF 515) -->
+        in einer beliebigen Weise zuzuordnen. Die Charakteristiken der übrigen Abel'schen<!-- A blot covers the e of "Abel'schen" on the page. --> Functionen sind dadurch vollständig bestimmt, weil sie mit diesen in den drei Gruppen in derselben Weise gepaart auftreten müssen, wie die entsprechenden Abel'schen Functionen. Diese Charakteristiken lassen sich in folgender Weise symmetrisch darstellen.
+    </p>
+
+    <p>
+        Es seien die Charakteristiken der Gruppen <m>\sqrt{y\zeta}, \sqrt{z\xi}, \sqrt{x\eta}</m> resp. mit <m>(p)</m>, <m>(q)</m>, <m>(r)</m> bezeichnet, ferner mit <m>(d)</m>, <m>(e)</m>, <m>(f)</m>, <m>(g)</m> die Charakteristiken der vier Functionen
+        <md>
+            <mrow>\sqrt{x + y + z}, \ \sqrt{\alpha x + \beta y + \gamma z}, \ \sqrt{\alpha' x + \beta' y + \gamma' z}, \ \sqrt{\alpha'' x + \beta'' y + \gamma'' z}</mrow>
+        </md>
+        und mit <m>(n + p)</m> die von <m>\sqrt{x}</m>. Hiernach erhält man folgende Ausdrücke für die Charakteristiken:
+        <!-- Original: (21), one label for the whole display -->
+        <md xml:id="ch31-eq-21" number="yes">
+            \begin{gathered}
+            (\sqrt{x}) = (n + p), \qquad (\sqrt{y}) = (n + q), \qquad (\sqrt{z}) = (n + r)\\
+            (\sqrt{\xi}) = (n + q + r), \ (\sqrt{\eta}) = (n + r + p), \ (\sqrt{\zeta}) = (n + p + q)\\
+            \begin{aligned}
+            (\sqrt{x + y + z}) \amp = (d), \amp (\sqrt{x + \eta + \zeta}) \amp = (p + d),\\
+            (\sqrt{\alpha x + \beta y + \gamma z}) \amp = (e), \amp \Bigl(\sqrt{\alpha x + \frac{\eta}{\beta} + \frac{\zeta}{\gamma}}\Bigr) \amp = (p + e)\\
+            (\sqrt{\alpha' x + \beta' y + \gamma' z}) \amp = (f), \amp \Bigl(\sqrt{\alpha' x + \frac{\eta}{\beta'} + \frac{\zeta}{\gamma'}}\Bigr) \amp = (p + f),\\
+            (\sqrt{\alpha'' x + \beta'' y + \gamma'' z}) \amp = (g), \amp \Bigl(\sqrt{\alpha'' x + \frac{\eta}{\beta''} + \frac{\zeta}{\gamma''}}\Bigr) \amp = (p + g),\\
+            (\sqrt{\xi + y + \zeta}) \amp = (q + d), \amp (\sqrt{\xi + \eta + z}) \amp = (r + d),\\
+            \Bigl(\sqrt{\frac{\xi}{\alpha} + \beta y + \frac{\zeta}{\gamma}}\Bigr) \amp = (q + e), \amp \Bigl(\sqrt{\frac{\xi}{\alpha} + \frac{\eta}{\beta} + \gamma z}\Bigr) \amp = (r + e),\\
+            \Bigl(\sqrt{\frac{\xi}{\alpha'} + \beta' y + \frac{\zeta}{\gamma'}}\Bigr) \amp = (q + f), \amp \Bigl(\sqrt{\frac{\xi}{\alpha'} + \frac{\eta}{\beta'} + \gamma' z}\Bigr) \amp = (r + f),\\
+            \Bigl(\sqrt{\frac{\xi}{\alpha''} + \beta'' y + \frac{\zeta}{\gamma''}}\Bigr) \amp = (q + g), \amp \Bigl(\sqrt{\frac{\xi}{\alpha''} + \frac{\eta}{\beta''} + \gamma'' z}\Bigr) \amp = (r + g).
+            \end{aligned}
+            \end{gathered}
+        </md>
+    </p>
+
+    <p>
+        Nehmen wir beispielsweise an:
+        <md>
+            <mrow>(\sqrt{x}) \amp = \Kar{1\,0\,1}{1\,0\,0}, \amp (\sqrt{y}) \amp = \Kar{1\,1\,1}{1\,0\,0}, \amp (\sqrt{z}) \amp = \Kar{1\,0\,1}{1\,1\,0},</mrow>
+            <mrow>(\sqrt{\xi}) \amp = \Kar{1\,0\,0}{1\,0\,0}, \amp (\sqrt{\eta}) \amp = \Kar{1\,1\,0}{1\,0\,0}, \amp (\sqrt{\zeta}) \amp = \Kar{1\,0\,0}{1\,1\,0},</mrow>
+        </md>
+        was statthaft ist, weil hiernach <m>\sqrt{x\xi}, \sqrt{y\eta}, \sqrt{z\zeta}</m> in dieselbe Gruppe <m>\Kar{0\,0\,1}{0\,0\,0}</m> gehören, so folgt:
+        <md>
+            <mrow>(p) = \Kar{0\,1\,1}{0\,1\,0}, \quad (q) = \Kar{0\,0\,1}{0\,1\,0}, \quad (r) = \Kar{0\,1\,1}{0\,0\,0}, \quad (n) = \Kar{1\,1\,0}{1\,1\,0}.</mrow>
+        </md>
+    </p>
+
+    <!-- page 500 (PDF 516) -->
+    <p>
+        Die vollständigen Gruppen <m>(p)</m>, <m>(q)</m> sind
+        <md>
+            <mrow>\Kar{0\,1\,1}{0\,1\,0} \amp = \Kar{1\,0\,0}{1\,1\,0} + \Kar{1\,1\,1}{1\,0\,0} = \Kar{1\,0\,1}{1\,1\,0} + \Kar{1\,1\,0}{1\,0\,0} = \Kar{0\,1\,0}{0\,1\,1} + \Kar{0\,0\,1}{0\,0\,1}</mrow>
+            <mrow>\amp = \Kar{1\,1\,0}{0\,1\,1} + \Kar{1\,0\,1}{0\,0\,1} = \Kar{1\,1\,1}{1\,1\,1} + \Kar{1\,0\,0}{1\,0\,1} = \Kar{0\,1\,0}{1\,1\,1} + \Kar{0\,0\,1}{1\,0\,1},</mrow>
+            <mrow>\Kar{0\,0\,1}{0\,1\,0} \amp = \Kar{1\,0\,0}{1\,1\,0} + \Kar{1\,0\,1}{1\,0\,0} = \Kar{1\,0\,1}{1\,1\,0} + \Kar{1\,0\,0}{1\,0\,0} = \Kar{0\,1\,0}{0\,1\,1} + \Kar{0\,1\,1}{0\,0\,1}</mrow>
+            <mrow>\amp = \Kar{1\,1\,0}{0\,1\,1} + \Kar{1\,1\,1}{0\,0\,1} = \Kar{1\,1\,1}{1\,1\,1} + \Kar{1\,1\,0}{1\,0\,1} = \Kar{0\,1\,0}{1\,1\,1} + \Kar{0\,1\,1}{1\,0\,1},</mrow>
+        </md>
+        woraus man erhält:
+        <md>
+            <mrow>(d) = \Kar{0\,1\,0}{0\,1\,1}, \quad (e) = \Kar{1\,1\,0}{0\,1\,1}, \quad (f) = \Kar{1\,1\,1}{1\,1\,1}, \quad (g) = \Kar{0\,1\,0}{1\,1\,1},</mrow>
+        </md>
+        und die Charakteristiken der in <xref ref="ch31-eq-21"/> zusammengestellten Functionen sind, in der gleichen Reihenfolge geschrieben:
+        <md>
+            <mrow>\Kar{1\,0\,1}{1\,0\,0}, \ \Kar{1\,1\,1}{1\,0\,0}, \ \Kar{1\,0\,1}{1\,1\,0},</mrow>
+            <mrow>\Kar{1\,0\,0}{1\,0\,0}, \ \Kar{1\,1\,0}{1\,0\,0}, \ \Kar{1\,0\,0}{1\,1\,0},</mrow>
+            <mrow>\Kar{0\,1\,0}{0\,1\,1}, \ \Kar{0\,0\,1}{0\,0\,1}, \ \Kar{0\,1\,1}{0\,0\,1}, \ \Kar{0\,0\,1}{0\,1\,1},</mrow>
+            <mrow>\Kar{1\,1\,0}{0\,1\,1}, \ \Kar{1\,0\,1}{0\,0\,1}, \ \Kar{1\,1\,1}{0\,0\,1}, \ \Kar{1\,0\,1}{0\,1\,1},</mrow>
+            <mrow>\Kar{1\,1\,1}{1\,1\,1}, \ \Kar{1\,0\,0}{1\,0\,1}, \ \Kar{1\,1\,0}{1\,0\,1}, \ \Kar{1\,0\,0}{1\,1\,1},</mrow>
+            <mrow>\Kar{0\,1\,0}{1\,1\,1}, \ \Kar{0\,0\,1}{1\,0\,1}, \ \Kar{0\,1\,1}{1\,0\,1}, \ \Kar{0\,0\,1}{1\,1\,1}.</mrow>
+        </md>
+    </p>
+
+    <p xml:id="ch31-p-500">
+        Es gilt nun von drei Abel'schen Functionen einer Gruppe, von denen keine zwei einem Paare angehören, der Satz, dass die Summe ihrer Charakteristiken immer eine gerade Charakteristik ist; denn betrachten wir z. B. die drei Functionen <m>\sqrt{x}, \sqrt{y}, \sqrt{z}</m> und drücken <m>\xi</m>, <m>\eta</m>, <m>\zeta</m> linear durch <m>x</m>, <m>y</m>, <m>z</m> aus, so kann die Gleichung <xref ref="ch31-eq-10"/> in der Form angenommen werden:
+        <md>
+            <mrow>\sqrt{x(ax + by + cz)} + \sqrt{y(a'x + b'y + c'z)} + \sqrt{z(a''x + b''y + c''z)} = 0.</mrow>
+        </md>
+        Setzen wir hierin der Reihe nach <m>x = 0</m>, <m>y = 0</m>, <m>z = 0</m>, so erhalten wir für die Producte der Wurzeln der quadratischen Gleichungen, die sich für das Verhältniss der beiden andern Variablen ergeben, die Werthe:
+        <md>
+            <mrow>-\frac{c''}{b'}, \quad -\frac{a}{c''}, \quad -\frac{b'}{a},</mrow>
+        </md>
+        deren Product <m>= -1</m> ist. Dies aber ist nach <xref ref="ch31-p-492" text="custom">S. 492, 493</xref> das Kriterium dafür, dass die Summe der Charakteristiken der Functionen <m>\sqrt{x}, \sqrt{y}, \sqrt{z}</m> eine gerade Charakteristik sei.
+    </p>
+
+    <!-- page 501 (PDF 517) -->
+    <p>
+        Gestützt auf diesen Satz kann man beweisen, dass die 16 Abel'schen<!-- The page divides the word at the line end as "Abel-" / "schen"; written as the entry spells it elsewhere. --> Functionen, die wir oben bestimmt haben, verschieden sind von den 12 in der Gruppe <m>\sqrt{x\xi}</m> vorkommenden Functionen. Denn ist <m>\sqrt{pq}</m> ein in die Gruppe <m>\sqrt{x\xi}</m> gehöriges Paar, so sind die Charakteristiken
+        <md>
+            <mrow>(\sqrt{x}) + (\sqrt{\xi}) + (\sqrt{p}), \quad (\sqrt{y}) + (\sqrt{\eta}) + (\sqrt{p}), \quad (\sqrt{z}) + (\sqrt{\zeta}) + (\sqrt{p})</mrow>
+        </md>
+        ungerade und es kann nach dem soeben bewiesenen Satze <m>\sqrt{p}</m> in keiner der drei Gruppen
+        <md>
+            <mrow>(\sqrt{x\eta}) = (\sqrt{y\xi}), \quad (\sqrt{x\zeta}) = (\sqrt{z\xi}), \quad (\sqrt{y\zeta}) = (\sqrt{z\eta})</mrow>
+        </md>
+        vorkommen.
+    </p>
+
+    <p>
+        Die 16 oben bestimmten Functionen liefern daher alle Abel'schen Functionen, die nicht in der Gruppe <m>\sqrt{x\xi}</m> enthalten sind, und wenn wir die noch fehlenden 6 Functionen dieser Gruppe aufsuchen, so sind damit sämmtliche 28 Abel'sche Functionen bestimmt.
+    </p>
+
+    <p>
+        Um diese zu erhalten setzen wir
+        <md>
+            <mrow>t = x + y + z, \quad u = \xi + \eta + z,</mrow>
+        </md>
+        und gehen aus von der Gleichung:
+        <!-- Original: (22) -->
+        <md xml:id="ch31-eq-22" number="yes">
+            \sqrt{tu} = \sqrt{x\eta} + \sqrt{y\xi},
+        </md>
+        welche sich leicht aus <xref ref="ch31-eq-10"/> und <xref ref="ch31-eq-17"/> ergiebt. Wir setzen die Functionen
+        <md>
+            <mrow>t, x, y, u, \eta, \xi</mrow>
+        </md>
+        an Stelle von
+        <md>
+            <mrow>x, y, z, \xi, \eta, \zeta</mrow>
+        </md>
+        in der vorigen Betrachtung, und erhalten zunächst zwischen diesen Variablen die Gleichung:
+        <!-- Original: (23) -->
+        <md xml:id="ch31-eq-23" number="yes">
+            t - x - y - u + \eta + \xi = 0,
+        </md>
+        neben welcher noch drei andere bestehen müssen von der Form
+        <!-- Original: (24) -->
+        <md xml:id="ch31-eq-24" number="yes">
+            at + bx + cy + a'u + b'\eta + c'\xi = 0
+        </md>
+        mit der Bedingung
+        <md>
+            <mrow>aa' = bb' = cc'.</mrow>
+        </md>
+        An Stelle der Gruppen <m>(p + q + r)</m>, <m>(p)</m>, <m>(q)</m>, <m>(r)</m> treten jetzt die folgenden:
+        <!-- Original: (25), one label for the four lines -->
+        <md xml:id="ch31-eq-25" number="yes">
+            \begin{aligned}
+            \amp (\sqrt{tu}) = (\sqrt{x\eta}) = (\sqrt{y\xi}) = (r),\\
+            \amp (\sqrt{x\xi}) = (\sqrt{y\eta}) = (\sqrt{z\zeta}) = (p + q + r),\\
+            \amp (\sqrt{t\xi}) = (\sqrt{uy}) \qquad\qquad\ \ = (n + d + q + r),\\
+            \amp (\sqrt{t\eta}) = (\sqrt{ux}) \qquad\qquad\ \ = (n + d + p + r).
+            \end{aligned}
+        </md>
+    </p>
+
+    <p>
+        In der ersten dieser Gruppen, in <m>(r)</m>, kommen folgende Paare von Charakteristiken vor:
+        <md>
+            <mrow>(r) \amp = (n + p) + (n + r + p) = (n + q) + (n + r + q)</mrow>
+            <mrow>\amp = (d) + (r + d) = (e) + (r + e) = (f) + (r + f) = (g) + (r + g),</mrow>
+        </md>
+        <!-- page 502 (PDF 518) -->
+        und aus der Gleichung <xref ref="ch31-eq-23"/> erhalten wir folgende Abel'sche Functionen:
+        <md>
+            <mrow>\sqrt{t - x - y} = \sqrt{z}, \quad \sqrt{t + \eta + \xi} = \sqrt{-\zeta},</mrow>
+            <mrow>\sqrt{-u - x + \xi} = \sqrt{\xi + y + \zeta}, \ \sqrt{-u + \eta - y} = \sqrt{x + \eta + \zeta},</mrow>
+        </md>
+        deren Charakteristiken sind:
+        <md>
+            <mrow>(n + r), \quad (n + p + q), \quad (q + d), \quad (p + d),</mrow>
+        </md>
+        die sich in folgender Weise in die drei letzten Gruppen <xref ref="ch31-eq-25"/> vertheilen:
+        <md>
+            <mrow>(p + q + r) \amp = (n + r) + (n + p + q),</mrow>
+            <mrow>(n + d + q + r) \amp = (n + r) + (q + d),</mrow>
+            <mrow>(n + d + p + r) \amp = (n + r) + (p + d).</mrow>
+        </md>
+        Die Charakteristiken der noch nicht bestimmten Abel'schen Functionen müssen nun, wie oben bewiesen, in der Gruppe <m>(p + q + r)</m> enthalten sein. Bezeichnen wir daher diese Charakteristiken mit <m>(k_1)</m>, <m>(k_1')</m>, <m>(k_1'')</m>, <m>(k_2)</m>, <m>(k_2')</m>, <m>(k_2'')</m>, so muss sich ergeben:
+        <md>
+            <mrow>(p + q + r) = (k_1 + k_2) = (k_1' + k_2') = (k_1'' + k_2'')</mrow>
+        </md>
+        und diese Charakteristiken kommen nicht in der Gruppe <m>(r)</m> vor.
+    </p>
+
+    <p>
+        Die Vergleichung der Gruppen <xref ref="ch31-eq-25"/> mit den Gruppen <m>(p + q + r)</m>, <m>(p)</m>, <m>(q)</m>, <m>(r)</m> lehrt nun aber, dass in denselben sämmtliche ungerade Charakteristiken überhaupt vorkommen müssen, und ferner, dass die drei noch übrigen Paare der Gruppen <m>(p + q + r)</m>, <m>(n + d + q + r)</m>, <m>(n + d + p + r)</m> je eine Charakteristik gemein haben müssen.
+    </p>
+
+    <p>
+        Nun kommt die Charakteristik <m>(q + e)</m> weder in der Gruppe <m>(r)</m> noch in <m>(p + q + r)</m> vor, und daraus folgt, dass man <m>(k_1)</m> so auswählen kann, dass entweder
+        <md>
+            <mrow>(k_1 + q + e) = (n + d + q + r)</mrow>
+        </md>
+        oder
+        <md>
+            <mrow>(k_1 + q + e) = (n + d + p + r).</mrow>
+        </md>
+        Aus ersterer Annahme würde folgen:
+        <md>
+            <mrow>(k_1) = (n + r + d + e).</mrow>
+        </md>
+    </p>
+
+    <p>
+        Dies aber ist nicht möglich, denn wir haben in der Gruppe <m>(p)</m> die Paare:
+        <md>
+            <mrow>(n + r), \ (n + r + p)</mrow>
+            <mrow>(d), \ (d + p)</mrow>
+            <mrow>(e), \ (e + p)</mrow>
+        </md>
+        und daher ist nach dem oben (<xref ref="ch31-p-500" text="custom">S. 500</xref>) bewiesenen Satz
+        <md>
+            <mrow>(n + r + d + e)</mrow>
+        </md>
+        gerade. Demnach ergiebt sich
+        <md>
+            <mrow>(k_1) = (n + d + e + p + q + r),</mrow>
+        </md>
+        und hieraus:
+        <md>
+            <mrow>k_2 = (n + d + e).</mrow><!-- As printed: k_2 without the parentheses that every other characteristic here has; (k_2) is meant. -->
+        </md>
+        <!-- page 503 (PDF 519) -->
+        Ebenso schliesst man:
+        <md>
+            <mrow>(k_1') = (n + d + f + p + q + r), \quad (k_2') = (n + d + f),</mrow>
+            <mrow>(k_1'') = (n + d + g + p + q + r), \quad (k_2'') = (n + d + g),</mrow>
+        </md>
+        und es enthält die Gruppe <m>(n + d + p + r)</m> die Paare:
+        <md>
+            <mrow>(k_1), (q + e); \quad (k_1'), (q + f); \quad (k_1''), (q + g),</mrow>
+        </md>
+        woraus für die Gruppe <m>(n + d + q + r)</m> die Paare folgen:
+        <md>
+            <mrow>(k_1), (p + e); \quad (k_1'), (p + f); \quad (k_1''), (p + g).</mrow>
+        </md>
+    </p>
+
+    <p>
+        Nach den Resultaten der früheren Betrachtung ergeben sich aus einer Gleichung von der Form <xref ref="ch31-eq-24"/> die vier Abel'schen Functionen:
+        <md>
+            <mrow>\sqrt{at + bx + cy} \amp = \sqrt{-(a'u + b'\eta + c'\xi)},</mrow>
+            <mrow>\sqrt{a'u + bx + cy} \amp = \sqrt{-(at + b'\eta + c'\xi)},</mrow>
+            <mrow>\sqrt{at + b'\eta + cy} \amp = \sqrt{-(a'u + bx + c'\xi)},</mrow>
+            <mrow>\sqrt{at + bx + c'\xi} \amp = \sqrt{-(a'u + b'\eta + cy)},</mrow>
+        </md>
+        deren Charakteristiken resp. sind:
+        <md>
+            <mrow>(k_1), \ (k_2), \ (p + e), \ (q + e),</mrow>
+        </md>
+        und unsere Aufgabe ist daher gelöst, wenn es gelungen ist, die Coefficienten <m>a</m>, <m>b</m>, <m>c</m>, <m>a'</m>, <m>b'</m>, <m>c'</m> zu bestimmen.
+    </p>
+
+    <p>
+        Nun ist aber die Function, deren Charakteristik <m>(p + e)</m> ist, oben bereits bestimmt; sie ist:
+        <md>
+            <mrow>\sqrt{\alpha x + \frac{\eta}{\beta} + \frac{\zeta}{\gamma}}</mrow>
+        </md>
+        und wenn wir
+        <md>
+            <mrow>v = \alpha x + \frac{\eta}{\beta} + \frac{\zeta}{\gamma} = -\Bigl(\frac{\xi}{\alpha} + \beta y + \gamma z\Bigr)</mrow>
+        </md>
+        setzen, so können wir die Coefficienten <m>a</m>, <m>b</m>, <m>c</m>, <m>a'</m>, <m>b'</m>, <m>c'</m> dadurch bestimmen, dass wir <m>v</m> in folgender zweifachen Form darstellen:
+        <md>
+            <mrow>v = at + b'\eta + cy = -a'u - bx - c'\xi.</mrow>
+        </md>
+        Dies erreichen wir auf folgende Weise: mittelst
+        <md>
+            <mrow>u = \xi + \eta + z = -x - y - \zeta</mrow>
+        </md>
+        eliminiren wir aus den beiden Ausdrücken von <m>v</m> die Variablen <m>z</m> und <m>\zeta</m>, wodurch sich ergiebt:
+        <md>
+            <mrow>v + \frac{u}{\gamma} \amp = x\Bigl(\alpha - \frac{1}{\gamma}\Bigr) + \frac{\eta}{\beta} - \frac{y}{\gamma}</mrow>
+            <mrow>v + \gamma u \amp = -\xi\Bigl(\frac{1}{\alpha} - \gamma\Bigr) + \gamma\eta - \beta y.</mrow>
+        </md>
+        Indem man hieraus <m>\eta</m> und <m>y</m> eliminirt, folgt:
+        <md>
+            <mrow>v = u\frac{\beta - \gamma}{1 - \beta\gamma} + x\frac{\beta(1 - \alpha\gamma)}{1 - \beta\gamma} - \frac{\xi}{\alpha}\,\frac{1 - \alpha\gamma}{1 - \beta\gamma},</mrow>
+        </md>
+        <!-- page 504 (PDF 520) -->
+        und auf die gleiche Weise:
+        <md>
+            <mrow>v = t\frac{1 - \alpha\gamma}{\alpha - \gamma} + \frac{\eta}{\beta}\,\frac{\beta - \gamma}{\alpha - \gamma} - y\frac{\alpha(\beta - \gamma)}{\alpha - \gamma}</mrow>
+        </md>
+        woraus sich ergiebt:
+        <md>
+            <mrow>a \amp = \frac{1 - \alpha\gamma}{\alpha - \gamma}, \amp a' \amp = -\frac{\beta - \gamma}{1 - \beta\gamma},</mrow>
+            <mrow>b \amp = -\frac{\beta(1 - \alpha\gamma)}{1 - \beta\gamma}, \amp b' \amp = \frac{1}{\beta}\,\frac{\beta - \gamma}{\alpha - \gamma},</mrow>
+            <mrow>c \amp = -\frac{\alpha(\beta - \gamma)}{\alpha - \gamma}, \amp c' \amp = \frac{1}{\alpha}\,\frac{1 - \alpha\gamma}{1 - \beta\gamma}.</mrow>
+        </md>
+        Hiernach lassen sich die beiden Abel'schen Functionen
+        <md>
+            <mrow>\sqrt{at + bx + cy}, \quad \sqrt{a'u + bx + cy}</mrow>
+        </md>
+        bilden. Ersetzt man darin <m>t</m> und <m>u</m> durch ihre Ausdrücke in <m>x</m>, <m>y</m>, <m>z</m>, <m>\xi</m>, <m>\eta</m>, <m>\zeta</m>, so ergeben sich nach Unterdrückung constanter Factoren für die Function, die zur Charakteristik <m>(k_1)</m> gehört, die beiden Ausdrücke:
+        <md>
+            <mrow>\sqrt{\frac{x}{1 - \beta\gamma} + \frac{y}{1 - \gamma\alpha} + \frac{z}{1 - \alpha\beta}}, \quad \sqrt{\frac{\xi}{\alpha(\gamma - \beta)} + \frac{\eta}{\beta(\gamma - \alpha)} + \frac{z}{1 - \alpha\beta}},</mrow>
+        </md>
+        und für die zur Charakteristik <m>(k_2)</m> gehörige Function:
+        <md>
+            <mrow>\sqrt{\frac{\xi}{\alpha(1 - \beta\gamma)} + \frac{y}{\beta(1 - \gamma\alpha)} + \frac{\zeta}{\gamma(1 - \alpha\beta)}}, \quad \sqrt{\frac{x}{\gamma - \beta} + \frac{y}{\gamma - \alpha} + \frac{\zeta}{\gamma(1 - \alpha\beta)}}.</mrow>
+        </md>
+        Die zu den Charakteristiken <m>(k_1')</m>, <m>(k_2')</m>; <m>(k_1'')</m>, <m>(k_2'')</m> gehörigen Functionen ergeben sich hieraus sofort dadurch, dass man <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> durch <m>\alpha'</m>, <m>\beta'</m>, <m>\gamma'</m> resp. <m>\alpha''</m>, <m>\beta''</m>, <m>\gamma''</m> ersetzt, womit sämmtliche Abel'sche Functionen nebst ihren Charakteristiken bestimmt sind. Die Charakteristiken <m>(k_1)</m>, <m>(k_2)</m>, <m>(k_1')</m>, <m>(k_2')</m>, <m>(k_1'')</m>, <m>(k_2'')</m> würden sich bei dem oben gewählten Beispiel folgendermaassen gestalten:
+        <md>
+            <mrow>(k_1) \amp = \Kar{0\,1\,1}{1\,1\,0}, \amp (k_1') \amp = \Kar{0\,1\,0}{0\,1\,0}, \amp (k_1'') \amp = \Kar{1\,1\,1}{0\,1\,0},</mrow>
+            <mrow>(k_2) \amp = \Kar{0\,1\,0}{1\,1\,0}, \amp (k_2') \amp = \Kar{0\,1\,1}{0\,1\,0}, \amp (k_2'') \amp = \Kar{1\,1\,0}{0\,1\,0}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Da nun, wie oben gezeigt, <m>\alpha''</m>, <m>\beta''</m>, <m>\gamma''</m> durch <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m>, <m>\alpha'</m>, <m>\beta'</m>, <m>\gamma'</m> ausgedrückt werden können, so sind hiernach sämmtliche Abel'sche Functionen mit allen ihren algebraischen Beziehungen ausgedrückt durch <m>3p - 3 = 6</m> Constanten, welche man als die <term>Moduln der Classe</term> für den Fall <m>p = 3</m> ansehen kann.
+    </p>
+    <!-- Original: a short horizontal rule closes the chapter -->
 </chapter>
