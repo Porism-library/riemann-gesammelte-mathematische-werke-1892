@@ -2,7 +2,596 @@
 <!-- Original: VIII. Ueber die Fortpflanzung ebener Luftwellen von endlicher Schwingungsweite -->
 <chapter xml:id="ch8" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Ueber die Fortpflanzung ebener Luftwellen von endlicher Schwingungsweite</title>
-    <p>
-        Not yet transcribed (printed pages 156-175).
-    </p>
+    <!-- page 156 (PDF 172) -->
+    <!-- No byline: Riemann's own paper, in his collected works. -->
+    <!-- Equation numbers restart in each article; every display label is written by hand (\tag), with xml:id ch8-artN-eq-LABEL. -->
+    <!-- Radicals: the page often prints the sign without an overbar before φ'(ϱ), ψ'(ϱ) and the like; the radical is read as covering the whole function value (as where the bar is printed, Art. 1 (1)), since the sign over φ alone makes no sense. -->
+    <!-- The editors' Anmerkungen to this paper are printed after IX and belong to entry ch9; their marks here carry XREF comments. -->
+    <introduction>
+        <!-- The line below is set in small type under the title, centred. -->
+        <p>
+            (Aus dem achten Bande der <pubtitle>Abhandlungen der Königlichen Gesellschaft der Wissenschaften zu Göttingen</pubtitle>. 1860.)
+        </p>
+        <p>
+            Obwohl die Differentialgleichungen, nach welchen sich die Bewegung der Gase bestimmt, längst aufgestellt worden sind, so ist doch ihre Integration fast nur für den Fall ausgeführt worden, wenn die Druckverschiedenheiten als unendlich kleine Bruchtheile des ganzen Drucks betrachtet werden können, und man hat sich bis auf die neueste Zeit begnügt, nur die ersten Potenzen dieser Bruchtheile zu berücksichtigen. Erst ganz vor Kurzem hat Helmholtz auch die Glieder zweiter Ordnung mit in die Rechnung gezogen und daraus die objective Entstehung von Combinationstönen erklärt. Es lassen sich indess für den Fall, dass die anfängliche Bewegung allenthalben in gleicher Richtung stattfindet und in jeder auf dieser Richtung senkrechten Ebene Geschwindigkeit<!-- A raised speck after "Geschwindigkeit" (PDF 172), taken as a blemish. --> und Druck constant sind, die exacten Differentialgleichungen vollständig integriren; und wenn auch zur Erklärung der bis jetzt experimentell festgestellten Erscheinungen die bisherige Behandlung vollkommen ausreicht, so könnten doch, bei den grossen Fortschritten, welche in neuester Zeit durch Helmholtz auch in der experimentellen Behandlung akustischer Fragen gemacht worden sind, die Resultate dieser genaueren Rechnung in nicht allzu ferner Zeit vielleicht der experimentellen Forschung einige Anhaltspunkte gewähren; und dies mag, abgesehen von dem theoretischen Interesse, welches die Behandlung nicht linearer partieller Differentialgleichungen hat, die Mittheilung derselben rechtfertigen.
+        </p>
+        <p>
+            Für die Abhängigkeit des Drucks von der Dichtigkeit würde das Boyle'sche Gesetz vorauszusetzen sein, wenn die durch die Druckveränderungen bewirkten Temperaturverschiedenheiten sich so schnell ausglichen, dass die Temperatur des Gases als constant betrachtet werden dürfte. Es ist aber wahrscheinlich der Wärmeaustausch ganz
+            <!-- page 157 (PDF 173) -->
+            zu vernachlässigen, und man muss daher für diese Abhängigkeit das Gesetz zu Grunde legen, nach welchem sich der Druck des Gases mit der Dichtigkeit ändert, wenn es keine Wärme aufnimmt oder abgiebt.
+        </p>
+        <p>
+            Nach dem Boyle'schen und Gay-Lussac'schen Gesetze ist, wenn <m>v</m> das Volumen der Gewichtseinheit, <m>p</m> den Druck und <m>T</m> die Temperatur von <m>-273^{\circ}</m>C an gerechnet bezeichnet,
+            <md>
+                <mrow>\log p + \log v = \log T + \text{const.}</mrow>
+            </md>
+        </p>
+        <p>
+            Betrachten wir hier <m>T</m> als Function von <m>p</m> und <m>v</m> und nennen die specifische Wärme bei constantem Drucke <m>c</m>, bei constantem Volumen <m>c'</m>, beide auf die Gewichtseinheit bezogen, so wird von dieser Gewichtseinheit, wenn <m>p</m> und <m>v</m> sich um <m>dp</m> und <m>dv</m> ändern, die Wärmemenge
+            <md>
+                <mrow>c\,\frac{\partial T}{\partial v}\,dv + c'\,\frac{\partial T}{\partial p}\,dp</mrow>
+            </md>
+            oder, da <m>\frac{\partial \log T}{\partial \log v} = \frac{\partial \log T}{\partial \log p} = 1</m>,
+            <md>
+                <mrow>T(c\,d\log v + c'\,d\log p)</mrow>
+            </md>
+            aufgenommen. Wenn daher keine Wärmeaufnahme stattfindet, so ist <m>d\log p = -\frac{c}{c'}\,d\log v</m>, und also, wenn man mit Poisson annimmt, dass das Verhältniss der beiden specifischen Wärmen <m>\frac{c}{c'} = k</m> von Temperatur und Druck unabhängig ist,
+            <md>
+                <mrow>\log p = -k\log v + \text{const.}</mrow>
+            </md>
+        </p>
+        <p>
+            Nach neueren Versuchen von Regnault, Joule und W. Thomson sind diese Sätze für Sauerstoff, Stickstoff und Wasserstoff und deren Gemenge unter allen darstellbaren Drucken und Temperaturen wahrscheinlich sehr nahe gültig.
+        </p>
+        <p>
+            Durch Regnault ist für diese Gase eine sehr nahe Anschmiegung an das Boyle'sche und Gay-Lussac'sche Gesetz und die Unabhängigkeit der specifischen Wärme <m>c</m> von Temperatur und Druck festgestellt worden:
+        </p>
+        <p>
+            Für atmosphärische Luft fand Regnault
+            <!-- Original: three indented lines; the second and third begin with ditto marks („) under "zwischen" and under "und". -->
+            <md>
+                <mrow>\text{zwischen } \amp -30^{\circ}\text{C} \amp \amp \text{und } +10^{\circ}\text{C} \amp \amp c = 0{,}2377</mrow>
+                <mrow>\text{„} \quad \amp +10^{\circ}\text{C} \amp \amp \text{„} \quad +100^{\circ}\text{C} \amp \amp c = 0{,}2379</mrow>
+                <mrow>\text{„} \quad \amp +100^{\circ}\text{C} \amp \amp \text{„} \quad +215^{\circ}\text{C} \amp \amp c = 0{,}2376.</mrow>
+            </md>
+            Ebenso ergab sich für Drucke von 1 bis 10 Atmosphären kein merklicher Unterschied der specifischen Wärme.
+        </p>
+        <p>
+            Nach Versuchen von Regnault und Joule scheint ferner für diese Gase die von Clausius adoptirte Annahme Mayer's sehr nahe richtig zu sein, dass ein bei constanter Temperatur sich ausdehnendes Gas nur so viel Wärme aufnimmt, als zur Erzeugung der äusseren
+            <!-- page 158 (PDF 174) -->
+            Arbeit erforderlich ist. Wenn das Volumen des Gases sich um <m>dv</m> ändert, während die Temperatur constant bleibt, so ist <m>d\log p = -d\log v</m>, die aufgenommene Wärmemenge <m>T(c - c')\,d\log v</m>, die geleistete Arbeit <m>pdv</m>. Diese Hypothese giebt daher, wenn <m>A</m> das mechanische Aequivalent der Wärme bezeichnet,
+            <md>
+                <mrow>AT(c - c')\,d\log v = pdv</mrow>
+            </md>
+            oder
+            <md>
+                <mrow>c - c' = \frac{pv}{AT},</mrow>
+            </md>
+            also von Druck und Temperatur unabhängig.
+        </p>
+        <p>
+            Hiernach ist auch <m>k = \frac{c}{c'}</m> von Druck und Temperatur unabhängig und ergiebt sich, wenn <m>c = 0{,}237733</m>, <m>A</m> nach Joule <m>= 424{,}55</m> Kilogr. met. und, für die Temperatur <m>0^{\circ}</m>C oder <m>T = \frac{100^{\circ}\text{C}}{0{,}3665}</m>, <m>pv</m> nach Regnault <m>= 7990^{\mathrm{m}}{,}267</m> angenommen wird, gleich 1,4101. Die Schallgeschwindigkeit in trockner Luft von <m>0^{\circ}</m>C beträgt in der Secunde
+            <!-- Original: the two factors under the radical are separated by a point on the line, read as multiplication. -->
+            <md>
+                <mrow>\sqrt{7990^{\mathrm{m}}{,}267 \cdot 9^{\mathrm{m}}{,}8088\,k},</mrow>
+            </md>
+            und würde also mit diesem Werthe von <m>k</m> gleich <m>332^{\mathrm{m}}{,}440</m> gefunden werden, während die beiden vollständigsten Versuchsreihen von Moll und van Beek dafür, einzeln berechnet, <m>332^{\mathrm{m}}{,}528</m> und <m>331^{\mathrm{m}}{,}867</m>, vereinigt <m>332^{\mathrm{m}}{,}271</m> geben und die Versuche von Martins und A. Bravais nach ihrer eignen Berechnung <m>332^{\mathrm{m}}{,}37</m>.
+        </p>
+    </introduction>
+
+    <!-- Original: 1. -->
+    <section xml:id="ch8-art-1">
+        <title/>
+        <p>
+            Für's erste ist es nicht nöthig, über die Abhängigkeit des Drucks von der Dichtigkeit eine bestimmte Voraussetzung zu machen; wir nehmen daher an, dass bei der Dichtigkeit <m>\varrho</m> der Druck <m>\varphi(\varrho)</m> sei, und lassen die Function <m>\varphi</m> vorläufig noch unbestimmt.
+        </p>
+        <p>
+            Man denke sich nun rechtwinklige Coordinaten <m>x</m>, <m>y</m>, <m>z</m> eingeführt, die <m>x</m>-Axe in der Richtung der Bewegung, und bezeichne durch <m>\varrho</m> die Dichtigkeit, durch <m>p</m> den Druck, durch <m>u</m> die Geschwindigkeit für die Coordinate <m>x</m> zur Zeit <m>t</m> und durch <m>\omega</m> ein Element der Ebene, deren Coordinate <m>x</m> ist.
+        </p>
+        <p>
+            Der Inhalt des auf dem Element <m>\omega</m> stehenden geraden Cylinders von der Höhe <m>dx</m> ist dann <m>\omega dx</m>, die in ihm enthaltene Masse <m>\omega\varrho dx</m>. Die Aenderung dieser Masse während des Zeitelements <m>dt</m> oder die Grösse <m>\omega\,\frac{\partial\varrho}{\partial t}\,dt\,dx</m> bestimmt sich durch die in ihn einströmende Masse, welche <m>= -\omega\,\frac{\partial\varrho u}{\partial x}\,dx\,dt</m> gefunden wird. Ihre Beschleunigung ist
+            <!-- page 159 (PDF 175) -->
+            <m>\frac{\partial u}{\partial t} + u\,\frac{\partial u}{\partial x}</m> und die Kraft, welche sie in der Richtung der positiven <m>x</m>-Axe forttreibt, <m>= -\frac{\partial p}{\partial x}\,\omega\,dx = -\varphi'(\varrho)\,\frac{\partial\varrho}{\partial x}\,\omega\,dx</m>, wenn <m>\varphi'(\varrho)</m> die Derivirte von <m>\varphi(\varrho)</m> bezeichnet. Man hat daher für <m>\varrho</m> und <m>u</m> die beiden Differentialgleichungen
+            <md>
+                <mrow>\frac{\partial\varrho}{\partial t} = -\frac{\partial\varrho u}{\partial x} \text{ und } \varrho\left(\frac{\partial u}{\partial t} + u\,\frac{\partial u}{\partial x}\right) = -\varphi'(\varrho)\,\frac{\partial\varrho}{\partial x} \text{ oder}</mrow>
+                <mrow>\frac{\partial u}{\partial t} + u\,\frac{\partial u}{\partial x} = -\varphi'(\varrho)\,\frac{\partial\log\varrho}{\partial x}</mrow>
+                <mrow>\text{und } \frac{\partial\log\varrho}{\partial t} + u\,\frac{\partial\log\varrho}{\partial x} = -\frac{\partial u}{\partial x}.</mrow>
+            </md>
+            Wenn man die zweite Gleichung, mit <m>\pm\sqrt{\varphi'(\varrho)}</m> multiplicirt, zur ersteren addirt und zur Abkürzung
+            <md>
+                <mrow xml:id="ch8-art1-eq-1">\int\sqrt{\varphi'(\varrho)}\,d\log\varrho = f(\varrho) \text{ und} \tag{1}</mrow>
+                <mrow xml:id="ch8-art1-eq-2">f(\varrho) + u = 2r,\ f(\varrho) - u = 2s \tag{2}</mrow>
+            </md>
+            setzt, so erhalten diese Gleichungen die einfachere Gestalt
+            <md>
+                <mrow xml:id="ch8-art1-eq-3">\frac{\partial r}{\partial t} = -\left(u + \sqrt{\varphi'(\varrho)}\right)\frac{\partial r}{\partial x}, \quad \frac{\partial s}{\partial t} = -\left(u - \sqrt{\varphi'(\varrho)}\right)\frac{\partial s}{\partial x}, \tag{3}</mrow>
+            </md>
+            worin <m>u</m> und <m>\varrho</m> durch die Gleichungen <xref ref="ch8-art1-eq-2" text="custom">(2)</xref> bestimmte Functionen von <m>r</m> und <m>s</m> sind. Aus ihnen folgt
+            <md>
+                <mrow xml:id="ch8-art1-eq-4">dr = \frac{\partial r}{\partial x}\left(dx - \left(u + \sqrt{\varphi'(\varrho)}\right)dt\right) \tag{4}</mrow>
+                <mrow xml:id="ch8-art1-eq-5">ds = \frac{\partial s}{\partial x}\left(dx - \left(u - \sqrt{\varphi'(\varrho)}\right)dt\right). \tag{5}</mrow>
+            </md>
+        </p>
+        <p>
+            Unter der in der Wirklichkeit immer zutreffenden Voraussetzung, dass <m>\varphi'(\varrho)</m> positiv ist, besagen diese Gleichungen, dass <m>r</m> constant bleibt, wenn <m>x</m> sich mit <m>t</m> so ändert, dass <m>dx = \left(u + \sqrt{\varphi'(\varrho)}\right)dt</m>, und <m>s</m> constant bleibt, wenn <m>x</m> sich mit <m>t</m> so ändert, dass <m>dx = \left(u - \sqrt{\varphi'(\varrho)}\right)dt</m> ist.
+        </p>
+        <p>
+            Ein bestimmter Werth von <m>r</m> oder von <m>f(\varrho) + u</m> rückt daher zu grösseren Werthen von <m>x</m> mit der Geschwindigkeit <m>\sqrt{\varphi'(\varrho)} + u</m> fort, ein bestimmter Werth von <m>s</m> oder von <m>f(\varrho) - u</m> zu kleineren Werthen von <m>x</m> mit der Geschwindigkeit <m>\sqrt{\varphi'(\varrho)} - u</m>.
+        </p>
+        <p>
+            Ein bestimmter Werth von <m>r</m> wird also nach und nach mit jedem vor ihm stattfindenden Werthe von <m>s</m> zusammentreffen, und die Geschwindigkeit seines Fortrückens wird in jedem Augenblicke von dem Werthe von <m>s</m> abhängen, mit welchem er zusammentrifft.
+        </p>
+    </section>
+    <!-- page 160 (PDF 176) -->
+    <!-- Original: 2. -->
+    <section xml:id="ch8-art-2">
+        <title/>
+        <p>
+            Die Analysis bietet nun zunächst die Mittel, die Frage zu beantworten, wo und wann ein Werth <m>r'</m> von <m>r</m> einem vor ihm befindlichen Werthe <m>s'</m> von <m>s</m> begegnet, d. h. <m>x</m> und <m>t</m> als Functionen von <m>r</m> und <m>s</m> zu bestimmen. In der That, wenn man in den Gleichungen <xref ref="ch8-art1-eq-3" text="custom">(3)</xref> des vor. Art. <m>r</m> und <m>s</m> als unabhängige Variable einführt, so gehen diese Gleichungen in lineare Differentialgleichungen für <m>x</m> und <m>t</m> über und lassen sich also nach bekannten Methoden integriren. Um die Zurückführung der Differentialgleichungen auf eine lineare zu bewirken, ist es am zweckmässigsten, die Gleichungen <xref ref="ch8-art1-eq-4" text="custom">(4)</xref> und <xref ref="ch8-art1-eq-5" text="custom">(5)</xref> des vorigen Art. in die Form zu setzen:
+            <md>
+                <mrow xml:id="ch8-art2-eq-1">dr = \frac{\partial r}{\partial x}\left\{d\left(x - \left(u + \sqrt{\varphi'(\varrho)}\right)t\right) + \left[dr\left(\frac{d\log\sqrt{\varphi'(\varrho)}}{d\log\varrho} + 1\right)\right.\right. \tag{1}</mrow>
+                <mrow>\left.\left. {} + ds\left(\frac{d\log\sqrt{\varphi'(\varrho)}}{d\log\varrho} - 1\right)\right]t\right\}</mrow>
+                <mrow xml:id="ch8-art2-eq-2">ds = \frac{\partial s}{\partial x}\left\{d\left(x - \left(u - \sqrt{\varphi'(\varrho)}\right)t\right) - \left[ds\left(\frac{d\log\sqrt{\varphi'(\varrho)}}{d\log\varrho} + 1\right)\right.\right. \tag{2}</mrow>
+                <mrow>\left.\left. {} + dr\left(\frac{d\log\sqrt{\varphi'(\varrho)}}{d\log\varrho} - 1\right)\right]t\right\}.</mrow>
+            </md>
+        </p>
+        <p>
+            Man erhält dann, wenn man <m>s</m> und <m>r</m> als unabhängige Variable betrachtet, für <m>x</m> und <m>t</m> die beiden linearen Differentialgleichungen:
+            <md>
+                <mrow>\frac{\partial\left(x - \left(u + \sqrt{\varphi'(\varrho)}\right)t\right)}{\partial s} \amp = -t\left(\frac{d\log\sqrt{\varphi'(\varrho)}}{d\log\varrho} - 1\right)</mrow>
+                <mrow>\frac{\partial\left(x - \left(u - \sqrt{\varphi'(\varrho)}\right)t\right)}{\partial r} \amp = \phantom{-}t\left(\frac{d\log\sqrt{\varphi'(\varrho)}}{d\log\varrho} - 1\right).</mrow>
+            </md>
+            In Folge derselben ist
+            <md>
+                <mrow xml:id="ch8-art2-eq-3">\left(x - \left(u + \sqrt{\varphi'(\varrho)}\right)t\right)dr - \left(x - \left(u - \sqrt{\varphi'(\varrho)}\right)t\right)ds \tag{3}</mrow>
+            </md>
+            ein vollständiges Differential, dessen Integral, <m>w</m>, der Gleichung
+            <md>
+                <mrow>\frac{\partial^2 w}{\partial r\,\partial s} = -t\left(\frac{d\log\sqrt{\varphi'(\varrho)}}{d\log\varrho} - 1\right) = m\left(\frac{\partial w}{\partial r} + \frac{\partial w}{\partial s}\right)</mrow>
+            </md>
+            genügt, worin <m>m = \frac{1}{2\sqrt{\varphi'(\varrho)}}\left(\frac{d\log\sqrt{\varphi'(\varrho)}}{d\log\varrho} - 1\right)</m>, also eine Function von <m>r + s</m> ist. Setzt man <m>f(\varrho) = r + s = \sigma</m>, so wird <m>\sqrt{\varphi'(\varrho)} = \frac{d\sigma}{d\log\varrho}</m>, folglich <m>m = -\frac{1}{2}\,\frac{d\log\frac{d\varrho}{d\sigma}}{d\sigma}</m>.
+        </p>
+        <p>
+            Bei der Poisson'schen Annahme <m>\varphi(\varrho) = aa\varrho^k</m> wird
+            <md>
+                <mrow>f(\varrho) = \frac{2a\sqrt{k}}{k - 1}\,\varrho^{\frac{k-1}{2}} + \text{const.}</mrow>
+            </md>
+            <!-- page 161 (PDF 177) -->
+            und, wenn man für die willkürliche Constante den Werth Null wählt,
+            <md>
+                <mrow>\sqrt{\varphi'(\varrho)} + u = \frac{k + 1}{2}\,r + \frac{k - 3}{2}\,s,\ \sqrt{\varphi'(\varrho)} - u = \frac{k - 3}{2}\,r + \frac{k + 1}{2}\,s</mrow>
+                <mrow>m = \left(\frac{1}{2} - \frac{1}{k - 1}\right)\frac{1}{\sigma} = \frac{k - 3}{2(k - 1)(r + s)}.</mrow>
+            </md>
+            Unter Voraussetzung des Boyle'schen Gesetzes <m>\varphi(\varrho) = aa\varrho</m> erhält man
+            <md>
+                <mrow>f(\varrho) = a\log\varrho</mrow>
+                <mrow>\sqrt{\varphi'(\varrho)} + u = r - s + a,\ \sqrt{\varphi'(\varrho)} - u = s - r + a</mrow>
+                <mrow>m = -\frac{1}{2a},</mrow>
+            </md>
+            Werthe, die aus den obigen fliessen, wenn man <m>f(\varrho)</m> um die Constante <m>\frac{2a\sqrt{k}}{k - 1}</m>, also <m>r</m> und <m>s</m> um <m>\frac{a\sqrt{k}}{k - 1}</m> vermindert und dann <m>k = 1</m> setzt.
+        </p>
+        <p>
+            Die Einführung von <m>r</m> und <m>s</m> als unabhängig veränderlichen Grössen ist indess nur möglich, wenn die Determinante dieser Functionen von <m>x</m> und <m>t</m>, welche <m>= 2\sqrt{\varphi'(\varrho)}\,\frac{\partial r}{\partial x}\,\frac{\partial s}{\partial x}</m>, nicht verschwindet, also nur wenn <m>\frac{\partial r}{\partial x}</m> und <m>\frac{\partial s}{\partial x}</m> beide von Null verschieden sind.
+        </p>
+        <p>
+            Wenn <m>\frac{\partial r}{\partial x} = 0</m> ist, ergiebt sich aus <xref ref="ch8-art2-eq-1" text="custom">(1)</xref> <m>dr = 0</m> und aus <xref ref="ch8-art2-eq-2" text="custom">(2)</xref> <m>x - \left(u - \sqrt{\varphi'(\varrho)}\right)t =</m> einer Function von <m>s</m>. Es ist folglich auch dann der Ausdruck <xref ref="ch8-art2-eq-3" text="custom">(3)</xref> ein vollständiges Differential, und es wird <m>w</m> eine blosse Function von <m>s</m>.
+        </p>
+        <p>
+            Aus ähnlichen Gründen werden, wenn <m>\frac{\partial s}{\partial x} = 0</m> ist, <m>s</m> auch in Bezug auf <m>t</m> constant, <m>x - \left(u + \sqrt{\varphi'(\varrho)}\right)t</m> und <m>w</m> Functionen von <m>r</m>.
+        </p>
+        <p>
+            Wenn endlich <m>\frac{\partial r}{\partial x}</m> und <m>\frac{\partial s}{\partial x}</m> beide <m>= 0</m> sind, so werden in Folge der Differentialgleichungen <m>r</m>, <m>s</m> und <m>w</m> Constanten.
+        </p>
+    </section>
+
+    <!-- Original: 3. -->
+    <section xml:id="ch8-art-3">
+        <title/>
+        <p>
+            Um die Aufgabe zu lösen, muss nun zunächst <m>w</m> als Function von <m>r</m> und <m>s</m> so bestimmt werden, dass sie der Differentialgleichung
+            <md>
+                <mrow xml:id="ch8-art3-eq-1">\frac{\partial^2 w}{\partial r\,\partial s} - m\left(\frac{\partial w}{\partial r} + \frac{\partial w}{\partial s}\right) = 0 \tag{1}</mrow>
+            </md>
+            und den Anfangsbedingungen genügt, wodurch sie bis auf eine Constante, die ihr offenbar willkürlich hinzugefügt werden kann, bestimmt ist.
+        </p>
+        <p>
+            Wo und wann ein bestimmter Werth von <m>r</m> mit einem bestimmten Werthe von <m>s</m> zusammentrifft, ergiebt sich dann aus der Gleichung
+            <!-- page 162 (PDF 178) -->
+            <md>
+                <mrow xml:id="ch8-art3-eq-2">\left(x - \left(u + \sqrt{\varphi'(\varrho)}\right)t\right)dr - \left(x - \left(u - \sqrt{\varphi'(\varrho)}\right)t\right)ds = dw, \tag{2}</mrow>
+            </md>
+            und hierauf findet man schliesslich <m>u</m> und <m>\varrho</m> als Functionen von <m>x</m> und <m>t</m> durch Hinzuziehung der Gleichungen
+            <md>
+                <mrow xml:id="ch8-art3-eq-3">f(\varrho) + u = 2r, \quad f(\varrho) - u = 2s. \tag{3}</mrow>
+            </md>
+        </p>
+        <p>
+            In der That folgen, wenn nicht etwa in einer endlichen Strecke <m>dr</m> oder <m>ds</m> Null und folglich <m>r</m> oder <m>s</m> constant ist, aus <xref ref="ch8-art3-eq-2" text="custom">(2)</xref> die Gleichungen
+            <md>
+                <mrow xml:id="ch8-art3-eq-4">x - \left(u + \sqrt{\varphi'(\varrho)}\right)t = \frac{\partial w}{\partial r}, \tag{4}</mrow>
+                <mrow xml:id="ch8-art3-eq-5">x - \left(u - \sqrt{\varphi'(\varrho)}\right)t = -\frac{\partial w}{\partial s}, \tag{5}</mrow>
+            </md>
+            durch deren Verbindung mit <xref ref="ch8-art3-eq-3" text="custom">(3)</xref> man <m>u</m> und <m>\varrho</m> in <m>x</m> und <m>t</m> ausgedrückt erhält.
+        </p>
+        <p>
+            Wenn aber <m>r</m> anfangs in einer endlichen Strecke denselben Werth <m>r'</m> hat, so rückt diese Strecke allmählich zu grösseren Werthen von <m>x</m> fort. Innerhalb dieses Gebietes, wo <m>r = r'</m>, kann man dann aus der Gleichung <xref ref="ch8-art3-eq-2" text="custom">(2)</xref> den Werth von <m>x - \left(u + \sqrt{\varphi'(\varrho)}\right)t</m> nicht ableiten, da <m>dr = 0</m>; und in der That lässt die Frage, wo und wann dieser Werth <m>r'</m> einem bestimmten Werthe von <m>s</m> begegnet, dann keine bestimmte Antwort zu. Die Gleichung <xref ref="ch8-art3-eq-4" text="custom">(4)</xref> gilt dann nur an den Grenzen dieses Gebietes und giebt an, zwischen welchen Werthen von <m>x</m> zu einer bestimmten Zeit der constante Werth <m>r'</m> von <m>r</m> stattfindet, oder auch, während welches Zeitraums <m>r</m> an einer bestimmten Stelle diesen Werth behält. Zwischen diesen Grenzen bestimmen sich <m>u</m> und <m>\varrho</m> als Functionen von <m>x</m> und <m>t</m> aus den Gleichungen <xref ref="ch8-art3-eq-3" text="custom">(3)</xref> und <xref ref="ch8-art3-eq-5" text="custom">(5)</xref>. Auf ähnlichem Wege findet man diese Functionen, wenn <m>s</m> den Werth <m>s'</m> in einem endlichen Gebiete besitzt, während <m>r</m> veränderlich ist, sowie auch wenn <m>r</m> und <m>s</m> beide constant sind. In letzterem Falle nehmen sie zwischen gewissen durch <xref ref="ch8-art3-eq-4" text="custom">(4)</xref> und <xref ref="ch8-art3-eq-5" text="custom">(5)</xref> bestimmten Grenzen constante aus <xref ref="ch8-art3-eq-3" text="custom">(3)</xref> fliessende Werthe an.
+        </p>
+    </section>
+
+    <!-- Original: 4. -->
+    <section xml:id="ch8-art-4">
+        <title/>
+        <p>
+            Bevor wir die Integration der Gleichung <xref ref="ch8-art3-eq-1" text="custom">(1)</xref> des vor. Art. in Angriff nehmen, scheint es zweckmässig, einige Erörterungen voraufzuschicken, welche die Ausführung dieser Integration nicht voraussetzen. Ueber die Function <m>\varphi(\varrho)</m> ist dabei nur die Annahme nöthig, dass ihre Derivirte bei wachsendem <m>\varrho</m> nicht abnimmt, was in der Wirklichkeit gewiss immer der Fall ist; und wir bemerken gleich hier, was im folgenden Art. mehrfach angewandt werden wird, dass dann
+            <!-- page 163 (PDF 179) -->
+            <md>
+                <mrow>\frac{\varphi(\varrho_1) - \varphi(\varrho_2)}{\varrho_1 - \varrho_2} = \int_0^1 \varphi'(\alpha\varrho_1 + (1 - \alpha)\varrho_2)\,d\alpha,</mrow>
+            </md>
+            wenn nur eine der Grössen <m>\varrho_1</m> und <m>\varrho_2</m> sich ändert, entweder constant bleibt oder mit dieser Grösse zugleich wächst und abnimmt, woraus zugleich folgt, dass der Werth dieses Ausdrucks stets zwischen <m>\varphi'(\varrho_1)</m> und <m>\varphi'(\varrho_2)</m> liegt.
+        </p>
+        <p>
+            Wir betrachten zunächst den Fall, wo die anfängliche Gleichgewichtsstörung auf ein endliches durch die Ungleichheiten <m>a \lt x \lt b</m> begrenztes Gebiet beschränkt ist, so dass ausserhalb desselben <m>u</m> und <m>\varrho</m> und folglich auch <m>r</m> und <m>s</m> constant sind; die Werthe dieser Grössen für <m>x \lt a</m> mögen durch Anhängung des Index 1, für <m>x \gt b</m> durch den Index 2 bezeichnet werden. Das Gebiet, in welchem <m>r</m> veränderlich ist, bewegt sich nach Art. <xref ref="ch8-art-1" text="custom">1</xref> allmählich vorwärts und zwar seine hintere Grenze mit der Geschwindigkeit <m>\sqrt{\varphi'(\varrho_1)} + u_1</m>, während die vordere Grenze des Gebiets, in welchem <m>s</m> veränderlich ist, mit der Geschwindigkeit <m>\sqrt{\varphi'(\varrho_2)} - u_2</m> rückwärts geht. Nach Verlauf der Zeit
+            <md>
+                <mrow>\frac{b - a}{\sqrt{\varphi'(\varrho_1)} + \sqrt{\varphi'(\varrho_2)} + u_1 - u_2}</mrow>
+            </md>
+            fallen daher beide Gebiete auseinander, und zwischen ihnen bildet sich ein Raum, in welchem <m>s = s_2</m> und <m>r = r_1</m> ist und folglich die Gastheilchen wieder im Gleichgewicht sind. Von der anfangs erschütterten Stelle gehen also zwei nach entgegengesetzten Richtungen fortschreitende Wellen aus. In der vorwärtsgehenden ist <m>s = s_2</m>; es ist daher mit einem bestimmten Werthe <m>\varrho</m> der Dichtigkeit stets die Geschwindigkeit <m>u = f(\varrho) - 2s_2</m> verbunden, und beide Werthe rücken mit der constanten Geschwindigkeit
+            <md>
+                <mrow>\sqrt{\varphi'(\varrho)} + u = \sqrt{\varphi'(\varrho)} + f(\varrho) - 2s_2</mrow>
+            </md>
+            vorwärts. In der rückwärtslaufenden ist dagegen mit der Dichtigkeit <m>\varrho</m> die Geschwindigkeit <m>-f(\varrho) + 2r_1</m> verbunden, und diese beiden Werthe bewegen sich mit der Geschwindigkeit <m>\sqrt{\varphi'(\varrho)} + f(\varrho) - 2r_1</m> rückwärts. Die Fortpflanzungsgeschwindigkeit ist für grössere Dichtigkeiten eine grössere, da sowohl <m>\sqrt{\varphi'(\varrho)}</m>, als <m>f(\varrho)</m> mit <m>\varrho</m> zugleich wächst.
+        </p>
+        <p>
+            Denkt man sich <m>\varrho</m> als Ordinate einer Curve für die Abscisse <m>x</m>, so bewegt sich jeder Punkt dieser Curve parallel der Abscissenaxe mit constanter Geschwindigkeit fort und zwar mit desto grösserer, je grösser seine Ordinate ist. Man bemerkt leicht, dass bei diesem Gesetze Punkte mit grösseren Ordinaten schliesslich voraufgehende Punkte mit kleineren Ordinaten überholen würden, so dass zu einem Werthe von <m>x</m> mehr als ein Werth von <m>\varrho</m> gehören würde. Da nun dieses in Wirklichkeit
+            <!-- page 164 (PDF 180) -->
+            nicht stattfinden kann, so muss ein Umstand eintreten, wodurch dieses Gesetz ungültig wird. In der That liegt nun der Herleitung der Differentialgleichungen die Voraussetzung zu Grunde, dass <m>u</m> und <m>\varrho</m> stetige Functionen von <m>x</m> sind und endliche<!-- A small speck after "endliche" (PDF 180), taken as a blemish, not a full stop. --> Derivirten haben; diese Voraussetzung hört aber auf erfüllt zu sein, sobald in irgend einem Punkte die Dichtigkeitscurve senkrecht zur Abscissenaxe wird, und von diesem Augenblicke an tritt in dieser Curve eine Discontinuität ein, so dass ein grösserer Werth von <m>\varrho</m> einem kleineren unmittelbar nachfolgt; ein Fall, der im nächsten Art. erörtert werden wird.
+        </p>
+        <p>
+            Die <term>Verdichtungswellen</term>, d. h. die Theile der Welle, in welchen die Dichtigkeit in der Fortpflanzungsrichtung abnimmt, werden demnach bei ihrem Fortschreiten immer schmäler und gehen schliesslich in Verdichtungsstösse über; die Breite der Verdünnungswellen aber wächst beständig der Zeit proportional.
+        </p>
+        <p>
+            Es lässt sich, wenigstens unter Voraussetzung des Poisson'schen (oder Boyle'schen) Gesetzes, leicht zeigen, dass auch dann, wenn die anfängliche Gleichgewichtsstörung nicht auf ein endliches Gebiet beschränkt ist, sich stets, von ganz besonderen Fällen abgesehen, im Laufe der Bewegung Verdichtungsstösse bilden müssen. Die Geschwindigkeit, mit welcher ein Werth von <m>r</m> vorwärts rückt, ist bei dieser Annahme
+            <md>
+                <mrow>\frac{k + 1}{2}\,r + \frac{k - 3}{2}\,s;</mrow>
+            </md>
+            grössere Werthe werden sich also durchschnittlich mit grösserer Geschwindigkeit bewegen, und ein grösserer Werth <m>r'</m> wird einen voraufgehenden kleineren Werth <m>r''</m> schliesslich einholen müssen, wenn nicht der mit <m>r''</m> zusammentreffende Werth von <m>s</m> durchschnittlich um
+            <md>
+                <mrow>(r' - r'')\,\frac{1 + k}{3 - k}</mrow>
+            </md>
+            kleiner ist, als der gleichzeitig mit <m>r'</m> zusammentreffende. In diesem Falle würde <m>s</m> für ein positiv unendliches <m>x</m> negativ unendlich werden, und also für <m>x = +\infty</m> die Geschwindigkeit <m>u = +\infty</m> (oder auch statt dessen beim Boyle'schen Gesetz die Dichtigkeit unendlich klein) werden. Von speciellen Fällen abgesehen, wird also immer der Fall eintreten müssen, dass ein um eine endliche Grösse grösserer Werth von <m>r</m> einem kleineren unmittelbar nachfolgt; es werden folglich, durch ein Unendlichwerden von <m>\frac{\partial r}{\partial x}</m>, die Differentialgleichungen ihre Gültigkeit verlieren und vorwärtslaufende Verdichtungsstösse entstehen müssen. Ebenso werden fast immer, indem <m>\frac{\partial s}{\partial x}</m> unendlich wird, rückwärtslaufende Verdichtungsstösse sich bilden.
+        </p>
+        <p>
+            <!-- page 165 (PDF 181) -->
+            Zur Bestimmung der Zeiten und Orte, für welche <m>\frac{\partial r}{\partial x}</m> oder <m>\frac{\partial s}{\partial x}</m> unendlich wird und plötzliche Verdichtungen ihren Anfang nehmen, erhält man aus den Gleichungen <xref ref="ch8-art2-eq-1" text="custom">(1)</xref> und <xref ref="ch8-art2-eq-2" text="custom">(2)</xref> des Art. <xref ref="ch8-art-2" text="custom">2</xref>, wenn man darin die Function <m>w</m> einführt,
+            <md>
+                <mrow>\frac{\partial r}{\partial x}\left(\frac{\partial^2 w}{\partial r^2} + \left(\frac{d\log\sqrt{\varphi'(\varrho)}}{d\log\varrho} + 1\right)t\right) = 1,</mrow>
+                <mrow>\frac{\partial s}{\partial x}\left(-\frac{\partial^2 w}{\partial s^2} - \left(\frac{d\log\sqrt{\varphi'(\varrho)}}{d\log\varrho} + 1\right)t\right) = 1.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: 5. -->
+    <section xml:id="ch8-art-5">
+        <title/>
+        <p>
+            Wir müssen nun, da sich plötzliche Verdichtungen fast immer einstellen, auch wenn sich Dichtigkeit und Geschwindigkeit anfangs allenthalben stetig ändern, die Gesetze für das Fortschreiten von Verdichtungsstössen aufsuchen.
+        </p>
+        <p>
+            Wir nehmen an, dass zur Zeit <m>t</m> für <m>x = \xi</m> eine sprungweise Aenderung von <m>u</m> und <m>\varrho</m> stattfinde, und bezeichnen die Werthe dieser und der von ihnen abhängigen Grössen für <m>x = \xi - 0</m> durch Anhängung des Index 1 und für <m>x = \xi + 0</m> durch den Index 2; die relativen Geschwindigkeiten, mit welchen das Gas sich gegen die Unstetigkeitsstelle bewegt, <m>u_1 - \frac{d\xi}{dt}</m>, <m>u_2 - \frac{d\xi}{dt}</m>, mögen durch <m>v_1</m> und <m>v_2</m> bezeichnet werden. Die Masse, welche durch ein Element <m>\omega</m> der Ebene, wo <m>x = \xi</m>, im Zeitelement <m>dt</m> in positiver Richtung hindurchgeht, ist dann <m>= v_1\varrho_1\omega\,dt = v_2\varrho_2\omega\,dt</m>; die ihr eingedrückte Kraft <m>(\varphi(\varrho_1) - \varphi(\varrho_2))\,\omega\,dt</m> und der dadurch bewirkte Zuwachs an Geschwindigkeit <m>v_2 - v_1</m>; man hat daher
+            <md>
+                <mrow>(\varphi(\varrho_1) - \varphi(\varrho_2))\,\omega\,dt = (v_2 - v_1)\,v_1\,\varrho_1\,\omega\,dt \text{ und } v_1\varrho_1 = v_2\varrho_2,</mrow>
+            </md>
+            woraus folgt <m>v_1 = \mp\sqrt{\frac{\varrho_2}{\varrho_1}\,\frac{\varphi(\varrho_1) - \varphi(\varrho_2)}{\varrho_1 - \varrho_2}}</m>, also
+            <md>
+                <mrow xml:id="ch8-art5-eq-1">\frac{d\xi}{dt} = u_1 \pm \sqrt{\frac{\varrho_2}{\varrho_1}\,\frac{\varphi(\varrho_1) - \varphi(\varrho_2)}{\varrho_1 - \varrho_2}} = u_2 \pm \sqrt{\frac{\varrho_1}{\varrho_2}\,\frac{\varphi(\varrho_1) - \varphi(\varrho_2)}{\varrho_1 - \varrho_2}}. \tag{1}</mrow>
+            </md>
+        </p>
+        <p>
+            Für einen Verdichtungsstoss muss <m>\varrho_2 - \varrho_1</m> dasselbe Zeichen, wie <m>v_1</m> und <m>v_2</m>, haben, und zwar für einen vorwärtslaufenden das negative, für einen rückwärtslaufenden das positive. Im erstern Falle gelten die oberen Zeichen und <m>\varrho_1</m> ist grösser als <m>\varrho_2</m>; es ist daher, bei der zu Anfang des vorigen Artikels gemachten Annahme über die Function <m>\varphi(\varrho)</m>
+            <!-- Original: the label (2) stands just before the formula, near the centre of the line. -->
+            <md>
+                <mrow xml:id="ch8-art5-eq-2">u_1 + \sqrt{\varphi'(\varrho_1)} \gt \frac{d\xi}{dt} \gt u_2 + \sqrt{\varphi'(\varrho_2)}, \tag{2}</mrow>
+            </md>
+            <!-- page 166 (PDF 182) -->
+            und folglich rückt die Unstetigkeitsstelle langsamer fort als die nachfolgenden und schneller als die voraufgehenden Werthe von <m>r</m>; <m>r_1</m> und <m>r_2</m> sind also in jedem Augenblicke durch die zu beiden Seiten der Unstetigkeitsstelle geltenden Differentialgleichungen bestimmt. Dasselbe gilt, da die Werthe von <m>s</m> sich mit der Geschwindigkeit <m>\sqrt{\varphi'(\varrho)} - u</m> rückwärts bewegen, auch für <m>s_2</m> und folglich für <m>\varrho_2</m> und <m>u_2</m>, aber nicht für <m>s_1</m>. Die Werthe von <m>s_1</m> und <m>\frac{d\xi}{dt}</m> bestimmen sich aus <m>r_1</m>, <m>\varrho_2</m> und <m>u_2</m> eindeutig durch die Gleichungen <xref ref="ch8-art5-eq-1" text="custom">(1)</xref>. In der That genügt der Gleichung
+            <md>
+                <mrow xml:id="ch8-art5-eq-3">2(r_1 - r_2) = f(\varrho_1) - f(\varrho_2) + \sqrt{\frac{(\varrho_1 - \varrho_2)(\varphi(\varrho_1) - \varphi(\varrho_2))}{\varrho_1\varrho_2}} \tag{3}</mrow>
+            </md>
+            nur ein Werth von <m>\varrho_1</m>; denn die rechte Seite nimmt, wenn <m>\varrho_1</m> von <m>\varrho_2</m> an in's Unendliche wächst, jeden positiven Werth nur einmal an, da sowohl <m>f(\varrho_1)</m> als auch die beiden Factoren
+            <md>
+                <mrow>\sqrt{\frac{\varrho_1}{\varrho_2}} - \sqrt{\frac{\varrho_2}{\varrho_1}} \text{ und } \sqrt{\frac{\varphi(\varrho_1) - \varphi(\varrho_2)}{\varrho_1 - \varrho_2}},</mrow>
+            </md>
+            in welche sich das letzte Glied zerlegen lässt, beständig wachsen oder doch nur der letztere Factor constant bleibt. Wenn aber <m>\varrho_1</m> bestimmt ist, erhält man durch die Gleichungen <xref ref="ch8-art5-eq-1" text="custom">(1)</xref> offenbar völlig bestimmte Werthe für <m>u_1</m> und <m>\frac{d\xi}{dt}</m>.
+        </p>
+        <p>
+            Ganz Aehnliches gilt für einen rückwärtslaufenden Verdichtungsstoss.
+        </p>
+    </section>
+
+    <!-- Original: 6. -->
+    <section xml:id="ch8-art-6">
+        <title/>
+        <p>
+            Wir haben eben gefunden, dass in einem fortschreitenden Verdichtungsstosse zwischen den Werthen von <m>u</m> und <m>\varrho</m> zu beiden Seiten desselben stets die Gleichung
+            <md>
+                <mrow>(u_1 - u_2)^2 = \frac{(\varrho_1 - \varrho_2)(\varphi(\varrho_1) - \varphi(\varrho_2))}{\varrho_1\varrho_2}</mrow>
+            </md>
+            stattfindet. Es fragt sich nun, was eintritt, wenn zu einer gegebenen Zeit an einer gegebenen Stelle beliebig gegebene Unstetigkeiten vorhanden sind. Es können dann von dieser Stelle, je nach den Werthen von <m>u_1</m>, <m>\varrho_1</m>, <m>u_2</m>, <m>\varrho_2</m>, entweder zwei nach entgegengesetzten Seiten laufende Verdichtungsstösse ausgehen, oder ein vorwärtslaufender, oder ein rückwärtslaufender, oder endlich kein Verdichtungsstoss, so dass die Bewegung nach den Differentialgleichungen erfolgt.
+        </p>
+        <p>
+            Bezeichnet man die Werthe, welche <m>u</m> und <m>\varrho</m> hinter oder zwischen den Verdichtungsstössen im ersten Augenblicke ihres Fortschreitens annehmen, durch Hinzufügung eines Accents, so ist im ersten Falle <m>\varrho' \gt \varrho_1</m> und <m>\gt \varrho_2</m>, und man hat
+            <!-- page 167 (PDF 183) -->
+            <!-- Original: the labels (1) and (2) each stand at the left, between the two lines they number. -->
+            <md>
+                <mrow xml:id="ch8-art6-eq-1">\begin{aligned} u_1 - u' \amp = \sqrt{\frac{(\varrho' - \varrho_1)(\varphi(\varrho') - \varphi(\varrho_1))}{\varrho'\varrho_1}},\\ u' - u_2 \amp = \sqrt{\frac{(\varrho' - \varrho_2)(\varphi(\varrho') - \varphi(\varrho_2))}{\varrho'\varrho_2}}; \end{aligned} \tag{1}</mrow>
+                <mrow xml:id="ch8-art6-eq-2">\begin{aligned} u_1 - u_2 \amp = \sqrt{\frac{(\varrho' - \varrho_1)(\varphi(\varrho') - \varphi(\varrho_1))}{\varrho'\varrho_1}}\\ \amp \qquad + \sqrt{\frac{(\varrho' - \varrho_2)(\varphi(\varrho') - \varphi(\varrho_2))}{\varrho'\varrho_2}}. \end{aligned} \tag{2}</mrow>
+            </md>
+            Es muss also, da beide Glieder der rechten Seite von <xref ref="ch8-art6-eq-2" text="custom">(2)</xref> mit <m>\varrho'</m> zugleich wachsen, <m>u_1 - u_2</m> positiv sein und
+            <md>
+                <mrow>(u_1 - u_2)^2 \gt \frac{(\varrho_1 - \varrho_2)(\varphi(\varrho_1) - \varphi(\varrho_2))}{\varrho_1\varrho_2};</mrow>
+            </md>
+            und umgekehrt giebt es, wenn diese Bedingungen erfüllt sind, stets ein und nur ein den Gleichungen <xref ref="ch8-art6-eq-1" text="custom">(1)</xref> genügendes Werthenpaar von <m>u'</m> und <m>\varrho'</m>.
+        </p>
+        <p>
+            Damit der letzte Fall eintritt und also die Bewegung sich den Differentialgleichungen gemäss bestimmen lässt, ist es nothwendig und hinreichend, dass <m>r_1 \leqq r_2</m> und <m>s_1 \geqq s_2</m> sei, also <m>u_1 - u_2</m> negativ und <m>(u_1 - u_2)^2 \geqq (f(\varrho_1) - f(\varrho_2))^2</m>. Die Werthe <m>r_1</m> und <m>r_2</m>, <m>s_1</m> und <m>s_2</m> treten dann, da der voraufgehende Werth mit grösserer Geschwindigkeit fortrückt, im Fortschreiten auseinander, so dass die Unstetigkeit verschwindet.
+        </p>
+        <p>
+            Wenn weder die ersteren, noch die letzteren Bedingungen erfüllt sind, so genügt den Anfangswerthen <em>Ein</em> Verdichtungsstoss, und zwar ein vorwärts oder rückwärts laufender, je nachdem <m>\varrho_1</m> grösser oder kleiner als <m>\varrho_2</m> ist.
+        </p>
+        <p>
+            In der That ist dann, wenn <m>\varrho_1 \gt \varrho_2</m>,<!-- The page shows a speck between > and ϱ₂ (PDF 183), taken as a blemish. -->
+            <md>
+                <mrow>2(r_1 - r_2) \text{ oder } f(\varrho_1) - f(\varrho_2) + u_1 - u_2</mrow>
+            </md>
+            positiv, <mdash/> weil <m>(u_1 - u_2)^2 \lt (f(\varrho_1) - f(\varrho_2))^2</m> <mdash/>, und zugleich
+            <md>
+                <mrow>\leqq f(\varrho_1) - f(\varrho_2) + \sqrt{\frac{(\varrho_1 - \varrho_2)(\varphi(\varrho_1) - \varphi(\varrho_2))}{\varrho_1\varrho_2}}</mrow>
+            </md>
+            weil
+            <md>
+                <mrow>(u_1 - u_2)^2 \lt \frac{(\varrho_1 - \varrho_2)(\varphi(\varrho_1) - \varphi(\varrho_2))}{\varrho_1\varrho_2};</mrow>
+            </md>
+            es lässt sich also für die Dichtigkeit <m>\varrho'</m> hinter dem Verdichtungsstoss ein der Bedingung <xref ref="ch8-art5-eq-3" text="custom">(3)</xref> des vor. Art. genügender Werth finden und dieser ist <m>\leqq \varrho_1</m>. Folglich wird, da <m>s' = f(\varrho') - r_1</m>, <m>s_1 = f(\varrho_1) - r_1</m>, auch <m>s' \leqq s_1</m>, so dass die Bewegung hinter dem Verdichtungsstosse nach den Differentialgleichungen erfolgen kann.
+        </p>
+        <p>
+            Der andere Fall, wenn <m>\varrho_1 \lt \varrho_2</m>, ist offenbar von diesem nicht wesentlich verschieden.
+        </p>
+    </section>
+
+    <!-- page 168 (PDF 184) -->
+    <!-- Original: 7. -->
+    <section xml:id="ch8-art-7">
+        <title/>
+        <p>
+            Um das Bisherige durch ein einfaches Beispiel zu erläutern, wo sich die Bewegung mit den bis jetzt gewonnenen Mitteln bestimmen lässt, wollen wir annehmen, dass Druck und Dichtigkeit von einander nach dem Boyle'schen Gesetz abhängen und anfangs Dichtigkeit und Geschwindigkeit sich bei <m>x = 0</m> sprungweise ändern, aber zu beiden Seiten dieser Stelle constant sind.
+        </p>
+        <p>
+            Es sind dann nach dem Obigen vier Fälle zu unterscheiden.
+        </p>
+        <p>
+            I. Wenn <m>u_1 - u_2 \gt 0</m>, also die beiden Gasmassen sich einander entgegen bewegen und <m>\left(\frac{u_1 - u_2}{a}\right)^2 \gt \frac{(\varrho_1 - \varrho_2)^2}{\varrho_1\varrho_2}</m>, so bilden sich zwei entgegengesetzt laufende Verdichtungsstösse. Nach Art. <xref ref="ch8-art-6" text="custom">6</xref> <xref ref="ch8-art6-eq-1" text="custom">(1)</xref> ist, wenn <m>\sqrt[4]{\frac{\varrho_1}{\varrho_2}}</m> durch <m>\alpha</m> und durch <m>\theta</m> die positive Wurzel der Gleichung
+            <md>
+                <mrow>\frac{u_1 - u_2}{a\left(\alpha + \frac{1}{\alpha}\right)} = \theta - \frac{1}{\theta}</mrow>
+            </md>
+            bezeichnet wird, die Dichtigkeit zwischen den Verdichtungsstössen <m>\varrho' = \theta\theta\sqrt{\varrho_1\varrho_2}</m>, und nach Art. <xref ref="ch8-art-5" text="custom">5</xref> <xref ref="ch8-art5-eq-1" text="custom">(1)</xref> hat man für den vorwärtslaufenden Verdichtungsstoss
+            <md>
+                <mrow>\frac{d\xi}{dt} = u_2 + a\alpha\theta = u' + \frac{a}{\alpha\theta};</mrow>
+            </md>
+            für den rückwärtslaufenden
+            <md>
+                <mrow>\frac{d\xi}{dt} = u_1 - a\,\frac{\theta}{\alpha} = u' - a\,\frac{\alpha}{\theta};</mrow>
+            </md>
+            die Werthe der Geschwindigkeit und Dichtigkeit sind also nach Verlauf der Zeit <m>t</m>, wenn
+            <md>
+                <mrow>\left(u_1 - a\,\frac{\theta}{\alpha}\right)t \lt x \lt (u_2 + a\alpha\theta)\,t,</mrow>
+            </md>
+            <m>u'</m> und <m>\varrho'</m>, für ein kleineres <m>x</m> <m>u_1</m> und <m>\varrho_1</m> und für ein grösseres <m>u_2</m> und <m>\varrho_2</m>.
+        </p>
+        <p>
+            II. Wenn <m>u_1 - u_2 \lt 0</m>, folglich die Gasmassen sich aus einander bewegen, und zugleich
+            <md>
+                <mrow>\left(\frac{u_1 - u_2}{a}\right)^2 \gt \left(\log\frac{\varrho_1}{\varrho_2}\right)^2,</mrow>
+            </md>
+            so gehen von der Grenze nach entgegengesetzten Richtungen zwei allmählich breiter werdende Verdünnungswellen aus. Nach Art. <xref ref="ch8-art-4" text="custom">4</xref> ist zwischen ihnen <m>r = r_1</m>, <m>s = s_2</m>, <m>u = r_1 - s_2</m>. In der vorwärtslaufenden ist <m>s = s_2</m> und <m>x - (u + a)\,t</m> eine Function von <m>r</m>, deren Werth, aus den Anfangswerthen <m>t = 0</m>, <m>x = 0</m>, sich <m>= 0</m> findet; für die rückwärtslaufende dagegen hat man <m>r = r_1</m> und <m>x - (u - a)\,t = 0</m>. Die eine Gleichung zur Bestimmung von <m>u</m> und <m>\varrho</m> ist also, wenn
+            <!-- page 169 (PDF 185) -->
+            <md>
+                <mrow>(r_1 - s_2 + a)\,t \lt x \lt (u_2 + a)\,t, \quad u = -a + \frac{x}{t},</mrow>
+            </md>
+            für kleinere Werthe von <m>x</m> <m>r = r_1</m> und für grössere <m>r = r_2</m>; die andere Gleichung ist, wenn
+            <md>
+                <mrow>(u_1 - a)\,t \lt x \lt (r_1 - s_2 - a)\,t, \quad u = a + \frac{x}{t},</mrow>
+            </md>
+            für ein kleineres <m>x</m> <m>s = s_1</m> und für ein grösseres <m>s = s_2</m>.
+        </p>
+        <p>
+            III. Wenn keiner dieser beiden Fälle stattfindet und <m>\varrho_1 \gt \varrho_2</m>, so entsteht eine rückwärtslaufende Verdünnungswelle und ein vorwärtsschreitender Verdichtungsstoss. Für letzteren findet sich aus Art. <xref ref="ch8-art-5" text="custom">5</xref> <xref ref="ch8-art5-eq-3" text="custom">(3)</xref>, wenn <m>\theta</m> die Wurzel der Gleichung
+            <md>
+                <mrow>\frac{2(r_1 - r_2)}{a} = 2\log\theta + \theta - \frac{1}{\theta}</mrow>
+            </md>
+            bezeichnet, <m>\varrho' = \theta\theta\varrho_2</m> und aus Art. <xref ref="ch8-art-5" text="custom">5</xref> <xref ref="ch8-art5-eq-1" text="custom">(1)</xref>
+            <md>
+                <mrow>\frac{d\xi}{dt} = u_2 + a\theta = u' + \frac{a}{\theta}.</mrow>
+            </md>
+            Nach Verlauf der Zeit <m>t</m> ist demnach vor dem Verdichtungsstosse, also wenn <m>x \gt (u_2 + a\theta)\,t</m>, <m>u = u_2</m>, <m>\varrho = \varrho_2</m>, hinter dem Verdichtungsstosse aber hat man <m>r = r_1</m> und ausserdem, wenn
+            <md>
+                <!-- The minus sign in (u' - a) is broken in the print (PDF 185): a bar with a dot above it. -->
+                <mrow>(u_1 - a)\,t \lt x \lt (u' - a)\,t, \quad u = a + \frac{x}{t},</mrow>
+            </md>
+            für ein kleineres <m>x</m> <m>u = u_1</m> und für ein grösseres <m>u = u'</m>.
+        </p>
+        <p>
+            IV. Wenn endlich die beiden ersten Fälle nicht stattfinden und <m>\varrho_1 \lt \varrho_2</m>, so ist der Verlauf ganz wie in III., nur der Richtung nach entgegengesetzt.
+        </p>
+    </section>
+
+    <!-- Original: 8. -->
+    <section xml:id="ch8-art-8">
+        <title/>
+        <p>
+            Um unsere Aufgabe allgemein zu lösen, muss nach Art. <xref ref="ch8-art-3" text="custom">3</xref> die Function <m>w</m> so bestimmt werden, dass sie der Differentialgleichung
+            <md>
+                <mrow xml:id="ch8-art8-eq-1">\frac{\partial^2 w}{\partial r\,\partial s} - m\left(\frac{\partial w}{\partial r} + \frac{\partial w}{\partial s}\right) = 0 \tag{1}</mrow>
+            </md>
+            und den Anfangsbedingungen genügt.
+        </p>
+        <p>
+            Schliessen wir den Fall aus, dass Unstetigkeiten eintreten, so sind offenbar nach Art. <xref ref="ch8-art-1" text="custom">1</xref> Ort und Zeit oder die Werthe von <m>x</m> und <m>t</m>, für welche ein bestimmter Werth <m>r'</m> von <m>r</m> mit einem bestimmten Werthe <m>s'</m> von <m>s</m> zusammentrifft, völlig bestimmt, wenn die Anfangswerthe von <m>r</m> und <m>s</m> für die Strecke zwischen den beiden Werthen <m>r'</m> von <m>r</m> und <m>s'</m> von <m>s</m> gegeben sind und überall in dem Grössengebiet <m>(S)</m>, welches für jeden Werth von <m>t</m> die zwischen den beiden Werthen, wo <m>r = r'</m> und <m>s = s'</m>, liegenden Werthe von <m>x</m> umfasst, die Differentialgleichungen <xref ref="ch8-art1-eq-3" text="custom">(3)</xref> des Art. <xref ref="ch8-art-1" text="custom">1</xref> erfüllt sind. Es ist also auch der Werth
+            <!-- page 170 (PDF 186) -->
+            von <m>w</m> für <m>r = r'</m>, <m>s = s'</m> völlig bestimmt, wenn <m>w</m> überall in dem Grössengebiet <m>(S)</m> der Differentialgleichung <xref ref="ch8-art8-eq-1" text="custom">(1)</xref> genügt und für die Anfangswerthe von <m>r</m> und <m>s</m> die Werthe von <m>\frac{\partial w}{\partial r}</m> und <m>\frac{\partial w}{\partial s}</m>, also, bis auf eine additive Constante, auch von <m>w</m> gegeben sind und diese Constante beliebig gewählt worden ist. Denn diese Bedingungen sind mit den obigen gleichbedeutend. Auch folgt aus Art. <xref ref="ch8-art-3" text="custom">3</xref> noch, dass <m>\frac{\partial w}{\partial r}</m> zwar zu beiden Seiten eines Werthes <m>r''</m> von <m>r</m>, wenn dieser Werth in einer endlichen Strecke stattfindet, verschiedene Werthe annimmt, sich aber allenthalben stetig mit <m>s</m> ändert; ebenso ändert sich <m>\frac{\partial w}{\partial s}</m> mit <m>r</m>, die Function <m>w</m> selbst aber sowohl mit <m>r</m>, als mit <m>s</m> allenthalben stetig.
+        </p>
+        <p>
+            Nach diesen Vorbereitungen können wir nun an die Lösung unserer Aufgabe gehen, an die Bestimmung des Werthes von <m>w</m> für zwei beliebige Werthe, <m>r'</m> und <m>s'</m>, von <m>r</m> und <m>s</m>.
+        </p>
+        <p>
+            Zur Veranschaulichung denke man sich <m>x</m> und <m>t</m> als Abscisse und Ordinate eines Punkts in einer Ebene und in dieser Ebene die Curven gezogen, wo <m>r</m> und wo <m>s</m> constante Werthe hat. Von diesen Curven mögen die ersteren durch <m>(r)</m>, die letzteren durch <m>(s)</m> bezeichnet und in ihnen die Richtung, in welcher <m>t</m> wächst, als die positive betrachtet werden. Das Grössengebiet <m>(S)</m> wird dann repräsentirt durch ein Stück der Ebene, welches begrenzt ist durch die Curve <m>(r')</m>, die Curve <m>(s')</m> und das zwischen beiden liegende Stück der Abscissenaxe, und es handelt sich darum, den Werth von <m>w</m> in dem Durchschnittspunkte der beiden ersteren aus den in letzterer Linie gegebenen Werthen zu bestimmen. Wir wollen die Aufgabe noch etwas verallgemeinern und annehmen, dass das Grössengebiet <m>(S)</m>, statt durch diese letztere Linie, durch eine beliebige Curve <m>c</m> begrenzt werde, welche keine der Curven <m>(r)</m> und <m>(s)</m> mehr als einmal schneidet, und dass für die dieser Curve angehörigen Werthenpaare von <m>r</m> und <m>s</m> die Werthe von <m>\frac{\partial w}{\partial r}</m> und <m>\frac{\partial w}{\partial s}</m> gegeben seien. Wie sich aus der Auflösung der Aufgabe ergeben wird, unterliegen auch dann diese Werthe von <m>\frac{\partial w}{\partial r}</m> und <m>\frac{\partial w}{\partial s}</m> nur der Bedingung, sich stetig mit dem Ort in der Curve zu ändern, können aber übrigens willkürlich angenommen werden, während diese Werthe nicht von einander unabhängig sein würden, wenn die Curve <m>c</m> eine der Curven <m>(r)</m> oder <m>(s)</m> mehr als einmal schnitte.
+        </p>
+        <p>
+            Um Functionen zu bestimmen, welche linearen partiellen Differentialgleichungen und linearen Grenzbedingungen genügen sollen, kann man ein ganz ähnliches Verfahren anwenden, wie wenn man zur Auflösung
+            <!-- page 171 (PDF 187) -->
+            eines Systems von linearen Gleichungen sämmtliche Gleichungen, mit unbestimmten Factoren multiplicirt, addirt und diese Factoren dann so bestimmt, dass aus der Summe alle unbekannten Grössen bis auf eine herausfallen.
+        </p>
+        <p>
+            Man denke sich das Stück <m>(S)</m> der Ebene durch die Curven <m>(r)</m> und <m>(s)</m> in unendlich kleine Parallelogramme zerschnitten und bezeichne durch <m>\delta r</m> und <m>\delta s</m> die Aenderungen, welche die Grössen <m>r</m> und <m>s</m> erleiden, wenn die Curvenelemente, welche die Seiten dieser Parallelogramme bilden, in positiver Richtung durchlaufen werden; man bezeichne ferner durch <m>v</m> eine beliebige Function von <m>r</m> und <m>s</m>, welche allenthalben stetig ist und stetige Derivirten hat. In Folge der Gleichung <xref ref="ch8-art8-eq-1" text="custom">(1)</xref> hat man dann
+            <md>
+                <mrow xml:id="ch8-art8-eq-2">0 = \int v\left(\frac{\partial^2 w}{\partial r\,\partial s} - m\left(\frac{\partial w}{\partial r} + \frac{\partial w}{\partial s}\right)\right)\delta r\,\delta s \tag{2}</mrow>
+            </md>
+            über das ganze Grössengebiet <m>(S)</m> ausgedehnt. Es muss nun die rechte Seite dieser Gleichung nach den Unbekannten geordnet, d. h. hier, das Integral durch partielle Integration so umgeformt werden, dass es ausser bekannten Grössen nur die gesuchte Function, nicht ihre Derivirten enthält. Bei Ausführung dieser Operation geht das Integral zunächst über in das über <m>(S)</m> ausgedehnte Integral
+            <md>
+                <mrow>\int w\left(\frac{\partial^2 v}{\partial r\,\partial s} + \frac{\partial mv}{\partial r} + \frac{\partial mv}{\partial s}\right)\delta r\,\delta s</mrow>
+            </md>
+            und ein einfaches Integral, welches sich, weil sich <m>\frac{\partial w}{\partial r}</m> mit <m>s</m>, <m>\frac{\partial w}{\partial s}</m> mit <m>r</m> und <m>w</m> mit beiden Grössen stetig ändert, nur über die Begrenzung von <m>(S)</m> erstrecken wird. Bedeuten <m>dr</m> und <m>ds</m> die Aenderungen von <m>r</m> und <m>s</m> in einem Begrenzungselemente, wenn die Begrenzung in der Richtung durchlaufen wird, welche gegen die Richtung nach Innen ebenso liegt, wie die positive Richtung in den Curven <m>(r)</m> gegen die positive Richtung in den Curven <m>(s)</m>, so ist dies Begrenzungsintegral
+            <md>
+                <mrow>= -\int\left(v\left(\frac{\partial w}{\partial s} - mw\right)ds + w\left(\frac{\partial v}{\partial r} + mv\right)dr\right).</mrow>
+            </md>
+        </p>
+        <p>
+            Das Integral durch die ganze Begrenzung von <m>S</m> ist gleich der Summe der Integrale durch die Curven <m>c</m>, <m>(s')</m>, <m>(r')</m>, welche diese Begrenzung bilden, also, wenn ihre Durchschnittspunkte durch <m>(c, r')</m>, <m>(c, s')</m>, <m>(r', s')</m> bezeichnet werden,
+            <md>
+                <mrow>= \int_{c,\,r'}^{c,\,s'} + \int_{c,\,s'}^{r',\,s'} + \int_{s',\,r'}^{c,\,r'}.</mrow>
+            </md>
+            Von diesen drei Bestandtheilen enthält der erste ausser der Function <m>v</m> nur bekannte Grössen, der zweite enthält, da in ihm <m>ds = 0</m> ist, nur
+            <!-- page 172 (PDF 188) -->
+            die unbekannte Function <m>w</m> selbst, nicht ihre Derivirten; der dritte Bestandtheil aber kann durch partielle Integration in
+            <md>
+                <mrow>(vw)_{r',\,s'} - (vw)_{c,\,r'} + \int_{s',\,r'}^{c,\,r'} w\left(\frac{\partial v}{\partial s} + mv\right)ds</mrow>
+            </md>
+            verwandelt werden, so dass in ihm ebenfalls nur die gesuchte Function <m>w</m> selbst vorkommt.
+        </p>
+        <p>
+            Nach diesen Umformungen liefert die Gleichung <xref ref="ch8-art8-eq-2" text="custom">(2)</xref> offenbar den Werth der Function <m>w</m> im Punkte <m>(r', s')</m>, durch bekannte Grössen ausgedrückt, wenn man die Function <m>v</m> den folgenden Bedingungen gemäss bestimmt:
+            <md>
+                <mrow xml:id="ch8-art8-eq-3">\begin{aligned} \amp 1)\ \text{allenthalben in } S\text{:} \amp \amp \frac{\partial^2 v}{\partial r\,\partial s} + \frac{\partial mv}{\partial r} + \frac{\partial mv}{\partial s} = 0\\ \amp 2)\ \text{für } r = r'\text{:} \amp \amp \frac{\partial v}{\partial s} + mv = 0\\ \amp 3)\ \text{für } s = s'\text{:} \amp \amp \frac{\partial v}{\partial r} + mv = 0\\ \amp 4)\ \text{für } r = r',\ s = s'\text{: } v = 1. \end{aligned} \tag{3}</mrow>
+            </md>
+            Man hat dann
+            <md>
+                <mrow xml:id="ch8-art8-eq-4">w_{r',\,s'} = (vw)_{c,\,r'} + \int_{c,\,r'}^{c,\,s'}\left(v\left(\frac{\partial w}{\partial s} - mw\right)ds + w\left(\frac{\partial v}{\partial r} + mv\right)dr\right). \tag{4}</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: 9. -->
+    <section xml:id="ch8-art-9">
+        <title/>
+        <p>
+            Durch das eben angewandte Verfahren wird die Aufgabe, eine Function <m>w</m> einer linearen Differentialgleichung und linearen Grenzbedingungen gemäss zu bestimmen, auf die Lösung einer ähnlichen, aber viel einfacheren Aufgabe für eine andere Function <m>v</m> zurückgeführt; die Bestimmung dieser Function erreicht man meistens am Leichtesten durch Behandlung eines speciellen Falls jener Aufgabe nach der Fourier'schen Methode. Wir müssen uns hier begnügen, diese Rechnung nur anzudeuten und das Resultat auf anderem Wege zu beweisen. (1)<!-- XREF: ch9, Anmerkungen (1); the mark is a superscript (1) in round brackets; the note is printed after IX, probably ch9-anm-1 -->
+        </p>
+        <p>
+            Führt man in der Gleichung <xref ref="ch8-art8-eq-1" text="custom">(1)</xref> des vor. Art. für <m>r</m> und <m>s</m> als unabhängig veränderliche Grössen <m>\sigma = r + s</m> und <m>u = r - s</m> ein und wählt man für die Curve <m>c</m> eine Curve, in welcher <m>\sigma</m> constant ist, so lässt sich die Aufgabe nach den Regeln Fourier's behandeln, und man erhält durch Vergleichung des Resultats mit der Gleichung <xref ref="ch8-art8-eq-4" text="custom">(4)</xref> des vor. Art., wenn <m>r' + s' = \sigma'</m>, <m>r' - s' = u'</m> gesetzt wird,
+            <!-- page 173 (PDF 189) -->
+            <md>
+                <mrow>v = \frac{2}{\pi}\int_0^{\infty}\cos\mu(u - u')\,\frac{d\varrho}{d\sigma}\,\bigl(\psi_1(\sigma')\,\psi_2(\sigma) - \psi_2(\sigma')\,\psi_1(\sigma)\bigr)\,d\mu,</mrow>
+            </md>
+            worin <m>\psi_1(\sigma)</m> und <m>\psi_2(\sigma)</m> zwei solche particulare Lösungen der Differentialgleichung <m>\psi'' - 2m\psi' + \mu\mu\psi = 0</m> bezeichnen, dass
+            <md>
+                <mrow>\psi_1\psi_2' - \psi_2\psi_1' = \frac{d\sigma}{d\varrho}.</mrow>
+            </md>
+        </p>
+        <p>
+            Bei Voraussetzung des Poisson'schen Gesetzes, nach welchem <m>m = \left(\frac{1}{2} - \frac{1}{k - 1}\right)\frac{1}{\sigma}</m>, kann man <m>\psi_1</m> und <m>\psi_2</m> durch bestimmte Integrale ausdrücken, so dass man für <m>v</m> ein dreifaches Integral erhält, durch dessen Reduction sich ergiebt
+            <md>
+                <mrow>v = \left(\frac{r' + s'}{r + s}\right)^{\frac{1}{2} - \frac{1}{k-1}} F\left(\frac{3}{2} - \frac{1}{k - 1},\ \frac{1}{k - 1} - \frac{1}{2},\ 1,\ -\frac{(r - r')(s - s')}{(r + s)(r' + s')}\right).</mrow>
+            </md>
+        </p>
+        <p>
+            Man kann nun die Richtigkeit dieses Ausdrucks leicht beweisen, indem man zeigt, dass er wirklich den Bedingungen <xref ref="ch8-art8-eq-3" text="custom">(3)</xref> des vor. Art. genügt.
+        </p>
+        <p>
+            Setzt man <m>v = e^{-\int_{\sigma'}^{\sigma} m\,d\sigma}\,y</m>, so gehen diese für <m>y</m> über in
+            <md>
+                <mrow>\frac{\partial^2 y}{\partial r\,\partial s} + \left(\frac{dm}{d\sigma} - mm\right)y = 0</mrow>
+            </md>
+            und <m>y = 1</m> sowohl für <m>r = r'</m>, als für <m>s = s'</m>. Bei der Poisson'schen Annahme kann man aber diesen Bedingungen genügen, wenn man annimmt, dass <m>y</m> eine Function von <m>z = -\frac{(r - r')(s - s')}{(r + s)(r' + s')}</m> sei. Denn es wird dann, wenn man <m>\frac{1}{2} - \frac{1}{k - 1}</m> durch <m>\lambda</m> bezeichnet, <m>m = \frac{\lambda}{\sigma}</m>, also <m>\frac{dm}{d\sigma} - mm = -\frac{\lambda + \lambda^2}{\sigma^2}</m> und
+            <md>
+                <mrow>\frac{\partial^2 y}{\partial s\,\partial r} = \frac{1}{\sigma^2}\left(\frac{d^2 y}{d\log z^2}\left(1 - \frac{1}{z}\right) + \frac{dy}{d\log z}\right).</mrow>
+            </md>
+            Es ist folglich <m>v = \left(\frac{\sigma'}{\sigma}\right)^{\lambda} y</m> und <m>y</m> eine Lösung der Differentialgleichung
+            <md>
+                <mrow>(1 - z)\,\frac{d^2 y}{d\log z^2} - z\,\frac{dy}{d\log z} + (\lambda + \lambda^2)\,zy = 0</mrow>
+            </md>
+            oder nach der in <xref ref="ch4" text="custom">meiner Abhandlung über die Gauss'sche Reihe</xref> eingeführten Bezeichnung eine Function
+            <md>
+                <mrow>P\left(\begin{matrix} 0 \amp -\lambda \amp 0 \\ 0 \amp 1 + \lambda \amp 0 \end{matrix}\ z\right)</mrow>
+            </md>
+            und zwar diejenige particulare Lösung, welche für <m>z = 0</m> gleich 1 wird.
+        </p>
+        <p>
+            Nach den in jener Abhandlung entwickelten Transformationsprincipien lässt sich <m>y</m> nicht bloss durch die Functionen <m>P(0, 2\lambda + 1, 0)</m>,
+            <!-- page 174 (PDF 190) -->
+            sondern auch durch die Functionen <m>P\left(\frac{1}{2}, 0, \lambda + \frac{1}{2}\right)</m>, <m>P\left(0, \lambda + \frac{1}{2}, \lambda + \frac{1}{2}\right)</m> ausdrücken; man erhält daher für <m>y</m> eine grosse Menge von Darstellungen durch hypergeometrische Reihen und bestimmte Integrale, von denen wir hier nur die folgenden
+            <md>
+                <mrow>y = F(1 + \lambda, -\lambda, 1, z) \amp = (1 - z)^{\lambda}\,F\left(-\lambda, -\lambda, 1, \frac{z}{z - 1}\right)</mrow>
+                <mrow>\amp = (1 - z)^{-1-\lambda}\,F\left(1 + \lambda, 1 + \lambda, 1, \frac{z}{z - 1}\right)</mrow>
+            </md>
+            bemerken, mit denen man in allen Fällen ausreicht.
+        </p>
+        <p>
+            Um aus diesen für das Poisson'sche Gesetz gefundenen Resultaten die für das Boyle'sche geltenden abzuleiten, muss man nach Art. <xref ref="ch8-art-2" text="custom">2</xref> die Grössen <m>r</m>, <m>s</m>, <m>r'</m>, <m>s'</m> um <m>\frac{a\sqrt{k}}{k - 1}</m> vermindern und dann <m>k = 1</m> werden lassen, wodurch man erhält <m>m = -\frac{1}{2a}</m> und
+            <md>
+                <mrow>v = e^{\frac{1}{2a}(r - r' + s - s')}\,\sum_0^{\infty}\frac{(r - r')^n\,(s - s')^n}{n!\,n!\,(2a)^{2n}}.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: 10. -->
+    <section xml:id="ch8-art-10">
+        <title/>
+        <p>
+            Wenn man den im vor. Art. gefundenen Ausdruck für <m>v</m> in die Gleichung <xref ref="ch8-art8-eq-4" text="custom">(4)</xref> des Art. <xref ref="ch8-art-8" text="custom">8</xref> einsetzt, erhält man den Werth von <m>w</m> für <m>r = r'</m>, <m>s = s'</m> durch die Werthe von <m>w</m>, <m>\frac{\partial w}{\partial r}</m> und <m>\frac{\partial w}{\partial s}</m> in der Curve <m>c</m> ausgedrückt; da aber bei unserm Problem in dieser Curve immer nur <m>\frac{\partial w}{\partial r}</m> und <m>\frac{\partial w}{\partial s}</m> unmittelbar gegeben sind und <m>w</m> erst durch eine Quadratur aus ihnen gefunden werden müsste, so ist es zweckmässig, den Ausdruck für <m>w_{r',\,s'}</m> so umzuformen, dass unter dem Integralzeichen nur die Derivirten von <m>w</m> vorkommen.
+        </p>
+        <p>
+            Man bezeichne die Integrale der Ausdrücke <m>-mv\,ds + \left(\frac{\partial v}{\partial r} + mv\right)dr</m> und <m>\left(\frac{\partial v}{\partial s} + mv\right)ds - mv\,dr</m>, welche in Folge der Gleichung
+            <md>
+                <mrow>\frac{\partial^2 v}{\partial r\,\partial s} + \frac{\partial mv}{\partial r} + \frac{\partial mv}{\partial s} = 0</mrow>
+            </md>
+            vollständige Differentiale sind, durch <m>P</m> und <m>\Sigma</m> und das Integral von <m>P\,dr + \Sigma\,ds</m>, welcher Ausdruck wegen <m>\frac{\partial P}{\partial s} = -mv = \frac{\partial\Sigma}{\partial r}</m> ebenfalls ein vollständiges Differential ist, durch <m>\omega</m>.
+        </p>
+        <p>
+            Bestimmt man nun die Integrationsconstanten in diesen Integralen so, dass <m>\omega</m>, <m>\frac{\partial\omega}{\partial r}</m> und <m>\frac{\partial\omega}{\partial s}</m> für <m>r = r'</m>, <m>s = s'</m> verschwinden, so genügt <m>\omega</m> den Gleichungen <m>\frac{\partial\omega}{\partial r} + \frac{\partial\omega}{\partial s} + 1 = v</m>, <m>\frac{\partial^2\omega}{\partial r\,\partial s} = -mv</m> und sowohl für
+            <!-- page 175 (PDF 191) -->
+            <m>r = r'</m>, als für <m>s = s'</m> der Gleichung <m>\omega = 0</m> und ist, beiläufig bemerkt, durch diese Grenzbedingung und die Differentialgleichung
+            <md>
+                <mrow>\frac{\partial^2\omega}{\partial r\,\partial s} + m\left(\frac{\partial\omega}{\partial r} + \frac{\partial\omega}{\partial s} + 1\right) = 0</mrow>
+            </md>
+            völlig bestimmt.
+        </p>
+        <p>
+            Führt man nun in dem Ausdrucke von <m>w_{r',\,s'}</m> für <m>v</m> die Function <m>\omega</m> ein, so kann man ihn durch partielle Integration in
+            <md>
+                <mrow xml:id="ch8-art10-eq-1">w_{r',\,s'} = w_{c,\,r'} + \int_{c,\,r'}^{c,\,s'}\left(\left(\frac{\partial\omega}{\partial s} + 1\right)\frac{\partial w}{\partial s}\,ds - \frac{\partial\omega}{\partial r}\,\frac{\partial w}{\partial r}\,dr\right) \tag{1}</mrow>
+            </md>
+            umwandeln.
+        </p>
+        <p>
+            Um die Bewegung des Gases aus dem Anfangszustande zu bestimmen, muss man für <m>c</m> die Curve, in welcher <m>t = 0</m> ist, nehmen; in dieser Curve hat man dann <m>\frac{\partial w}{\partial r} = x</m>, <m>\frac{\partial w}{\partial s} = -x</m>, und man erhält durch abermalige partielle Integration
+            <md>
+                <mrow>w_{r',\,s'} = w_{c,\,r'} + \int_{c,\,r'}^{c,\,s'}(\omega\,dx - x\,ds),</mrow>
+            </md>
+            folglich nach Art. <xref ref="ch8-art-3" text="custom">3</xref>, <xref ref="ch8-art3-eq-4" text="custom">(4)</xref> und <xref ref="ch8-art3-eq-5" text="custom">(5)</xref><fn xml:id="ch8-corrected-1">The original prints <m>x</m> as the upper limit of the first integral, an apparent misprint for <m>x_{s'}</m>. The integral comes from differentiating <m>w_{r',s'} = w_{c,r'} + \int_{c,r'}^{c,s'}(\omega\,dx - x\,ds)</m> with respect to <m>r'</m>, so it runs along <m>c</m> from the point <m>(c,r')</m> to the point <m>(c,s')</m>, as in the second line of <xref ref="ch8-art10-eq-2" text="custom">(2)</xref>.</fn>
+            <!-- Original: the label (2) stands at the left, between the two lines. -->
+            <md>
+                <mrow xml:id="ch8-art10-eq-2">\begin{aligned} \left(x - \left(\sqrt{\varphi'(\varrho)} + u\right)t\right)_{r',\,s'} \amp = x_{r'} + \int_{x_{r'}}^{x_{s'}}\frac{\partial\omega}{\partial r'}\,dx\\ \left(x + \left(\sqrt{\varphi'(\varrho)} - u\right)t\right)_{r',\,s'} \amp = x_{s'} - \int_{x_{r'}}^{x_{s'}}\frac{\partial\omega}{\partial s'}\,dx. \end{aligned} \tag{2}</mrow>
+            </md>
+            Diese Gleichungen <xref ref="ch8-art10-eq-2" text="custom">(2)</xref> drücken aber die Bewegung nur aus, so lange <m>\frac{\partial^2 w}{\partial r^2} + \left(\frac{d\log\sqrt{\varphi'(\varrho)}}{d\log\varrho} + 1\right)t</m> und <m>\frac{\partial^2 w}{\partial s^2} + \left(\frac{d\log\sqrt{\varphi'(\varrho)}}{d\log\varrho} + 1\right)t</m> von Null verschieden bleiben. Sobald eine dieser Grössen verschwindet, entsteht ein Verdichtungsstoss, und die Gleichung <xref ref="ch8-art10-eq-1" text="custom">(1)</xref> gilt dann nur innerhalb solcher Grössengebiete, welche ganz auf einer und derselben Seite dieses Verdichtungsstosses liegen. Die hier entwickelten Principien reichen dann, wenigstens im Allgemeinen, nicht aus, um aus dem Anfangszustande die Bewegung zu bestimmen; wohl aber kann man mit Hülfe der Gleichung <xref ref="ch8-art10-eq-1" text="custom">(1)</xref> und der Gleichungen, welche nach Art. <xref ref="ch8-art-5" text="custom">5</xref> für den Verdichtungsstoss gelten, die Bewegung bestimmen, wenn der Ort des Verdichtungsstosses zur Zeit <m>t</m>, also <m>\xi</m> als Function von <m>t</m>, gegeben ist. Wir wollen indess dies nicht weiter verfolgen und verzichten auch auf die Behandlung des Falles, wenn die Luft durch eine feste Wand begrenzt ist, da die Rechnung keine Schwierigkeiten hat und eine Vergleichung der Resultate mit der Erfahrung gegenwärtig noch nicht möglich ist.
+        </p>
+        <!-- Original: a short rule closes the paper. -->
+    </section>
 </chapter>

@@ -1,0 +1,24 @@
+entry: ch8
+decisions:
+  - pdf_page: 175
+    where: "Art. 1, 'Wenn man die zweite Gleichung, mit ± √φ'(ϱ) multiplicirt, ...'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: paragraph
+    note: "On the page, 'Wenn man' starts flush left with no indent, so it continues the paragraph that holds the three-line display. The paragraph break was removed."
+  - pdf_page: 191
+    where: "Art. 10, display (2), first line, upper limit of the integral"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: '\int_{x_{r''}}^{x}\frac{\partial\omega}{\partial r''}\,dx'
+    corrected: '\int_{x_{r''}}^{x_{s''}}\frac{\partial\omega}{\partial r''}\,dx'
+    prints: '$x$ as the upper limit of the first integral'
+    means: '$x_{s''}$'
+    reason: 'The integral comes from differentiating $w_{r'',s''} = w_{c,r''} + \int_{c,r''}^{c,s''}(\omega\,dx - x\,ds)$ with respect to $r''$, so it runs along $c$ from the point $(c,r'')$ to the point $(c,s'')$, as in the second line of [[ch8-art10-eq-2]].'
+    note: "The zoom shows a clear bare x, while the second line has x_{s'}. Differentiating the preceding formula with respect to r' gives x_{r'} plus the integral of ∂ω/∂r' dx over the same path from (c,r') to (c,s'). The boundary terms cancel because ω = 0 at r = r', so only x_{s'} works, and no later step relies on the bare x. The 'As printed' comment was removed."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+summary: "Both findings hold. The paragraph break wrongly inserted on PDF 175 is removed. The bare upper limit x in Art. 10 (2) (PDF 191) goes forward as a misprint for x_{s'}, which the mathematics forces."
