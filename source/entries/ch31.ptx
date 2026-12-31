@@ -410,7 +410,7 @@
         <md xml:id="ch31-eq-15" number="yes">
             \xi + \frac{\eta}{\lambda} + \frac{\zeta}{\mu} = -a^2 p,
         </md>
-        also mit Hülfe von <xref ref="ch31-eq-13"/>:
+        also mit Hülfe von <xref ref="ch31-eq-14"/><fn xml:id="ch31-corrected-1">The original prints <q>(13)</q>, an apparent typo for <q>(14)</q>. The next display comes from <xref ref="ch31-eq-15"/> by putting <m>p = x + \lambda y + \mu z</m>, the first line of <xref ref="ch31-eq-14"/>, into it and dividing by <m>a</m>. Equation <xref ref="ch31-eq-13"/> plays no part.</fn>:
         <md>
             <mrow>ax + a\lambda y + a\mu z + \frac{\xi}{a} + \frac{\eta}{\lambda a} + \frac{\zeta}{\mu a} = 0,</mrow>
         </md>
@@ -721,7 +721,7 @@
         </md>
         und hieraus:
         <md>
-            <mrow>k_2 = (n + d + e).</mrow><!-- As printed: k_2 without the parentheses that every other characteristic here has; (k_2) is meant. -->
+            <mrow>k_2 = (n + d + e).</mrow>
         </md>
         <!-- page 503 (PDF 519) -->
         Ebenso schliesst man:
