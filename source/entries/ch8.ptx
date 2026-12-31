@@ -97,8 +97,6 @@
                 <mrow>\frac{\partial u}{\partial t} + u\,\frac{\partial u}{\partial x} = -\varphi'(\varrho)\,\frac{\partial\log\varrho}{\partial x}</mrow>
                 <mrow>\text{und } \frac{\partial\log\varrho}{\partial t} + u\,\frac{\partial\log\varrho}{\partial x} = -\frac{\partial u}{\partial x}.</mrow>
             </md>
-        </p>
-        <p>
             Wenn man die zweite Gleichung, mit <m>\pm\sqrt{\varphi'(\varrho)}</m> multiplicirt, zur ersteren addirt und zur Abkürzung
             <md>
                 <mrow xml:id="ch8-art1-eq-1">\int\sqrt{\varphi'(\varrho)}\,d\log\varrho = f(\varrho) \text{ und} \tag{1}</mrow>
@@ -587,11 +585,10 @@
             <md>
                 <mrow>w_{r',\,s'} = w_{c,\,r'} + \int_{c,\,r'}^{c,\,s'}(\omega\,dx - x\,ds),</mrow>
             </md>
-            folglich nach Art. <xref ref="ch8-art-3" text="custom">3</xref>, <xref ref="ch8-art3-eq-4" text="custom">(4)</xref> und <xref ref="ch8-art3-eq-5" text="custom">(5)</xref>
+            folglich nach Art. <xref ref="ch8-art-3" text="custom">3</xref>, <xref ref="ch8-art3-eq-4" text="custom">(4)</xref> und <xref ref="ch8-art3-eq-5" text="custom">(5)</xref><fn xml:id="ch8-corrected-1">The original prints <m>x</m> as the upper limit of the first integral, an apparent misprint for <m>x_{s'}</m>. The integral comes from differentiating <m>w_{r',s'} = w_{c,r'} + \int_{c,r'}^{c,s'}(\omega\,dx - x\,ds)</m> with respect to <m>r'</m>, so it runs along <m>c</m> from the point <m>(c,r')</m> to the point <m>(c,s')</m>, as in the second line of <xref ref="ch8-art10-eq-2" text="custom">(2)</xref>.</fn>
             <!-- Original: the label (2) stands at the left, between the two lines. -->
-            <!-- As printed: the upper limit of the first integral is a bare x (PDF 191, checked at 600 dpi), where the second has x with subscript s'; probably x_{s'} is meant. -->
             <md>
-                <mrow xml:id="ch8-art10-eq-2">\begin{aligned} \left(x - \left(\sqrt{\varphi'(\varrho)} + u\right)t\right)_{r',\,s'} \amp = x_{r'} + \int_{x_{r'}}^{x}\frac{\partial\omega}{\partial r'}\,dx\\ \left(x + \left(\sqrt{\varphi'(\varrho)} - u\right)t\right)_{r',\,s'} \amp = x_{s'} - \int_{x_{r'}}^{x_{s'}}\frac{\partial\omega}{\partial s'}\,dx. \end{aligned} \tag{2}</mrow>
+                <mrow xml:id="ch8-art10-eq-2">\begin{aligned} \left(x - \left(\sqrt{\varphi'(\varrho)} + u\right)t\right)_{r',\,s'} \amp = x_{r'} + \int_{x_{r'}}^{x_{s'}}\frac{\partial\omega}{\partial r'}\,dx\\ \left(x + \left(\sqrt{\varphi'(\varrho)} - u\right)t\right)_{r',\,s'} \amp = x_{s'} - \int_{x_{r'}}^{x_{s'}}\frac{\partial\omega}{\partial s'}\,dx. \end{aligned} \tag{2}</mrow>
             </md>
             Diese Gleichungen <xref ref="ch8-art10-eq-2" text="custom">(2)</xref> drücken aber die Bewegung nur aus, so lange <m>\frac{\partial^2 w}{\partial r^2} + \left(\frac{d\log\sqrt{\varphi'(\varrho)}}{d\log\varrho} + 1\right)t</m> und <m>\frac{\partial^2 w}{\partial s^2} + \left(\frac{d\log\sqrt{\varphi'(\varrho)}}{d\log\varrho} + 1\right)t</m> von Null verschieden bleiben. Sobald eine dieser Grössen verschwindet, entsteht ein Verdichtungsstoss, und die Gleichung <xref ref="ch8-art10-eq-1" text="custom">(1)</xref> gilt dann nur innerhalb solcher Grössengebiete, welche ganz auf einer und derselben Seite dieses Verdichtungsstosses liegen. Die hier entwickelten Principien reichen dann, wenigstens im Allgemeinen, nicht aus, um aus dem Anfangszustande die Bewegung zu bestimmen; wohl aber kann man mit Hülfe der Gleichung <xref ref="ch8-art10-eq-1" text="custom">(1)</xref> und der Gleichungen, welche nach Art. <xref ref="ch8-art-5" text="custom">5</xref> für den Verdichtungsstoss gelten, die Bewegung bestimmen, wenn der Ort des Verdichtungsstosses zur Zeit <m>t</m>, also <m>\xi</m> als Function von <m>t</m>, gegeben ist. Wir wollen indess dies nicht weiter verfolgen und verzichten auch auf die Behandlung des Falles, wenn die Luft durch eine feste Wand begrenzt ist, da die Rechnung keine Schwierigkeiten hat und eine Vergleichung der Resultate mit der Erfahrung gegenwärtig noch nicht möglich ist.
         </p>
