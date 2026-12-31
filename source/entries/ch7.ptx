@@ -2,7 +2,348 @@
 <!-- Original: VII. Ueber die Anzahl der Primzahlen unter einer gegebenen Grösse -->
 <chapter xml:id="ch7" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Ueber die Anzahl der Primzahlen unter einer gegebenen Grösse</title>
-    <p>
-        Not yet transcribed (printed pages 145-155).
-    </p>
+    <!-- The paper has no headings of its own; it is the chapter's introduction, so that the editors' Anmerkungen can follow as a section. -->
+    <introduction>
+        <!-- page 145 (PDF 161) -->
+        <!-- No byline: Riemann's own paper, in his collected works. -->
+        <!-- The line below is set in small type under the title, centred. -->
+        <p>
+            (<pubtitle>Monatsberichte der Berliner Akademie</pubtitle>, November 1859)
+        </p>
+
+        <p>
+            Meinen Dank für die Auszeichnung, welche mir die Akademie durch die Aufnahme unter ihre Correspondenten hat zu Theil werden lassen, glaube ich am besten dadurch zu erkennen zu geben, dass ich von der hierdurch erhaltenen Erlaubniss baldigst Gebrauch mache durch Mittheilung einer Untersuchung über die Häufigkeit der Primzahlen; ein Gegenstand, welcher durch das Interesse, welches Gauss und Dirichlet demselben längere Zeit geschenkt haben, einer solchen Mittheilung vielleicht nicht ganz unwerth erscheint.
+        </p>
+        <p>
+            Bei dieser Untersuchung diente mir als Ausgangspunkt die von Euler gemachte Bemerkung, dass das Product
+            <md>
+                <mrow>\prod \frac{1}{1 - \frac{1}{p^s}} = \Sigma \frac{1}{n^s},</mrow>
+            </md>
+            wenn für <m>p</m> alle Primzahlen, für <m>n</m> alle ganzen Zahlen gesetzt werden. Die Function der complexen Veränderlichen <m>s</m>, welche durch diese beiden Ausdrücke, so lange sie convergiren, dargestellt wird, bezeichne ich durch <m>\zeta(s)</m>. Beide convergiren nur, so lange der reelle Theil von <m>s</m> grösser als 1 ist; es lässt sich indess leicht ein immer gültig bleibender Ausdruck der Function finden. Durch Anwendung der Gleichung
+            <md>
+                <mrow>\int_0^{\infty} e^{-nx}\, x^{s-1}\, dx = \frac{\Pi(s - 1)}{n^s}</mrow>
+            </md>
+            erhält man zunächst
+            <md>
+                <mrow>\Pi(s - 1)\, \zeta(s) = \int_0^{\infty} \frac{x^{s-1}\, dx}{e^x - 1}.</mrow>
+            </md>
+            <!-- page 146 (PDF 162) -->
+            Betrachtet man nun das Integral
+            <md>
+                <mrow>\int \frac{(-x)^{s-1}\, dx}{e^x - 1}</mrow>
+            </md>
+            von <m>+\infty</m> bis <m>+\infty</m> positiv um ein Grössengebiet erstreckt, welches den Werth 0, aber keinen andern Unstetigkeitswerth der Function unter dem Integralzeichen im Innern enthält, so ergiebt sich dieses leicht gleich
+            <md>
+                <mrow>\left(e^{-\pi s i} - e^{\pi s i}\right) \int_0^{\infty} \frac{x^{s-1}\, dx}{e^x - 1},</mrow>
+            </md>
+            vorausgesetzt, dass in der vieldeutigen Function <m>(-x)^{s-1} = e^{(s-1)\log(-x)}</m> der Logarithmus von <m>-x</m> so bestimmt worden ist, dass er für ein negatives <m>x</m> reell wird. Man hat daher
+            <md>
+                <mrow>2 \sin \pi s\, \Pi(s - 1)\, \zeta(s) = i \int_{\infty}^{\infty} \frac{(-x)^{s-1}\, dx}{e^x - 1},</mrow>
+            </md>
+            das Integral in der eben angegebenen Bedeutung verstanden.
+        </p>
+        <p xml:id="ch7-p146-verhalten">
+            Diese Gleichung giebt nun den Werth der Function <m>\zeta(s)</m> für jedes beliebige complexe <m>s</m> und zeigt, dass sie einwerthig und für alle endlichen Werthe von <m>s</m>, ausser 1, endlich ist, so wie auch, dass sie verschwindet, wenn <m>s</m> gleich einer negativen geraden Zahl ist. <xref ref="ch7-anm-1" text="custom">(1)</xref>
+        </p>
+        <p>
+            Wenn der reelle Theil von <m>s</m> negativ ist, kann das Integral, statt positiv um das angegebene Grössengebiet auch negativ um das Grössengebiet, welches sämmtliche übrigen complexen Grössen enthält, erstreckt werden, da das Integral durch Werthe mit unendlich grossem Modul dann unendlich klein ist. Im Innern dieses Grössengebiets aber wird die Function unter dem Integralzeichen nur unstetig, wenn <m>x</m> gleich einem ganzen Vielfachen von <m>\pm 2\pi i</m> wird und das Integral ist daher gleich der Summe der Integrale negativ um diese Werthe genommen. Das Integral um den Werth <m>n 2\pi i</m> aber ist <m>= (-n 2\pi i)^{s-1}(-2\pi i)</m>, man erhält daher
+            <md>
+                <mrow>2 \sin \pi s\, \Pi(s - 1)\, \zeta(s) = (2\pi)^s\, \Sigma n^{s-1} \left((-i)^{s-1} + i^{s-1}\right),</mrow>
+            </md>
+            also eine Relation zwischen <m>\zeta(s)</m> und <m>\zeta(1 - s)</m>, welche sich mit Benutzung bekannter Eigenschaften der Function <m>\Pi</m> auch so ausdrücken lässt:
+            <md>
+                <mrow>\Pi\left(\frac{s}{2} - 1\right) \pi^{-\frac{s}{2}}\, \zeta(s)</mrow>
+            </md>
+            bleibt ungeändert, wenn <m>s</m> in <m>1 - s</m> verwandelt wird.
+        </p>
+        <p>
+            Diese Eigenschaft der Function veranlasste mich statt <m>\Pi(s - 1)</m> das Integral <m>\Pi\left(\frac{s}{2} - 1\right)</m> in dem allgemeinen Gliede der Reihe <m>\sum \frac{1}{n^s}</m>
+            <!-- page 147 (PDF 163) -->
+            einzuführen, wodurch man einen sehr bequemen Ausdruck der Function <m>\zeta(s)</m> erhält. In der That hat man
+            <md>
+                <mrow>\frac{1}{n^s}\, \Pi\left(\frac{s}{2} - 1\right) \pi^{-\frac{s}{2}} = \int_0^{\infty} e^{-nn\pi x} x^{\frac{s}{2} - 1}\, dx,</mrow>
+            </md>
+            also, wenn man
+            <md>
+                <mrow>\sum_1^{\infty} e^{-nn\pi x} = \psi(x)</mrow>
+            </md>
+            setzt,
+            <md>
+                <mrow>\Pi\left(\frac{s}{2} - 1\right) \pi^{-\frac{s}{2}}\, \zeta(s) = \int_0^{\infty} \psi(x)\, x^{\frac{s}{2} - 1}\, dx,</mrow>
+            </md>
+            oder da
+            <md>
+                <mrow>2\psi(x) + 1 = x^{-\frac{1}{2}} \left(2\psi\left(\frac{1}{x}\right) + 1\right),</mrow>
+            </md>
+            <!-- The parenthesis below, with its footnote mark, is printed at the right of the display line above (PDF 163). -->
+            (Jacobi, <pubtitle>Fund.</pubtitle> S. 184)<!-- Original: footnote *) --><fn><pubtitle>Jacobi's gesammelte Werke</pubtitle> Bd. I. S. 235. W.</fn>
+            <md>
+                <mrow>\Pi\left(\frac{s}{2} - 1\right) \pi^{-\frac{s}{2}}\, \zeta(s) \amp = \int_1^{\infty} \psi(x)\, x^{\frac{s}{2} - 1}\, dx + \int_0^1 \psi\left(\frac{1}{x}\right) x^{\frac{s-3}{2}}\, dx</mrow>
+                <mrow>\amp \quad + \tfrac{1}{2} \int_0^1 \left(x^{\frac{s-3}{2}} - x^{\frac{s}{2} - 1}\right) dx</mrow>
+                <mrow>\amp = \frac{1}{s(s - 1)} + \int_1^{\infty} \psi(x) \left(x^{\frac{s}{2} - 1} + x^{-\frac{1+s}{2}}\right) dx.</mrow>
+            </md>
+        </p>
+        <p>
+            Ich setze nun <m>s = \frac{1}{2} + ti</m> und
+            <md>
+                <mrow>\Pi\left(\frac{s}{2}\right) (s - 1)\, \pi^{-\frac{s}{2}}\, \zeta(s) = \xi(t),</mrow>
+            </md>
+            so dass
+            <md>
+                <mrow>\xi(t) = \tfrac{1}{2} - \left(tt + \tfrac{1}{4}\right) \int_1^{\infty} \psi(x)\, x^{-\frac{3}{4}} \cos\left(\tfrac{1}{2} t \log x\right) dx</mrow>
+            </md>
+            oder auch
+            <md>
+                <mrow>\xi(t) = 4 \int_1^{\infty} \frac{d\left(x^{\frac{3}{2}} \psi'(x)\right)}{dx}\, x^{-\frac{1}{4}} \cos\left(\tfrac{1}{2} t \log x\right) dx.</mrow>
+            </md>
+        </p>
+        <p>
+            Diese Function ist für alle endlichen Werthe von <m>t</m> endlich, und lässt sich nach Potenzen von <m>tt</m> in eine sehr schnell convergirende Reihe entwickeln. Da für einen Werth von <m>s</m>, dessen reeller Bestandtheil grösser als 1 ist, <m>\log \zeta(s) = -\Sigma \log\left(1 - p^{-s}\right)</m> endlich bleibt, und von den Logarithmen der übrigen Factoren von <m>\xi(t)</m> dasselbe gilt, so kann die Function <m>\xi(t)</m> nur verschwinden, wenn der imaginäre Theil von <m>t</m> zwischen <m>\frac{1}{2} i</m> und <m>-\frac{1}{2} i</m> liegt. Die Anzahl der Wurzeln von <m>\xi(t) = 0</m>, deren reeller Theil zwischen 0 und <m>T</m> liegt, ist etwa
+            <!-- page 148 (PDF 164) -->
+            <md>
+                <mrow>= \frac{T}{2\pi} \log \frac{T}{2\pi} - \frac{T}{2\pi};</mrow>
+            </md>
+            denn das Integral <m>\int d \log \xi(t)</m> positiv um den Inbegriff der Werthe von <m>t</m> erstreckt, deren imaginärer Theil zwischen <m>\frac{1}{2} i</m> und <m>-\frac{1}{2} i</m> und deren reeller Theil zwischen 0 und <m>T</m> liegt, ist (bis auf einen Bruchtheil von der Ordnung der Grösse <m>\frac{1}{T}</m>) gleich <m>\left(T \log \frac{T}{2\pi} - T\right) i</m>; dieses Integral aber ist gleich der Anzahl der in diesem Gebiet liegenden Wurzeln von <m>\xi(t) = 0</m>, multiplicirt mit <m>2\pi i</m>. Man findet nun in der That etwa so viel reelle Wurzeln innerhalb dieser Grenzen, und es ist sehr wahrscheinlich, dass alle Wurzeln reell sind. Hiervon wäre allerdings ein strenger Beweis zu wünschen; ich habe indess die Aufsuchung desselben nach einigen flüchtigen vergeblichen Versuchen vorläufig bei Seite gelassen, da er für den nächsten Zweck meiner Untersuchung entbehrlich schien.
+        </p>
+        <p>
+            Bezeichnet man durch <m>\alpha</m> jede Wurzel der Gleichung <m>\xi(\alpha) = 0</m>, so kann man <m>\log \xi(t)</m> durch
+            <md>
+                <mrow>\Sigma \log\left(1 - \frac{tt}{\alpha\alpha}\right) + \log \xi(0)</mrow>
+            </md>
+            ausdrücken; denn da die Dichtigkeit der Wurzeln von der Grösse <m>t</m> mit <m>t</m> nur wie <m>\log \frac{t}{2\pi}</m> wächst, so convergirt dieser Ausdruck und wird für ein unendliches <m>t</m> nur unendlich wie <m>t \log t</m>; er unterscheidet sich also von <m>\log \xi(t)</m> um eine Function von <m>tt</m>, die für ein endliches <m>t</m> stetig und endlich bleibt und mit <m>tt</m> dividirt für ein unendliches <m>t</m> unendlich klein wird. Dieser Unterschied ist folglich eine Constante, deren Werth durch Einsetzung von <m>t = 0</m> bestimmt werden kann.
+        </p>
+        <p>
+            Mit diesen Hülfsmitteln lässt sich nun die Anzahl der Primzahlen, die kleiner als <m>x</m> sind, bestimmen.
+        </p>
+        <p>
+            Es sei <m>F(x)</m>, wenn <m>x</m> nicht gerade einer Primzahl gleich ist, gleich dieser Anzahl, wenn aber <m>x</m> eine Primzahl ist, um <m>\frac{1}{2}</m> grösser, so dass für ein <m>x</m>, bei welchem <m>F(x)</m> sich sprungweise ändert,
+            <md>
+                <mrow>F(x) = \frac{F(x + 0) + F(x - 0)}{2}.</mrow>
+            </md>
+        </p>
+        <p>
+            Ersetzt man nun in
+            <md>
+                <mrow>\log \zeta(s) = -\Sigma \log\left(1 - p^{-s}\right) = \Sigma p^{-s} + \tfrac{1}{2} \Sigma p^{-2s} + \tfrac{1}{3} \Sigma p^{-3s} + \cdots</mrow>
+            </md>
+            <md>
+                <mrow>p^{-s} \text{ durch } s \int_p^{\infty} x^{-s-1}\, dx,\ p^{-2s} \text{ durch } s \int_{p^2}^{\infty} x^{-s-1}\, dx,\ \ldots,</mrow>
+            </md>
+            <!-- page 149 (PDF 165) -->
+            so erhält man
+            <md>
+                <mrow>\frac{\log \zeta(s)}{s} = \int_1^{\infty} f(x)\, x^{-s-1}\, dx,</mrow>
+            </md>
+            wenn man
+            <md>
+                <mrow>F(x) + \tfrac{1}{2} F\left(x^{\frac{1}{2}}\right) + \tfrac{1}{3} F\left(x^{\frac{1}{3}}\right) + \cdots</mrow>
+            </md>
+            durch <m>f(x)</m> bezeichnet.
+        </p>
+        <p>
+            Diese Gleichung ist gültig für jeden complexen Werth <m>a + bi</m> von <m>s</m>, wenn <m>a \gt 1</m>. Wenn aber in diesem Umfange die Gleichung
+            <md>
+                <mrow>g(s) = \int_0^{\infty} h(x)\, x^{-s}\, d \log x</mrow>
+            </md>
+            gilt, so kann man mit Hülfe des Fourier'schen Satzes die Function <m>h</m> durch die Function <m>g</m> ausdrücken. Die Gleichung zerfällt, wenn <m>h(x)</m> reell ist und
+            <md>
+                <mrow>g(a + bi) = g_1(b) + i g_2(b),</mrow>
+            </md>
+            in die beiden folgenden:
+            <md>
+                <mrow>g_1(b) \amp = \int_0^{\infty} h(x)\, x^{-a} \cos(b \log x)\, d \log x,</mrow>
+                <mrow>i g_2(b) \amp = -i \int_0^{\infty} h(x)\, x^{-a} \sin(b \log x)\, d \log x.</mrow>
+            </md>
+        </p>
+        <p xml:id="ch7-p149-fourier">
+            Wenn man beide Gleichungen mit
+            <md>
+                <mrow>\left(\cos(b \log y) + i \sin(b \log y)\right) db</mrow>
+            </md>
+            multiplicirt und von <m>-\infty</m> bis <m>+\infty</m> integrirt, so erhält man in beiden auf der rechten Seite nach dem Fourier'schen Satze <m>\pi h(y) y^{-a}</m>, also, wenn man beide Gleichungen addirt und mit <m>i y^a</m> multiplicirt,
+            <!-- In the lower limit below, the ∞ is broken in the print and looks like ∝ (PDF 165); the exponent s of y is faint. -->
+            <md>
+                <mrow>2\pi i h(y) = \int_{a - \infty i}^{a + \infty i} g(s)\, y^s\, ds,</mrow>
+            </md>
+            worin die Integration so auszuführen ist, dass der reelle Theil von <m>s</m> constant bleibt. <xref ref="ch7-anm-2" text="custom">(2)</xref>
+        </p>
+        <p>
+            Das Integral stellt für einen Werth von <m>y</m>, bei welchem eine sprungweise Aenderung der Function <m>h(y)</m> stattfindet, den Mittelwerth aus den Werthen der Function <m>h</m> zu beiden Seiten des Sprunges dar. Bei der hier vorausgesetzten Bestimmungsweise der Function <m>f(x)</m> besitzt diese dieselbe Eigenschaft, und man hat daher völlig allgemein
+            <!-- page 150 (PDF 166) -->
+            <md>
+                <mrow>f(y) = \frac{1}{2\pi i} \int_{a - \infty i}^{a + \infty i} \frac{\log \zeta(s)}{s}\, y^s\, ds.</mrow>
+            </md>
+        </p>
+        <p>
+            Für <m>\log \zeta</m> kann man nun den früher gefundenen Ausdruck
+            <md>
+                <mrow>\frac{s}{2} \log \pi - \log(s - 1) - \log \Pi\left(\frac{s}{2}\right) + \Sigma^{\alpha} \log\left(1 + \frac{\left(s - \frac{1}{2}\right)^2}{\alpha\alpha}\right) + \log \xi(0)</mrow>
+            </md>
+            substituiren; die Integrale der einzelnen Glieder dieses Ausdrucks würden aber dann ins Unendliche ausgedehnt nicht convergiren, weshalb es zweckmässig ist, die Gleichung vorher durch partielle Integration in
+            <md>
+                <mrow>f(x) = -\frac{1}{2\pi i} \frac{1}{\log x} \int_{a - \infty i}^{a + \infty i} \frac{d \frac{\log \zeta(s)}{s}}{ds}\, x^s\, ds</mrow>
+            </md>
+            umzuformen.
+        </p>
+        <p>
+            Da
+            <md>
+                <mrow>-\log \Pi\left(\frac{s}{2}\right) = \lim \left(\sum_{n=1}^{n=m} \log\left(1 + \frac{s}{2n}\right) - \frac{s}{2} \log m\right),</mrow>
+            </md>
+            für <m>m = \infty</m>, also
+            <md>
+                <mrow>-\frac{d \frac{1}{s} \log \Pi\left(\frac{s}{2}\right)}{ds} = \sum_1^{\infty} \frac{d \frac{1}{s} \log\left(1 + \frac{s}{2n}\right)}{ds},</mrow>
+            </md>
+            so erhalten dann sämmtliche Glieder des Ausdruckes für <m>f(x)</m> mit Ausnahme von
+            <md>
+                <mrow>\frac{1}{2\pi i} \frac{1}{\log x} \int_{a - \infty i}^{a + \infty i} \frac{1}{ss} \log \xi(0)\, x^s\, ds = \log \xi(0)</mrow>
+            </md>
+            die Form
+            <md>
+                <mrow>\pm \frac{1}{2\pi i} \frac{1}{\log x} \int_{a - \infty i}^{a + \infty i} \frac{d\left(\frac{1}{s} \log\left(1 - \frac{s}{\beta}\right)\right)}{ds}\, x^s\, ds.</mrow>
+            </md>
+        </p>
+        <p>
+            Nun ist aber
+            <md>
+                <mrow>\frac{d\left(\frac{1}{s} \log\left(1 - \frac{s}{\beta}\right)\right)}{d\beta} = \frac{1}{(\beta - s)\beta},</mrow>
+            </md>
+            und, wenn der reelle Theil von <m>s</m> grösser als der reelle Theil von <m>\beta</m> ist,
+            <md>
+                <mrow>-\frac{1}{2\pi i} \int_{a - \infty i}^{a + \infty i} \frac{x^s\, ds}{(\beta - s)\beta} = \frac{x^{\beta}}{\beta} = \int_{\infty}^{x} x^{\beta - 1}\, dx,</mrow>
+            </md>
+            <!-- page 151 (PDF 167) -->
+            oder
+            <md>
+                <mrow>= \int_0^x x^{\beta - 1}\, dx,</mrow>
+            </md>
+            je nachdem der reelle Theil von <m>\beta</m> negativ oder positiv ist. Man hat daher
+            <!-- A stray dot is printed after "log x" in the first line below, before the integral sign (PDF 167); left out. -->
+            <md>
+                <mrow>\frac{1}{2\pi i} \frac{1}{\log x} \int_{a - \infty i}^{a + \infty i} \frac{d\left(\frac{1}{s} \log\left(1 - \frac{s}{\beta}\right)\right)}{ds}\, x^s\, ds \amp</mrow>
+                <mrow>\amp = -\frac{1}{2\pi i} \int_{a - \infty i}^{a + \infty i} \frac{1}{s} \log\left(1 - \frac{s}{\beta}\right) x^s\, ds</mrow>
+                <mrow>\amp = \int_{\infty}^{x} \frac{x^{\beta - 1}}{\log x}\, dx + \text{const. im ersten}</mrow>
+            </md>
+            und
+            <md>
+                <mrow>= \int_0^x \frac{x^{\beta - 1}}{\log x}\, dx + \text{const. im zweiten Falle.}</mrow>
+            </md>
+        </p>
+        <p>
+            Im ersten Falle bestimmt sich die Integrationsconstante, wenn man den reellen Theil von <m>\beta</m> negativ unendlich werden lässt; im zweiten Falle erhält das Integral von 0 bis <m>x</m> um <m>2\pi i</m> verschiedene Werthe, je nachdem die Integration durch complexe Werthe mit positivem oder negativem Arcus geschieht, und wird, auf jenem Wege genommen, unendlich klein, wenn der Coefficient von <m>i</m> in dem Werthe von <m>\beta</m> positiv unendlich wird, auf letzterem aber, wenn dieser Coefficient negativ unendlich wird. Hieraus ergiebt sich, wie auf der linken Seite <m>\log\left(1 - \frac{s}{\beta}\right)</m> zu bestimmen ist, damit die Integrationsconstante wegfällt.
+        </p>
+        <p xml:id="ch7-p151-fx">
+            Durch Einsetzung dieser Werthe in den Ausdruck von <m>f(x)</m> erhält man
+            <md>
+                <mrow>f(x) = Li(x) \amp - \Sigma^{\alpha} \left(Li\left(x^{\frac{1}{2} + \alpha i}\right) + Li\left(x^{\frac{1}{2} - \alpha i}\right)\right)</mrow>
+                <mrow>\amp + \int_x^{\infty} \frac{1}{x^2 - 1} \frac{dx}{x \log x} + \log \xi(0),</mrow>
+            </md>
+            <!-- The note mark (3) below is printed at the end of the last line of the display above (PDF 167). -->
+            <xref ref="ch7-anm-3" text="custom">(3)</xref> wenn in <m>\Sigma^{\alpha}</m> für <m>\alpha</m> sämmtliche positiven (oder einen positiven reellen Theil enthaltenden) Wurzeln der Gleichung <m>\xi(\alpha) = 0</m>, ihrer Grösse nach geordnet, gesetzt werden. Es lässt sich, mit Hülfe einer genaueren Discussion der Function <m>\xi</m>, leicht zeigen, dass bei dieser Anordnung der Werth der Reihe
+            <!-- page 152 (PDF 168) -->
+            <md>
+                <mrow>\Sigma \left(Li\left(x^{\frac{1}{2} + \alpha i}\right) + Li\left(x^{\frac{1}{2} - \alpha i}\right)\right) \log x</mrow>
+            </md>
+            mit dem Grenzwerth, gegen welchen
+            <md>
+                <mrow>\frac{1}{2\pi i} \int_{a - bi}^{a + bi} \frac{d \frac{1}{s} \Sigma \log\left(1 + \frac{\left(s - \frac{1}{2}\right)^2}{\alpha\alpha}\right)}{ds}\, x^s\, ds</mrow>
+            </md>
+            bei unaufhörlichem Wachsen der Grösse <m>b</m> convergirt, übereinstimmt; durch veränderte Anordnung aber würde sie jeden beliebigen reellen Werth erhalten können.
+        </p>
+        <p>
+            Aus <m>f(x)</m> findet sich <m>F(x)</m> mittelst der durch Umkehrung der Relation
+            <md>
+                <mrow>f(x) = \Sigma \frac{1}{n} F\left(x^{\frac{1}{n}}\right)</mrow>
+            </md>
+            sich ergebenden Gleichung
+            <md>
+                <mrow>F(x) = \Sigma (-1)^{\mu} \frac{1}{m} f\left(x^{\frac{1}{m}}\right),</mrow>
+            </md>
+            worin für <m>m</m> der Reihe<!-- A blot over the R of "Reihe" (PDF 168). --> nach die durch kein Quadrat ausser 1 theilbaren Zahlen zu setzen sind und <m>\mu</m> die Anzahl der Primfactoren von <m>m</m> bezeichnet.
+        </p>
+        <p>
+            Beschränkt man <m>\Sigma^{\alpha}</m> auf eine endliche Zahl von Gliedern, so giebt die Derivirte des Ausdrucks für <m>f(x)</m> oder, bis auf einen mit wachsendem <m>x</m> sehr schnell abnehmenden Theil,
+            <md>
+                <mrow>\frac{1}{\log x} - 2 \Sigma^{\alpha} \frac{\cos(\alpha \log x)\, x^{-\frac{1}{2}}}{\log x}</mrow>
+            </md>
+            einen angenäherten Ausdruck für die Dichtigkeit der Primzahlen <m>+</m> der halben Dichtigkeit der Primzahlquadrate <m>+ \frac{1}{3}</m> von der Dichtigkeit der Primzahlcuben u. s. w. von der Grösse <m>x</m>.
+        </p>
+        <p>
+            Die bekannte Näherungsformel <m>F(x) = Li(x)</m> ist also nur bis auf Grössen von der Ordnung <m>x^{\frac{1}{2}}</m> richtig und giebt einen<!-- A blot between "einen" and "etwas" (PDF 168). --> etwas zu grossen Werth; denn die nicht periodischen Glieder in dem Ausdrucke von <m>F(x)</m> sind, von Grössen, die mit <m>x</m> nicht in's Unendliche wachsen, abgesehen:
+            <md>
+                <mrow>Li(x) - \tfrac{1}{2} Li\left(x^{\frac{1}{2}}\right) - \tfrac{1}{3} Li\left(x^{\frac{1}{3}}\right) - \tfrac{1}{5} Li\left(x^{\frac{1}{5}}\right) + \tfrac{1}{6} Li\left(x^{\frac{1}{6}}\right)</mrow>
+                <mrow>\quad - \tfrac{1}{7} Li\left(x^{\frac{1}{7}}\right) + \cdots</mrow>
+            </md>
+        </p>
+        <p>
+            In der That hat sich bei der von Gauss und Goldschmidt vorgenommenen und bis zu <m>x =</m> drei Millionen fortgesetzten Vergleichung von <m>Li(x)</m> mit der Anzahl der Primzahlen unter <m>x</m> diese Anzahl schon vom ersten Hunderttausend an stets kleiner als <m>Li(x)</m> ergeben, und
+            <!-- page 153 (PDF 169) -->
+            zwar wächst die Differenz unter manchen Schwankungen allmählich mit <m>x</m>. Aber auch die von den periodischen Gliedern abhängige stellenweise Verdichtung und Verdünnung der Primzahlen hat schon bei den Zählungen die Aufmerksamkeit erregt, ohne dass jedoch hierin eine Gesetzmässigkeit bemerkt worden wäre. Bei einer etwaigen neuen Zählung würde es interessant sein, den Einfluss der einzelnen in dem Ausdrucke für die Dichtigkeit der Primzahlen enthaltenen periodischen Glieder zu verfolgen. Einen regelmässigeren Gang als <m>F(x)</m> würde die Function <m>f(x)</m> zeigen, welche sich schon im ersten Hundert sehr deutlich als mit <m>Li(x) + \log \xi(0)</m> im Mittel übereinstimmend erkennen lässt.
+        </p>
+        <!-- Original: a short rule closes the paper (PDF 169). -->
+    </introduction>
+
+    <!-- page 154 (PDF 170) -->
+    <!-- Original: Anmerkungen. (spaced heading, small type throughout) -->
+    <section xml:id="ch7-anmerkungen">
+        <title>Anmerkungen</title>
+        <p>
+            In einem Briefe, dessen Entwurf im Nachlass vorliegt, findet sich, nachdem das Resultat der Arbeit mitgetheilt ist, folgende Bemerkung:
+        </p>
+        <!-- Original: the quotation is printed as paragraphs of the note, opened by „ before "Den Beweis" and closed by “ after "können." (PDF 170); the two paragraphs beginning "dass" are indented further, with a hanging indent. It spans several paragraphs, so it is a blockquote here and the printed marks are not typed. -->
+        <blockquote xml:id="ch7-brief">
+            <p>
+                Den Beweis habe ich noch nicht völlig ausgeführt, und ich möchte in Betreff desselben .. noch die Bemerkung beifügen, dass die beiden Sätze, welche ich dort nur angeführt habe,
+            </p>
+            <p>
+                dass zwischen 0 und <m>T</m> etwa <m>\frac{T}{2\pi} \log \frac{T}{2\pi} - \frac{T}{2\pi}</m> reelle Wurzeln der Gleichung <m>\xi(\alpha) = 0</m> liegen, und
+            </p>
+            <p>
+                dass die Reihe <m>\Sigma^{\alpha} \left(Li\left(x^{\frac{1}{2} + \alpha i}\right) + Li\left(x^{\frac{1}{2} - \alpha i}\right)\right)</m>, wenn die Glieder nach wachsenden <m>\alpha</m> geordnet werden, gegen denselben Grenzwerth convergirt, wie
+                <md>
+                    <mrow>\frac{1}{2\pi i \log x} \int_{a - bi}^{a + bi} \frac{d \frac{1}{s} \log \frac{\xi\left(\left(s - \frac{1}{2}\right) i\right)}{\xi(0)}}{ds}\, x^s\, ds \text{ bei unaufhörlichem Wachsen der Grösse } b</mrow>
+                </md>
+            </p>
+            <p>
+                aus einer neuen Entwicklung der Function <m>\xi</m> folgen, welche ich aber noch nicht genug vereinfacht hatte, um sie mittheilen zu können.
+            </p>
+        </blockquote>
+        <p>
+            Trotz mancher späterer Untersuchungen (Scheibner, Pilz, Stieltjes) sind die Dunkelheiten dieser Arbeit noch nicht völlig aufgehellt.
+        </p>
+        <!-- Original: (1) -->
+        <paragraphs xml:id="ch7-anm-1">
+            <title>(1)</title>
+            <p>
+                (Zu <xref ref="ch7-p146-verhalten" text="custom">Seite 146</xref>.) Dies Verhalten der Function <m>\zeta(s)</m> ergiebt sich mit Benutzung der zweiten Form dieser Function<fn xml:id="ch7-reading-1">The formula is printed <m>2\zeta(s) = \pi i\,\Pi(-s)\int_\infty^\infty \frac{(-x)^{s-1}\,dx}{e^x-1}</m>, which we keep. Multiplying the equation on p. 146 by <m>\Pi(-s)</m> and using <m>\Pi(-s)\Pi(s-1) = \pi/\sin\pi s</m> gives <m>2\pi\zeta(s) = i\,\Pi(-s)\int_\infty^\infty \frac{(-x)^{s-1}\,dx}{e^x-1}</m>, so the factor <m>\pi</m> belongs on the left side, not on the right. <url href="https://github.com/Porism-library/riemann-gesammelte-mathematische-werke-1892/issues/50" visual="the question on GitHub">See the question on GitHub</url></fn>
+                <md>
+                    <mrow>2 \zeta(s) = \pi i\, \Pi(-s) \int_{\infty}^{\infty} \frac{(-x)^{s-1}\, dx}{e^x - 1}</mrow>
+                </md>
+                und mit Rücksicht darauf, dass <m>\frac{1}{e^x - 1} + \frac{1}{2}</m> in der Entwicklung nach steigenden Potenzen von <m>x</m> nur ungerade Potenzen enthält.
+            </p>
+        </paragraphs>
+        <!-- Original: (2) -->
+        <paragraphs xml:id="ch7-anm-2">
+            <title>(2)</title>
+            <p>
+                (Zu <xref ref="ch7-p149-fourier" text="custom">Seite 149</xref>.) Der Ausdruck dieses Satzes ist nicht ganz genau. Die beiden Gleichungen, einzeln in der angegebenen Weise behandelt, ergeben, wenn die Integrationsgrenzen <m>0, \infty</m> auf <m>\log x</m> bezogen werden, <m>\pi y^{-\alpha} \left(h(y) \pm h\left(\frac{1}{y}\right)\right)</m><fn xml:id="ch7-reading-2">The original prints <m>\pi y^{-\alpha}</m>, perhaps a misprint for <m>\pi y^{-a}</m>. The note comments on the result <m>\pi h(y) y^{-a}</m> on p. 149, where <m>a</m> is the real part of <m>s</m>; the roots of <m>\xi</m> are called <m>\alpha</m> in this paper. <url href="https://github.com/Porism-library/riemann-gesammelte-mathematische-werke-1892/issues/50" visual="the question on GitHub">See the question on GitHub</url></fn>, und also erst in ihrer Summe die Formel des Textes.
+            </p>
+        </paragraphs>
+        <!-- Original: (3) -->
+        <paragraphs xml:id="ch7-anm-3">
+            <title>(3)</title>
+            <p>
+                (Zu <xref ref="ch7-p151-fx" text="custom">Seite 151</xref>.) Die Function <m>Li(x)</m> ist für reelle Werthe von <m>x</m>, die grösser als 1 sind, zu definiren durch das Integral <m>\int_0^x \frac{dx}{\log x} \pm \pi i</m>, wo das obere oder das untere Zeichen zu nehmen ist, je nachdem die Integration durch complexe
+                <!-- page 155 (PDF 171) -->
+                Werthe mit positivem oder negativem Arcus geschieht. Daraus leitet man leicht die von Scheibner (<pubtitle>Schlömilch's Zeitschrift</pubtitle> Bd. V) gegebene Entwicklung her<fn xml:id="ch7-corrected-1">The original prints <m>x</m> above the summation sign, an apparent misprint for <m>n</m> above the summation sign. The book writes the summation variable above the sign and its range below, and the series <m>\sum (\log x)^n/(n \cdot n!)</m> runs over <m>n</m> from <m>1</m> to <m>\infty</m>.</fn>
+                <md>
+                    <mrow>Li(x) = \log \log x - \Gamma'(1) + \sum_{1,\, \infty}^{n} \frac{(\log x)^n}{n \cdot n!},</mrow>
+                </md>
+                die für alle Werthe von <m>x</m> gilt, und für negative reelle Werthe eine Unstetigkeit ergiebt. (Vgl. <pubtitle>Gauss-Bessel Briefwechsel</pubtitle>.)
+            </p>
+            <p>
+                Befolgt man die von Riemann angedeutete Rechnung, so findet man in der Formel <m>\log \frac{1}{2}</m> anstatt <m>\log \xi(0)</m>. Möglicherweise liegt nur ein Schreib- oder Druckfehler vor, <m>\log \xi(0)</m> an Stelle von <m>\log \zeta(0)</m>, da <m>\zeta(0) = \frac{1}{2}</m> ist.
+            </p>
+        </paragraphs>
+    </section>
 </chapter>
