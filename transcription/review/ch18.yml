@@ -1,0 +1,15 @@
+entry: ch18
+decisions:
+  - pdf_page: 365
+    where: "§ 2, item 2) of the three conditions, line 2"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'wenigsteus'
+    corrected: 'wenigstens'
+    prints: '"wenigsteus"'
+    means: '"wenigstens"'
+    note: "the zoom shows a clear 'wenigsteus' (a turned n); only 'wenigstens' fits. The old 'As printed' comment is replaced by <!-- CORRECTED 1 -->."
+summary: "The single finding, 'wenigsteus' on PDF 365, is confirmed on a zoom as a misprint (a turned n) and marked for correction to 'wenigstens'. Nothing else needed a change."
