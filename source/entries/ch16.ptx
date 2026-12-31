@@ -1,8 +1,112 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Original: XVI. Estratto di una lettera scritta in lingua Italiana il dì 21. Gennaio 1864 al Sig. Professore Enrico Betti -->
+<!-- Original: XVI. Estratto di una lettera scritta in lingua Italiana il dì 21 Gennaio 1864 al Sig. Professore Enrico Betti -->
 <chapter xml:id="ch16" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Estratto di una lettera scritta in lingua Italiana il dì 21. Gennaio 1864 al Sig. Professore Enrico Betti</title>
+    <!-- The heading prints "il dì 21 Gennaio" with no full stop after 21 (PDF 314); the survey's title has "21.". -->
+    <title>Estratto di una lettera scritta in lingua Italiana il dì 21 Gennaio 1864 al Sig. Professore Enrico Betti</title>
+    <!-- The short title is the running head the original prints on pages 299-300. -->
+    <shorttitle>Estratto di una lettera scritta in lingua Italiana etc.</shorttitle>
+    <!-- page 298 (PDF 314) -->
+    <!-- No byline: an extract from Riemann's own letter, in his collected works; it is signed "Riemann" at the end. -->
     <p>
-        Not yet transcribed (printed pages 298-300).
+        (<pubtitle>Annali di Matematica</pubtitle>, Ser. 1, T. VII.)
+    </p>
+    <p>
+        Carissimo Amico
+    </p>
+    <p>
+        <ellipsis/> Per trovare l'attrazione di un cilindro omogeneo retto ellisoidale qualunque, io considero, introducendo coordinate rettangolari <m>x</m>, <m>y</m>, <m>z</m>, il cilindro infinito limitato della diseguaglianza:
+        <md>
+            <mrow>1 - \frac{x^2}{a^2} - \frac{y^2}{b^2} \gt 0</mrow>
+        </md>
+        ripieno di massa di densità costante <m>+ 1</m>, se <m>z \lt 0</m>, e di densità <m>- 1</m>, se <m>z \gt 0</m>. Allora se poniamo, come è solito, il potenziale nel punto <m>x</m>, <m>y</m>, <m>z</m> eguale a <m>V</m> e
+        <md>
+            <!-- The first denominator's partial sign is broken in the print, open like a c (PDF 314); read as \partial, like the others. -->
+            <mrow>\frac{\partial V}{\partial x} = X, \quad \frac{\partial V}{\partial y} = Y, \quad \frac{\partial V}{\partial z} = Z,</mrow>
+        </md>
+        si ha per <m>z = 0</m>, <m>V = 0</m>, <m>X = 0</m>, <m>Y = 0</m>.
+    </p>
+    <p>
+        <m>Z</m> è eguale al potenziale dell' ellisse:
+        <md>
+            <mrow>1 - \frac{x^2}{a^2} - \frac{y^2}{b^2} \gt 0</mrow>
+        </md>
+        colla densità 2, e si trova col metodo di Dirichlet, se denotiamo con <m>\sigma</m> la radice maggiore dell' equazione:
+        <md>
+            <mrow>1 - \frac{x^2}{a^2 + s} - \frac{y^2}{b^2 + s} - \frac{z^2}{s} = F = 0,</mrow>
+        </md>
+        e
+        <md>
+            <mrow>\sqrt{\left(1 + \frac{s}{a^2}\right)\left(1 + \frac{s}{b^2}\right)s}</mrow>
+        </md>
+        con <m>D</m>:
+        <md>
+            <mrow>4\int_{\sigma}^{\infty} \frac{\sqrt{F}\, ds}{D}.</mrow>
+        </md>
+    </p>
+    <p>
+        <m>X</m> ed <m>Y</m> si possono determinare dalle equazioni:
+        <md>
+            <mrow>\frac{\partial X}{\partial z} = \frac{\partial Z}{\partial x}, \quad \frac{\partial Y}{\partial z} = \frac{\partial Z}{\partial y}</mrow>
+        </md>
+        <!-- page 299 (PDF 315) -->
+        e dalle condizioni:
+        <md>
+            <mrow>X = 0, \quad Y = 0</mrow>
+        </md>
+        per <m>z = 0</m>.
+    </p>
+    <p>
+        Per effettuare questa determinazione conviene di sostituire invece di <m>4\int_{\sigma}^{\infty}</m>, <m>2\int_{\infty}^{\infty}</m> esteso per il contorno intero di un pezzo del Piano degli <m>s</m>, che contiene il valore <m>\sigma</m> senza contenere verun altro valore di diramazione o di discontinuità della funzione sotto il segno integrale. Se denotiamo le radici di <m>F = 0</m> in ordine di grandezza con <m>\sigma</m>, <m>\sigma'</m>, <m>\sigma''</m> questi valori sono tutti reali e in ordine di grandezza:
+        <md>
+            <mrow>\sigma, 0, \sigma', -b^2, \sigma'', -a^2,</mrow>
+        </md>
+        in modo che:
+        <md>
+            <mrow>\sigma \gt 0 \gt \sigma' \gt -b^2 \gt \sigma'' \gt -a^2.</mrow>
+        </md>
+        Posto
+        <md>
+            <mrow>F = t - \frac{z^2}{s}</mrow>
+        </md>
+        viene
+        <md>
+            <mrow>Z = 2\int_{\infty}^{\infty} \frac{\sqrt{ts - z^2}}{D\sqrt{s}}\, ds,</mrow>
+            <mrow>\frac{\partial X}{\partial z} = \frac{\partial Z}{\partial x} = \int_{\infty}^{\infty} \frac{s\frac{\partial t}{\partial x}(ts - z^2)^{-\frac{1}{2}}}{D\sqrt{s}}\, ds;</mrow>
+        </md>
+        ma:
+        <md>
+            <mrow>\int_{0}^{z} (ts - z^2)^{-\frac{1}{2}}\, dz = \int_{0}^{\frac{z}{\sqrt{ts}}} (1 - \xi^2)^{-\frac{1}{2}}\, d\xi = \int_{0}^{\frac{z}{\sqrt{ts}}} \left(\frac{1}{\xi^2} - 1\right)^{-\frac{1}{2}} d\log\xi,</mrow>
+        </md>
+        e:
+        <md>
+            <mrow>\frac{s\frac{\partial t}{\partial x}\, ds}{D\sqrt{s}} = -2abx(a^2 + s)^{-\frac{3}{2}}(b^2 + s)^{-\frac{1}{2}}\, ds = \frac{4abx}{b^2 - a^2}\, d\sqrt{\frac{b^2 + s}{a^2 + s}}.</mrow>
+        </md>
+        Dunque si trova per integrazione parziale:
+        <md>
+            <mrow>X = \frac{2abxz}{b^2 - a^2}\int_{\infty}^{\infty} \sqrt{\frac{b^2 + s}{a^2 + s}}\,(ts - z^2)^{-\frac{1}{2}}\, d\log ts.</mrow>
+        </md>
+    </p>
+    <p>
+        Se si prende la via dell' integrazione come nella espressione di <m>Z</m> il valore dell' integrale sodisfa sempre alla condizione:
+        <md>
+            <mrow>\frac{\partial X}{\partial z} = \frac{\partial Z}{\partial x};</mrow>
+        </md>
+        ma può differire di funzioni di <m>x</m> e di <m>y</m>, la funzione sotto segno integrale essendo discontinua anche per <m>t = 0</m>. Dunque occorre una determinazione olteriore della via dell' integrazione.
+    </p>
+    <!-- page 300 (PDF 316) -->
+    <p>
+        Nella espressione di <m>\frac{\partial X}{\partial z} = \frac{\partial Z}{\partial x}</m> la funzione sotto segno integrale è continua per <m>s = 0</m>; dunque il pezzo del piano degli <m>s</m>, per il cui contorno l'integrale è esteso, deve contenere <m>s = \sigma</m> e può contenere o no <m>s = 0</m>, ma nessuno altro dei valori sopra notati. Nella espressione di <m>X</m> questo pezzo deve essere determinato in modo che <m>X</m> sia <m>= 0</m> per <m>z = 0</m>; e affinchè ciò avvenga, dovendo contenere <m>s = \sigma</m>, deve anche contenere la maggiore radice di <m>ts = 0</m> (la quale è la maggiore radice di <m>t = 0</m>, se
+        <md>
+            <mrow>1 - \frac{x^2}{a^2} - \frac{y^2}{b^2} \lt 0,</mrow>
+        </md>
+        ed è <m>= 0</m>, se:
+        <md>
+            <mrow>1 - \frac{x^2}{a^2} - \frac{y^2}{b^2} \gt 0)</mrow>
+        </md>
+        ma nessun altra radice di <m>ts = 0</m>. Perchè per <m>z = 0</m> le radici di <m>F = 0</m> coincidono colle radici di <m>ts = 0</m>, e se la via dell' integrazione passasse tra due valori di discontinuità che coincidono per <m>z = 0</m>, doverebbe per <m>z = 0</m> passare per questo valore in modo che l'integrale nella espressione di <m>X</m> diverrebbe infinito ed il valore nonostante il fattore <m>z</m> rimarrebbe finito. <mdash/><!-- The page prints two short dashes, "- -", here. -->
+    </p>
+    <!-- Printed set to the right. "aff" is followed by a raised "mo" (affezionatissimo); PreTeXt has no superscript in text, so it is written "affmo". "Riemann" is spaced. -->
+    <p>
+        Vostro affmo Amico Riemann.
     </p>
 </chapter>
