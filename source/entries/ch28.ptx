@@ -147,14 +147,13 @@
             si convergat <m>q</m> modo supra stabilito versus limitem <m>q_0</m>, convergere versus limitem finitum, ejusque valorem assignat.
         </p>
         <p>
-            Perinde obtinetur
+            Perinde obtinetur<fn xml:id="ch28-corrected-1">The original prints <m>\frac{2}{9}\operatorname{tg}\frac{3x^2}{2}</m>, an apparent misprint for <m>\frac{2}{9}\log\operatorname{tg}\frac{3x^2}{2}</m>. The other terms of the series have <m>\log\operatorname{tg}</m>, and the summed form in the last line of <xref ref="ch28-eq-63" text="custom">(63)</xref> is <m>-\sum \log\operatorname{tg}\frac{px^2}{2}/p^2</m>, whose term for <m>p = 3</m> is this one.</fn>
             <md>
-                <mrow xml:id="ch28-eq-63">\int_0^{e^{xi}} -\log k' \frac{dq}{q} \amp = -2\log\operatorname{tg}\frac{x^2}{2} - \tfrac{2}{9}\operatorname{tg}\frac{3x^2}{2} - \tfrac{2}{25}\log\operatorname{tg}\frac{5x^2}{2} - \cdots \tag{63}</mrow>
+                <mrow xml:id="ch28-eq-63">\int_0^{e^{xi}} -\log k' \frac{dq}{q} \amp = -2\log\operatorname{tg}\frac{x^2}{2} - \tfrac{2}{9}\log\operatorname{tg}\frac{3x^2}{2} - \tfrac{2}{25}\log\operatorname{tg}\frac{5x^2}{2} - \cdots \tag{63}</mrow>
                 <mrow>\amp \quad + 4\pi i\left(\left(\frac{x}{2\pi}\right) - \left(\frac{x}{2\pi} + \frac{1}{2}\right)\right) + \frac{4\pi i}{9}\left(\left(\frac{3x}{2\pi}\right) - \left(\frac{3x}{2\pi} + \frac{1}{2}\right)\right)</mrow>
                 <mrow>\amp \qquad + \frac{4\pi i}{25}\left(\left(\frac{5x}{2\pi}\right) - \left(\frac{5x}{2\pi} + \frac{1}{2}\right)\right) + \cdots</mrow>
                 <mrow>\amp = -\sum_{-\infty,\infty} \frac{\log\operatorname{tg}\frac{px^2}{2}}{p^2} + \left[4\pi i\sum_{1,\infty} \frac{1}{p^2}\left(\left(\frac{px}{2\pi}\right) - \left(\frac{px}{2\pi} + \frac{1}{2}\right)\right)\right]</mrow>
             </md>
-            <!-- As printed: the second term of (63) reads "2/9 tg 3x^2/2" without "log", where the other terms have "log tg"; it should be "2/9 log tg 3x^2/2". -->
             <md>
                 <mrow xml:id="ch28-eq-64">\int_0^{e^{xi}} \log\frac{2K}{\pi}\frac{dq}{q} \amp = 2\log 4\cos\frac{x^2}{2} + \tfrac{2}{9}\log 4\cos\frac{3x^2}{2} + \cdots \tag{64}</mrow>
                 <mrow>\amp \quad + 4\pi i\left(\frac{x}{2\pi}\right) + \frac{4\pi i}{9}\left(\frac{3x}{2\pi}\right) + \frac{4\pi i}{25}\left(\frac{5x}{2\pi}\right) + \cdots</mrow>
@@ -761,9 +760,9 @@
                 <mrow>\log\eta(\omega) = \frac{m - 2(m, n)}{12n}\pi i - 2B - C</mrow>
             </md>
             <!-- page 476 (PDF 492) -->
-            folgt gleichzeitig
+            folgt gleichzeitig<fn xml:id="ch28-corrected-2">The original prints <m>+ \frac{\nu}{2}\log 2</m>, an apparent misprint for <m>- \frac{\nu}{2}\log 2</m>. For odd <m>n</m>, applying <xref ref="ch28-erl-eq-25" text="custom">(25)</xref> to <m>2\omega</m> near <m>2m/n</m> replaces <m>C</m> by <m>C + \frac{1}{2}\log 2</m>; and the term <m>(\mu + 2\nu - 2)(12B - 2\log 2)</m> of <m>\log k</m> in <xref ref="ch28-erl-eq-35" text="custom">(35)</xref> follows from this line only with the minus sign.</fn>
             <md>
-                <mrow>\log\eta(2\omega) \amp = \frac{m - (2m, n)}{6n}\pi i - (4 - 3\nu)B - C + \frac{\nu}{2}\log 2</mrow>
+                <mrow>\log\eta(2\omega) \amp = \frac{m - (2m, n)}{6n}\pi i - (4 - 3\nu)B - C - \frac{\nu}{2}\log 2</mrow>
                 <mrow>\log\eta\left(\frac{\omega}{2}\right) \amp = \frac{m - 2(m, 2n)}{24n}\pi i - (4 - 3\mu)B - C + \frac{1 - \mu}{2}\log 2</mrow>
                 <mrow>\log\eta\left(\frac{1+\omega}{2}\right) \amp = \frac{m + n - 2(m + n, 2n)}{24n}\pi i + (2 - 3\mu - 3\nu)B - C + \frac{\mu + \nu - 1}{2}\log 2;</mrow>
             </md>
@@ -782,11 +781,10 @@
         <p>
             Unter dem <term>Nenner</term> einer rationalen Zahl <m>x</m> verstehen wir immer die kleinste positive ganze Zahl <m>n</m>, für welche das Product <m>nx</m> ebenfalls eine ganze Zahl <m>m</m> wird, und diese nennen wir den <term>Zähler</term> von <m>x</m>. Es giebt dann immer unendlich viele Zahlen <m>x'</m>, welche denselben Nenner <m>n</m> haben, und deren Zähler <m>m'</m> der Congruenz <m>mm' \equiv 1</m> (mod. <m>n</m>) genügen, und jede solche Zahl <m>x'</m> soll ein <term>Gefährte</term> (<term>socius</term>) von <m>x</m> heissen (vergl. Art. 77 der <pubtitle>Disqu. Arithm.</pubtitle>). Nennt man zwei Zahlen <m>x</m>, <m>y</m> schlechthin <term>congruent</term>, wenn ihre Differenz eine ganze Zahl ist,
             <!-- page 477 (PDF 493) -->
-            und bezeichnet dies durch <m>x \equiv y</m>, so entspricht jeder Classe von congruenten Zahlen <m>x</m> eine und nur eine Classe von Zahlen <m>x'</m>, und wenn <m>p</m> eine ganze Zahl und zwar relative Primzahl zu <m>n</m> bedeutet, so ist <m>p(px')' \equiv x</m>. Setzen wir nun zur Abkürzung
+            und bezeichnet dies durch <m>x \equiv y</m>, so entspricht jeder Classe von congruenten Zahlen <m>x</m> eine und nur eine Classe von Zahlen <m>x'</m>, und wenn <m>p</m> eine ganze Zahl und zwar relative Primzahl zu <m>n</m> bedeutet, so ist <m>p(px')' \equiv x</m>. Setzen wir nun zur Abkürzung<fn xml:id="ch28-corrected-3">The original prints <m>\frac{(m, n)}{u}</m>, an apparent misprint for <m>\frac{(m, n)}{n}</m>. By <xref ref="ch28-erl-eq-32" text="custom">(32)</xref>, <m>(m, n) = 6n\sum</m> of the same products, so the fraction equal to <m>6\sum</m> must have denominator <m>n</m>.</fn>
             <md>
-                <mrow xml:id="ch28-erl-eq-36">D(x) = \frac{(m, n)}{u} = 6\sum \dpar{\frac{s}{n} - \frac{1}{2}}\dpar{\frac{ms}{n} - \frac{1}{2}}, \tag{36}</mrow>
+                <mrow xml:id="ch28-erl-eq-36">D(x) = \frac{(m, n)}{n} = 6\sum \dpar{\frac{s}{n} - \frac{1}{2}}\dpar{\frac{ms}{n} - \frac{1}{2}}, \tag{36}</mrow>
             </md>
-            <!-- As printed: the denominator of the first fraction in (36) is "u" (PDF 493, zoomed); by (32) it should be n. -->
             so hat diese Function, wie sich aus dem vorstehenden Ausdrucke, oder auch aus <xref ref="ch28-erl-eq-18" text="custom">(18)</xref>, <xref ref="ch28-erl-eq-15" text="custom">(15)</xref>, <xref ref="ch28-erl-eq-12" text="custom">(12)</xref>, <xref ref="ch28-erl-eq-34" text="custom">(34)</xref> leicht ergiebt, die Eigenschaften
             <md>
                 <mrow xml:id="ch28-erl-eq-37">\begin{aligned} \amp D(x) = D(x + 1) = -D(-x) = D(x'), \\ \amp D(2x) + D\left(\frac{x}{2}\right) + D\left(\frac{x + 1}{2}\right) = 3D(x). \end{aligned} \tag{37}</mrow>
