@@ -1,0 +1,28 @@
+entry: nachtraege-2
+decisions:
+  - pdf_page: 650
+    where: "last-but-one display, z_1 = (x - a)^α l(x - a) Σ a_n (x - a)^n + ..."
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    about: mathematics
+    note: "The page (full-size photograph, zoomed) clearly prints the display with nothing between '=' and $(x-a)^\\alpha l(x-a)$; the transcription matches it, so what is printed is not in doubt. The function just before it, $z_1(x-a)^{-\\alpha} - \\frac{k}{2\\pi i}(x-a)^{-\\alpha}(z_1+\\varepsilon z_2) l(x-a) = \\sum b_n (x-a)^n$, together with the closing 'wenn' line ($z_1+\\varepsilon z_2 = (x-a)^\\alpha \\sum a_n (x-a)^n$), gives $z_1 = \\frac{k}{2\\pi i}(x-a)^\\alpha l(x-a)\\sum a_n (x-a)^n + (x-a)^\\alpha \\sum b_n (x-a)^n$. So the factor $\\frac{k}{2\\pi i}$ is missing; nothing later in the entry uses the display. The Anmerkung says the text reproduces Schering's lecture notes word for word, so the omission may already be in the notes. A mathematician must decide whether it is corrected as a slip, or kept as printed with or without the reader note."
+    card:
+      ask: "In the last formula for $z_1$, the logarithmic term has no factor $\\frac{k}{2\\pi i}$, which the two lines around it require. Should the factor be supplied as a correction of a slip?"
+      place: "p. 68, the display after 'daher ist'"
+      after: "darstellen lassen, daher ist"
+      box: [108, 872, 620, 80]
+      marks: [[146, 890, 22, 36]]
+      ours: "$z_1 = (x - a)^\\alpha \\, l(x - a) \\sum_{-\\infty}^{+\\infty} a_n (x - a)^n + (x - a)^\\alpha \\sum_{-\\infty}^{+\\infty} b_n (x - a)^n$, as printed, with a note to the reader that the factor $\\frac{k}{2\\pi i}$ seems to be missing"
+      choices:
+        - "Correct it. The text becomes $z_1 = \\frac{k}{2\\pi i}(x - a)^\\alpha \\, l(x - a) \\sum a_n (x - a)^n + \\dots$, with a note giving what the original prints."
+        - "Keep it as printed, with the note to the reader. The text stays as it is."
+        - "Keep it as printed, with no note. The text stays as it is and the reader note is removed."
+      suggest: A
+      why: "The function shown just before, set equal to $\\sum b_n (x-a)^n$, gives the factor directly once $a_n$ is defined by the 'wenn' line, and nothing later relies on the printed form, so it reads as a dropped constant rather than a different argument."
+    reading: 1
+    reader_note: 'In this display the logarithmic term is printed without the factor $\frac{k}{2\pi i}$. With $a_n$ defined by the following line, the preceding argument gives $z_1 = \frac{k}{2\pi i}(x-a)^\alpha l(x-a)\sum a_n (x-a)^n + (x-a)^\alpha \sum b_n (x-a)^n$. Alternatively, the $a_n$ here may stand loosely for the rescaled coefficients.'
+    number: 1
+    printed_page: '68'
+    asked: https://github.com/Porism-library/riemann-gesammelte-mathematische-werke-1892/issues/12
+summary: "The transcription matches the scan on both pages. The one finding, a factor k/(2πi) missing from the final expansion of z_1, is left as printed and raised as a question with a reader note, because the text reproduces lecture notes word for word and the slip may be the author's."
