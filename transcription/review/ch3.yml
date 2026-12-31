@@ -1,0 +1,96 @@
+entry: ch3
+decisions:
+  - pdf_page: 77
+    where: "display after 'auf' (the reduction of u for beta = infinity)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: '\sqrt{rr + (z - \alpha)^3}'
+    corrected: '\sqrt{rr + (z - \alpha)^2}'
+    prints: '$(z - \alpha)^3$'
+    means: '$(z - \alpha)^2$'
+    reason: 'The expression is the $m = 0$ term of the series for $u$ just above, whose terms all have a squared distance under the root.'
+    note: "the page image shows a 3 as the exponent (the transcriber and the reviewer both zoomed it and read 3). With beta infinite only the m = 0 term of the series is left, and that term has (z - alpha)^2. The 2alpha/sqrt(rr+alpha alpha)^3 in the next line also needs the square."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 77
+    where: "equation of the streamlines, integral of (r du/dz dr - r du/dz dz)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: 'r\frac{\partial u}{\partial z}\,dz'
+    corrected: 'r\frac{\partial u}{\partial r}\,dz'
+    prints: '$\frac{\partial u}{\partial z}$ in the second term'
+    means: '$\frac{\partial u}{\partial r}$'
+    reason: 'For the axially symmetric flow the stream function satisfies $dv = r\frac{\partial u}{\partial z}dr - r\frac{\partial u}{\partial r}dz$; this is what gives the stated $v$ for $u = 1/\sqrt{rr + (z - \alpha)^2}$.'
+    note: "the page clearly prints du/dz in both terms. Checked: v = (z - alpha)/R gives dv/dr = r du/dz and dv/dz = -r du/dr for u = 1/R. Nothing later uses the printed form."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 77
+    where: "streamline equation v = 2 - ... ± ... = const."
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    about: reading
+    note: "the full-size photograph shows a plain plus-minus sign, the same type as in r = ± ∞ of condition (4) on p. 57: what is printed is not in doubt. The question is whether it is a slip for +. For u = 1/R1 - 1/R2 (R1, R2 the distances from the source and from its image), v = (z - alpha)/R1 - (z + alpha)/R2 + C satisfies dv = r u_z dr - r u_r dz, and C = 2 makes v vanish on the axis between the lower boundary and the source. With positive roots only + works, and nothing later uses the formula. But a plus-minus sign is an unlikely compositor's slip for +, so the editor may have meant something by it. A person decides whether to correct it. The text keeps ±."
+    reading: 1
+    reader_note: 'The original prints $\pm$ between the two fractions. Integrating the streamline equation above for $u = 1/\sqrt{rr + (z - \alpha)^2} - 1/\sqrt{rr + (z + \alpha)^2}$, so that $v$ vanishes on the axis $r = 0$, gives only the sign $+$. It is unclear whether $\pm$ is a misprint for $+$.'
+    card:
+      ask: "The page clearly prints a plus-minus sign between the two fractions of this equation. Is it a misprint for a plain plus, to be corrected with a note?"
+      place: "p. 61, the equation of the streamlines"
+      after: "die in der Gleichung"
+      box: [110, 832, 540, 62]
+      marks: [[363, 846, 24, 26]]
+      compare:
+        - pdf_page: 73
+          box: [60, 253, 380, 32]
+          marks: [[218, 257, 20, 26]]
+          shows: "a plus-minus sign where one is meant ($r = \\pm\\infty$): the same type"
+          place: "p. 57, condition (4)"
+      ours: '$v = 2 - \frac{z + \alpha}{\sqrt{rr + (z + \alpha)^2}} \pm \frac{z - \alpha}{\sqrt{rr + (z - \alpha)^2}} = \text{const.}$'
+      choices:
+        - "A misprint for $+$. The text changes to $+$, with a note giving what was printed."
+        - "Not a misprint to correct. The text keeps $\\pm$, with the present note to the reader."
+        - "Not a misprint to correct, and no note. The text keeps $\\pm$."
+      suggest: A
+      why: "For $u = 1/R_1 - 1/R_2$ the stream function is $(z - \\alpha)/R_1 - (z + \\alpha)/R_2$ plus a constant, so with positive roots only $+$ is right; the constant 2 makes $v$ vanish on the axis below the source, as the text says it should."
+    number: 1
+    printed_page: '61'
+    asked: https://github.com/Porism-library/riemann-gesammelte-mathematische-werke-1892/issues/42
+  - pdf_page: 81
+    where: "Anm. (4), definition of Y(x), exponent of x/2"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: '\left(\frac{x}{2}\right)^{-2m}'
+    corrected: '\left(\frac{x}{2}\right)^{2m}'
+    prints: '$\left(\frac{x}{2}\right)^{-2m}$'
+    means: '$\left(\frac{x}{2}\right)^{2m}$'
+    reason: 'Only with the positive exponent does $f(q) = -\frac{1}{2}Y(2iq) + \frac{\pi i}{2}J(2iq)$, stated just below, reproduce the series $F(q)$ of note (3).'
+    note: "-2m is clear on the page image. Checked: with (x/2)^{2m}, Y(2iq) = 2 sum q^{2m}(log q + i pi/2 - Psi(m))/m!^2, and -Y/2 + (pi i/2) J gives F(q) = f(q). With -2m the relation fails."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 81
+    where: "Anm. (4), first relation sqrt(4q/pi) c^{2q} f(q) = S_1(2iq)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: glyph
+    glyphs: ["c", "e"]
+    note: "the full-size photograph, zoomed closely, shows an e with its cross-stroke, like the e of e^{-2q} on the next line. The entry's c was our own slip and now reads e. As the second reviewer said, there is no misprint: f(q) ~ e^{-2q} sqrt(pi/4q) needs the factor e^{2q}. The reading mark and its note are taken out."
+  - pdf_page: 82
+    where: "Anm. (4), 'in Uebereinstimmuug mit den Formeln des Textes'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 5
+    source: page
+    printed: 'Uebereinstimmuug'
+    corrected: 'Uebereinstimmung'
+    prints: '"Uebereinstimmuug"'
+    means: '"Uebereinstimmung"'
+    note: "turned n, readable even at 150 dpi."
+summary: "The transcription matches the scan. All six findings are slips in the 1892 print itself: five are sent for correction with markers CORRECTED 1-5 (exponent 3, du/dz for du/dr, -2m, c for e, 'Uebereinstimmuug'). The ± in the streamline equation on PDF 77 is a question with reader note READING 1. The missing bar over 2m-1 on PDF 76 is an inconsistency of notation, not a slip, so its comment stays and it has no decision."

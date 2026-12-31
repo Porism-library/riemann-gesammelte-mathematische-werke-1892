@@ -2,7 +2,357 @@
 <!-- Original: III. Zur Theorie der Nobili'schen Farbenringe -->
 <chapter xml:id="ch3" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Zur Theorie der Nobili'schen Farbenringe</title>
-    <p>
-        Not yet transcribed (printed pages 55-66).
-    </p>
+    <!-- The paper has no headings of its own; it is the chapter's introduction, so that the editors' Anmerkungen can follow as a section. -->
+    <introduction>
+        <!-- page 55 (PDF 71) -->
+        <!-- No byline: Riemann's own paper, in his collected works. -->
+        <!-- The line below is set in small type under the title, centred. -->
+        <p>
+            (Aus <pubtitle>Poggendorff's Annalen der Physik und Chemie</pubtitle>. Bd. 95, 28. März 1855.)
+        </p>
+
+        <p>
+            Die Nobili'schen Farbenringe bilden ein schätzbares Mittel, die Gesetze der Stromverzweigung in einem durch Zersetzung leitenden Körper experimentell zu studiren. Die Erzeugungsweise dieser Ringe ist folgende. Man übergiesst eine Platte von Platin, vergoldetem Silber oder Neusilber mit einer Auflösung von Bleioxyd in concentrirter Kalilauge und lässt den Strom einer starken galvanischen Batterie durch die Spitze eines feinen in eine Glasröhre eingeschmolzenen Platindrahts in die Flüssigkeitsschicht ein- und durch die Platte austreten. Das Anion, Bleisuperoxyd nach Beetz, lagert sich dann auf der Metallplatte in einer zarten durchsichtigen Schicht ab, welche je nach der Entfernung vom Eintrittspunkte des Stroms verschiedene Dicke besitzt, so dass die Platte nach Entfernung der Flüssigkeit Newton'sche Farbenringe zeigt. Aus diesen Farbenringen lässt sich dann die relative Dicke der Schicht in verschiedenen Entfernungen bestimmen und hieraus mittelst des Faraday'schen Gesetzes, nach welchem die Menge der abgeschiedenen Substanz der durchgegangenen Electricitätsmenge allenthalben proportional sein muss, die Stromvertheilung beim Austritt aus der Flüssigkeit ableiten.
+        </p>
+        <p>
+            Der erste Versuch, die Stromvertheilung durch Rechnung zu bestimmen und das gefundene Resultat mit der Erfahrung<!-- A speck under the r of "Erfahrung" (PDF 71), taken as a blemish. --> zu vergleichen, ist von E. Becquerel gemacht worden. Derselbe hat vorausgesetzt, dass die Ausdehnung der Flüssigkeitsschicht gegen ihre Dicke als unendlich gross betrachtet werden dürfe, der Strom durch einen Punkt ihrer Oberfläche eintrete und sich nach den Ohm'schen Gesetzen in derselben ausbreite. Er glaubt nun bei diesen Voraussetzungen ohne merklichen Fehler die Strömungscurven als gerade Linien betrachten
+            <!-- page 56 (PDF 72) -->
+            zu können und leitet aus dieser Annahme das Gesetz ab, dass die Dicke der niedergeschlagenen Schicht dem Abstande vom Eintrittspunkte umgekehrt proportional sein müsste, welches Gesetz er experimentell bestätigt habe.
+        </p>
+        <p>
+            Herr Du-Bois-Reymond hat dagegen in einem vor der physikalischen Gesellschaft zu Berlin gehaltenen Vortrage gezeigt, dass bei Voraussetzung gerader Strömungslinien die Dicke der in ihrem Endpunkte abgeschiedenen Substanz vielmehr dem Cubus ihrer Länge umgekehrt proportional sich ergiebt und dadurch Herrn Beetz zu einer Reihe von dem Anschein nach bestätigenden Versuchen veranlasst, welche in <pubtitle>Poggendorff's Annalen</pubtitle> Bd. 71, S. 71 beschrieben sind und viel Vertrauen erwecken.
+        </p>
+        <p>
+            Die genaue Rechnung indessen lehrt, dass die Voraussetzung gerader Strömungslinien unzulässig ist und ein ganz falsches Resultat liefert. Allerdings sind die Strömungslinien, wenigstens bei grösserer Entfernung ihres Austrittspunktes (da sie zwischen zwei sehr nahen Parallel-Linien liegen und höchstens einen Wendepunkt besitzen), in dem mittleren Theile ihres Laufes in beträchtlicher Ausdehnung sehr wenig gekrümmt; hieraus aber darf man keineswegs schliessen, dass sie ohne merklichen Fehler durch gerade von ihrem Eintrittspunkte nach ihrem Austrittspunkte gehende Linien ersetzt werden können. Ich werde zunächst die bei genauer Rechnung aus den Voraussetzungen der Herren E. Becquerel und Du-Bois-Reymond fliessenden Folgerungen entwickeln und schliesslich auf die Versuche des Herrn Beetz zurückzukommen mir erlauben.
+        </p>
+        <p xml:id="ch3-p-voraussetzungen">
+            Ich nehme an, dass der Eintritt des Stromes in die durch zwei horizontale Ebenen begrenzte Flüssigkeitsschicht in einem Punkte stattfinde, und bezeichne für einen Punkt derselben den Horizontalabstand vom Einströmungspunkt durch <m>r</m>, die Höhe über der unteren Grenzfläche durch <m>z</m>, die Erhebung seiner Spannung über die Spannung an der oberen Seite dieser Grenzfläche durch <m>u</m>.<xref ref="ch3-anm-1" text="custom">(1)</xref> Ferner sei die Stärke des ganzen Stromes <m>S</m>, der specifische Leitungswiderstand der Flüssigkeit <m>w</m>, im Einströmungspunkt <m>z = \alpha</m>, an der Oberfläche <m>z = \beta</m>. Es muss nun <m>u</m> als Function von <m>r</m> und <m>z</m> bestimmt werden; die Stromintensität im Punkte <m>(r, 0)</m>, welcher nach dem Faraday'schen Gesetz die gesuchte Dicke der dort niedergeschlagenen Schicht proportional sein muss, ist dann gleich dem Werthe von <m>\frac{1}{w}\frac{\partial u}{\partial z}</m> in diesem Punkte.
+        </p>
+        <p>
+            Wird zunächst vorausgesetzt, dass die Ausdehnung der Flüssigkeitsschicht gegen ihre Dicke<!-- The D of "Dicke" is damaged in the print (PDF 72). --> als unendlich gross betrachtet werden dürfe, so sind die Bedingungen zur Bestimmung von <m>u</m>
+            <!-- page 57 (PDF 73) -->
+            <!-- Original: conditions (1)-(5), labels at the left; the equation of (1) and the two forms of (5) are set on lines of their own. -->
+            <md>
+                <mrow xml:id="ch3-eq-1">\text{für } -\infty \lt r \lt \infty,\ 0 \lt z \lt \beta, \qquad \frac{\partial^2 u}{\partial r^2} + \frac{1}{r}\frac{\partial u}{\partial r} + \frac{\partial^2 u}{\partial z^2} = 0; \tag{1}</mrow>
+                <mrow xml:id="ch3-eq-2">\text{für } -\infty \lt r \lt \infty,\ z = 0, \qquad u = 0; \tag{2}</mrow>
+                <mrow xml:id="ch3-eq-3">\text{für } -\infty \lt r \lt \infty,\ z = \beta, \qquad \frac{\partial u}{\partial z} = 0; \tag{3}</mrow>
+                <mrow xml:id="ch3-eq-4">\text{für } r = \pm\infty,\ 0 \lt z \lt \beta, \qquad u \text{ endlich}; \tag{4}</mrow>
+                <mrow xml:id="ch3-eq-5">\text{für } r = 0,\ z = \alpha, \tag{5}</mrow>
+                <mrow>\left.\begin{aligned} u \amp = \frac{wS}{4\pi}\,\frac{1}{\sqrt{rr + (z - \alpha)^2}} \\ \text{oder } \amp = \frac{wS}{2\pi}\,\frac{1}{\sqrt{rr + (z - \alpha)^2}} \end{aligned}\right\} + \text{einer}</mrow>
+            </md>
+            stetigen Function von <m>r</m>, <m>z</m>, je nachdem der Einströmungspunkt im Innern oder in der Oberfläche liegt.
+        </p>
+        <p>
+            Diesen Bedingungen genügt
+            <md>
+                <mrow>u = \frac{Sw}{4\pi}\sum_{-\infty,\,\infty}(-1)^m\left(\frac{1}{\sqrt{rr + (z + 2m\beta - \alpha)^2}} - \frac{1}{\sqrt{rr + (z + 2m\beta + \alpha)^2}}\right)</mrow>
+            </md>
+            oder wenn man zur Vereinfachung <m>S = \frac{4\pi}{w}</m> annimmt:
+            <md>
+                <mrow>u = \sum_{-\infty,\,\infty}(-1)^m\left(\frac{1}{\sqrt{rr + (z + 2m\beta - \alpha)^2}} - \frac{1}{\sqrt{rr + (z + 2m\beta + \alpha)^2}}\right).</mrow>
+            </md>
+        </p>
+        <p>
+            Setzt man <m>u = a_1 \sin\frac{\pi z}{2\beta} + a_2 \sin 2\frac{\pi z}{2\beta} + a_3 \sin 3\frac{\pi z}{2\beta} + \cdots</m>, so wird für ein gerades <m>n</m> der Coefficient <m>a_n = 0</m> und für ein ungerades
+            <md>
+                <mrow>\beta a_n \amp = \int_0^{2\beta}\sin n\frac{\pi t}{2\beta}\sum_{-\infty,\,\infty}(-1)^m\left(\frac{dt}{\sqrt{rr + (t + 2m\beta - \alpha)^2}}\right.</mrow>
+                <mrow>\amp \qquad\qquad \left. - \frac{dt}{\sqrt{rr + (t + 2m\beta + \alpha)^2}}\right)</mrow>
+                <mrow>\amp = \int_{-\infty}^{\infty}\left(\sin n\frac{\pi}{2\beta}(t + \alpha) - \sin n\frac{\pi}{2\beta}(t - \alpha)\right)\frac{dt}{\sqrt{rr + tt}}</mrow>
+                <mrow>\amp = 2\sin n\frac{\pi\alpha}{2\beta}\int_{-\infty}^{\infty}\cos n\frac{\pi t}{2\beta}\,\frac{dt}{\sqrt{rr + tt}} = 2\sin n\frac{\pi\alpha}{2\beta}\int_{-\infty}^{\infty}\frac{e^{n\frac{\pi}{2\beta}ti}\,dt}{\sqrt{rr + tt}}.</mrow>
+            </md>
+        </p>
+        <p>
+            In letzterem Integral kann statt <m>\int_{-\infty}^{\infty}</m> auch <m>2\int_{ri}^{\infty i}</m> geschrieben werden.
+            <!-- "Führt man" begins flush left on the page: the paragraph continues. -->
+            Führt man für <m>t</m> als Veränderliche <m>tri</m> ein, so erhält man
+            <!-- page 58 (PDF 74) -->
+            <md>
+                <mrow xml:id="ch3-eq-an">a_n = \frac{4\sin n\frac{\pi}{2\beta}\alpha}{\beta}\int_1^{\infty}\frac{e^{-n\frac{\pi}{2\beta}rt}\,dt}{\sqrt{tt - 1}},</mrow>
+            </md>
+            <!-- Original: the mark (2) stands at the right of the display above. -->
+            <xref ref="ch3-anm-2" text="custom">(2)</xref> also
+            <md>
+                <mrow>u = \Sigma \sin n\frac{\pi}{2\beta}\,z\,\frac{4\sin n\frac{\pi}{2\beta}\alpha}{\beta}\int_1^{\infty}\frac{e^{-n\frac{\pi}{2\beta}rt}\,dt}{\sqrt{tt - 1}},</mrow>
+            </md>
+            über alle positiven ungeraden Werthe von <m>n</m> ausgedehnt.
+        </p>
+        <p>
+            Nimmt man an, dass die Flüssigkeit bei <m>r = c</m> begrenzt sei und zwar beispielshalber durch einen Nichtleiter, so muss für <m>r = c</m> <m>\frac{\partial u}{\partial r} = 0</m> werden und also zu dem oben erhaltenen Werth von <m>u</m>, der durch <m>u'</m> bezeichnet werden möge, noch eine Function <m>u''</m> hinzugefügt werden, welche folgenden Bedingungen genügt
+            <!-- Original: conditions (1)-(4), labels at the left; the equation of (1) is set on a line of its own. -->
+            <md>
+                <mrow xml:id="ch3-eq-b1">\text{für } -c \lt r \lt c,\ 0 \lt z \lt \beta, \qquad \frac{\partial^2 u''}{\partial r^2} + \frac{1}{r}\frac{\partial u''}{\partial r} + \frac{\partial^2 u''}{\partial z^2} = 0; \tag{1}</mrow>
+                <mrow xml:id="ch3-eq-b2">\text{für } -c \lt r \lt c,\ z = 0, \qquad u'' = 0; \tag{2}</mrow>
+                <mrow xml:id="ch3-eq-b3">\text{für } -c \lt r \lt c,\ z = \beta, \qquad \frac{\partial u''}{\partial z} = 0; \tag{3}</mrow>
+                <mrow xml:id="ch3-eq-b4">\text{für } r = \pm c;\ 0 \lt z \lt \beta, \qquad \frac{\partial u''}{\partial r} = -\frac{\partial u'}{\partial r}; \tag{4}</mrow>
+            </md>
+            und überall stetig ist.
+        </p>
+        <p>
+            Den Bedingungen <xref ref="ch3-eq-b1" text="custom">(1)</xref> bis <xref ref="ch3-eq-b3" text="custom">(3)</xref> zufolge muss <m>u''</m> ebenfalls in der Form
+            <md>
+                <mrow>b_1 \sin\frac{\pi}{2\beta}z + b_3 \sin 3\frac{\pi}{2\beta}z + b_5 \sin 5\frac{\pi}{2\beta}z + \cdots</mrow>
+            </md>
+            darstellbar sein, und zwar fliesst aus <xref ref="ch3-eq-b1" text="custom">(1)</xref> für <m>b_n</m> die Bedingung
+            <md>
+                <mrow xml:id="ch3-eq-bn">\frac{d^2 b_n}{dr^2} + \frac{1}{r}\frac{db_n}{dr} - \frac{nn\pi\pi}{4\beta\beta}b_n = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Eine particuläre Lösung dieser Gleichung ist, wie schon bekannt, <m>\int_1^{\infty}\frac{e^{-n\frac{\pi}{2\beta}rt}\,dt}{\sqrt{tt - 1}}</m>; eine andere erhält man, wenn man dasselbe Integral zwischen <m>-1</m> und <m>1</m> nimmt; die allgemeinste ist also, wenn <m>c_n</m> und <m>\gamma_n</m> Constanten bedeuten,
+            <md>
+                <mrow>b_n = c_n\int_1^{\infty}\frac{e^{-n\frac{\pi}{2\beta}rt}\,dt}{\sqrt{tt - 1}} + \gamma_n\int_{-1}^{1}\frac{e^{-n\frac{\pi}{2\beta}rt}\,dt}{\sqrt{1 - tt}}</mrow>
+            </md>
+            oder wenn man
+            <!-- page 59 (PDF 75) -->
+            <md>
+                <mrow>\int_1^{\infty}\frac{e^{-2qt}\,dt}{\sqrt{tt - 1}} \text{ durch } f(q), \quad \int_{-1}^{1}\frac{e^{-2qt}\,dt}{\sqrt{1 - tt}} \text{ durch } \varphi(q)</mrow>
+            </md>
+            bezeichnet:
+            <md>
+                <mrow>b_n = c_n f\left(n\frac{\pi}{4\beta}r\right) + \gamma_n\varphi\left(n\frac{\pi}{4\beta}r\right).</mrow>
+            </md>
+        </p>
+        <p xml:id="ch3-p-reihen">
+            Die Entwicklung nach steigenden Potenzen von <m>q</m> giebt
+            <md>
+                <mrow>f(q) = \sum_{0,\,\infty}\frac{q^{2m}}{m!\,m!}\left(\Psi(m) - \log q\right)</mrow>
+                <mrow>\varphi(q) = \pi\sum_{0,\,\infty}\frac{q^{2m}}{m!\,m!};</mrow>
+            </md>
+            <!-- Original: the mark (3) stands at the right of the second line of the display above. -->
+            <xref ref="ch3-anm-3" text="custom">(3)</xref> es wird also <m>f(q)</m> für <m>q = 0</m> unendlich und damit <m>u''</m> für <m>r = 0</m> stetig bleibe, muss <m>c_n = 0</m> sein; <m>\gamma_n</m> ergiebt sich dann aus <xref ref="ch3-eq-b4" text="custom">(4)</xref> gleich
+            <md>
+                <mrow>-\frac{4\sin n\frac{\pi}{2\beta}\alpha}{\beta}\,\frac{f'\left(n\frac{\pi}{4\beta}c\right)}{\varphi'\left(n\frac{\pi}{4\beta}c\right)},</mrow>
+            </md>
+            mithin
+            <md>
+                <mrow>u = \Sigma^n \sin n\frac{\pi}{2\beta}z\,\frac{4\sin n\frac{\pi}{2\beta}\alpha}{\beta}\left\{f\left(n\frac{\pi}{4\beta}r\right) - \varphi\left(n\frac{\pi}{4\beta}r\right)\frac{f'\left(n\frac{\pi}{4\beta}c\right)}{\varphi'\left(n\frac{\pi}{4\beta}c\right)}\right\},</mrow>
+            </md>
+            über alle positiven ungeraden Werthe von <m>n</m> ausgedehnt.
+        </p>
+        <p>
+            Zur Berechnung von <m>f(q)</m> und <m>\varphi(q)</m> können für grosse Werthe von <m>q</m> die halbconvergenten Reihen
+            <md>
+                <mrow>f(q) = e^{-2q}\sqrt{\frac{\pi}{4q}}\sum_{m \lt 4q+1}(-1)^m\frac{(1\,.\,3\ldots\overline{2m - 1})^2}{m!\,(16q)^m},</mrow>
+                <mrow>\varphi(q) = e^{2q}\sqrt{\frac{\pi}{4q}}\sum_{m \lt 4q+1}\frac{(1\,.\,3\ldots\overline{2m - 1})^2}{m!\,(16q)^m}</mrow>
+            </md>
+            <!-- Original: the mark (4) stands at the right of the second line of the display above. -->
+            <xref ref="ch3-anm-4" text="custom">(4)</xref> benutzt werden, welche indess ihren Werth nur bis auf Bruchtheile von der Ordnung der Grösse <m>e^{-4q}</m> geben; genügt diese Genauigkeit nicht, so ist es wohl am zweckmässigsten die Entwicklungen nach steigenden Potenzen von <m>q</m> anzuwenden.
+        </p>
+        <p>
+            Für hinreichend grosse Werthe von <m>\frac{r}{\beta}</m> erhält man also mit Vernachlässigung von Grössen von der Ordnung der Grösse <m>e^{-3\frac{\pi}{2\beta}r}</m>
+            <!-- page 60 (PDF 76) -->
+            <md>
+                <!-- As printed: the first (1 . 3 ... 2m - 1) has no bar over 2m - 1; the others have one. -->
+                <mrow>u = \sin\frac{\pi z}{2\beta}\,\frac{4\sin\frac{\pi\alpha}{2\beta}}{\beta}\sqrt{\frac{\beta}{r}}\left\{e^{-\frac{\pi r}{2\beta}}\sum\frac{(1\,.\,3\ldots 2m - 1)^2}{m!}\left(-\frac{\beta}{4\pi r}\right)^m\right.</mrow>
+                <mrow>\left. - \sum\frac{(1\,.\,3\ldots\overline{2m - 1})^2}{m!}\left(\frac{\beta}{4\pi r}\right)^m e^{\frac{\pi}{2\beta}(r - 2c)} \times\right.</mrow>
+                <mrow>\left.\frac{\displaystyle\sum\frac{(1\,.\,3\ldots\overline{2m - 1})^2\,(2m + 1)}{m!\,(2m - 1)}\left(-\frac{\beta}{4\pi c}\right)^m}{\displaystyle\sum\frac{(1\,.\,3\ldots\overline{2m - 1})^2\,(2m + 1)}{m!\,(2m - 1)}\left(\frac{\beta}{4\pi c}\right)^m}\right\}</mrow>
+            </md>
+            und die Dicke der Schicht proportional <m>\left(\frac{\partial u}{\partial z}\right)_0</m> oder proportional
+            <md>
+                <mrow>\frac{e^{-\frac{\pi r}{2\beta}}}{\sqrt{r}}\sum\frac{(1\,.\,3\ldots\overline{2m - 1})^2}{m!}\left(-\frac{\beta}{4\pi r}\right)^m</mrow>
+                <mrow>- \frac{e^{\frac{\pi}{2\beta}(r - 2c)}}{\sqrt{r}}\sum\frac{(1\,.\,3\ldots\overline{2m - 1})^2}{m!}\left(\frac{\beta}{4\pi r}\right)^m \times</mrow>
+                <mrow>\frac{\displaystyle\sum\frac{(1\,.\,3\ldots\overline{2m - 1})^2\,(2m + 1)}{m!\,(2m - 1)}\left(-\frac{\beta}{4\pi c}\right)^m}{\displaystyle\sum\frac{(1\,.\,3\ldots\overline{2m - 1})^2\,(2m + 1)}{m!\,(2m - 1)}\left(\frac{\beta}{4\pi c}\right)^m}.</mrow>
+            </md>
+        </p>
+        <p>
+            Dieses Resultat bleibt im Allgemeinen auch richtig, wenn statt des Einströmungspunktes eine beliebige Umdrehungsfläche als Kathode angenommen wird; denn für Werthe von <m>r</m> zwischen <m>c</m> und demjenigen Werthe, bis zu welchem die Bedingungen <xref ref="ch3-eq-1" text="custom">(1)</xref> bis <xref ref="ch3-eq-3" text="custom">(3)</xref> gültig bleiben, muss <m>u</m> auch dann durch eine Reihe von der Form
+            <md>
+                <mrow>u = \Sigma K_n \sin n\frac{\pi z}{2\beta}\left\{f\left(n\frac{\pi r}{4\beta}\right) - \varphi\left(n\frac{\pi r}{4\beta}\right)\frac{f'\left(n\frac{\pi c}{4\beta}\right)}{\varphi'\left(n\frac{\pi c}{4\beta}\right)}\right\}</mrow>
+            </md>
+            dargestellt werden. Eine Ausnahme würde nur eintreten, wenn <m>K_1 = 0</m> würde.
+        </p>
+        <p>
+            Die von Herrn E. Becquerel gemachte und von Herrn Du-Bois-Reymond im Wesentlichen beibehaltene specielle Voraussetzung ist die, dass die Kathode ein Punkt der Oberfläche, also <m>\alpha = \beta</m> sei; in diesem Falle ist, wie die geführte Rechnung zeigt, die Dicke der Schicht für grosse Werthe von <m>\frac{r}{\alpha}</m> weder der Entfernung vom Einströmungspunkte, wie Herr Becquerel, noch ihrem Cubus, wie Herr Du-Bois-
+            <!-- page 61 (PDF 77) -->
+            Reymond gefunden hat, umgekehrt proportional, sondern sie nimmt mit wachsenden <m>\frac{r}{\alpha}</m> vielmehr ab, wie eine Potenz mit dem Exponenten <m>\frac{r}{\alpha}</m>, so dass <m>\frac{\alpha\log\left(\frac{\partial u}{\partial z}\right)_0}{r}</m> sich einem festen Grenzwerthe <m>-\frac{\pi}{2}</m> schliesslich bis zu jedem Grade nähert. Dagegen ist das Gesetz des Herrn Du-Bois-Reymond nicht bloss näherungsweise für grosse Werthe von <m>\frac{r}{\alpha}</m>, sondern strenge richtig, wenn <m>\beta = \infty</m> ist, da sich alsdann
+            <md>
+                <mrow>u = \sum_{-\infty,\,\infty}(-1)^m\left(\frac{1}{\sqrt{rr + (z + 2m\beta - \alpha)^2}} - \frac{1}{\sqrt{rr + (z + 2m\beta + \alpha)^2}}\right)</mrow>
+            </md>
+            auf<fn xml:id="ch3-corrected-1">The original prints <m>(z - \alpha)^3</m>, an apparent misprint for <m>(z - \alpha)^2</m>. The expression is the <m>m = 0</m> term of the series for <m>u</m> just above, whose terms all have a squared distance under the root.</fn>
+            <md>
+                <mrow>\frac{1}{\sqrt{rr + (z - \alpha)^2}} - \frac{1}{\sqrt{rr + (z + \alpha)^2}}</mrow>
+            </md>
+            und folglich
+            <md>
+                <mrow>\left(\frac{\partial u}{\partial z}\right)_0 \text{ auf } \frac{2\alpha}{\sqrt{rr + \alpha\alpha}^{\,3}}</mrow>
+            </md>
+            reducirt. Die Vermuthung aber, aus welcher derselbe dieses Resultat abgeleitet hat, dass nämlich die Strömungslinien als gerade betrachtet werden dürften, bestätigt sich keineswegs. Die Gleichung der Strömungslinien ist<fn xml:id="ch3-corrected-2">The original prints <m>\frac{\partial u}{\partial z}</m> in the second term, an apparent misprint for <m>\frac{\partial u}{\partial r}</m>. For the axially symmetric flow the stream function satisfies <m>dv = r\frac{\partial u}{\partial z}dr - r\frac{\partial u}{\partial r}dz</m>; this is what gives the stated <m>v</m> for <m>u = 1/\sqrt{rr + (z - \alpha)^2}</m>.</fn>
+            <md>
+                <mrow>\int\left(r\frac{\partial u}{\partial z}\,dr - r\frac{\partial u}{\partial r}\,dz\right) = v = \text{const.},</mrow>
+            </md>
+            und zwar ist die Constante, multiplicirt mit <m>\frac{2\pi}{w}</m>, wenn man das Integral so nimmt, dass es für <m>r = 0</m> verschwindet, gleich dem innerhalb der Umdrehungsfläche (<m>v = \text{const.}</m>) fliessenden Theile des Stromes. In unserem Falle also sind die Strömungslinien die in der Gleichung<fn xml:id="ch3-reading-1">The original prints <m>\pm</m> between the two fractions. Integrating the streamline equation above for <m>u = 1/\sqrt{rr + (z - \alpha)^2} - 1/\sqrt{rr + (z + \alpha)^2}</m>, so that <m>v</m> vanishes on the axis <m>r = 0</m>, gives only the sign <m>+</m>. It is unclear whether <m>\pm</m> is a misprint for <m>+</m>. <url href="https://github.com/Porism-library/riemann-gesammelte-mathematische-werke-1892/issues/42" visual="the question on GitHub">See the question on GitHub</url></fn>
+            <md>
+                <!-- The sign between the two fractions is printed as a plus-minus sign (zoomed, PDF 77). -->
+                <mrow>v = 2 - \frac{z + \alpha}{\sqrt{rr + (z + \alpha)^2}} \pm \frac{z - \alpha}{\sqrt{rr + (z - \alpha)^2}} = \text{const.}</mrow>
+            </md>
+            enthaltenen Linien, welche Linien für alle grösseren Werthe der const. beträchtlich von einer geraden abweichen. Da Herr Du-Bois-Reymond zwar die Annahme macht, dass der Einströmungspunkt in der Oberfläche liege, seine ferneren Schlüsse aber nicht wesentlich auf diese Annahme stützt, so liegt wohl die Vermuthung nahe, dass bei den Versuchen des Herrn Beetz, welche eine nicht zu verkennende Annäherung an das Gesetz der Cuben ergeben, die Forderung des Herrn Du-Bois-Reymond, dass die Oberfläche der Flüssigkeit durch den Einströmungspunkt gehe, nicht berücksichtigt worden ist, sondern dass Herr Beetz, was zweckmässiger sein dürfte, grössere Flüssigkeitsmengen anwandte, so dass in der Reihe für <m>\left(\frac{\partial u}{\partial z}\right)_0</m>
+            <!-- page 62 (PDF 78) -->
+            <md>
+                <mrow>\sum_{0,\,\infty}(-1)^m\left(\frac{2m\beta + \alpha}{\sqrt{rr + (2m\beta + \alpha)^2}^{\,3}} - \frac{2m\beta - \alpha}{\sqrt{rr + (2m\beta - \alpha)^2}^{\,3}}\right)</mrow>
+            </md>
+            die späteren Glieder oder doch ihre Summe gegen das erste vernachlässigt werden konnten. In diesem Falle würden die hübschen Versuche des Herrn Beetz wirklich als ein Beweis anzusehen sein, dass die Stromvertheilung nahezu nach den vorausgesetzten Gesetzen erfolgt. Sollte aber diese Vermuthung irrig sein, so wäre aus Herrn Beetz's Versuchen zu schliessen, dass noch andere Umstände bei der Berechnung der Stromvertheilung in Betracht zu ziehen sind, deren Ermittlung einer neuen experimentellen Untersuchung obliegen würde.<!-- Original: footnote *), the editor's (signed W.); its two paragraphs are joined, since a footnote holds no paragraphs. --><fn>In einer späteren Abhandlung (<pubtitle>Poggendorff's Annalen</pubtitle> Bd. 95, p. 22) ist Beetz auf diesen Gegenstand zurückgekommen. Es ergiebt sich daraus zunächst, dass bei den Versuchen von Beetz die Einströmungsstelle immer unmittelbar an der Oberfläche der Flüssigkeit lag und mithin die Vermuthung von Riemann irrig ist. Es ist aber gleichwohl nicht nothwendig, nach anderen Umständen zu suchen, welche die Gesetze der Stromvertheilung beeinflussen könnten, da das theoretische Resultat von Riemann mit den Versuchen in noch vollständigerer Uebereinstimmung steht als das von Du-Bois-Reymond, wie aus den in der erwähnten Abhandlung enthaltenen Zusammenstellungen zu ersehen ist. <!-- Original: new paragraph. --> Am Anfang der achtziger Jahre sind solche Versuche in ausgedehntem Maasse und unter mannigfach veränderten Umständen von Guébhard angestellt worden. Die theoretische Deutung, die Guébhard seinen Versuchen giebt, stimmt mit der von Riemann nicht überein. Es scheint, dass bei diesen Vorgängen ausser der Leitung der Electricität noch andere Einflüsse, besonders die electromotorische Kraft der Polarisation zu berücksichtigen sind. (<pubtitle>Compt. rend.</pubtitle> 90, 93, 94. <pubtitle>Journal de Physique</pubtitle> (2) I. u. II. und in der Zeitschrift <pubtitle>L'Electricien</pubtitle>.) W.</fn>
+        </p>
+        <!-- Original: a short rule closes the paper (PDF 78). -->
+    </introduction>
+
+    <!-- page 63 (PDF 79) -->
+    <!-- Original: Anmerkungen. (spaced heading, small type throughout) -->
+    <section xml:id="ch3-anmerkungen">
+        <title>Anmerkungen</title>
+        <!-- Original: (1) -->
+        <paragraphs xml:id="ch3-anm-1">
+            <title>(1)</title>
+            <p>
+                (Zu <xref ref="ch3-p-voraussetzungen" text="custom">Seite 56</xref>.) Es ist hier die Voraussetzung gemacht, dass die Spannung (das Potential) in der begrenzenden Platte constant sei, oder, was damit gleichbedeutend ist, dass die Strömung überall senkrecht gegen die Grenzfläche erfolgt. Da die begrenzende Platte in den Versuchen von Metall ist, dessen Leitungsfähigkeit gegen die der Flüssigkeit ausserordentlich gross ist, so ist diese Annahme statthaft. Ein Bedenken dagegen würde nur dann zu erheben sein, wenn die Metallplatte sehr dünn wäre. (Vgl. eine Mittheilung des Herausgebers <articletitle>Ueber stationäre Strömung der Electricität in Platten</articletitle> in den <pubtitle>Nachrichten der Göttinger Gesellschaft der Wissenschaften</pubtitle> 1889 Nr. 6.)
+            </p>
+        </paragraphs>
+        <!-- Original: (2) -->
+        <paragraphs xml:id="ch3-anm-2">
+            <title>(2)</title>
+            <p>
+                (Zu <xref ref="ch3-eq-an" text="custom">Seite 58</xref>.) Die Umformung
+                <md>
+                    <mrow>\int_{-\infty}^{+\infty}\frac{e^{n\frac{\pi}{2\beta}ti}\,dt}{\sqrt{rr + tt}} = 2\int_{ri}^{\infty i}\frac{e^{n\frac{\pi}{2\beta}ti}\,dt}{\sqrt{rr + tt}} = 2\int_1^{\infty}\frac{e^{-\frac{n\pi rt}{2\beta}}\,dt}{\sqrt{tt - 1}}</mrow>
+                </md>
+                beruht auf dem Satze, dass bei der Integration einer Function complexen Arguments der Integrationsweg geändert werden darf, wenn dabei kein singulärer Punkt überschritten wird.
+            </p>
+        </paragraphs>
+        <!-- Original: (3) -->
+        <paragraphs xml:id="ch3-anm-3">
+            <title>(3)</title>
+            <p>
+                (Zu <xref ref="ch3-p-reihen" text="custom">Seite 59</xref>.) Die Reihenentwicklungen für die Functionen <m>f(q)</m> und <m>\varphi(q)</m> lassen sich auf elementarem Wege folgendermaassen ableiten.
+            </p>
+            <p>
+                Die beiden Functionen
+                <md>
+                    <mrow>f(q) = \int_1^{\infty}\frac{e^{-2qt}\,dt}{\sqrt{tt - 1}}, \qquad \varphi(q) = \int_{-1}^{+1}\frac{e^{-2qt}\,dt}{\sqrt{1 - tt}}</mrow>
+                </md>
+                sind particuläre Lösungen der Differentialgleichung (auf <xref ref="ch3-eq-bn" text="custom">Seite 58</xref>)
+                <md>
+                    <mrow>\frac{d^2 y}{dq^2} + \frac{1}{q}\frac{dy}{dq} - 4y = 0.</mrow>
+                </md>
+            </p>
+            <p>
+                Integrirt man diese Differentialgleichung durch eine nach steigenden Potenzen von <m>q</m> fortschreitende Reihe, so erhält man, wenn man einen constanten Factor durch <m>\varphi(0) = \pi</m> bestimmt,
+                <md>
+                    <mrow>\varphi(q) = \pi\sum_{0,\,\infty}^{m}\frac{q^{2m}}{\Pi(m)\,\Pi(m)},</mrow>
+                </md>
+                wenn man sich des Gauss'schen Zeichens <m>\Pi(m)</m> bedient, das für ein ganzzahliges <m>m</m> die Bedeutung <m>1\,.\,2\,.\,3\ldots m</m> oder <m>m!</m> hat.
+            </p>
+            <p>
+                Eine zweite particuläre Lösung<!-- A speck over the s of "Lösung" (PDF 79), taken as a blemish. --> findet sich nun, wenn man
+                <md>
+                    <mrow>y = u - \frac{1}{\pi}\varphi(q)\log q</mrow>
+                </md>
+                setzt und für <m>u</m> eine Potenzreihe von der Form
+                <!-- page 64 (PDF 80) -->
+                <md>
+                    <mrow>\sum\frac{a_m q^{2m}}{\Pi(m)\,\Pi(m)}</mrow>
+                </md>
+                aus der Differentialgleichung ableitet.
+            </p>
+            <p>
+                Für die Coefficienten <m>a_m</m> erhält man die Recursionsformel
+                <md>
+                    <mrow>a_m - a_{m-1} = \frac{1}{m}</mrow>
+                </md>
+                und folglich, wenn man den ersten unbestimmt bleibenden Coefficienten <m>a_0 = \Psi(0)</m> setzt,
+                <md>
+                    <mrow>a_m = \Psi(0) + 1 + \frac{1}{2} + \cdots + \frac{1}{m} = \Psi(m),</mrow>
+                </md>
+                worin <m>\Psi(m)</m> die von Gauss eingeführte<!-- A speck over the r of "eingeführte" (PDF 80), taken as a blemish. --> Function <m>\frac{d\log\Pi(m)}{dm}</m> ist. (Gauss, <pubtitle>Disq. circa ser. inf.</pubtitle> <pubtitle>Werke</pubtitle> Bd. III, Seite 153.)
+            </p>
+            <p>
+                Setzt man also
+                <md>
+                    <!-- The page shows a small mark after the closing bracket, before the comma (PDF 80), taken as a blemish. -->
+                    <mrow>F(q) = \sum_{0,\,\infty}^{m}\frac{q^{2m}}{\Pi(m)\,\Pi(m)}\left(\Psi(m) - \log q\right),</mrow>
+                </md>
+                so muss, wenn <m>A</m>, <m>B</m> noch zu bestimmende Constanten sind,
+                <md>
+                    <mrow>F(q) = Af(q) + B\varphi(q)</mrow>
+                </md>
+                sein. Die Werthe dieser Constanten erhält man aus <m>q = 0</m>. Es ist nämlich
+                <md>
+                    <mrow>\operatorname*{Lim}_{q=0}\left(F(q) + \log q\right) = \Psi(0),</mrow>
+                </md>
+                und durch partielle Integration:
+                <md>
+                    <mrow>f(q) \amp = \int_q^{\infty}\frac{e^{-2t}\,dt}{\sqrt{tt - qq}} = \int_q^{\infty}e^{-2t}\,d\log\left(\sqrt{tt - qq} + t\right)</mrow>
+                    <mrow>\amp = -e^{-2q}\log q + 2\int_q^{\infty}e^{-2t}\log\left(\sqrt{tt - qq} + t\right)dt,</mrow>
+                </md>
+                also
+                <md>
+                    <mrow>\operatorname*{Lim}_{q=0}\left(f(q) + \log q\right) = 2\int_0^{\infty}e^{-2t}\log 2t\,dt = \int_0^{\infty}e^{-t}\log t\,dt = \Psi(0).</mrow>
+                </md>
+            </p>
+            <p>
+                Also erhält man <m>A = 1</m>, <m>B = 0</m> und in Uebereinstimmung mit der Formel des Textes <m>f(q) = F(q)</m>.
+            </p>
+        </paragraphs>
+        <!-- Original: (4) -->
+        <paragraphs xml:id="ch3-anm-4">
+            <title>(4)</title>
+            <p>
+                (Zu <xref ref="ch3-p-reihen" text="custom">Seite 59</xref>.) Von den beiden nach fallenden Potenzen von <m>q</m> fortschreitenden (halbconvergenten) Reihen erhält man die erste, einschliesslich der Genauigkeitsgrenze, aus dem Integralausdruck
+                <md>
+                    <mrow>f(q) \amp = \int_1^{\infty}\frac{e^{-2qt}\,dt}{\sqrt{tt - 1}} = e^{-2q}\int_0^{\infty}\frac{e^{-2qt}\,dt}{\sqrt{t(t + 2)}}</mrow>
+                    <mrow>\amp = \frac{e^{-2q}}{\sqrt{2q}}\int_0^{\infty}\frac{e^{-t}\,dt}{\sqrt{t}\sqrt{\frac{t}{2q} + 2}},</mrow>
+                </md>
+                <!-- page 65 (PDF 81) -->
+                durch Entwicklung von <m>\left(\frac{t}{2q} + 2\right)^{-\frac{1}{2}}</m> nach steigenden Potenzen von <m>t</m> nach dem Taylor'schen Lehrsatz mit Rücksicht auf das Restglied. Die zweite dieser Formeln aber bot Schwierigkeiten, die bereits H. Hankel in einer Arbeit über die Cylinderfunctionen (Bd. I der <pubtitle>Mathem. Annalen</pubtitle>) hervorhob. Zur Aufklärung sollen mit Bezugnahme auf eine Abhandlung des Herausgebers (Zur Theorie der Bessel'schen Functionen, <pubtitle>Mathem. Annalen</pubtitle> Bd. XXXVII, S. 404) die folgenden Bemerkungen hier Platz finden.
+            </p>
+            <p>
+                Definirt man mit Benutzung einer jetzt üblichen Bezeichnung zwei Functionen des complexen Argumentes <m>x</m><fn xml:id="ch3-corrected-3">The original prints <m>\left(\frac{x}{2}\right)^{-2m}</m>, an apparent misprint for <m>\left(\frac{x}{2}\right)^{2m}</m>. Only with the positive exponent does <m>f(q) = -\frac{1}{2}Y(2iq) + \frac{\pi i}{2}J(2iq)</m>, stated just below, reproduce the series <m>F(q)</m> of note (3).</fn>
+                <md>
+                    <mrow>J(x) = \sum_{0,\,\infty}^{m}\frac{(-1)^m\left(\frac{x}{2}\right)^{2m}}{\Pi(m)\,\Pi(m)},</mrow>
+                    <!-- Specks above (-1)^m in Y(x) (PDF 81) are blemishes. -->
+                    <mrow>Y(x) = 2\sum_{0,\,\infty}^{m}\frac{(-1)^m\left(\frac{x}{2}\right)^{2m}\left(\log\frac{x}{2} - \Psi(m)\right)}{\Pi(m)\,\Pi(m)},</mrow>
+                </md>
+                wobei, um <m>Y(x)</m> eindeutig zu bestimmen, <m>\log\frac{x}{2}</m> für reelle positive Werthe von <m>x</m> reell und die <m>x</m>-Ebene durch einen längs des negativen Theils der reellen Axe verlaufenden Schnitt begrenzt angenommen sei, so wird, indem wir <m>q</m> als reell und positiv voraussetzen,
+                <md>
+                    <mrow>\varphi(q) \amp = \pi J(2iq),</mrow>
+                    <mrow>f(q) \amp = -\frac{1}{2}Y(2iq) + \frac{\pi i}{2}J(2iq).</mrow>
+                </md>
+            </p>
+            <p>
+                In der oben erwähnten Arbeit sind zwei Functionen
+                <md>
+                    <mrow>S_1(x) = \frac{1}{\sqrt{\pi}}\int_0^{\infty}\frac{e^{-s}\,ds}{\sqrt{s\left(1 - \frac{s}{2ix}\right)}}</mrow>
+                    <mrow>S_2(x) = \frac{1}{\sqrt{\pi}}\int_0^{\infty}\frac{e^{-s}\,ds}{\sqrt{s\left(1 + \frac{s}{2ix}\right)}}</mrow>
+                </md>
+                definirt, durch die sich <m>J(x)</m>, <m>Y(x)</m> und folglich auch <m>\varphi(q)</m>, <m>f(q)</m> ausdrücken lassen:
+                <md>
+                    <mrow>\sqrt{\frac{4q}{\pi}}\,e^{2q}f(q) = S_1(2iq),</mrow>
+                    <mrow>\sqrt{\frac{4q}{\pi}}\,e^{-2q}\varphi(q) = S_2(2iq) - ie^{-4q}S_1(2iq).</mrow>
+                </md>
+            </p>
+            <p>
+                Nun folgt aus Art. X der genannten Abhandlung, dass, wenn <m>S_1(2iq)</m>, <m>S_2(2iq)</m> durch die endlichen Reihen
+                <md>
+                    <mrow>\sum_{0,\,n-1}^{m}(-1)^m\frac{(1\cdot 3\cdots\overline{2m - 1})^2}{\Pi(m)\,(16q)^m},</mrow>
+                    <mrow>\sum_{0,\,n-1}^{m}\frac{(1\cdot 3\cdots\overline{2m - 1})^2}{\Pi(m)\,(16q)^m}</mrow>
+                </md>
+                <!-- page 66 (PDF 82) -->
+                ersetzt werden, der Fehler für ein reelles positives <m>q</m>, sofern <m>n \lt 4q</m> und nicht zu klein ist, etwa von der Grösse
+                <md>
+                    <mrow>\sqrt{2n}\,e^{-n}</mrow>
+                </md>
+                oder, wenn man mit der willkürlichen Zahl <m>n</m> möglichst nahe an <m>4q</m> herangeht,
+                <md>
+                    <mrow>\sqrt{8q}\,e^{-4q}</mrow>
+                </md>
+                ist. Mit gleicher Genauigkeit kann man also auch
+                <md>
+                    <mrow>\sqrt{\frac{4q}{\pi}}\,e^{2q}f(q), \qquad \sqrt{\frac{4q}{\pi}}\,e^{-2q}\varphi(q)</mrow>
+                </md>
+                durch dieselben Ausdrücke darstellen, in Uebereinstimmung<fn xml:id="ch3-corrected-4">The original prints <q>Uebereinstimmuug</q>, an apparent typo for <q>Uebereinstimmung</q>.</fn> mit den Formeln des Textes.
+            </p>
+            <p>
+                Es darf hier natürlich<!-- A speck over the h of "natürlich" (PDF 82), taken as a blemish. --> der Begriff der halbconvergenten Reihe nicht in dem beschränkten Sinne gebraucht werden, wonach die Summe der <m>n</m> ersten Glieder einem bestimmten Werthe so sich nähert, dass der Unterschied immer kleiner ist als das zuletzt hinzugefügte Glied. Eine divergente Reihe mit nur positiven Gliedern kann selbstverständlich jeden beliebigen positiven Werth in dem Sinne genähert darstellen, dass der Werth der Summe den darzustellenden Werth durch Hinzufügung <em>eines</em> weiteren Gliedes überschreitet, und dass also, wenn man unmittelbar vor oder nach diesem Gliede abbricht, der Fehler kleiner ist als dies Glied, und dann wieder fortwährend wächst. Es kommt also nur darauf an, die am zweckmässigsten anzuwendende Gliederzahl und die ungefähre Grösse des letzten dieser Glieder zu ermitteln. In dem vorliegenden Fall ist dieser Zweck erreicht, wenn man die Gliederzahl <m>n</m> möglichst nahe an <m>4q</m> heranrückt.
+            </p>
+        </paragraphs>
+        <!-- Original: a short rule closes the entry (PDF 82). -->
+    </section>
 </chapter>
