@@ -2,7 +2,840 @@
 <!-- Original: X. Ein Beitrag zu den Untersuchungen über die Bewegung eines flüssigen gleichartigen Ellipsoides -->
 <chapter xml:id="ch10" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Ein Beitrag zu den Untersuchungen über die Bewegung eines flüssigen gleichartigen Ellipsoides</title>
-    <p>
-        Not yet transcribed (printed pages 182-211).
-    </p>
+    <!-- page 182 (PDF 198) -->
+    <!-- No byline: Riemann's own paper, in his collected works. -->
+    <!-- Equation numbers restart in each article; every display label is written by hand (\tag), with xml:id ch10-artN-eq-LABEL. -->
+    <introduction>
+        <p>
+            (Aus dem neunten Bande der <pubtitle>Abhandlungen der Königlichen Gesellschaft der Wissenschaften zu Göttingen</pubtitle>. 1861.)
+        </p>
+        <p>
+            Für die Untersuchungen über die Bewegung eines gleichartigen flüssigen Ellipsoides, dessen Elemente sich nach dem Gesetze der Schwere anziehen, hat Dirichlet durch seine letzte von Dedekind herausgegebene Arbeit auf überraschende Weise eine neue Bahn gebrochen. Die Verfolgung dieser schönen Entdeckung hat für den Mathematiker ihren besondern Reiz, ganz abgesehen von der Frage nach den Gründen der Gestalt der Himmelskörper, durch welche diese Untersuchungen veranlasst worden sind. Dirichlet selbst hat die Lösung der von ihm behandelten Aufgabe nur in den einfachsten Fällen vollständig durchgeführt. Für die weitere Ausführung der Untersuchung ist es zweckmässig, den Differentialgleichungen für die Bewegung der flüssigen Masse eine von dem gewählten Anfangszeitpunkte unabhängige Form zu geben, was z. B. dadurch geschehen kann, dass man die Gesetze aufsucht, nach welchen die Grösse der Hauptaxen des Ellipsoides und die relative Bewegung der flüssigen Masse gegen dieselben sich ändert. Indem wir hier die Aufgabe in dieser Weise behandeln, werden wir zwar die Dirichlet'sche Abhandlung voraussetzen, müssen aber dabei zur Vermeidung von Irrungen gleich bevorworten, dass es nicht möglich gewesen ist, die dort gebrauchten Zeichen unverändert beizubehalten.
+        </p>
+    </introduction>
+
+    <!-- Original: 1. -->
+    <section xml:id="ch10-art-1">
+        <title/>
+        <p>
+            Wir bezeichnen durch <m>a</m>, <m>b</m>, <m>c</m> die Hauptaxen des Ellipsoides zur Zeit <m>t</m>, ferner durch <m>x</m>, <m>y</m>, <m>z</m> die Coordinaten eines Elements der flüssigen Masse zur Zeit <m>t</m> und die Anfangswerthe dieser Grössen durch Anhängung des Index 0 und nehmen an, dass für die Anfangszeit die Hauptaxen des Ellipsoides mit den Coordinatenaxen zusammenfallen.
+        </p>
+        <!-- page 183 (PDF 199) -->
+        <p>
+            Den Ausgangspunkt für die Untersuchung Dirichlet's bildet bekanntlich die Bemerkung, dass man den Differentialgleichungen für die Bewegung der Flüssigkeitstheile genügen kann, wenn man die Coordinaten <m>x</m>, <m>y</m>, <m>z</m> linearen Ausdrücken von ihren Anfangswerthen gleichsetzt, in denen die Coefficienten blosse Functionen der Zeit sind. Diese Ausdrücke setzen wir in die Form
+            <md xml:id="ch10-art1-eq-1">
+                \begin{aligned} x \amp = l\,\frac{x_0}{a_0} + m\,\frac{y_0}{b_0} + n\,\frac{z_0}{c_0}\\ y \amp = l'\,\frac{x_0}{a_0} + m'\,\frac{y_0}{b_0} + n'\,\frac{z_0}{c_0}\\ z \amp = l''\,\frac{x_0}{a_0} + m''\,\frac{y_0}{b_0} + n''\,\frac{z_0}{c_0}. \end{aligned} \tag{1}
+            </md>
+            Bezeichnet man nun durch <m>\xi</m>, <m>\eta</m>, <m>\zeta</m> die Coordinaten des Punktes <m>(x, y, z)</m> in Bezug auf ein bewegliches Coordinatensystem, dessen Axen in jedem Augenblicke mit den Hauptaxen des Ellipsoides zusammenfallen, so sind bekanntlich <m>\xi</m>, <m>\eta</m>, <m>\zeta</m> gleich linearen Ausdrücken von <m>x</m>, <m>y</m>, <m>z</m>
+            <md xml:id="ch10-art1-eq-2">
+                \begin{aligned} \xi \amp = \alpha x + \beta y + \gamma z\\ \eta \amp = \alpha' x + \beta' y + \gamma' z\\ \zeta \amp = \alpha'' x + \beta'' y + \gamma'' z, \end{aligned} \tag{2}
+            </md>
+            worin die Coefficienten die Cosinus der Winkel sind, welche die Axen des einen Systems mit den Axen des andern bilden, <m>\alpha = \cos \xi x</m>, <m>\beta = \cos \xi y</m> etc., und zwischen diesen Coefficienten finden sechs Bedingungsgleichungen statt, welche sich daraus herleiten lassen, dass durch die Substitution dieser Ausdrücke
+            <md>
+                <mrow>\xi^2 + \eta^2 + \zeta^2 = x^2 + y^2 + z^2</mrow>
+            </md>
+            werden muss.
+        </p>
+        <p>
+            Da die Oberfläche stets von denselben Flüssigkeitstheilchen gebildet wird, so muss
+            <md>
+                <mrow>\frac{\xi^2}{a^2} + \frac{\eta^2}{b^2} + \frac{\zeta^2}{c^2} = \frac{{x_0}^2}{{a_0}^2} + \frac{{y_0}^2}{{b_0}^2} + \frac{{z_0}^2}{{c_0}^2}</mrow>
+            </md>
+            sein; setzt man also
+            <md xml:id="ch10-art1-eq-3">
+                \begin{aligned} \frac{\xi}{a} \amp = \alpha_{\prime}\,\frac{x_0}{a_0} + \beta_{\prime}\,\frac{y_0}{b_0} + \gamma_{\prime}\,\frac{z_0}{c_0}\\ \frac{\eta}{b} \amp = \alpha_{\prime}'\,\frac{x_0}{a_0} + \beta_{\prime}'\,\frac{y_0}{b_0} + \gamma_{\prime}'\,\frac{z_0}{c_0}\\ \frac{\zeta}{c} \amp = \alpha_{\prime}''\,\frac{x_0}{a_0} + \beta_{\prime}''\,\frac{y_0}{b_0} + \gamma_{\prime}''\,\frac{z_0}{c_0}, \end{aligned} \tag{3}
+            </md>
+            d. h. bezeichnet man in den Ausdrücken von <m>\frac{\xi}{a}</m>, <m>\frac{\eta}{b}</m>, <m>\frac{\zeta}{c}</m> durch <m>\frac{x_0}{a_0}</m>, <m>\frac{y_0}{b_0}</m>, <m>\frac{z_0}{c_0}</m>, welche man durch Einsetzung der Werthe <xref ref="ch10-art1-eq-1" text="custom">(1)</xref> in die Gleichungen <xref ref="ch10-art1-eq-2" text="custom">(2)</xref>
+            <!-- page 184 (PDF 200) -->
+            erhält, die Coefficienten durch <m>\alpha_{\prime}</m>, <m>\beta_{\prime}</m>, <m>\ldots</m>, <m>\gamma_{\prime}''</m>, so bilden diese Grössen <m>\alpha_{\prime}</m>, <m>\beta_{\prime}</m>, <m>\ldots</m>, <m>\gamma_{\prime}''</m> ebenfalls die Coefficienten einer orthogonalen Coordinatentransformation: sie können betrachtet werden als die Cosinus der Winkel, welche die Axen eines beweglichen Coordinatensystems der <m>\xi_{\prime}</m>, <m>\eta_{\prime}</m>, <m>\zeta_{\prime}</m> mit den Axen des festen Coordinatensystems der <m>x</m>, <m>y</m>, <m>z</m> bilden. Drückt man die Grössen <m>x</m>, <m>y</m>, <m>z</m> mit Hülfe der Gleichungen <xref ref="ch10-art1-eq-2" text="custom">(2)</xref> und <xref ref="ch10-art1-eq-3" text="custom">(3)</xref> in <m>\frac{x_0}{a_0}</m>, <m>\frac{y_0}{b_0}</m>, <m>\frac{z_0}{c_0}</m> aus, so ergiebt sich<!-- The page shows a small bracket-like speck after "sich"; read as no punctuation. -->
+            <md xml:id="ch10-art1-eq-4">
+                \begin{aligned} l \amp = a\alpha\alpha_{\prime} + b\alpha'\alpha_{\prime}' + c\alpha''\alpha_{\prime}''\\ m \amp = a\alpha\beta_{\prime} + b\alpha'\beta_{\prime}' + c\alpha''\beta_{\prime}''\\ n \amp = a\alpha\gamma_{\prime} + b\alpha'\gamma_{\prime}' + c\alpha''\gamma_{\prime}''\\[1ex] l' \amp = a\beta\alpha_{\prime} + b\beta'\alpha_{\prime}' + c\beta''\alpha_{\prime}''\\ m' \amp = a\beta\beta_{\prime} + b\beta'\beta_{\prime}' + c\beta''\beta_{\prime}''\\ n' \amp = a\beta\gamma_{\prime} + b\beta'\gamma_{\prime}' + c\beta''\gamma_{\prime}''\\[1ex] l'' \amp = a\gamma\alpha_{\prime} + b\gamma'\alpha_{\prime}' + c\gamma''\alpha_{\prime}''\\ m'' \amp = a\gamma\beta_{\prime} + b\gamma'\beta_{\prime}' + c\gamma''\beta_{\prime}''\\ n'' \amp = a\gamma\gamma_{\prime} + b\gamma'\gamma_{\prime}' + c\gamma''\gamma_{\prime}''. \end{aligned} \tag{4}
+            </md>
+            Wir können daher die Lage der Flüssigkeitstheilchen oder die Werthe der Grössen <m>l, m, \ldots, n''</m><!-- The page shows ". . , ," between m and n'': a worn ellipsis; read as \ldots. --> zur Zeit <m>t</m> als abhängig betrachten von den Grössen <m>a</m>, <m>b</m>, <m>c</m> und der Lage zweier beweglichen Coordinatensysteme und können zugleich bemerken, dass durch Vertauschung dieser beiden Coordinatensysteme in dem Systeme der Grössen <m>l</m>, <m>m</m>, <m>n</m> die Horizontalreihen mit den Verticalreihen vertauscht werden, also <m>l</m>, <m>m'</m>, <m>n''</m> ungeändert bleiben, während von den Grössen <m>m</m> und <m>l'</m>, <m>n</m> und <m>l''</m>, <m>n'</m> und <m>m''</m> jede in die andere übergeht. Es wird nun unser nächstes Geschäft sein, die Differentialgleichungen für die Veränderungen der Hauptaxen und die Bewegung dieser beiden Coordinatensysteme aus den in der Dirichlet'schen Abhandlung (§. 1, 1)<!-- XREF: Dirichlet's paper on the fluid ellipsoid, § 1, not in this book --> angegebenen Grundgleichungen für die Bewegung der Flüssigkeitstheilchen abzuleiten.
+        </p>
+    </section>
+
+    <!-- Original: 2. -->
+    <section xml:id="ch10-art-2">
+        <title/>
+        <p>
+            Offenbar ist es erlaubt, in jenen Gleichungen statt der Derivirten nach den Anfangswerthen der Grössen <m>x</m>, <m>y</m>, <m>z</m>, welche dort durch <m>a</m>, <m>b</m>, <m>c</m> bezeichnet sind, die Derivirten nach den Grössen <m>\xi</m>, <m>\eta</m>, <m>\zeta</m> zu setzen; denn die hierdurch gebildeten Gleichungen lassen sich als Aggregate von jenen darstellen und umgekehrt. Wir erhalten dadurch, wenn wir für <m>\frac{\partial x}{\partial \xi}</m>, <m>\frac{\partial y}{\partial \eta}</m>, <m>\ldots</m>, <m>\frac{\partial z}{\partial \zeta}</m> ihre Werthe einsetzen,
+            <!-- page 185 (PDF 201) -->
+            <md xml:id="ch10-art2-eq-1">
+                \begin{aligned} \frac{\partial^2 x}{\partial t^2}\,\alpha + \frac{\partial^2 y}{\partial t^2}\,\beta + \frac{\partial^2 z}{\partial t^2}\,\gamma \amp = \varepsilon\,\frac{\partial V}{\partial \xi} - \frac{\partial P}{\partial \xi}\\ \frac{\partial^2 x}{\partial t^2}\,\alpha' + \frac{\partial^2 y}{\partial t^2}\,\beta' + \frac{\partial^2 z}{\partial t^2}\,\gamma' \amp = \varepsilon\,\frac{\partial V}{\partial \eta} - \frac{\partial P}{\partial \eta}\\ \frac{\partial^2 x}{\partial t^2}\,\alpha'' + \frac{\partial^2 y}{\partial t^2}\,\beta'' + \frac{\partial^2 z}{\partial t^2}\,\gamma'' \amp = \varepsilon\,\frac{\partial V}{\partial \zeta} - \frac{\partial P}{\partial \zeta}, \end{aligned} \tag{1}
+            </md>
+            worin <m>V</m> das Potential, <m>P</m> den Druck im Punkte <m>x</m>, <m>y</m>, <m>z</m> zur Zeit <m>t</m> und <m>\varepsilon</m> die Constante bezeichnet, welche die Anziehung zwischen zwei Masseneinheiten in der Entfernungseinheit ausdrückt.
+        </p>
+        <p>
+            Es handelt sich nun zunächst darum, die Grössen links vom Gleichheitszeichen in die Form linearer Functionen von den Grössen <m>\xi</m>, <m>\eta</m>, <m>\zeta</m> zu setzen, wozu einige Vorbereitungen nöthig sind.
+        </p>
+        <p>
+            Durch Differentiation der Gleichungen <xref ref="ch10-art1-eq-2" text="custom">(2)</xref><!-- the equations (2) of Art. 1: Art. 2's own (2) follows below --> erhält man, wenn man zur Abkürzung
+            <md xml:id="ch10-art2-eq-2">
+                \begin{aligned} \frac{\partial x}{\partial t}\,\alpha + \frac{\partial y}{\partial t}\,\beta + \frac{\partial z}{\partial t}\,\gamma \amp = \xi'\\ \frac{\partial x}{\partial t}\,\alpha' + \frac{\partial y}{\partial t}\,\beta' + \frac{\partial z}{\partial t}\,\gamma' \amp = \eta'\\ \frac{\partial x}{\partial t}\,\alpha'' + \frac{\partial y}{\partial t}\,\beta'' + \frac{\partial z}{\partial t}\,\gamma'' \amp = \zeta' \end{aligned} \tag{2}
+            </md>
+            setzt,
+            <md>
+                <mrow>\frac{\partial \xi}{\partial t} \amp = \frac{d\alpha}{dt}\,x + \frac{d\beta}{dt}\,y + \frac{d\gamma}{dt}\,z + \xi'</mrow>
+                <mrow>\frac{\partial \eta}{\partial t} \amp = \frac{d\alpha'}{dt}\,x + \frac{d\beta'}{dt}\,y + \frac{d\gamma'}{dt}\,z + \eta'</mrow>
+                <mrow>\frac{\partial \zeta}{\partial t} \amp = \frac{d\alpha''}{dt}\,x + \frac{d\beta''}{dt}\,y + \frac{d\gamma''}{dt}\,z + \zeta'</mrow>
+            </md>
+            und wenn man hierin <m>x</m>, <m>y</m>, <m>z</m> wieder durch <m>\xi</m>, <m>\eta</m>, <m>\zeta</m> ausdrückt
+            <md>
+                <mrow>\frac{\partial \xi}{\partial t} \amp = \left(\frac{d\alpha}{dt}\,\alpha + \frac{d\beta}{dt}\,\beta + \frac{d\gamma}{dt}\,\gamma\right)\xi + \left(\frac{d\alpha}{dt}\,\alpha' + \frac{d\beta}{dt}\,\beta' + \frac{d\gamma}{dt}\,\gamma'\right)\eta</mrow>
+                <mrow>\amp \qquad + \left(\frac{d\alpha}{dt}\,\alpha'' + \frac{d\beta}{dt}\,\beta'' + \frac{d\gamma}{dt}\,\gamma''\right)\zeta + \xi'</mrow>
+                <mrow>\frac{\partial \eta}{\partial t} \amp = \left(\frac{d\alpha'}{dt}\,\alpha + \frac{d\beta'}{dt}\,\beta + \frac{d\gamma'}{dt}\,\gamma\right)\xi + \left(\frac{d\alpha'}{dt}\,\alpha' + \frac{d\beta'}{dt}\,\beta' + \frac{d\gamma'}{dt}\,\gamma'\right)\eta</mrow>
+                <mrow>\amp \qquad + \left(\frac{d\alpha'}{dt}\,\alpha'' + \frac{d\beta'}{dt}\,\beta'' + \frac{d\gamma'}{dt}\,\gamma''\right)\zeta + \eta'</mrow>
+                <!-- As printed: d\beta'/dt in the first bracket of the third equation, where the pattern requires d\beta''/dt. -->
+                <mrow>\frac{\partial \zeta}{\partial t} \amp = \left(\frac{d\alpha''}{dt}\,\alpha + \frac{d\beta'}{dt}\,\beta + \frac{d\gamma''}{dt}\,\gamma\right)\xi + \left(\frac{d\alpha''}{dt}\,\alpha' + \frac{d\beta''}{dt}\,\beta' + \frac{d\gamma''}{dt}\,\gamma'\right)\eta</mrow>
+                <mrow>\amp \qquad + \left(\frac{d\alpha''}{dt}\,\alpha'' + \frac{d\beta''}{dt}\,\beta'' + \frac{d\gamma''}{dt}\,\gamma''\right)\zeta + \zeta'.</mrow>
+            </md>
+        </p>
+        <p>
+            Nun giebt aber die Differentiation der bekannten Gleichungen <m>\alpha^2 + \beta^2 + \gamma^2 = 1</m>, <m>\alpha\alpha' + \beta\beta' + \gamma\gamma' = 0</m>, etc.
+            <!-- page 186 (PDF 202) -->
+            <md>
+                <mrow>\alpha\,\frac{d\alpha}{dt} + \beta\,\frac{d\beta}{dt} + \gamma\,\frac{d\gamma}{dt} = 0 \qquad \alpha'\,\frac{d\alpha'}{dt} + \beta'\,\frac{d\beta'}{dt} + \gamma'\,\frac{d\gamma'}{dt} = 0</mrow>
+                <mrow>\alpha''\,\frac{d\alpha''}{dt} + \beta''\,\frac{d\beta''}{dt} + \gamma''\,\frac{d\gamma''}{dt} = 0</mrow>
+            </md>
+            <md xml:id="ch10-art2-eq-3">
+                \begin{aligned} \frac{d\alpha'}{dt}\,\alpha'' + \frac{d\beta'}{dt}\,\beta'' + \frac{d\gamma'}{dt}\,\gamma'' \amp = -\left(\frac{d\alpha''}{dt}\,\alpha' + \frac{d\beta''}{dt}\,\beta' + \frac{d\gamma''}{dt}\,\gamma'\right)\\ \frac{d\alpha''}{dt}\,\alpha + \frac{d\beta''}{dt}\,\beta + \frac{d\gamma''}{dt}\,\gamma \amp = -\left(\frac{d\alpha}{dt}\,\alpha'' + \frac{d\beta}{dt}\,\beta'' + \frac{d\gamma}{dt}\,\gamma''\right)\\ \frac{d\alpha}{dt}\,\alpha' + \frac{d\beta}{dt}\,\beta' + \frac{d\gamma}{dt}\,\gamma' \amp = -\left(\frac{d\alpha'}{dt}\,\alpha + \frac{d\beta'}{dt}\,\beta + \frac{d\gamma'}{dt}\,\gamma\right) \end{aligned} \tag{3}
+            </md>
+            und es wird folglich, wenn man diese letzteren drei Grössen durch <m>p</m>, <m>q</m>, <m>r</m> bezeichnet,
+            <md xml:id="ch10-art2-eq-4">
+                \begin{aligned} \xi' \amp = \phantom{-q\xi + {}}\frac{\partial \xi}{\partial t} - r\eta + q\zeta\\ \eta' \amp = \phantom{-{}}r\xi + \frac{\partial \eta}{\partial t} - p\zeta\\ \zeta' \amp = -q\xi + p\eta + \frac{\partial \zeta}{\partial t}. \end{aligned} \tag{4}
+            </md>
+        </p>
+        <p>
+            Durch ein ganz ähnliches Verfahren ergiebt sich aus den Gleichungen <xref ref="ch10-art2-eq-2" text="custom">(2)</xref>
+            <md xml:id="ch10-art2-eq-5">
+                <!-- As printed: \partial\eta'/dt in the second line, with d in the denominator where the other lines have \partial t. -->
+                \begin{aligned} \frac{\partial^2 x}{\partial t^2}\,\alpha + \frac{\partial^2 y}{\partial t^2}\,\beta + \frac{\partial^2 z}{\partial t^2}\,\gamma \amp = \phantom{-q\xi' + {}}\frac{\partial \xi'}{\partial t} - r\eta' + q\zeta'\\ \frac{\partial^2 x}{\partial t^2}\,\alpha' + \frac{\partial^2 y}{\partial t^2}\,\beta' + \frac{\partial^2 z}{\partial t^2}\,\gamma' \amp = \phantom{-{}}r\xi' + \frac{\partial \eta'}{dt} - p\zeta'\\ \frac{\partial^2 x}{\partial t^2}\,\alpha'' + \frac{\partial^2 y}{\partial t^2}\,\beta'' + \frac{\partial^2 z}{\partial t^2}\,\gamma'' \amp = -q\xi' + p\eta' + \frac{\partial \zeta'}{\partial t}, \end{aligned} \tag{5}
+            </md>
+            und aus den Gleichungen Art. <xref ref="ch10-art-1" text="custom">1</xref>, <xref ref="ch10-art1-eq-3" text="custom">(3)</xref>, wenn <m>p_{\prime}</m>, <m>q_{\prime}</m>, <m>r_{\prime}</m> die Grössen bezeichnen, welche von den Functionen <m>\alpha_{\prime}</m>, <m>\beta_{\prime}</m>, <m>\ldots</m>, <m>\gamma_{\prime}''</m> ebenso abhängen, wie die Grössen <m>p</m>, <m>q</m>, <m>r</m> von den Functionen <m>\alpha</m>, <m>\beta</m>, <m>\ldots</m>, <m>\gamma''</m>
+            <md xml:id="ch10-art2-eq-6">
+                \begin{aligned} \frac{\partial \frac{\xi}{a}}{\partial t} \amp = r_{\prime}\,\frac{\eta}{b} - q_{\prime}\,\frac{\zeta}{c}\\[1ex] \frac{\partial \frac{\eta}{b}}{\partial t} \amp = p_{\prime}\,\frac{\zeta}{c} - r_{\prime}\,\frac{\xi}{a}\\[1ex] \frac{\partial \frac{\zeta}{c}}{\partial t} \amp = q_{\prime}\,\frac{\xi}{a} - p_{\prime}\,\frac{\eta}{b}. \end{aligned} \tag{6}
+            </md>
+            Setzt man die Werthe <m>\frac{\partial \xi}{\partial t}</m>, <m>\frac{\partial \eta}{\partial t}</m>, <m>\frac{\partial \zeta}{\partial t}</m> aus <xref ref="ch10-art2-eq-6" text="custom">(6)</xref> in <xref ref="ch10-art2-eq-4" text="custom">(4)</xref> ein, so erhält man
+            <!-- page 187 (PDF 203) -->
+            <md xml:id="ch10-art2-eq-7">
+                \begin{aligned} \xi' \amp = \frac{da}{dt}\,\frac{\xi}{a} + (ar_{\prime} - br)\,\frac{\eta}{b} + (cq - aq_{\prime})\,\frac{\zeta}{c}\\ \eta' \amp = (ar - br_{\prime})\,\frac{\xi}{a} + \frac{db}{dt}\,\frac{\eta}{b} + (bp_{\prime} - cp)\,\frac{\zeta}{c}\\ \zeta' \amp = (cq_{\prime} - aq)\,\frac{\xi}{a} + (bp - cp_{\prime})\,\frac{\eta}{b} + \frac{dc}{dt}\,\frac{\zeta}{c}. \end{aligned} \tag{7}
+            </md>
+            Was die geometrische Bedeutung dieser Grössen betrifft, so sind, wie leicht ersichtlich ist, <m>\xi'</m>, <m>\eta'</m>, <m>\zeta'</m> die Geschwindigkeitscomponenten des Punktes <m>x, y, z</m> der flüssigen Masse parallel den Axen <m>\xi</m>, <m>\eta</m>, <m>\zeta</m>; <m>\frac{\partial \xi}{\partial t}</m>, <m>\frac{\partial \eta}{\partial t}</m>, <m>\frac{\partial \zeta}{\partial t}</m> die ebenso zerlegten relativen Geschwindigkeiten gegen das Coordinatensystem der <m>\xi</m>, <m>\eta</m>, <m>\zeta</m>; ferner in den Gleichungen <xref ref="ch10-art2-eq-1" text="custom">(1)</xref> die Grössen auf der linken Seite die Beschleunigungen und die auf der rechten die beschleunigenden Kräfte parallel diesen Axen; endlich sind <m>p</m>, <m>q</m>, <m>r</m> die augenblicklichen Rotationen des Coordinatensystems der <m>\xi</m>, <m>\eta</m>, <m>\zeta</m> um seine Axen und <m>p_{\prime}</m>, <m>q_{\prime}</m>, <m>r_{\prime}</m> haben dieselbe Bedeutung für das Coordinatensystem der <m>\xi_{\prime}</m>, <m>\eta_{\prime}</m>, <m>\zeta_{\prime}</m>.
+        </p>
+    </section>
+
+    <!-- Original: 3. -->
+    <section xml:id="ch10-art-3">
+        <title/>
+        <p>
+            Wenn man nun die Werthe der Grössen <m>\xi'</m>, <m>\eta'</m>, <m>\zeta'</m> aus <xref ref="ch10-art2-eq-7" text="custom">(7)</xref> in die Gleichungen <xref ref="ch10-art2-eq-5" text="custom">(5)</xref> substituirt und mit Hülfe der Gleichungen <xref ref="ch10-art2-eq-6" text="custom">(6)</xref> die Derivirten von <m>\frac{\xi}{a}</m>, <m>\frac{\eta}{b}</m>, <m>\frac{\zeta}{c}</m> wieder durch die Grössen <m>\xi</m>, <m>\eta</m>, <m>\zeta</m> ausdrückt, so nehmen die Grössen auf der linken Seite der Gleichungen <xref ref="ch10-art2-eq-1" text="custom">(1)</xref> die Form linearer Ausdrücke von den Grössen <m>\xi</m>, <m>\eta</m>, <m>\zeta</m> an. Auf der rechten Seite hat <m>V</m> die Form
+            <md>
+                <mrow>H - A\xi^2 - B\eta^2 - C\zeta^2,</mrow>
+            </md>
+            worin <m>H</m>, <m>A</m>, <m>B</m>, <m>C</m> auf bekannte Weise von den Grössen <m>a</m>, <m>b</m>, <m>c</m> abhängen; und man genügt ihnen daher, wenn an der Oberfläche der Druck den constanten Werth <m>Q</m> hat, indem man
+            <md>
+                <mrow>P = Q + \sigma\left(1 - \frac{\xi^2}{a^2} - \frac{\eta^2}{b^2} - \frac{\zeta^2}{c^2}\right)</mrow>
+            </md>
+            setzt und die zehn Functionen der Zeit <m>a</m>, <m>b</m>, <m>c</m>; <m>p</m>, <m>q</m>, <m>r</m>; <m>p_{\prime}</m>, <m>q_{\prime}</m>, <m>r_{\prime}</m> und <m>\sigma</m> so bestimmt, dass die neun Coefficienten der Grössen <m>\xi</m>, <m>\eta</m>, <m>\zeta</m> auf beiden Seiten einander gleich werden und zugleich die aus der Incompressibilität folgende Bedingungsgleichung <m>abc = a_0 b_0 c_0</m> befriedigt wird. Durch Gleichsetzung der Coefficienten von <m>\frac{\xi}{a}</m>, <m>\frac{\eta}{b}</m> in der ersten und von <m>\frac{\xi}{a}</m> in der zweiten Gleichung ergiebt sich
+            <!-- page 188 (PDF 204) -->
+            <md>
+                <mrow>\frac{d^2 a}{dt^2} + 2brr_{\prime} + 2cqq_{\prime} - a(r^2 + r_{\prime}^2 + q^2 + q_{\prime}^2) = 2\,\frac{\sigma}{a} - 2\varepsilon aA</mrow>
+                <mrow>a\,\frac{dr}{dt} - b\,\frac{dr_{\prime}}{dt} + 2\,\frac{da}{dt}\,r - 2\,\frac{db}{dt}\,r_{\prime} + apq + bp_{\prime}q_{\prime} - 2cpq_{\prime} = 0</mrow>
+                <mrow>a\,\frac{dr_{\prime}}{dt} - b\,\frac{dr}{dt} + 2\,\frac{da}{dt}\,r_{\prime} - 2\,\frac{db}{dt}\,r + ap_{\prime}q_{\prime} + bpq - 2cp_{\prime}q = 0.</mrow>
+            </md>
+            Aus diesen Gleichungen erhält man die sechs übrigen durch cyclische Versetzung der Axen, oder auch durch beliebige Vertauschungen, wenn man nur dabei beachtet, dass durch Vertauschung zweier Axen nicht bloss die ihnen entsprechenden Grössen vertauscht werden, sondern zugleich die sechs Grössen <m>p</m>, <m>q</m>, <m>\ldots</m>, <m>r_{\prime}</m> ihr Zeichen ändern.
+        </p>
+        <p>
+            Man kann diesen Gleichungen eine für die weitere Untersuchung bequemere Form geben, wenn man statt der Grössen <m>p</m>, <m>p_{\prime}</m>; <m>q</m>, <m>q_{\prime}</m>; <m>r</m>, <m>r_{\prime}</m> ihre halben Summen und Differenzen
+            <md>
+                <mrow>u = \frac{p + p_{\prime}}{2} \qquad v = \frac{q + q_{\prime}}{2} \qquad w = \frac{r + r_{\prime}}{2}</mrow>
+                <mrow>u' = \frac{p - p_{\prime}}{2} \qquad v' = \frac{q - q_{\prime}}{2} \qquad w' = \frac{r - r_{\prime}}{2}</mrow>
+            </md>
+            als unbekannte Functionen einführt.
+        </p>
+        <p>
+            Dadurch wird das System von Gleichungen, welchen die zehn unbekannten Functionen der Zeit genügen müssen
+            <md xml:id="ch10-art3-eq-alpha">
+                \left\{\begin{aligned} \amp (a - c)v^2 + (a + c)v'^2 + (a - b)w^2 + (a + b)w'^2 - \tfrac{1}{2}\,\frac{d^2 a}{dt^2} = \varepsilon aA - \frac{\sigma}{a}\\ \amp (b - a)w^2 + (b + a)w'^2 + (b - c)u^2 + (b + c)u'^2 - \tfrac{1}{2}\,\frac{d^2 b}{dt^2} = \varepsilon bB - \frac{\sigma}{b}\\ \amp (c - b)u^2 + (c + b)u'^2 + (c - a)v^2 + (c + a)v'^2 - \tfrac{1}{2}\,\frac{d^2 c}{dt^2} = \varepsilon cC - \frac{\sigma}{c}\\ \amp (b - c)\,\frac{du}{dt} + 2\,\frac{d(b - c)}{dt}\,u + (b + c - 2a)vw + (b + c + 2a)v'w' = 0\\ \amp (b + c)\,\frac{du'}{dt} + 2\,\frac{d(b + c)}{dt}\,u' + (b - c + 2a)vw' + (b - c - 2a)v'w = 0\\ \amp (c - a)\,\frac{dv}{dt} + 2\,\frac{d(c - a)}{dt}\,v + (c + a - 2b)wu + (c + a + 2b)w'u' = 0\\ \amp (c + a)\,\frac{dv'}{dt} + 2\,\frac{d(c + a)}{dt}\,v' + (c - a + 2b)wu' + (c - a - 2b)w'u = 0\\ \amp (a - b)\,\frac{dw}{dt} + 2\,\frac{d(a - b)}{dt}\,w + (a + b - 2c)uv + (a + b + 2c)u'v' = 0\\ \amp (a + b)\,\frac{dw'}{dt} + 2\,\frac{d(a + b)}{dt}\,w' + (a - b + 2c)uv' + (a - b - 2c)u'v = 0\\ \amp \hphantom{(a + b)\,\frac{dw'}{dt} + 2\,\frac{d(a + b)}{dt}\,w' + {}} abc = a_0 b_0 c_0. \end{aligned}\right. \tag{$\alpha$}
+            </md>
+            Die Werthe von <m>A</m>, <m>B</m>, <m>C</m> ergeben sich aus dem bekannten Ausdrucke für <m>V</m>
+            <!-- page 189 (PDF 205) -->
+            <md>
+                <mrow>V = H - A\xi^2 - B\eta^2 - C\zeta^2 = \pi\int_0^\infty \frac{ds}{\Delta}\left(1 - \frac{\xi^2}{a^2 + s} - \frac{\eta^2}{b^2 + s} - \frac{\zeta^2}{c^2 + s}\right),</mrow>
+            </md>
+            worin
+            <md>
+                <!-- The radical sign has no overline on the page; it covers the whole product. -->
+                <mrow>\Delta = \sqrt{\left(1 + \frac{s}{a^2}\right)\left(1 + \frac{s}{b^2}\right)\left(1 + \frac{s}{c^2}\right)}.</mrow>
+            </md>
+        </p>
+        <p>
+            Nach ausgeführter Integration dieser Differentialgleichungen hat man noch, um die Functionen <m>\alpha</m>, <m>\beta</m>, <m>\ldots</m>, <m>\gamma''</m> zu bestimmen, die allgemeine Lösung <m>\theta</m>, <m>\theta'</m>, <m>\theta''</m> der Differentialgleichungen
+            <md xml:id="ch10-art3-eq-beta">
+                \frac{d\theta}{dt} = r\theta' - q\theta'', \quad \frac{d\theta'}{dt} = -r\theta + p\theta'', \quad \frac{d\theta''}{dt} = q\theta - p\theta' \tag{$\beta$}
+            </md>
+            zu suchen, <mdash/> von welchen, wie aus Art. <xref ref="ch10-art-2" text="custom">2</xref>, <xref ref="ch10-art2-eq-3" text="custom">(3)</xref> hervorgeht, <m>\alpha</m>, <m>\alpha'</m>, <m>\alpha''</m>; <m>\beta</m>, <m>\beta'</m>, <m>\beta''</m>; <m>\gamma</m>, <m>\gamma'</m>, <m>\gamma''</m> die drei particularen Auflösungen sind, die für <m>t = 0</m> die Werthe 1, 0, 0; 0, 1, 0; 0, 0, 1 annehmen, <mdash/> und zur Bestimmung der Functionen <m>\alpha_{\prime}</m>, <m>\beta_{\prime}</m>, <m>\ldots</m>, <m>\gamma_{\prime}''</m> die allgemeine Lösung der simultanen Differentialgleichungen
+            <md xml:id="ch10-art3-eq-gamma">
+                \frac{d\theta_{\prime}}{dt} = r_{\prime}\theta_{\prime}' - q_{\prime}\theta_{\prime}'', \quad \frac{d\theta_{\prime}'}{dt} = -r_{\prime}\theta_{\prime} + p_{\prime}\theta_{\prime}'', \quad \frac{d\theta_{\prime}''}{dt} = q_{\prime}\theta_{\prime} - p_{\prime}\theta_{\prime}'. \tag{$\gamma$}
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: 4. -->
+    <section xml:id="ch10-art-4">
+        <title/>
+        <p>
+            Es fragt sich nun, welche Hülfsmittel für die Integration dieser Differentialgleichungen <xref ref="ch10-art3-eq-alpha" text="custom">(<m>\alpha</m>)</xref>, <xref ref="ch10-art3-eq-beta" text="custom">(<m>\beta</m>)</xref>, <xref ref="ch10-art3-eq-gamma" text="custom">(<m>\gamma</m>)</xref> die allgemeinen hydrodynamischen Principien darbieten, aus denen Dirichlet sieben <!-- As printed: "Intergrale" for "Integrale". -->Intergrale erster Ordnung der durch die Functionen <m>l, m, \ldots, n''</m> zu erfüllenden Differentialgleichungen (§. 1. (a))<!-- XREF: Dirichlet's paper on the fluid ellipsoid, § 1, equations (a), not in this book --> schöpfte. Die aus ihnen fliessenden Gleichungen lassen sich mit Hülfe der oben für <m>\xi'</m>, <m>\eta'</m>, <m>\zeta'</m> gegebenen Ausdrücke leicht herleiten.
+        </p>
+        <p>
+            Der Satz von der Erhaltung der Flächen giebt
+            <md xml:id="ch10-art4-eq-1">
+                \begin{aligned} (b - c)^2 u + (b + c)^2 u' \amp = g = \alpha\,g^0 + \beta\,h^0 + \gamma\,k^0\\ (c - a)^2 v + (c + a)^2 v' \amp = h = \alpha'\,g^0 + \beta'\,h^0 + \gamma'\,k^0\\ (a - b)^2 w + (a + b)^2 w' \amp = k = \alpha''g^0 + \beta''h^0 + \gamma''k^0, \end{aligned} \tag{1}
+            </md>
+            worin die Constanten <m>g^0</m>, <m>h^0</m>, <m>k^0</m>, die Anfangswerthe von <m>g</m>, <m>h</m>, <m>k</m>, mit den Constanten <m>\mathfrak{K}</m>, <m>\mathfrak{K}'</m>, <m>\mathfrak{K}''</m> in der Abhandlung von Dirichlet übereinkommen; er liefert also das aus den sechs letzten Differentialgleichungen <xref ref="ch10-art3-eq-alpha" text="custom">(<m>\alpha</m>)</xref> leicht zu bestätigende Resultat, dass <m>\theta = g</m>, <m>\theta' = h</m>, <m>\theta'' = k</m> eine Lösung der Differentialgleichungen <xref ref="ch10-art3-eq-beta" text="custom">(<m>\beta</m>)</xref> ist.
+        </p>
+        <p>
+            Aus dem Helmholtz'schen Princip der Erhaltung der Rotation folgen die Gleichungen
+            <!-- page 190 (PDF 206) -->
+            <md xml:id="ch10-art4-eq-2">
+                \begin{aligned} (b - c)^2 u - (b + c)^2 u' \amp = g_{\prime} = \alpha_{\prime}\,g_{\prime}^0 + \beta_{\prime}\,h_{\prime}^0 + \gamma_{\prime}\,k_{\prime}^0\\ (c - a)^2 v - (c + a)^2 v' \amp = h_{\prime} = \alpha_{\prime}'\,g_{\prime}^0 + \beta_{\prime}'\,h_{\prime}^0 + \gamma_{\prime}'\,k_{\prime}^0\\ (a - b)^2 w - (a + b)^2 w' \amp = k_{\prime} = \alpha_{\prime}''g_{\prime}^0 + \beta_{\prime}''h_{\prime}^0 + \gamma_{\prime}''k_{\prime}^0, \end{aligned} \tag{2}
+            </md>
+            in welchen die Constanten <m>g_{\prime}^0</m>, <m>h_{\prime}^0</m>, <m>k_{\prime}^0</m> den Grössen <m>BC\mathfrak{A}</m>, <m>CA\mathfrak{B}</m>, <m>AB\mathfrak{C}</m> der genannten Abhandlung gleich sind.
+        </p>
+        <p>
+            Der Satz von der Erhaltung der lebendigen Kraft endlich giebt ein Integral erster Ordnung der Differentialgleichungen <xref ref="ch10-art3-eq-alpha" text="custom">(<m>\alpha</m>)</xref>
+            <md xml:id="ch10-art4-eq-I">
+                \left.\begin{aligned} \amp \tfrac{1}{2}\left(\left(\frac{da}{dt}\right)^2 + \left(\frac{db}{dt}\right)^2 + \left(\frac{dc}{dt}\right)^2\right)\\ \amp + (b - c)^2 u^2 + (c - a)^2 v^2 + (a - b)^2 w^2\\ \amp + (b + c)^2 u'^2 + (c + a)^2 v'^2 + (a + b)^2 w'^2 \end{aligned}\right\} = 2\varepsilon H + \text{const.} \tag{I}
+            </md>
+        </p>
+        <p>
+            Aus den Gleichungen <xref ref="ch10-art4-eq-1" text="custom">(1)</xref> und <xref ref="ch10-art4-eq-2" text="custom">(2)</xref> folgen zunächst noch zwei Integrale der Gleichungen <xref ref="ch10-art3-eq-alpha" text="custom">(<m>\alpha</m>)</xref>
+            <md xml:id="ch10-art4-eq-II">
+                g^2 + h^2 + k^2 = \text{const.} = \omega^2 \tag{II}
+            </md>
+            <md xml:id="ch10-art4-eq-III">
+                g_{\prime}^2 + h_{\prime}^2 + k_{\prime}^2 = \text{const.} = \omega_{\prime}^2. \tag{III}
+            </md>
+        </p>
+        <p>
+            Ferner lassen sich von den Gleichungen <xref ref="ch10-art3-eq-beta" text="custom">(<m>\beta</m>)</xref> zwei Integrale
+            <md xml:id="ch10-art4-eq-IV">
+                \theta^2 + \theta'^2 + \theta''^2 = \text{const.} \tag{IV}
+            </md>
+            <md xml:id="ch10-art4-eq-V">
+                \theta g + \theta' h + \theta'' k = \text{const.} \tag{V}
+            </md>
+            angeben, wodurch ihre Integration <em>allgemein</em> auf eine Quadratur zurückgeführt wird. Zur Aufstellung ihrer allgemeinen Lösung ist es jedoch, da sie linear und homogen sind, nur nöthig, noch zwei von der Lösung <m>g</m>, <m>h</m>, <m>k</m> verschiedene <em>particulare</em> Lösungen zu suchen, für welchen Zweck man die willkürlichen Constanten in diesen beiden Integralgleichungen so wählen kann, dass sich die Rechnung vereinfacht. Giebt man beiden den Werth Null, so hat man
+            <md xml:id="ch10-art4-eq-3">
+                \theta' h + \theta'' k = -g\theta, \tag{3}
+            </md>
+            und ferner erhält man, wenn man diese Gleichung quadrirt und dazu die Gleichung
+            <md>
+                <mrow>-\theta'^2 - \theta''^2 = \theta^2</mrow>
+            </md>
+            multiplicirt mit <m>h^2 + k^2</m>, addirt
+            <md>
+                <mrow>-(\theta' k - \theta'' h)^2 = \omega^2\theta^2,</mrow>
+            </md>
+            folglich
+            <md xml:id="ch10-art4-eq-4">
+                \theta' k - \theta'' h = \omega i\theta. \tag{4}
+            </md>
+        </p>
+        <p>
+            Durch Auflösung dieser beiden linearen Gleichungen <xref ref="ch10-art4-eq-3" text="custom">(3)</xref> und <xref ref="ch10-art4-eq-4" text="custom">(4)</xref> findet sich
+            <!-- page 191 (PDF 207) -->
+            <md xml:id="ch10-art4-eq-5">
+                \theta' = \frac{-gh + k\omega i}{h^2 + k^2}\,\theta \tag{5}
+            </md>
+            <md xml:id="ch10-art4-eq-6">
+                \theta'' = \frac{-gk - h\omega i}{h^2 + k^2}\,\theta \tag{6}
+            </md>
+            und durch Einsetzung dieser Werthe in die erste der Gleichungen <xref ref="ch10-art3-eq-beta" text="custom">(<m>\beta</m>)</xref>
+            <md>
+                <mrow>\frac{1}{\theta}\,\frac{d\theta}{dt} = \frac{-g\,\frac{dg}{dt}}{h^2 + k^2} + \frac{rk + qh}{h^2 + k^2}\,\omega i</mrow>
+            </md>
+            <md xml:id="ch10-art4-eq-7">
+                \log\theta = \tfrac{1}{2}\log(h^2 + k^2) + \omega i\int\frac{qh + rk}{h^2 + k^2}\,dt + \text{const.} \tag{7}
+            </md>
+        </p>
+        <p>
+            Aus dieser in <xref ref="ch10-art4-eq-5" text="custom">(5)</xref>, <xref ref="ch10-art4-eq-6" text="custom">(6)</xref> und <xref ref="ch10-art4-eq-7" text="custom">(7)</xref> enthaltenen Lösung der Differentialgleichungen <xref ref="ch10-art3-eq-beta" text="custom">(<m>\beta</m>)</xref> erhält man eine dritte, indem man für <m>\sqrt{-1}</m> überall <m>-\sqrt{-1}</m> setzt, und es ist dann leicht aus den gefundenen drei particularen Lösungen die Ausdrücke für die Functionen <m>\alpha</m>, <m>\beta</m>, <m>\ldots</m>, <m>\gamma''</m> zu bilden.
+        </p>
+        <p>
+            Die geometrische Bedeutung jeder reellen Lösung der Differentialgleichungen <xref ref="ch10-art3-eq-beta" text="custom">(<m>\beta</m>)</xref> besteht darin, dass sie, mit einem geeigneten constanten Factor multiplicirt, die Cosinus der Winkel ausdrückt, welche die Axen der <m>\xi</m>, <m>\eta</m>, <m>\zeta</m> zur Zeit <m>t</m> mit einer festen Linie machen. Diese feste Linie wird für die erste der drei eben gefundenen Lösungen durch die Normale auf der unveränderlichen Ebene der ganzen bewegten Masse gebildet, für den reellen und den imaginären Bestandtheil der beiden andern durch zwei in dieser Ebene enthaltene und auf einander senkrechte Linien. Die Cosinus der Winkel zwischen den Axen und jener Normalen sind demnach <m>\frac{g}{\omega}</m>, <m>\frac{h}{\omega}</m>, <m>\frac{k}{\omega}</m>; die Lage der Axen gegen diese Normale ergiebt sich also nach Auflösung der Gleichungen <xref ref="ch10-art3-eq-alpha" text="custom">(<m>\alpha</m>)</xref> ohne weitere Integration und zur vollständigen Bestimmung ihrer Lage genügt eine einzige Quadratur, z. B. die Integration <m>\omega\int_0^t\frac{qh + rk}{h^2 + k^2}\,dt</m>, welche die Drehung der durch die Normale und die Axe der <m>\xi</m> gehenden Ebene um die Normale giebt.
+        </p>
+        <p>
+            Ganz Aehnliches gilt von den Differentialgleichungen <xref ref="ch10-art3-eq-gamma" text="custom">(<m>\gamma</m>)</xref>. Man kann auf demselben Wege aus den beiden Integralen
+            <md xml:id="ch10-art4-eq-VI">
+                \theta_{\prime}^2 + \theta_{\prime}'^2 + \theta_{\prime}''^2 = \text{const.} \tag{VI}
+            </md>
+            <md xml:id="ch10-art4-eq-VII">
+                \theta_{\prime} g_{\prime} + \theta_{\prime}' h_{\prime} + \theta_{\prime}'' k_{\prime} = \text{const.} \tag{VII}
+            </md>
+            ihre allgemeine Lösung und folglich auch die Werthe der Grössen <m>\alpha_{\prime}</m>, <m>\beta_{\prime}</m>, <m>\ldots</m>, <m>\gamma_{\prime}''</m> zur Zeit <m>t</m> ableiten, und es wird dabei nur eine Quadratur erforderlich sein. Es ergiebt sich dann schliesslich der Ort eines
+            <!-- page 192 (PDF 208) -->
+            beliebigen Flüssigkeitstheilchens zur Zeit <m>t</m> aus den oben (Art. <xref ref="ch10-art-1" text="custom">1</xref>, <xref ref="ch10-art1-eq-1" text="custom">(1)</xref> und <xref ref="ch10-art1-eq-4" text="custom">(4)</xref>) für die Grössen <m>x</m>, <m>y</m>, <m>z</m> und die Functionen <m>l, m, \ldots, n''</m> gegebenen Ausdrücken.
+        </p>
+    </section>
+
+    <!-- Original: 5. -->
+    <section xml:id="ch10-art-5">
+        <title/>
+        <p>
+            Wir wollen uns jetzt Rechenschaft darüber geben, was durch die Zurückführung der Differentialgleichungen zwischen den Functionen <m>l, m, \ldots, n''</m> (der Differentialgleichungen (a) §. 1 bei Dirichlet<!-- XREF: Dirichlet's paper on the fluid ellipsoid, § 1, equations (a), not in this book -->) auf unsere Differentialgleichungen für das Geschäft der Integration gewonnen ist. Das System der Differentialgleichungen (a) ist von der sechszehnten Ordnung, und man kennt von denselben sieben Integrale erster Ordnung, wodurch es auf ein System der neunten Ordnung zurückgeführt wird. Das System <xref ref="ch10-art3-eq-alpha" text="custom">(<m>\alpha</m>)</xref> ist nur von der zehnten Ordnung, und man kennt von demselben noch drei Integrale erster Ordnung. Durch die hier bewirkte Umformung jener Differentialgleichungen ist also die Ordnung des noch zu integrirenden Systems von Differentialgleichungen um zwei Einheiten erniedrigt, und man hat statt dessen nur schliesslich noch zwei Quadraturen auszuführen. Diese Umformung leistet also dasselbe, wie die Auffindung von zwei Integralen erster Ordnung.
+        </p>
+        <p>
+            Wir bemerken indess ausdrücklich, dass hierdurch unsere Form der Differentialgleichungen nur für die Integration und die wirkliche Bestimmung der Bewegung einen Vorzug erhält. Für die allgemeinsten Untersuchungen über diese Bewegung ist dagegen diese Form der Differentialgleichungen weniger geeignet, nicht bloss, weil ihre Herleitung weniger einfach ist, sondern auch deshalb, weil der Fall der Gleichheit zweier Axen eine besondere Betrachtung erfordert. Bei Gleichheit zweier Axen tritt nämlich der besondere Umstand ein, dass die ihnen zu gebende Lage durch die Gestalt der flüssigen Masse nicht völlig bestimmt ist; sie hängt dann im Allgemeinen auch von der augenblicklichen Bewegung ab und bleibt nur dann willkürlich, wenn diese Bewegung so beschaffen ist, dass die Axen fortwährend einander gleich bleiben. Die Untersuchung dieses Falles ist zwar immer leicht und bedarf daher keiner weiteren Ausführung, kann aber in speciellen Fällen noch wieder besondere Formen annehmen, und die allgemeinen Untersuchungen, wie z. B. der allgemeine Nachweis der Möglichkeit der Bewegung (§. 2 bei Dirichlet<!-- XREF: Dirichlet's paper on the fluid ellipsoid, § 2, not in this book -->), würden daher wegen der Menge von besonders zu behandelnden Fällen ziemlich weitläufig werden.
+        </p>
+        <p>
+            Ehe wir zur Behandlung von speciellen Fällen schreiten, in welchen sich die Differentialgleichungen <xref ref="ch10-art3-eq-alpha" text="custom">(<m>\alpha</m>)</xref> integriren lassen, ist es zweckmässig, zu bemerken, dass in einer Lösung dieser Differentialgleichungen,
+            <!-- page 193 (PDF 209) -->
+            wie unmittelbar aus der Form dieser Gleichungen hervorgeht, jede Zeichenänderung der Functionen <m>u, v, \ldots, w'</m> zulässig ist, bei welcher <m>uvw</m>, <m>uv'w'</m>, <m>u'vw'</m>, <m>u'v'w</m> ungeändert bleiben. Es können also erstens die Zeichen der Functionen <m>u'</m>, <m>v'</m>, <m>w'</m> gleichzeitig geändert werden, und dadurch werden die Grössen <m>\alpha</m>, <m>\beta</m>, <m>\ldots</m>, <m>\gamma''</m> mit den Grössen <m>\alpha_{\prime}</m>, <m>\beta_{\prime}</m>, <m>\ldots</m>, <m>\gamma_{\prime}''</m>, also in dem System der Grössen <m>l, m, \ldots, n''</m> die Horizontalreihen mit den Verticalreihen vertauscht. Zweitens können gleichzeitig zwei der Grössenpaare <m>u</m>, <m>u'</m>; <m>v</m>, <m>v'</m>; <m>w</m>, <m>w'</m> mit den entgegengesetzten Zeichen versehen werden, und diese Aenderung lässt sich auf eine Aenderung in dem Zeichen einer Coordinatenaxe zurückführen, wobei die Bewegung in eine ihr symmetrisch gleiche übergeht. In dieser Bemerkung ist der von Dedekind gefundene Reciprocitätssatz enthalten.
+        </p>
+    </section>
+
+    <!-- Original: 6. -->
+    <section xml:id="ch10-art-6">
+        <title/>
+        <p>
+            Wir wollen nun den Fall untersuchen, in welchem eins der Grössenpaare <m>u</m>, <m>u'</m>; <m>v</m>, <m>v'</m>; <m>w</m>, <m>w'</m> fortwährend gleich Null ist, also z. B. <m>u = u' = 0</m>; die geometrische Bedeutung dieser Voraussetzung ist diese, dass die Hauptaxe stets in der unveränderlichen Ebene der ganzen bewegten Masse liegt und die augenblickliche Rotationsaxe auf dieser Hauptaxe senkrecht steht.
+        </p>
+        <p>
+            Aus den sechs letzten Differentialgleichungen <xref ref="ch10-art3-eq-alpha" text="custom">(<m>\alpha</m>)</xref> folgt sogleich, dass in diesem Falle die Grössen
+            <md xml:id="ch10-art6-eq-mu">
+                (c - a)^2 v, \ (c + a)^2 v', \ (a - b)^2 w, \ (a + b)^2 w' \tag{$\mu$}
+            </md>
+            constant sind und die Gleichungen
+            <md xml:id="ch10-art6-eq-nu">
+                \begin{aligned} (b + c - 2a)vw + (b + c + 2a)v'w' \amp = 0\\ (b - c + 2a)vw' + (b - c - 2a)v'w \amp = 0 \end{aligned} \tag{$\nu$}
+            </md>
+            stattfinden müssen.
+        </p>
+        <p>
+            Bei der weiteren Untersuchung ist zu unterscheiden, ob noch ein zweites der drei Grössenpaare Null ist oder nicht, und wir können im Allgemeinen nur noch bemerken, dass in Folge der Gleichungen <xref ref="ch10-art6-eq-mu" text="custom">(<m>\mu</m>)</xref> die Grössen <m>h</m>, <m>k</m>, <m>h_{\prime}</m>, <m>k_{\prime}</m> constant sind und folglich auch die Winkel zwischen den Hauptaxen und der unveränderlichen Ebene der ganzen bewegten Masse, und dass dann ferner aus den Differentialgleichungen <xref ref="ch10-art3-eq-beta" text="custom">(<m>\beta</m>)</xref> und <xref ref="ch10-art3-eq-gamma" text="custom">(<m>\gamma</m>)</xref> die Verhältnissgleichungen
+            <md>
+                <mrow>g : h : k = p : q : r</mrow>
+                <mrow>g_{\prime} : h_{\prime} : k_{\prime} = p_{\prime} : q_{\prime} : r_{\prime}</mrow>
+            </md>
+            folgen, wodurch die Lösungen dieser Gleichungen sich vereinfachen.
+        </p>
+        <!-- page 194 (PDF 210) -->
+        <!-- Original: italic run-in heading "Erster Fall. Nur eins der drei Grössenpaare u, u'; v, v'; w, w' ist gleich Null." on a line of its own; the second case is Art. 7. -->
+        <paragraphs xml:id="ch10-art6-erster-fall">
+            <title>Erster Fall. Nur eins der drei Grössenpaare <m>u</m>, <m>u'</m>; <m>v</m>, <m>v'</m>; <m>w</m>, <m>w'</m> ist gleich Null</title>
+            <p>
+                Wenn weder zugleich <m>v</m> und <m>v'</m>, noch zugleich <m>w</m> und <m>w'</m> Null sind, folgt aus den Gleichungen <xref ref="ch10-art6-eq-mu" text="custom">(<m>\mu</m>)</xref> und <xref ref="ch10-art6-eq-nu" text="custom">(<m>\nu</m>)</xref>
+                <md xml:id="ch10-art6-eq-1">
+                    \begin{aligned} \frac{v'^2}{v^2} \amp = \frac{(2a - b - c)(2a + b - c)}{(2a + b + c)(2a - b + c)} = \left(\frac{a - c}{a + c}\right)^4 \text{const.}\\ \frac{w'^2}{w^2} \amp = \frac{(2a - b - c)(2a - b + c)}{(2a + b + c)(2a + b - c)} = \left(\frac{a - b}{a + b}\right)^4 \text{const.}, \end{aligned} \tag{1}
+                </md>
+                woraus sich mit Hinzuziehung von
+                <md>
+                    <mrow>abc = \text{const.}</mrow>
+                </md>
+                ergiebt, dass <m>a</m>, <m>b</m>, <m>c</m> und folglich auch <m>v</m>, <m>v'</m>, <m>w</m>, <m>w'</m> constant sind.
+            </p>
+            <p>
+                Setzen wir nun
+                <md xml:id="ch10-art6-eq-2">
+                    \begin{aligned} \frac{v^2}{(2a + b + c)(2a - b + c)} \amp = \frac{v'^2}{(2a - b - c)(2a + b - c)} = S\\ \frac{w^2}{(2a + b + c)(2a + b - c)} \amp = \frac{w'^2}{(2a - b - c)(2a - b + c)} = T, \end{aligned} \tag{2}
+                </md>
+                so erhalten wir aus den drei ersten Differentialgleichungen <xref ref="ch10-art3-eq-alpha" text="custom">(<m>\alpha</m>)</xref> die drei Gleichungen
+                <md xml:id="ch10-art6-eq-3">
+                    (4a^2 - b^2 - 3c^2)S + (4a^2 - 3b^2 - c^2)T = \frac{\varepsilon A}{2} - \frac{\sigma}{2a^2} \tag{3}
+                </md>
+                <md xml:id="ch10-art6-eq-4">
+                    \left\{\begin{aligned} (b^2 - c^2)T \amp = \frac{\varepsilon B}{2} - \frac{\sigma}{2b^2}\\ (c^2 - b^2)S \amp = \frac{\varepsilon C}{2} - \frac{\sigma}{2c^2}. \end{aligned}\right. \tag{4}
+                </md>
+                Um hieraus die Werthe von <m>S</m>, <m>T</m> und <m>\sigma</m> abzuleiten, bilde man aus den Gleichungen <xref ref="ch10-art6-eq-4" text="custom">(4)</xref> die Gleichungen
+                <md>
+                    <mrow>b^2 T + c^2 S = \frac{\varepsilon\pi}{2}\int_0^\infty \frac{s\,ds}{\Delta(b^2 + s)(c^2 + s)}</mrow>
+                </md>
+                <md>
+                    <mrow>T + S = \frac{\sigma}{2b^2c^2} - \frac{\varepsilon\pi}{2}\int_0^\infty \frac{ds}{\Delta(b^2 + s)(c^2 + s)},</mrow>
+                </md>
+                und substituire diese Werthe in der Gleichung <xref ref="ch10-art6-eq-3" text="custom">(3)</xref>
+                <md>
+                    <mrow>(4a^2 - b^2 - c^2)(T + S) - 2(b^2 T + c^2 S) = \frac{\varepsilon A}{2} - \frac{\sigma}{2a^2},</mrow>
+                </md>
+                wodurch man
+                <md xml:id="ch10-art6-eq-5">
+                    \frac{D\sigma}{2a^2b^2c^2} = \frac{\varepsilon\pi}{2}\int_0^\infty \frac{ds}{\Delta}\left(\frac{2s + 4a^2 - b^2 - c^2}{(b^2 + s)(c^2 + s)} + \frac{1}{a^2 + s}\right) \tag{5}
+                </md>
+                erhält, wenn zur Abkürzung
+                <md xml:id="ch10-art6-eq-6">
+                    4a^4 - a^2(b^2 + c^2) + b^2c^2 = D \tag{6}
+                </md>
+                gesetzt wird.
+            </p>
+            <!-- page 195 (PDF 211) -->
+            <p>
+                Durch Einsetzung des Werthes von <m>\sigma</m> in die Gleichungen <xref ref="ch10-art6-eq-4" text="custom">(4)</xref> findet sich dann
+                <md xml:id="ch10-art6-eq-7">
+                    \frac{b^2 - c^2}{b^2 - a^2}\,DS = \frac{\varepsilon\pi}{2}\int_0^\infty \frac{s\,ds}{\Delta(b^2 + s)}\left(\frac{4a^2 - c^2 + b^2}{c^2 + s} - \frac{b^2}{a^2 + s}\right) \tag{7}
+                </md>
+                <md xml:id="ch10-art6-eq-8">
+                    \frac{c^2 - b^2}{c^2 - a^2}\,DT = \frac{\varepsilon\pi}{2}\int_0^\infty \frac{s\,ds}{\Delta(c^2 + s)}\left(\frac{4a^2 - b^2 + c^2}{b^2 + s} - \frac{c^2}{a^2 + s}\right). \tag{8}
+                </md>
+            </p>
+            <p>
+                Es bleibt nun noch zu untersuchen, welchen Bedingungen <m>a</m>, <m>b</m>, <m>c</m> genügen müssen, damit sich aus den Gleichungen <xref ref="ch10-art6-eq-7" text="custom">(7)</xref> und <xref ref="ch10-art6-eq-8" text="custom">(8)</xref> und den Gleichungen <xref ref="ch10-art6-eq-2" text="custom">(2)</xref> für <m>v</m>, <m>v'</m>, <m>w</m>, <m>w'</m> reelle Werthe ergeben.
+            </p>
+            <p>
+                Damit <m>\left(\frac{v'}{v}\right)^2</m> und <m>\left(\frac{w'}{w}\right)^2</m> nicht negativ werden, ist es nothwendig und hinreichend, dass die Grösse
+                <md>
+                    <mrow>\bigl(4a^2 - (b + c)^2\bigr)\bigl(4a^2 - (b - c)^2\bigr) \geqq 0</mrow>
+                </md>
+                sei. Es muss also <m>a^2</m> entweder <m>\geqq \left(\frac{b + c}{2}\right)^2</m> oder <m>\leqq \left(\frac{b - c}{2}\right)^2</m> sein.
+            </p>
+            <p>
+                Wenn <m>a \gt \frac{b + c}{2}</m>, müssen die Grössen <m>S</m> und <m>T</m> beide <m>\gt 0</m> sein, damit die Gleichungen <xref ref="ch10-art6-eq-2" text="custom">(2)</xref> für <m>v</m>, <m>v'</m>, <m>w</m>, <m>w'</m> reelle Werthe liefern. Man kann nun aber leicht zeigen, dass, wenn <m>a \gt \frac{b + c}{2}</m>, <m>D</m> und die beiden Integrale auf der rechten Seite der Gleichungen <xref ref="ch10-art6-eq-7" text="custom">(7)</xref> und <xref ref="ch10-art6-eq-8" text="custom">(8)</xref> immer positiv sind. Man hat dazu nur nöthig, <m>D</m> in die Form zu setzen
+                <md>
+                    <mrow>a^2\bigl(4a^2 - (b + c)^2\bigr) + bc(2a^2 + bc)</mrow>
+                </md>
+                und das in <xref ref="ch10-art6-eq-7" text="custom">(7)</xref> enthaltene Integral in die Form
+                <md>
+                    <mrow>\frac{\varepsilon\pi}{2a^2b^2c^2}\int_0^\infty \frac{s\,ds}{\Delta^3}\Bigl((4a^2 - c^2)s + a^2(4a^2 + b^2 - c^2) - b^2c^2\Bigr),</mrow>
+                </md>
+                und dann zu bemerken, dass aus <m>a \geqq \frac{b + c}{2}</m> die folgenden Ungleichheiten fliessen: <m>4a^2 - (b + c)^2 \geqq 0</m>, <m>4a^2 - c^2 \gt 0</m>, ferner
+                <md>
+                    <mrow>4a^2 + b^2 - c^2 \geqq (b + c)^2 + b^2 - c^2 = 2b(b + c),</mrow>
+                </md>
+                und folglich
+                <md>
+                    <mrow>a^2(4a^2 + b^2 - c^2) \geqq 2b(b + c)a^2 \gt \tfrac{1}{2}b(b + c)^3 \gt b^2c^2.</mrow>
+                </md>
+                Aus diesen Ungleichheiten folgt, dass sowohl <m>D</m>, als das betrachtete Integral nur positive Bestandtheile hat, und dasselbe gilt auch von dem Integral auf der rechten Seite der Gleichung <xref ref="ch10-art6-eq-8" text="custom">(8)</xref>, welches aus diesem durch Vertauschung von <m>b</m> und <m>c</m> erhalten wird. Lassen wir
+                <!-- page 196 (PDF 212) -->
+                nun <m>a</m> die Werthe von <m>\frac{b + c}{2}</m> bis <m>\infty</m> durchlaufen, so wird, wenn <m>b \gt c</m>, <m>T</m> immer positiv bleiben, <m>S</m> aber nur so lange <m>a \lt b</m>. Die Bedingungen für diesen Fall sind also, wenn <m>b</m> die grössere der beiden Axen <m>b</m> und <m>c</m> bezeichnet,
+                <md xml:id="ch10-art6-eq-I">
+                    \frac{b + c}{2} \leqq a \leqq b. \tag{I}
+                </md>
+            </p>
+            <p>
+                Für die Untersuchung des zweiten Falles, wenn <m>a^2 \leqq \left(\frac{b - c}{2}\right)^2</m>, wollen wir annehmen, dass <m>b</m> die grössere der beiden Axen <m>b</m> und <m>c</m> sei, so dass <m>a \leqq \frac{b - c}{2}</m>. Es muss dann, damit <m>v</m>, <m>v'</m>, <m>w</m>, <m>w'</m> reell werden, <m>S \leqq 0</m> und <m>T \geqq 0</m> sein. Da aus den Ungleichheiten
+                <md>
+                    <mrow>b^2 \geqq (2a + c)^2 \gt 4a^2 + c^2</mrow>
+                </md>
+                hervorgeht, dass das Integral auf der rechten Seite der Gleichung <xref ref="ch10-art6-eq-8" text="custom">(8)</xref> in unserm Falle stets negativ ist, so wird die letztere Bedingung <m>T \geqq 0</m><!-- The sign is worn on the page: ">" with only faint dots below it; read as the condition T \geqq 0 stated just before. --> nur erfüllt werden, wenn <m>D(c^2 - a^2) \geqq 0</m>, also <m>c^2</m> entweder <m>\lt \frac{a^2(b^2 - 4a^2)}{b^2 - a^2}</m>, oder <m>\geqq a^2</m> ist. Dieser Fall spaltet sich also wieder in zwei Fälle, und diese sind, da <m>\frac{a^2(b^2 - 4a^2)}{b^2 - a^2} \lt a^2</m>, durch einen endlichen Zwischenraum getrennt, so dass von einem zum andern kein stetiger Uebergang stattfindet. Da das Integral in der Gleichung <xref ref="ch10-art6-eq-7" text="custom">(7)</xref>, so lange <m>c^2 \leqq a^2</m> ist, wegen der beiden Ungleichheiten <m>c^2 + s \leqq a^2 + s</m>, <m>4a^2 - c^2 + b^2 \gt b^2</m> nur positiv sein kann, so reduciren sich die zu erfüllenden Bedingungen im ersten dieser Fälle auf <m>a \leqq \frac{b - c}{2}</m> oder
+                <md xml:id="ch10-art6-eq-II">
+                    c \leqq b - 2a \text{ und } c^2 \lt \frac{a^2(b^2 - 4a^2)}{b^2 - a^2} \tag{II}
+                </md>
+                und im zweiten auf
+                <md xml:id="ch10-art6-eq-III">
+                    a \leqq \frac{b - c}{2} \text{ und} \int_0^\infty \frac{s\,ds}{\Delta(b^2 + s)}\left(\frac{4a^2 - c^2 + b^2}{c^2 + s} - \frac{b^2}{a^2 + s}\right) \leqq 0. \tag{III}
+                </md>
+                Es ist leicht zu sehen, dass das Integral auf der linken Seite der letzten Ungleichheit, wenn <m>a</m> die Werthe von 0 bis <m>c</m> durchläuft, negativ bleibt, so lange <m>a \leqq \frac{c}{2}</m> ist, während es für <m>a = c</m> einen positiven Werth annimmt; die genaue Bestimmung der Grenzen aber, innerhalb deren diese Ungleichheit erfüllt ist, hängt, wie man sieht, von der Auflösung einer transcendenten Gleichung ab.
+            </p>
+            <p>
+                In Bezug auf das Zeichen von <m>\sigma</m>, welches bekanntlich entscheidet, ob die Bewegung ohne äussern Druck möglich ist, können wir bemerken, dass sich der oben gefundene Werth dieser Grösse in die Form
+                <!-- page 197 (PDF 213) -->
+                <md>
+                    <mrow>\frac{\varepsilon\pi}{D}\int_0^\infty \frac{3s^2 + 6a^2s + D}{\Delta^3}\,ds</mrow>
+                </md>
+                setzen lässt, und also in den Fällen <xref ref="ch10-art6-eq-I" text="custom">I</xref> und <xref ref="ch10-art6-eq-III" text="custom">III</xref>, wo <m>D \gt 0</m>, jedenfalls positiv ist, für einen negativen Werth von <m>D</m> aber, wenigstens so lange dieser Werth absolut genommen unter einer gewissen Grenze liegt, negativ wird.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: 7. -->
+    <section xml:id="ch10-art-7">
+        <title/>
+        <!-- Original: italic run-in heading "Zweiter Fall. Zwei der Grössenpaare u, u'; v, v'; w, w' sind gleich Null." on a line of its own, continuing the "Erster Fall" of Art. 6. -->
+        <paragraphs xml:id="ch10-art7-zweiter-fall">
+            <title>Zweiter Fall. Zwei der Grössenpaare <m>u</m>, <m>u'</m>; <m>v</m>, <m>v'</m>; <m>w</m>, <m>w'</m> sind gleich Null</title>
+            <p>
+                Wir haben nun noch den Fall zu behandeln, wenn zwei der Grössenpaare <m>u</m>, <m>u'</m>; <m>v</m>, <m>v'</m>; <m>w</m>, <m>w'</m> fortwährend Null sind, und also nur um eine Hauptaxe eine Rotation stattfindet.
+            </p>
+            <p>
+                Wenn ausser <m>u</m> und <m>u'</m> auch <m>v</m> und <m>v'</m> fortwährend Null sind, so reduciren sich die Gleichungen <xref ref="ch10-art6-eq-mu" text="custom">(<m>\mu</m>)</xref> und <xref ref="ch10-art6-eq-nu" text="custom">(<m>\nu</m>)</xref> auf
+                <md>
+                    <mrow>(a - b)^2 w = \text{const.} = \tau \qquad (a + b)^2 w' = \text{const.} = \tau'</mrow>
+                </md>
+                und die ersten drei Differentialgleichungen <xref ref="ch10-art3-eq-alpha" text="custom">(<m>\alpha</m>)</xref> liefern daher die Gleichungen
+                <md xml:id="ch10-art7-eq-1">
+                    \begin{aligned} \frac{\tau^2}{(a - b)^3} + \frac{\tau'^2}{(a + b)^3} - \tfrac{1}{2}\,\frac{d^2 a}{dt^2} \amp = \varepsilon aA - \frac{\sigma}{a}\\ \frac{\tau^2}{(b - a)^3} + \frac{\tau'^2}{(b + a)^3} - \tfrac{1}{2}\,\frac{d^2 b}{dt^2} \amp = \varepsilon bB - \frac{\sigma}{b}\\ - \tfrac{1}{2}\,\frac{d^2 c}{dt^2} \amp = \varepsilon cC - \frac{\sigma}{c}, \end{aligned} \tag{1}
+                </md>
+                welche verbunden mit
+                <md>
+                    <mrow>abc = a_0 b_0 c_0</mrow>
+                </md>
+                die Grössen <m>a</m>, <m>b</m>, <m>c</m> und <m>\sigma</m> als Functionen der Zeit bestimmen. Das Princip der Erhaltung der lebendigen Kraft giebt für diese Differentialgleichungen das Integral erster Ordnung
+                <md xml:id="ch10-art7-eq-2">
+                    \tfrac{1}{2}\left(\left(\frac{da}{dt}\right)^2 + \left(\frac{db}{dt}\right)^2 + \left(\frac{dc}{dt}\right)^2\right) + \frac{\tau^2}{(a - b)^2} + \frac{\tau'^2}{(a + b)^2} = 2\varepsilon H + \text{const.}, \tag{2}
+                </md>
+                woraus unmittelbar hervorgeht, dass wenn <m>\tau</m> nicht Null ist, die Hauptaxen <m>a</m> und <m>b</m> nie einander gleich werden können.
+            </p>
+            <p>
+                Ausser den schon von Mac Laurin und Dirichlet untersuchten Fällen, wenn <m>a = b</m>, lässt noch der Fall, wenn die Grössen <m>a</m>, <m>b</m>, <m>c</m> constant sind, eine Bestimmung der Bewegung in geschlossenen Ausdrücken zu. In diesem Falle erhält man aus <xref ref="ch10-art7-eq-1" text="custom">(1)</xref> durch Elimination von <m>\sigma</m> die beiden Gleichungen
+                <!-- page 198 (PDF 214) -->
+                <md xml:id="ch10-art7-eq-3">
+                    \begin{aligned} \frac{\tau'^2}{(b + a)^3} + \frac{\tau^2}{(b - a)^3} \amp = \frac{\varepsilon\pi}{b}\int_0^\infty \frac{ds}{\Delta}\,\frac{(b^2 - c^2)s}{(b^2 + s)(c^2 + s)} = K\\[1ex] \frac{\tau'^2}{(b + a)^3} - \frac{\tau^2}{(b - a)^3} \amp = \frac{\varepsilon\pi}{a}\int_0^\infty \frac{ds}{\Delta}\,\frac{(a^2 - c^2)s}{(a^2 + s)(c^2 + s)} = L, \end{aligned} \tag{3}
+                </md>
+                worin die Integrale auf der rechten Seite durch <m>K</m> und <m>L</m> bezeichnet werden mögen; sie lassen sich auch in die Form setzen
+                <md xml:id="ch10-art7-eq-4">
+                    w'^2 = \frac{\tau'^2}{(b + a)^4} = \frac{\varepsilon\pi}{2}\int_0^\infty \frac{ds}{\Delta}\left(\frac{s + ab}{(a^2 + s)(b^2 + s)} - \frac{c^2}{ab(c^2 + s)}\right) \tag{4}
+                </md>
+                <md xml:id="ch10-art7-eq-5">
+                    w^2 = \frac{\tau^2}{(b - a)^4} = \frac{\varepsilon\pi}{2}\int_0^\infty \frac{ds}{\Delta}\left(\frac{s - ab}{(a^2 + s)(b^2 + s)} + \frac{c^2}{ab(c^2 + s)}\right). \tag{5}
+                </md>
+            </p>
+            <p>
+                Nehmen wir an, dass <m>b</m>, wie in den früher betrachteten Fällen, die grössere der beiden Axen <m>a</m> und <m>b</m> bezeichne, so liefern diese beiden Gleichungen dann und auch nur dann für <m>\tau^2</m> und <m>\tau'^2</m> positive Werthe, wenn <m>K</m> positiv und abgesehen vom Zeichen grösser als <m>L</m> ist; und es ist klar, dass die erste Bedingung erfüllt ist, so lange <m>c \lt b</m>. Der zweiten Bedingung wird genügt, wenn <m>c = a</m>, also <m>L = 0</m> ist, und folglich auch, da <m>K</m> und <m>L</m> sich mit <m>c</m> stetig ändern, innerhalb eines endlichen Gebiets zu beiden Seiten dieses Werthes. Dieses erstreckt sich aber nicht bis zu den Werthen <m>b</m> und 0; denn für <m>c = b</m> würde <m>\tau'^2</m> negativ werden, für ein unendlich kleines <m>c</m> aber <m>\tau^2</m>, da dann
+                <md>
+                    <!-- The second "=" has a speck below it on the page; read as "=". -->
+                    <mrow>\frac{K}{c} = \varepsilon\pi\int_0^\infty \frac{ds}{s^{\frac{1}{2}}(1 + s)^{\frac{3}{2}}\left(1 + \frac{b^2}{a^2}\,s\right)^{\frac{1}{2}}}, \qquad \frac{L}{c} = \varepsilon\pi\int_0^\infty \frac{ds}{s^{\frac{1}{2}}(1 + s)^{\frac{3}{2}}\left(1 + \frac{a^2}{b^2}\,s\right)^{\frac{1}{2}}}</mrow>
+                </md>
+                und folglich <m>L \gt K</m> wird. Wächst <m>b</m>, während <m>a</m> und <m>c</m> endlich bleiben, in's Unendliche, so kann <m>L</m> nur dann kleiner als <m>K</m> bleiben, wenn zugleich <m>a^2 - c^2</m> in's Unendliche abnimmt; beide Grenzen für <m>c</m> sind also dann nur unendlich wenig von <m>a</m> verschieden. Wenn dagegen <m>b</m> seiner unteren Grenze <m>a</m> unendlich nahe kommt, so convergirt die obere Grenze für <m>c</m>, wo <m>\tau'^2 = 0</m> wird, gegen <m>a</m>, die untere Grenze aber gegen einen Werth, für welchen das Integral auf der rechten Seite von <xref ref="ch10-art7-eq-5" text="custom">(5)</xref> verschwindet. Zur Bestimmung dieses Werthes erhält man, wenn man <m>\frac{c}{a} = \sin\psi</m> setzt, die Gleichung
+                <md>
+                    <mrow>(-5 + 2\cos 2\psi + \cos 4\psi)(\pi - 2\psi) + 10\sin 2\psi + 2\sin 4\psi = 0,</mrow>
+                </md>
+                und diese hat zwischen <m>\psi = 0</m> und <m>\psi = \frac{\pi}{2}</m> nur eine Wurzel, welche
+                <!-- page 199 (PDF 215) -->
+                <md>
+                    <mrow>\frac{c}{a} = 0{,}303327..</mrow>
+                </md>
+                giebt. Für <m>b = a</m> kann freilich <m>c</m> jeden Werth zwischen 0 und <m>b</m> annehmen, da dann <m>\tau^2</m> wegen des Factors <m>b - a</m> immer Null wird. Man erhält dann den von Mac Laurin untersuchten Fall, während sich für <m>w^2 = w'^2</m> die beiden von Jacobi und Dedekind gefundenen Fälle ergeben.
+            </p>
+            <p>
+                Der eben behandelte Fall fällt für <m>b = a</m> mit dem Falle <xref ref="ch10-art6-eq-I" text="custom">(I)</xref> des vorigen Artikels zusammen und, wenn
+                <md>
+                    <mrow>\frac{w^2}{(b + c + 2a)(b - c + 2a)} = \frac{w'^2}{(b + c - 2a)(b - c - 2a)},</mrow>
+                </md>
+                mit dem Falle <xref ref="ch10-art6-eq-III" text="custom">(III)</xref>. Von den bisher gefundenen vier Fällen, in denen das flüssige Ellipsoid während der Bewegung seine Form nicht ändert, hängen also diese drei Fälle stetig unter einander zusammen, während der Fall <xref ref="ch10-art6-eq-II" text="custom">(II)</xref> isolirt bleibt.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: 8. -->
+    <section xml:id="ch10-art-8">
+        <title/>
+        <p>
+            Die Untersuchung, ob ausser diesen vier Fällen noch andere vorhanden sind, in denen die Hauptaxen während der Bewegung constant bleiben, führt auf eine ziemlich weitläufige Rechnung, welche wir nur kurz andeuten wollen, da sie nur ein negatives Resultat liefert.
+        </p>
+        <p>
+            Aus der Voraussetzung, dass <m>a</m>, <m>b</m>, <m>c</m> constant sind, kann man zunächst leicht folgern, dass <m>\sigma</m> constant ist, indem man die drei ersten Differentialgleichungen <xref ref="ch10-art3-eq-alpha" text="custom">(<m>\alpha</m>)</xref>, multiplicirt mit <m>a</m>, <m>b</m>, <m>c</m>, zu einander addirt und dann die Integralgleichung <xref ref="ch10-art4-eq-I" text="custom">I</xref>, Art. <xref ref="ch10-art-4" text="custom">4</xref>, also den Satz von der Erhaltung der lebendigen Kraft, benutzt.
+        </p>
+        <p>
+            Durch Differentiation dieser drei Gleichungen erhält man dann ferner, wenn man die Werthe von <m>\frac{du}{dt}</m>, <m>\frac{du'}{dt}</m>, <m>\ldots</m>, <m>\frac{dw'}{dt}</m> aus den sechs letzten Differentialgleichungen <xref ref="ch10-art3-eq-alpha" text="custom">(<m>\alpha</m>)</xref> einsetzt, die drei Gleichungen
+            <md xml:id="ch10-art8-eq-1">
+                \begin{aligned} (b - c)u(vw - v'w') + (b + c)u'(v'w - vw') \amp = 0\\ (c - a)v(wu - w'u') + (c + a)v'(w'u - wu') \amp = 0\\ (a - b)w(uv - u'v') + (a + b)w'(u'v - uv') \amp = 0, \end{aligned} \tag{1}
+            </md>
+            von denen eine eine Folge der übrigen ist.
+        </p>
+        <p>
+            I. Wenn nun keine von den sechs Grössen <m>u, u', \ldots, w'</m> Null ist, folgt aus diesen Gleichungen die Gleichheit der folgenden drei Grössenpaare, deren Werthe wir durch <m>2a'</m>, <m>2b'</m>, <m>2c'</m> bezeichnen wollen:
+            <md>
+                <mrow>(a - c)\,\frac{v}{v'} + (a + c)\,\frac{v'}{v} = (a - b)\,\frac{w}{w'} + (a + b)\,\frac{w'}{w} = 2a'</mrow>
+                <mrow>(b - a)\,\frac{w}{w'} + (b + a)\,\frac{w'}{w} = (b - c)\,\frac{u}{u'} + (b + c)\,\frac{u'}{u} = 2b'</mrow>
+                <mrow>(c - b)\,\frac{u}{u'} + (c + b)\,\frac{u'}{u} = (c - a)\,\frac{v}{v'} + (c + a)\,\frac{v'}{v} = 2c'.</mrow>
+            </md>
+            <!-- page 200 (PDF 216) -->
+            Es ergiebt sich dann <m>a'^2 - b'^2 = a^2 - b^2</m>, <m>b'^2 - c'^2 = b^2 - c^2</m>, so dass wir
+            <md>
+                <mrow>aa - a'a' = bb - b'b' = cc - c'c' = \theta</mrow>
+            </md>
+            setzen können, und aus den drei ersten Differentialgleichungen <xref ref="ch10-art3-eq-alpha" text="custom">(<m>\alpha</m>)</xref>
+            <md>
+                <!-- A speck after the last "const.," on the page. -->
+                <mrow>2\pi a' = \text{const.}, \quad 2\chi b' = \text{const.}, \quad 2\varrho c' = \text{const.},</mrow>
+            </md>
+            wenn wir <m>vv' + ww'</m>, <m>ww' + uu'</m>, <m>uu' + vv'</m> zur Abkürzung durch <m>\pi</m>, <m>\chi</m>, <m>\varrho</m> bezeichnen. Aus diesen Gleichungen und der aus den Integralgleichungen <xref ref="ch10-art4-eq-II" text="custom">II</xref> und <xref ref="ch10-art4-eq-III" text="custom">III</xref> leicht herzuleitenden Gleichung
+            <md>
+                <mrow>(a^2 - b^2)(a^2 - c^2)\pi + (b^2 - a^2)(b^2 - c^2)\chi + (c^2 - a^2)(c^2 - b^2)\varrho</mrow>
+                <mrow>= \tfrac{1}{4}(\omega^2 - \omega_{\prime}^2)</mrow>
+            </md>
+            folgt, wenn nicht <m>a = b = c</m>, dass <m>\theta</m> und folglich <m>u, u', \ldots, w'</m> constant sein müssen. Es ergiebt sich aber leicht, dass dann die sechs letzten Differentialgleichungen <xref ref="ch10-art3-eq-alpha" text="custom">(<m>\alpha</m>)</xref> nicht erfüllt werden können; und hierdurch ist, wenn nicht alle drei Axen einander gleich sind, die Unzulässigkeit der Annahme, dass <m>u, u', \ldots, w'</m> sämmtlich von Null verschieden sind, erwiesen.
+        </p>
+        <p>
+            Die Annahme <m>a = b = c</m> würde auf den Fall einer ruhenden Kugel führen; <m>u'</m>, <m>v'</m>, <m>w'</m> ergeben sich <m>= 0</m>, <m>u</m>, <m>v</m>, <m>w</m> aber bleiben ganz willkürlich, was davon herrührt, dass die Lage der Axen in jedem Augenblicke willkürlich geändert werden kann.
+        </p>
+        <p>
+            II. Es bleibt also nur die Annahme übrig, dass eine der Grössen <m>u, u', \ldots, w'</m> Null ist, und diese zieht, wie wir gleich sehen werden, immer die früher untersuchte Voraussetzung nach sich, dass eins der drei Grössenpaare <m>u</m>, <m>u'</m>; <m>v</m>, <m>v'</m>; <m>w</m>, <m>w'</m> verschwinde.
+        </p>
+        <p>
+            1. Wenn eine der Grössen <m>u'</m>, <m>v'</m>, <m>w'</m>, z. B. <m>u' = 0</m> ist, folgen aus <xref ref="ch10-art8-eq-1" text="custom">(1)</xref> die Gleichungen
+            <md>
+                <!-- A faint tick stands above and to the right of the w of uvw; read as a speck, not a prime (the alternatives named next require uvw). -->
+                <mrow>(b - c)uvw = 0, \quad (b - c)uv'w' = 0</mrow>
+            </md>
+            und diese lassen nur eine von den folgenden Annahmen zu: erstens die früher untersuchte Voraussetzung, zweitens <m>b = c</m>, drittens <m>v = 0</m> und <m>w' = 0</m> oder <m>v' = 0</m> und <m>w = 0</m>, was nicht wesentlich verschieden ist.
+        </p>
+        <p>
+            Wenn <m>b = c</m>, bleibt <m>u</m> ganz willkürlich und kann also auch <m>= 0</m> gesetzt werden, wodurch der früher untersuchte Fall eintritt.
+        </p>
+        <p>
+            Wenn <m>v = 0</m> und <m>w' = 0</m>, erhält man aus den Differentialgleichungen <xref ref="ch10-art3-eq-alpha" text="custom">(<m>\alpha</m>)</xref>
+            <md>
+                <mrow>(b - c - 2a)uv'w = 0, \quad (c + a - 2b)uv'w = 0, \quad (a - b + 2c)uv'w = 0,</mrow>
+            </md>
+            und, wenn man die erste dieser Gleichungen zur zweiten addirt,
+            <md>
+                <mrow>-(a + b)uv'w = 0;</mrow>
+            </md>
+            es muss also ausser den Grössen <m>u'</m>, <m>v</m>, <m>w'</m> noch eine der Grössen <m>u</m>, <m>v'</m>, <m>w</m> Null sein, wodurch wieder der früher untersuchte Fall eintritt.
+        </p>
+        <!-- page 201 (PDF 217) -->
+        <p>
+            2. Wenn endlich eine der Grössen <m>u</m>, <m>v</m>, <m>w</m>, z. B. <m>u = 0</m> ist, folgt aus den Gleichungen <xref ref="ch10-art8-eq-1" text="custom">(1)</xref>
+            <md>
+                <mrow>u'v'w = 0, \quad u'vw' = 0</mrow>
+            </md>
+            und diese Gleichungen führen entweder zu unserer früheren Voraussetzung, oder zu der Annahme, <m>u = v' = w' = 0</m>, welche von der eben untersuchten <m>u' = v = w' = 0</m> nicht wesentlich verschieden ist, oder endlich zu der Annahme <m>u = v = w = 0</m>. Unter dieser Voraussetzung aber geben die Differentialgleichungen <xref ref="ch10-art3-eq-alpha" text="custom">(<m>\alpha</m>)</xref> <m>v'w' = w'u' = u'v' = 0</m>, und es müssen also noch zwei von den Grössen <m>u'</m>, <m>v'</m>, <m>w'</m> Null sein, was wieder den früher behandelten Fall liefert.
+        </p>
+        <p>
+            Es hat sich also ergeben, dass mit der Beständigkeit der Gestalt nothwendig eine Beständigkeit des Bewegungszustandes verbunden ist d. h., dass allemal, wenn die flüssige Masse fortwährend denselben Körper bildet, auch die relative Bewegung aller Theile dieses Körpers immerfort dieselbe bleibt. Die absolute Bewegung im Raume kann man sich in diesem Falle aus zwei einfacheren zusammengesetzt denken, indem man sich zuerst der flüssigen Masse eine innere Bewegung ertheilt denkt, bei welcher sich die Flüssigkeitstheilchen in ähnlichen, parallelen und auf einem Hauptschnitte senkrechten Ellipsen bewegen, und dann dem ganzen System eine gleichförmige Rotation um eine in diesem Hauptschnitte liegende Axe. Wenn dieser Hauptschnitt, wie oben angenommen, senkrecht zur Hauptaxe <m>a</m> ist, so sind die Cosinus der Winkel zwischen der Umdrehungsaxe und den Hauptaxen <m>0</m>, <m>\frac{h}{\omega}</m>, <m>\frac{k}{\omega}</m> und die Umdrehungszeit <m>\frac{2\pi}{\sqrt{q^2 + r^2}}</m>. Ferner sind <m>0</m>, <m>b\,\frac{h_{\prime}}{\omega_{\prime}}</m>, <m>c\,\frac{k_{\prime}}{\omega_{\prime}}</m> die auf die Hauptaxen bezogenen Coordinaten des Endpunkts der augenblicklichen Rotationsaxe, und bei der innern Bewegung sind die elliptischen Bahnen der Flüssigkeitstheilchen der in diesem Punkte an das Ellipsoid gelegten Tangentialebene parallel, so dass ihre Mittelpunkte in dieser Rotationsaxe liegen. Die Theilchen bewegen sich in diesen Bahnen so, dass die nach den Mittelpunkten gezogenen Radienvectoren in gleichen Zeiten gleiche Flächen durchstreichen, und durchlaufen sie in der Zeit <m>\frac{2\pi}{\sqrt{q_{\prime}^2 + r_{\prime}^2}}</m>.
+        </p>
+    </section>
+
+    <!-- Original: 9. -->
+    <section xml:id="ch10-art-9">
+        <title/>
+        <p>
+            Wir kehren jetzt zurück zur Betrachtung der Bewegung der flüssigen Masse in dem Falle, wenn <m>u</m>, <m>u'</m>; <m>v</m>, <m>v'</m> fortwährend Null sind und also nur um eine Hauptaxe eine Rotation stattfindet, und bemerken zunächst, dass sich den Gleichungen <xref ref="ch10-art7-eq-1" text="custom">(1)</xref> Art. <xref ref="ch10-art-7" text="custom">7</xref>, nach welchen
+            <!-- page 202 (PDF 218) -->
+            sich die Hauptaxen in diesem Falle ändern, noch eine andere anschaulichere mechanische Bedeutung geben lässt. Man kann sie nämlich betrachten als die Gleichungen für die Bewegung eines materiellen Punktes <m>(a, b, c)</m> von der Masse 1, der gezwungen ist auf einer durch die Gleichung <m>abc = \text{const.}</m> bestimmten Fläche zu bleiben und von Kräften getrieben wird, deren Potentialfunction der Grösse
+            <md>
+                <mrow>\frac{\tau^2}{(a - b)^2} + \frac{\tau'^2}{(a + b)^2} - 2\varepsilon H</mrow>
+            </md>
+            dem Werthe nach gleich und dem Zeichen nach entgegengesetzt ist.
+        </p>
+        <p>
+            Bezeichnen wir diese Grösse mit <m>G</m>, so lassen sich die Gleichungen für beide Bewegungen in die Form setzen:
+            <md xml:id="ch10-art9-eq-1">
+                \frac{d^2 a}{dt^2}\,\delta a + \frac{d^2 b}{dt^2}\,\delta b + \frac{d^2 c}{dt^2}\,\delta c + \delta G = 0 \tag{1}
+            </md>
+            für alle unendlich kleinen Werthe von <m>\delta a</m>, <m>\delta b</m>, <m>\delta c</m>, welche der Bedingung <m>abc = \text{const.}</m> genügen; und der Satz von der Erhaltung der mechanischen Kraft giebt
+            <md>
+                <mrow>\tfrac{1}{2}\left(\left(\frac{da}{dt}\right)^2 + \left(\frac{db}{dt}\right)^2 + \left(\frac{dc}{dt}\right)^2\right) + G = \text{const.},</mrow>
+            </md>
+            wonach der von der Formänderung der flüssigen Masse unabhängige Theil der mechanischen Kraft <m>= G</m> ist.
+        </p>
+        <p>
+            Damit <m>a</m>, <m>b</m>, <m>c</m> und folglich Form und Bewegungszustand des flüssigen Ellipsoids constant bleiben, wenn <m>\frac{da}{dt}</m>, <m>\frac{db}{dt}</m>, <m>\frac{dc}{dt}</m> Null sind, ist es offenbar nothwendig und hinreichend, dass die Variation erster Ordnung der Function <m>G</m> von den veränderlichen Grössen <m>a</m>, <m>b</m>, <m>c</m>, zwischen welchen die Bedingung <m>abc = \text{const.}</m> stattfindet, verschwinde, was auf die Gleichungen <xref ref="ch10-art7-eq-3" text="custom">(3)</xref> oder <xref ref="ch10-art7-eq-4" text="custom">(4)</xref> und <xref ref="ch10-art7-eq-5" text="custom">(5)</xref> des Art. <xref ref="ch10-art-7" text="custom">7</xref> führt. Diese Beständigkeit des Bewegungszustandes wird aber nur eine labile sein, wenn der Werth der Function kein Minimumwerth ist; es lassen sich dann immer beliebig kleine Aenderungen des Zustandes der flüssigen Masse angeben, welche eine völlige Aenderung desselben zur Folge haben.
+        </p>
+        <p>
+            Die directe Untersuchung der Variation zweiter Ordnung für den Fall, wenn die Variation erster Ordnung der Function <m>G</m> verschwindet, würde sehr verwickelt werden; es lässt sich jedoch die Frage, ob die Function für diesen Fall einen Minimumwerth habe, auf folgendem Wege entscheiden.
+        </p>
+        <p>
+            Zunächst lässt sich leicht zeigen, dass die Function immer, welche Werthe auch <m>\tau^2</m>, <m>\tau'^2</m> und <m>a</m>, <m>b</m>, <m>c</m> haben mögen, für ein System von Werthen der unabhängig veränderlichen Grössen ein Minimum haben müsse; es folgt dies offenbar aus den drei Umständen, dass erstens die Function <m>G</m> für den Grenzfall, wenn die Axen unendlich klein oder
+            <!-- page 203 (PDF 219) -->
+            unendlich gross werden, sich einem Grenzwerth nähert, der nicht negativ ist, dass zweitens sich immer Werthe von <m>a</m>, <m>b</m>, <m>c</m> angeben lassen, für welche <m>G</m> negativ wird und dass drittens <m>G</m> nie negativ unendlich werden kann. Diese drei Eigenschaften der Function <m>G</m> ergeben sich aber aus bekannten Eigenschaften der Function <m>H</m>. Die Function <m>H</m> erhält ihren grössten Werth in dem Fall, wenn die flüssige Masse die Gestalt einer Kugel annimmt, nämlich den Werth <m>2\pi\varrho^2</m>, wenn <m>\varrho</m> den Radius dieser Kugel, also <m>\sqrt[3]{abc}</m> bezeichnet; ferner wird <m>H</m> unendlich klein, wenn eine der Axen unendlich gross und folglich wenigstens Eine andere unendlich klein wird, jedoch so, dass, wenn <m>b</m> in's Unendliche wächst, <m>Hb</m> nicht unendlich klein wird, und folglich in der Function <m>G</m>, wenn nicht zugleich <m>a</m> in's Unendliche wächst, der negative Bestandtheil schliesslich immer den positiven überwiegt.
+        </p>
+        <p>
+            Wenn <m>\tau^2</m> nicht Null ist, muss schon unter den Werthen von <m>a</m>, <m>b</m>, <m>c</m>, welche der Bedingung <m>b \gt a</m> genügen, ein Werthensystem enthalten sein, für welches die Function ein Minimum wird; denn dann sind die obigen drei Bedingungen, aus welchen die Existenz eines Minimums folgt, schon für dieses Grössengebiet erfüllt, da <m>G</m> auch für den Grenzfall <m>a = b</m> nicht negativ wird.
+        </p>
+        <p>
+            Man kann nun ferner untersuchen, wie viele Lösungen die Gleichungen <xref ref="ch10-art7-eq-3" text="custom">(3)</xref> Art. <xref ref="ch10-art-7" text="custom">7</xref> zulassen, welche das Verschwinden der Variation erster Ordnung bedingen. Diese Untersuchung lässt sich leicht führen, wenn man die Werthe der aus ihnen sich ergebenden Ausdrücke für <m>\tau^2</m> und <m>\tau'^2</m> auch für complexe Werthe der Grössen <m>a</m>, <m>b</m>, <m>c</m> in Betracht zieht. Wir können jedoch diese Untersuchung in die gegenwärtige Abhandlung nicht aufnehmen und müssen uns begnügen, das Resultat derselben anzugeben, dessen wir in der Folge bedürfen.
+        </p>
+        <p>
+            Wenn <m>\tau^2</m> nicht Null ist, lassen die Gleichungen <xref ref="ch10-art7-eq-3" text="custom">(3)</xref> auf jeder Seite von <m>b = a</m> nur Eine Lösung zu; die Variation erster Ordnung verschwindet also auf jeder Seite dieser Gleichung nur für ein Werthensystem, und die Function <m>G</m> muss für dieses ihr Minimum haben, welches wir durch <m>G^*</m> bezeichnen wollen.
+        </p>
+        <p>
+            Wenn <m>\tau^2</m> Null ist, verschwindet die Variation erster Ordnung immer für <m>b = a</m> und einen Werth von <m>c</m>, der für <m>\tau'^2 = 0</m> gleich <m>a</m> ist und mit wachsendem <m>\tau'^2</m> beständig abnimmt. Die Variation zweiter Ordnung lässt sich für dieses Werthensystem leicht in die Form eines Aggregats von <m>(\delta a + \delta b)^2</m> und <m>(\delta a - \delta b)^2</m> setzen, und hierin ist der Coefficient von <m>(\delta a + \delta b)^2</m> immer positiv, da die Function, wie aus den früheren Untersuchungen bekannt ist, unter allen Werthen, die sie für <m>b = a</m> annehmen kann, hier ihren kleinsten Werth hat.
+            <!-- page 204 (PDF 220) -->
+            Der Coefficient von <m>(\delta a - \delta b)^2</m> aber ist
+            <md>
+                <mrow>\frac{\varepsilon\pi}{2}\int_0^\infty \frac{ds}{\Delta}\left(\frac{s - ab}{(a^2 + s)(b^2 + s)} + \frac{c^2}{ab(c^2 + s)}\right),</mrow>
+            </md>
+            also nur positiv, wenn <m>\frac{c}{a} \gt 0{,}303327\ldots</m> und folglich <m>\tau'^2 \lt \varepsilon\pi\varrho^4 \cdot 8{,}64004\ldots</m><!-- The multiplying point is printed on the line; written \cdot. -->, aber negativ, wenn <m>\frac{c}{a}</m> diesen Werth überschreitet.
+        </p>
+        <p>
+            Die Function <m>G</m> hat also für dieses Werthensystem nur im ersten Falle ein Minimum (<m>G^*</m>), und die Untersuchung der Gleichungen <xref ref="ch10-art7-eq-3" text="custom">(3)</xref> zeigt, dass die Variation erster Ordnung dann nur für dieses Werthensystem verschwindet; im letztern Falle aber hat sie einen Sattelwerth; sie muss dann nothwendig noch für zwei Werthensysteme ein Minimum (<m>G^*</m>) haben, und aus der Untersuchung der Gleichungen <xref ref="ch10-art7-eq-3" text="custom">(3)</xref> folgt, dass die Variation erster Ordnung nur noch für zwei Werthensysteme verschwindet, welche durch Vertauschung von <m>b</m> und <m>a</m> aus einander erhalten werden.
+        </p>
+        <p>
+            Aus dieser Untersuchung ergiebt sich also, dass in dem schon seit Mac Laurin bekannten Falle der Rotation eines abgeplatteten Umdrehungsellipsoids um seine kleinere Axe die Beständigkeit des Bewegungszustandes nur labil ist, sobald das Verhältniss der kleinern Axe zu den andern kleiner ist als 0,303327 <m>\ldots</m>; bei der geringsten Verschiedenheit der beiden andern würde in diesem Falle die flüssige Masse Form und Bewegungszustand völlig ändern und ein fortwährendes Schwanken um den Zustand eintreten, welcher dem Minimum der Function <m>G</m> entspricht. Dieser besteht in einer gleichförmigen Umdrehung eines ungleichaxigen Ellipsoids um seine kleinste Axe verbunden mit einer gleichgerichteten innern Bewegung, bei welcher die Theilchen sich in einander ähnlichen zur Umdrehungsaxe senkrechten Ellipsen bewegen. Die Umlaufszeit ist dabei der Umdrehungszeit gleich, so dass jedes Theilchen schon nach einer halben Umdrehung des Ellipsoids in seine Anfangslage zurückkehrt.
+        </p>
+    </section>
+
+    <!-- Original: 10. -->
+    <section xml:id="ch10-art-10">
+        <title/>
+        <p>
+            Wenn die mechanische Kraft des Systems,
+            <md>
+                <mrow>\tfrac{1}{2}\left(\left(\frac{da}{dt}\right)_0^2 + \left(\frac{db}{dt}\right)_0^2 + \left(\frac{dc}{dt}\right)_0^2\right) + G_0 = \Omega,</mrow>
+            </md>
+            welche offenbar nicht kleiner als <m>G^*</m> sein kann, negativ ist, so kann die Form des Ellipsoids nur innerhalb eines endlichen durch die Ungleichheit <m>G \leqq \Omega</m> begrenzten Gebiets fortwährend schwanken.
+        </p>
+        <!-- page 205 (PDF 221) -->
+        <p>
+            Für den Fall, dass <m>\Omega - G^*</m> als unendlich klein betrachtet werden kann, können wir diese Schwankungen leicht untersuchen.
+        </p>
+        <p>
+            Denken wir uns in der Function <m>G</m> für <m>c</m> seinen Werth aus der Gleichung <m>abc = a_0 b_0 c_0</m> substituirt, so giebt die Gleichung <xref ref="ch10-art9-eq-1" text="custom">(1)</xref> des vorigen Artikels
+            <md>
+                <mrow>\frac{d^2 a}{dt^2} - \frac{c}{a}\,\frac{d^2 c}{dt^2} + \frac{\partial G}{\partial a} = 0, \quad \frac{d^2 b}{dt^2} - \frac{c}{b}\,\frac{d^2 c}{dt^2} + \frac{\partial G}{\partial b} = 0.</mrow>
+            </md>
+            Die Werthe von <m>a</m>, <m>b</m>, <m>c</m> können nun stets nur unendlich wenig von den Werthen, die dem Minimum von <m>G</m> entsprechen, abweichen, und wenn wir die Abweichungen zur Zeit <m>t</m> mit <m>\delta a</m>, <m>\delta b</m>, <m>\delta c</m> bezeichnen und die Glieder höherer Ordnung vernachlässigen, so erhalten wir zwischen diesen die Gleichungen
+            <md xml:id="ch10-art10-eq-1">
+                \begin{aligned} \amp \frac{\delta a}{a} + \frac{\delta b}{b} + \frac{\delta c}{c} = 0\\ \amp \frac{d^2\delta a}{dt^2} - \frac{c}{a}\,\frac{d^2\delta c}{dt^2} + \frac{\partial^2 G}{\partial a^2}\,\delta a + \frac{\partial^2 G}{\partial a\,\partial b}\,\delta b = 0\\ \amp \frac{d^2\delta b}{dt^2} - \frac{c}{b}\,\frac{d^2\delta c}{dt^2} + \frac{\partial^2 G}{\partial b^2}\,\delta b + \frac{\partial^2 G}{\partial a\,\partial b}\,\delta a = 0, \end{aligned} \tag{1}
+            </md>
+            welchen man bekanntlich genügen kann, wenn man <m>\frac{d^2\delta a}{dt^2} = -\mu\mu\,\delta a</m>, <m>\frac{d^2\delta b}{dt^2} = -\mu\mu\,\delta b</m>, also auch <m>\frac{d^2\delta c}{dt^2} = -\mu\mu\,\delta c</m> setzt und dann die Constante <m>\mu\mu</m> so bestimmt, dass Eine eine Folge der übrigen wird. Die letztere Bedingung für <m>\mu\mu</m> kommt mit der Bedingung überein, den Ausdruck zweiten Grades von den Grössen <m>\delta a</m>, <m>\delta b</m>
+            <md>
+                <mrow>2\delta^2 G - \mu\mu(\delta a^2 + \delta b^2 + \delta c^2)</mrow>
+            </md>
+            zu einem Quadrat eines linearen Ausdrucks von diesen Grössen zu machen; und dieser genügen, da <m>\delta^2 G</m> und <m>\delta a^2 + \delta b^2 + \delta c^2</m> wesentlich positiv sind, immer zwei positive Werthe von <m>\mu\mu</m>, welche einander gleich werden, wenn <m>\delta^2 G</m> und <m>\delta a^2 + \delta b^2 + \delta c^2</m> sich nur durch einen constanten Factor unterscheiden. Diese beiden Werthe von <m>\mu\mu</m> geben zwei Lösungen der Differentialgleichungen <xref ref="ch10-art10-eq-1" text="custom">(1)</xref>, bei denen sich <m>\delta a</m>, <m>\delta b</m>, <m>\delta c</m> einer periodischen Function der Zeit von der Form <m>\sin(\mu t + \text{const.})</m> proportional ändern, und aus denen sich ihre allgemeine Lösung zusammensetzen lässt.
+        </p>
+        <p>
+            Jede einzeln genommen liefert periodische unendlich kleine Oscillationen der Gestalt und des Bewegungszustandes. Hieraus würde freilich nur folgen, dass es zwei Arten von Oscillationen giebt, welche sich desto mehr periodischen nähern, je kleiner sie sind; es ergiebt sich jedoch die Existenz von endlichen periodischen Schwingungen aus folgender Betrachtung.
+        </p>
+        <p>
+            Wenn <m>\Omega</m> negativ ist, muss offenbar <m>a</m> einen und denselben Werth
+            <!-- page 206 (PDF 222) -->
+            mehr als einmal annehmen, und betrachten wir die Bewegung von dem Augenblicke an, wo <m>a</m> einen solchen Werth zum erstenmal annimmt, so wird die Bewegung durch die Anfangswerthe <m>\frac{da}{dt}</m>, <m>\frac{db}{dt}</m> und <m>b</m> völlig bestimmt sein; es sind also auch die Werthe, welche diese Grössen erhalten, wenn <m>a</m> später wieder diesen Werth annimmt, Functionen von ihren Anfangswerthen. Diese Functionen wollen wir zusammengenommen durch <m>\chi</m> bezeichnen. Die Bewegung wird periodisch sein, wenn ihre Werthe den Anfangswerthen gleich sind. In Folge der Gleichung <m>abc = \text{const.}</m> und des Satzes von der lebendigen Kraft müssen aber, wenn <m>b</m> und <m>\frac{da}{dt}</m> ihre Anfangswerthe wieder annehmen, auch <m>c</m>, <m>\frac{db}{dt}</m> und <m>\frac{dc}{dt}</m> wieder ihren Anfangswerthen gleich werden. Es sind also hierzu nur zwei Bedingungen zu erfüllen; und man kann, indem man die Derivirten der Functionen <m>\chi</m> für den Fall unendlich kleiner Schwingungen bildet, zeigen, dass diese Bedingungsgleichungen sich nicht widersprechen und innerhalb eines endlichen Gebiets reelle Wurzeln haben.
+        </p>
+        <p>
+            Die Grössen <m>a</m>, <m>b</m>, <m>c</m> lassen sich für diesen Fall periodischer Schwingungen als Function der Zeit durch Fourier'sche Reihen ausdrücken, in welchen freilich sämmtliche Constanten, den von Dirichlet behandelten Fall ausgenommen, nur näherungsweise bestimmt werden können. Dieses kann z. B. dadurch geschehen, dass man die oben für den Fall unendlich kleiner Schwingungen gemachte Entwicklung auf Glieder höherer Ordnung ausdehnt.
+        </p>
+        <p>
+            Es schien uns der Mühe werth, diese Bewegungen, welche den Bewegungen, bei denen Gestalt und Bewegungszustand constant sind, an Einfachheit zunächst stehen, wenigstens einer oberflächlichen Betrachtung zu unterwerfen. Wir wollen nun die Untersuchung, welche wir im vorigen Artikel für den Fall, wenn nur um eine Hauptaxe eine Rotation stattfindet, ausgeführt haben, auf alle der Dirichlet'schen Voraussetzung genügenden Bewegungen ausdehnen.
+        </p>
+    </section>
+
+    <!-- Original: 11. -->
+    <section xml:id="ch10-art-11">
+        <title/>
+        <p>
+            Um für diesen Zweck die Differentialgleichungen <xref ref="ch10-art3-eq-alpha" text="custom">(<m>\alpha</m>)</xref> in eine übersichtlichere Form zu bringen, wollen wir statt der Grössen <m>u, v, \ldots, w'</m> die Grössen <m>g, h, \ldots, k_{\prime}</m> einführen und die Bedeutung von <m>G</m> dahin verallgemeinern, dass wir dadurch den Ausdruck
+            <md>
+                <mrow>\frac{1}{4}\left\{\begin{aligned} \amp \left(\frac{g + g_{\prime}}{b - c}\right)^2 + \left(\frac{h + h_{\prime}}{c - a}\right)^2 + \left(\frac{k + k_{\prime}}{a - b}\right)^2 +\\ \amp \left(\frac{g - g_{\prime}}{b + c}\right)^2 + \left(\frac{h - h_{\prime}}{c + a}\right)^2 + \left(\frac{k - k_{\prime}}{a + b}\right)^2 \end{aligned}\right\} - 2\varepsilon\pi\int_0^\infty \frac{a_0 b_0 c_0\,ds}{\sqrt{(a^2 + s)(b^2 + s)(c^2 + s)}},</mrow>
+            </md>
+            <!-- page 207 (PDF 223) -->
+            also auch jetzt den von der Formänderung unabhängigen Theil der mechanischen Kraft bezeichnen.
+        </p>
+        <p>
+            Es wird dann
+            <md>
+                <mrow>p = \frac{\partial G}{\partial g}, \quad q = \frac{\partial G}{\partial h}, \quad r = \frac{\partial G}{\partial k}</mrow>
+                <mrow>p_{\prime} = \frac{\partial G}{\partial g_{\prime}}, \quad q_{\prime} = \frac{\partial G}{\partial h_{\prime}}, \quad r_{\prime} = \frac{\partial G}{\partial k_{\prime}}</mrow>
+            </md>
+            und die letzten sechs Differentialgleichungen <xref ref="ch10-art3-eq-alpha" text="custom">(<m>\alpha</m>)</xref> lassen sich daher in die Form setzen
+            <md xml:id="ch10-art11-eq-1">
+                \begin{aligned} \frac{dg}{dt} \amp = h\,\frac{\partial G}{\partial k} - k\,\frac{\partial G}{\partial h}, \amp \frac{dg_{\prime}}{dt} \amp = h_{\prime}\,\frac{\partial G}{\partial k_{\prime}} - k_{\prime}\,\frac{\partial G}{\partial h_{\prime}}\\ \frac{dh}{dt} \amp = k\,\frac{\partial G}{\partial g} - g\,\frac{\partial G}{\partial k}, \amp \frac{dh_{\prime}}{dt} \amp = k_{\prime}\,\frac{\partial G}{\partial g_{\prime}} - g_{\prime}\,\frac{\partial G}{\partial k_{\prime}}\\ \frac{dk}{dt} \amp = g\,\frac{\partial G}{\partial h} - h\,\frac{\partial G}{\partial g}, \amp \frac{dk_{\prime}}{dt} \amp = g_{\prime}\,\frac{\partial G}{\partial h_{\prime}} - h_{\prime}\,\frac{\partial G}{\partial g_{\prime}}, \end{aligned} \tag{1}
+            </md>
+            während die drei ersten in
+            <md xml:id="ch10-art11-eq-2">
+                \frac{d^2 a}{dt^2} + \frac{\partial G}{\partial a} - 2\,\frac{\sigma}{a} = 0, \quad \frac{d^2 b}{dt^2} + \frac{\partial G}{\partial b} - 2\,\frac{\sigma}{b} = 0, \quad \frac{d^2 c}{dt^2} + \frac{\partial G}{\partial c} - 2\,\frac{\sigma}{c} = 0 \tag{2}
+            </md>
+            übergehen. Wir bemerken zugleich, dass aus der Integralgleichung <xref ref="ch10-art4-eq-II" text="custom">II</xref>, wenn <m>\omega = 0</m>, drei Integralgleichungen, <m>g = 0</m>, <m>h = 0</m>, <m>k = 0</m>, folgen, d. h., dass diese Grössen immer Null bleiben, wenn sie anfangs Null sind. Dasselbe gilt natürlich auch von den Grössen <m>g_{\prime}</m>, <m>h_{\prime}</m>, <m>k_{\prime}</m>.
+        </p>
+        <p>
+            Aus den Differentialgleichungen <xref ref="ch10-art11-eq-1" text="custom">(1)</xref> und <xref ref="ch10-art11-eq-2" text="custom">(2)</xref> ist nun leicht ersichtlich, dass das Verschwinden der Variation erster Ordnung der Function <m>G</m> von den neun veränderlichen Grössen <m>a, b, \ldots, k_{\prime}</m>, zwischen welchen die drei Bedingungen
+            <md>
+                <mrow>abc = \text{const.}, \quad g^2 + h^2 + k^2 = \omega^2, \quad g_{\prime}^2 + h_{\prime}^2 + k_{\prime}^2 = \omega_{\prime}^2</mrow>
+            </md>
+            stattfinden, nothwendig und hinreichend ist, damit
+            <md>
+                <mrow>\frac{d^2 a}{dt^2}, \ \frac{d^2 b}{dt^2}, \ \frac{d^2 c}{dt^2}, \ \frac{dg}{dt}, \ \ldots, \ \frac{dk_{\prime}}{dt}</mrow>
+            </md>
+            Null werden und also Gestalt und Bewegungszustand des Ellipsoids constant bleiben, wenn <m>\frac{da}{dt}</m>, <m>\frac{db}{dt}</m>, <m>\frac{dc}{dt}</m> Null sind. Die Fälle, in denen dieses stattfindet, haben wir früher vollständig erörtert. Es ergiebt sich nun aber auch hier wieder leicht, dass die Function <m>G</m> wenigstens für Ein System von Werthen der unabhängig veränderlichen Grössen ein Minimum haben müsse, da sie für den alleinigen Grenzfall, wenn die Axen unendlich gross oder unendlich klein werden, gegen einen Grenzwerth convergirt, der nicht negativ ist, und, wie wir schon gesehen haben, immer für gewisse Werthe der unabhängig veränderlichen Grössen negativ wird, ohne je negativ unendlich zu werden. Für den einem solchen Minimum entsprechenden constanten Bewegungszustand
+            <!-- page 208 (PDF 224) -->
+            folgt aus dem Satz von der Erhaltung der lebendigen Kraft, dass jede der Dirichlet'schen Voraussetzung genügende unendlich kleine Abweichung von demselben nur unendlich kleine Schwankungen zur Folge hat, während in jedem andern Falle die Beständigkeit der Gestalt und des Bewegungszustandes nur labil ist. Die Aufsuchung der einem Minimum von <m>G</m> entsprechenden Bewegungszustände ist nicht bloss für die Bestimmung der möglichen stabilen Formen einer bewegten flüssigen und schweren Masse wichtig, sondern würde auch für die Integration unserer Differentialgleichungen durch unendliche Reihen die Grundlage bilden müssen; wir wollen daher jetzt untersuchen, in welchen von den Fällen, wo ihre Variation erster Ordnung verschwindet, die Function <m>G</m> ein Minimum hat. Aus jedem von den früher gefundenen Fällen, in denen das Ellipsoid seine Form behält, erhält man zwar durch Vertauschung der Axen und Aenderungen in den Zeichen der Grössen <m>g, h, \ldots, k_{\prime}</m> mehrere Systeme von Werthen der Grössen <m>a, b, \ldots, k_{\prime}</m>, welche das Verschwinden der Variation erster Ordnung der Function <m>G</m> bewirken; wir können aber diese hier zusammenfassen, da die Function <m>G</m> für alle denselben Werth hat und in Bezug auf unsere Frage von allen dasselbe gilt.
+        </p>
+        <p>
+            Ehe wir die einzelnen Fälle betrachten, müssen wir ferner noch bemerken, dass die Untersuchung, wenn <m>\omega</m> oder <m>\omega_{\prime}</m> Null ist, eine besondere einfachere Gestalt annimmt, indem dann <m>g</m>, <m>h</m>, <m>k</m> oder <m>g_{\prime}</m>, <m>h_{\prime}</m>, <m>k_{\prime}</m> aus der Function <m>G</m> ganz herausfallen. Die frühere Untersuchung der constanten Bewegungszustände giebt nur zwei wesentlich verschiedene Fälle, in denen eine dieser beiden Grössen Null wird. In dem im Art. <xref ref="ch10-art-6" text="custom">6</xref> behandelten Falle kann dies nur eintreten, wenn
+            <md>
+                <mrow>\frac{w'^2}{w^2} = \frac{(2a - b - c)(2a - b + c)}{(2a + b + c)(2a + b - c)} = \left(\frac{a - b}{a + b}\right)^4,</mrow>
+            </md>
+            also der Ausdruck
+            <md xml:id="ch10-art11-eq-3">
+                b^2c^2 + a^2b^2 + a^2c^2 - 3a^4, \tag{3}
+            </md>
+            den wir durch <m>E</m> bezeichnen wollen, Null ist; und dann ergiebt sich in der That <m>\omega</m> oder <m>\omega_{\prime}</m> gleich Null. Die Gleichung <m>E = 0</m> liefert aber nach <m>a</m> aufgelöst nur eine positive Wurzel, die zwischen <m>\frac{b + c}{2}</m> und <m>b</m> liegt, und kann also nur im Falle <xref ref="ch10-art6-eq-I" text="custom">(I)</xref> erfüllt werden. Ausser diesem Falle giebt noch der im Art. <xref ref="ch10-art-7" text="custom">7</xref> untersuchte Fall <m>\omega</m> oder <m>\omega_{\prime}</m> gleich Null, wenn <m>\tau^2 = \tau'^2</m>.
+        </p>
+        <p>
+            Es lässt sich nun zunächst zeigen, dass in den Fällen <xref ref="ch10-art6-eq-I" text="custom">(I)</xref>, <xref ref="ch10-art6-eq-II" text="custom">(II)</xref> und <xref ref="ch10-art6-eq-III" text="custom">(III)</xref> die Function <m>G</m> keinen Minimumwerth haben kann, weil sich immer, während <m>a</m>, <m>b</m>, <m>c</m> constant bleiben, die Grössen <m>g, h, \ldots, k_{\prime}</m> so ändern lassen, dass der Werth der Function noch abnimmt. Da
+            <!-- page 209 (PDF 225) -->
+            <m>g</m> und <m>g_{\prime}</m> Null und <m>h</m>, <m>h_{\prime}</m>, <m>k</m>, <m>k_{\prime}</m>, den Fall <m>E = 0</m> ausgenommen, nicht Null sind, so finden zwischen den Variationen dieser Grössen die Bedingungen statt
+            <md>
+                <mrow>\delta g^2 + 2h\,\delta h + 2k\,\delta k = 0, \quad \delta g_{\prime}^2 + 2h_{\prime}\,\delta h_{\prime} + 2k_{\prime}\,\delta k_{\prime} = 0</mrow>
+            </md>
+            und die Variation von <m>G</m> wird
+            <md>
+                <mrow>\tfrac{1}{4}\left(\left(\frac{\delta g + \delta g_{\prime}}{b - c}\right)^2 + \left(\frac{\delta g - \delta g_{\prime}}{b + c}\right)^2\right) + \frac{\partial G}{\partial h}\,\delta h + \frac{\partial G}{\partial k}\,\delta k + \frac{\partial G}{\partial h_{\prime}}\,\delta h_{\prime} + \frac{\partial G}{\partial k_{\prime}}\,\delta k_{\prime}</mrow>
+            </md>
+            oder da
+            <md>
+                <mrow>\frac{\partial G}{\partial h} : \frac{\partial G}{\partial k} = h : k, \quad \frac{\partial G}{\partial h_{\prime}} : \frac{\partial G}{\partial k_{\prime}} = h_{\prime} : k_{\prime}</mrow>
+            </md>
+            <md xml:id="ch10-art11-eq-4">
+                \delta G = \tfrac{1}{4}\left(\left(\frac{\delta g + \delta g_{\prime}}{b - c}\right)^2 + \left(\frac{\delta g - \delta g_{\prime}}{b + c}\right)^2\right) - \frac{1}{2h}\,\frac{\partial G}{\partial h}\,\delta g^2 - \frac{1}{2h_{\prime}}\,\frac{\partial G}{\partial h_{\prime}}\,\delta g_{\prime}^2. \tag{4}
+            </md>
+        </p>
+        <p>
+            Bildet man die Determinante dieses Ausdrucks zweiten Grades von <m>\delta g</m> und <m>\delta g_{\prime}</m> und substituirt darin die aus Art. <xref ref="ch10-art-6" text="custom">6</xref> <xref ref="ch10-art6-eq-1" text="custom">(1)</xref> sich ergebenden Werthe
+            <md xml:id="ch10-art11-eq-5">
+                <!-- The radical signs have no overline on the page; each covers the product of both factors. -->
+                \begin{aligned} \frac{2h}{q} \amp = b^2 + c^2 - 2a^2 \pm \sqrt{\bigl(4a^2 - (b + c)^2\bigr)\bigl(4a^2 - (b - c)^2\bigr)}\\ \frac{2h_{\prime}}{q_{\prime}} \amp = b^2 + c^2 - 2a^2 \mp \sqrt{\bigl(4a^2 - (b + c)^2\bigr)\bigl(4a^2 - (b - c)^2\bigr)} \end{aligned} \tag{5}
+            </md>
+            und folglich <m>\frac{hh_{\prime}}{qq_{\prime}} = E</m>, so findet sich diese
+            <md>
+                <mrow>= \frac{3(a^2 - b^2)(a^2 - c^2)}{4E(b^2 - c^2)^2}.</mrow>
+            </md>
+            Sie ist also positiv im Falle <xref ref="ch10-art6-eq-I" text="custom">(I)</xref>, wenn <m>E \lt 0</m>, und im Falle <xref ref="ch10-art6-eq-III" text="custom">(III)</xref>, aber negativ im Falle <xref ref="ch10-art6-eq-I" text="custom">(I)</xref>, wenn <!-- As printed: "E = 0"; the argument (the case E = 0 is excluded above, and the remark below speaks of E > 0) seems to require E > 0. -->
+            <m>E = 0</m>, und im Falle <xref ref="ch10-art6-eq-II" text="custom">(II)</xref>. In den beiden ersteren Fällen kann daher der Ausdruck <xref ref="ch10-art11-eq-4" text="custom">(4)</xref> sowohl positive, als negative Werthe annehmen, in den beiden andern aber entweder nur positive, oder nur negative. Er erhält aber für <m>\delta g_{\prime} = -\delta g</m> den Werth
+            <md>
+                <mrow>\delta g^2\left(\frac{1}{(b + c)^2} - \frac{b^2 + c^2 - 2a^2}{2E}\right),</mrow>
+            </md>
+            welcher unter den in diesen Fällen geltenden Voraussetzungen immer negativ ist, wie man leicht sieht, wenn man ihn in die Form setzt
+            <md>
+                <mrow>-\frac{(b^2 + c^2 - 2a^2)(b^2 + 4bc + c^2 + 2a^2) + \bigl(4a^2 - (b + c)^2\bigr)\bigl(4a^2 - (b - c)^2\bigr)}{4(b + c)^2 E}\,\delta g^2</mrow>
+            </md>
+            und bemerkt, dass <m>b^2 + c^2 - 2a^2</m> stets positiv ist, wenn <m>E \gt 0</m><!-- A short faint mark stands below the ">" on the page; read as a speck, not a bar. -->.
+        </p>
+        <p>
+            Wenn eine der beiden Grössen <m>\omega</m> oder <m>\omega_{\prime}</m>, z. B. <m>\omega_{\prime} = 0</m> ist, wird die Bedingungsgleichung zwischen <m>\delta g_{\prime}</m>, <m>\delta h_{\prime}</m>, <m>\delta k_{\prime}</m>
+            <md>
+                <mrow>\delta g_{\prime}^2 + \delta h_{\prime}^2 + \delta k_{\prime}^2 = 0;</mrow>
+            </md>
+            der Ausdruck der Variation von <m>G</m> reducirt sich folglich auf
+            <!-- page 210 (PDF 226) -->
+            <md>
+                <mrow>\delta G = \tfrac{1}{2}\left(\frac{b^2 + c^2}{(b^2 - c^2)^2} - \frac{q}{h}\right)\delta g^2</mrow>
+            </md>
+            und aus <xref ref="ch10-art11-eq-5" text="custom">(5)</xref> erhält man, da <m>\frac{2h_{\prime}}{q_{\prime}} = 0</m>,
+            <md>
+                <mrow>\frac{h}{q} = b^2 + c^2 - 2a^2.</mrow>
+            </md>
+            Durch Einsetzung dieses Werthes ergiebt sich
+            <md>
+                <!-- As printed: the numerator closes with "]" but has no opening bracket. -->
+                <mrow>\delta G = -\frac{(b^2 + c^2)\bigl(4a^2 - (b + c)^2\bigr) + (b - c)^2(b^2 + 4bc + c^2)]}{4(b^2 - c^2)^2(b^2 + c^2 - 2a^2)}\,\delta g^2</mrow>
+            </md>
+            also negativ, da <m>b^2 + c^2 - 2a^2</m> und <m>4a^2 - (b + c)^2</m> in diesem Falle positiv sind.
+        </p>
+        <p>
+            In allen diesen Fällen hat also die Function <m>G</m> keinen Minimumwerth, und wir haben nun nur noch den Fall des Art. <xref ref="ch10-art-7" text="custom">7</xref> zu betrachten, wobei wir den singulären Fall, wo <m>b = a</m> und <m>\tau'^2 \gt \varepsilon\pi\varrho^4 \cdot 8{,}64004\ldots</m>, ganz ausschliessen können. Wenn eine der beiden Grössen <m>\omega^2</m> oder <m>\omega_{\prime}^2</m> Null ist, liefert dieser Fall für jeden gegebenen Werth der andern Grösse nur Einen constanten Bewegungszustand, für welchen <m>\tau^2 = \tau'^2</m>, und die Function <m>G</m> muss dann für diesen ihr Minimum haben. Für je zwei gegebene von Null verschiedene Werthe von <m>\omega^2</m> und <m>\omega_{\prime}^2</m> aber liefert dieser Fall zwei constante Bewegungszustände der flüssigen Masse, die durch Vertauschung von <m>\tau^2</m> und <m>\tau'^2</m> in einander übergehen; denn man kann, um <m>\tau^2</m> und <m>\tau'^2</m> aus <m>\omega^2</m> und <m>\omega_{\prime}^2</m> zu bestimmen,
+            <md>
+                <mrow>\tau = \frac{\omega + \omega_{\prime}}{2}, \quad \tau' = \frac{\omega - \omega_{\prime}}{2}</mrow>
+            </md>
+            setzen und dabei die Zeichen von <m>\omega</m> und <m>\omega_{\prime}</m> beliebig wählen.
+        </p>
+        <p>
+            Man kann aber leicht zeigen, dass in dem einen Falle, wenn <m>\omega</m> und <m>\omega_{\prime}</m> gleiche Zeichen haben und also <m>\tau^2</m> den grösseren Werth hat, kein Minimum von <m>G</m> stattfindet. Die Bedingungen aus den Variationen der Grössen <m>g, h, \ldots, k_{\prime}</m> sind jetzt
+            <md>
+                <mrow>\delta g^2 + \delta h^2 + 2k\,\delta k = 0, \quad \delta g_{\prime}^2 + \delta h_{\prime}^2 + 2k_{\prime}\,\delta k_{\prime} = 0,</mrow>
+            </md>
+            und die Variation von <m>G</m> wird daher
+            <md>
+                <!-- As printed: "1 - \omega/\omega" in the first line of the second brace, where the pattern of the other terms suggests \omega_{\prime}/\omega; no subscript is visible at 600 dpi. -->
+                <mrow>\frac{1}{4}\left\{\begin{aligned} \amp \left(\frac{\delta g + \delta g_{\prime}}{b - c}\right)^2 + \left(\frac{\delta h + \delta h_{\prime}}{c - a}\right)^2 +\\ \amp \left(\frac{\delta g - \delta g_{\prime}}{b + c}\right)^2 + \left(\frac{\delta h - \delta h_{\prime}}{c + a}\right)^2 \end{aligned}\right\} - \frac{1}{4}\left\{\begin{aligned} \amp \left(\frac{1 + \frac{\omega_{\prime}}{\omega}}{(a - b)^2} + \frac{1 - \frac{\omega}{\omega}}{(a + b)^2}\right)(\delta g^2 + \delta h^2) +\\ \amp \left(\frac{1 + \frac{\omega}{\omega_{\prime}}}{(a - b)^2} + \frac{1 - \frac{\omega}{\omega_{\prime}}}{(a + b)^2}\right)(\delta g_{\prime}^2 + \delta h_{\prime}^2) \end{aligned}\right\}.</mrow>
+            </md>
+            Diese aber erhält einen negativen Werth, wenn <m>\omega</m> und <m>\omega_{\prime}</m> gleiche Zeichen haben und <m>\delta h = \delta h_{\prime} = 0</m>, <m>\delta g_{\prime} = -\delta g</m> angenommen wird; denn es ergiebt sich
+            <md>
+                <mrow>\delta G = \left\{\frac{1}{(b + c)^2} - \frac{1}{(b + a)^2} + \left(\frac{1}{(b + a)^2} - \frac{1}{(b - a)^2}\right)\frac{(\omega + \omega_{\prime})^2}{4\omega\omega_{\prime}}\right\}\delta g^2</mrow>
+            </md>
+            <!-- page 211 (PDF 227) -->
+            und hierin ist <m>\frac{1}{(b + a)^2} \lt \frac{1}{(b - a)^2}</m> und auch <m>\frac{1}{(b + c)^2} \lt \frac{1}{(b + a)^2}</m>, da für <m>c \leqq a</m> nach Art. <xref ref="ch10-art-7" text="custom">7</xref> <xref ref="ch10-art7-eq-3" text="custom">(3)</xref> <m>\frac{\tau'^2}{(b + a)^3} \geqq \frac{\tau^2}{(b - a)^3}</m>, folglich <m>\tau'^2 \gt \tau^2</m> ist und also <m>\tau^2</m> nur grösser als <m>\tau'^2</m> sein kann, wenn <m>c \gt a</m>.
+        </p>
+        <p>
+            Die Function hat also auch in diesem Falle kein Minimum und muss folglich in dem allein noch übrig bleibenden Falle ihr Minimum haben.
+        </p>
+        <p>
+            Dieses findet demnach statt für die im Art. <xref ref="ch10-art-7" text="custom">7</xref> betrachtete Bewegung, wenn <m>\tau^2 \leqq \tau'^2</m> (den oben angegebenen singulären Fall ausgenommen); und in diesem Falle würde daher, während in allen andern Fällen die Beständigkeit der Gestalt und des Bewegungszustandes nur labil ist, jede der Dirichlet'schen Voraussetzung genügende unendlich kleine Aenderung in der Gestalt und dem Bewegungszustande der flüssigen Masse nur unendlich kleine Schwankungen zur Folge haben. Hieraus folgt freilich nicht, dass der Zustand der flüssigen Masse in diesem Falle stabil ist. Die Untersuchung, unter welchen Bedingungen dieses stattfindet, würde sich wohl, da sie auf lineare Differentialgleichungen führt, mit bekannten Mitteln ausführen lassen. Wir müssen jedoch auf die Behandlung dieser Frage in dieser Abhandlung verzichten, die nur der weiteren Entwicklung des schönen Gedankens gewidmet ist, mit welchem Dirichlet seine wissenschaftliche Thätigkeit gekrönt hat.
+        </p>
+        <!-- Original: a short rule ends the article. -->
+    </section>
 </chapter>
