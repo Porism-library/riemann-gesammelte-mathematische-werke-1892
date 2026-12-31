@@ -1,0 +1,31 @@
+entry: ch30
+decisions:
+  - pdf_page: 501
+    where: "p. 485, first display after 'durch die Ungleichung' (boundary of the integral A)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: '\sum\limits_{1}^{p}{}^{\iota} a_{\iota,\iota''}\, x_\iota\, x_{\iota''} \lt 1'
+    corrected: '\sum\limits_{1}^{p}{}^{\iota''} a_{\iota,\iota''}\, x_\iota\, x_{\iota''} \lt 1'
+    prints: '$\iota$ as the index of the second sum'
+    means: '$\iota''$'
+    reason: 'The summand $a_{\iota,\iota''} x_\iota x_{\iota''}$ needs a sum over $\iota''$, as in the same form on the preceding page and further down this page.'
+    note: "the 300 dpi zoom shows a plain ι (no prime) on the second Σ; ι′ is otherwise unbound, and p. 484 and the later displays on p. 485 have ι′. The 'as printed' comment is taken out."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 501
+    where: "p. 485, second display after 'zweiten Grades' (the quadratic form)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: '\sum\limits_{1}^{p}{}^{\iota} a_{\iota,\iota''}\, x_\iota\, x_{\iota''}</mrow>'
+    corrected: '\sum\limits_{1}^{p}{}^{\iota''} a_{\iota,\iota''}\, x_\iota\, x_{\iota''}</mrow>'
+    prints: '$\iota$ as the index of the second sum'
+    means: '$\iota''$'
+    reason: 'The summand $a_{\iota,\iota''} x_\iota x_{\iota''}$ needs a sum over $\iota''$, as in the same form on the preceding page and further down this page.'
+    note: "same slip as correction 1; the zoom shows ι without prime. The printed string carries the closing </mrow> only because the formula alone also stands, as a prefix, in the display of correction 1. The 'as printed' comment is taken out."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+summary: "The single finding is right about the original: p. 485 prints ι instead of ι′ under the second sum in two displays. The transcription was faithful; both places are now marked as slips of the original (CORRECTED 1 and 2) for correction. Nothing else needed changing."
