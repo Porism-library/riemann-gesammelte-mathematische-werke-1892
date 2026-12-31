@@ -2,7 +2,389 @@
 <!-- Original: XX. Neue Theorie des Rückstandes in electrischen Bindungsapparaten -->
 <chapter xml:id="ch20" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Neue Theorie des Rückstandes in electrischen Bindungsapparaten</title>
-    <p>
-        Not yet transcribed (printed pages 367-378).
-    </p>
+    <!-- page 367 (PDF 383) -->
+    <!-- No byline: Riemann's posthumous paper; the survey lists no authors. -->
+    <!-- No display of this entry carries a printed number. -->
+
+    <!-- Original: 1. Vorbemerkung. -->
+    <section xml:id="ch20-art-1">
+        <title>Vorbemerkung</title>
+        <p>
+            Herrn Professor Kohlrausch<!-- Original: footnote *) on the chapter title, moved to the first words, since a title holds no footnote --><fn xml:id="ch20-fn-title">Die hier mitgetheilte Abhandlung stammt aus dem Jahre 1854; ihre Veröffentlichung unterblieb wahrscheinlich, weil der Verfasser nicht gern auf eine ihm angerathene Abänderung derselben eingehen wollte.</fn> ist es gelungen, die Bildung des Rückstandes in electrischen Bindungsapparaten scharfen Messungen zu unterwerfen und darauf eine den Beobachtungen genügende Theorie dieser Erscheinung zu gründen, welche in <pubtitle>Poggendorff's Annalen</pubtitle><!-- Original: footnote **) --><fn xml:id="ch20-fn-pogg">Bd. 91. pag. 56.</fn> veröffentlicht worden ist. Die Genauigkeit dieser Messungen reizte mich, ein aus andern Gründen wahrscheinliches Gesetz für die Bewegungen der Electricität an denselben zu prüfen; in der Form, welche ihm für diesen Zweck gegeben wurde, ist es auf die Bewegungen der Electricität in allen ponderabeln Körpern anwendbar, jedoch nur unter der Voraussetzung, dass die in Betracht kommenden ponderabeln Körper gegen einander ruhen und keine merklichen thermischen und magnetischen (oder voltainductorischen) Wirkungen und Einflüsse stattfinden. Behufs unbeschränkter Anwendbarkeit bedarf es noch einer Umarbeit und Ergänzung, mit welcher ich mich an einem andern Orte beschäftigen werde.
+        </p>
+        <p>
+            Im folgenden Aufsatze, welcher einem Schreiben an Herrn Professor Kohlrausch entnommen ist, ist diese neue Theorie des electrischen Rückstandes indess nicht selbstständig, sondern im Anschlusse an seine Theorie entwickelt worden; ich war bestrebt, jene Theorie, nicht geradeswegs die Erscheinungen auf sie zurückzuführen. Ich habe daher die von Herrn Professor Kohlrausch in seiner Abhandlung gebrauchten
+            <!-- page 368 (PDF 384) -->
+            Begriffe: electrisches Moment der isolirenden Wand, Spannung, Gesammtladung, disponible Ladung, Rückstand, überall durch die hier zu Grunde gelegten Begriffe ausgedrückt und auch sonst in mancher Hinsicht die dortige Betrachtungsweise berücksichtigt.
+        </p>
+    </section>
+
+    <!-- Original: 2. Das der Rechnung zu Grunde gelegte Gesetz. -->
+    <section xml:id="ch20-art-2">
+        <title>Das der Rechnung zu Grunde gelegte Gesetz</title>
+        <p>
+            Es bezeichne <m>t</m> die Zeit, <m>x</m>, <m>y</m>, <m>z</m> rechtwinklige Coordinaten, <m>\varrho</m> die Dichtigkeit der Spannungselectricität zur Zeit <m>t</m> im Punkte <m>(x, y, z)</m>, <m>u</m> den <m>4\pi</m>ten Theil des (Gauss'schen) Potentials aller wirkenden electrischen Massen im Punkte <m>(x, y, z)</m> zur Zeit <m>t</m>, also die Grösse
+            <md>
+                <mrow>\frac{1}{4\pi}\int\frac{\varrho'\,dx'\,dy'\,dz'}{\sqrt{(x-x')^2+(y-y')^2+(z-z')^2}},</mrow>
+            </md>
+            wenn <m>\varrho'\,dx'\,dy'\,dz'</m> die Spannungselectricität des Elements <m>dx'\,dy'\,dz'</m> zur Zeit <m>t</m> bedeutet. Man hat dann<fn xml:id="ch20-corrected-1">The original prints <m>dz^2</m> in the third denominator, an apparent misprint for <m>\partial z^2</m>. The other two terms of the equation have <m>\partial</m>, as does the same equation where it recurs in articles 2 and 3.</fn>
+            <md>
+                <mrow>\frac{\partial^2 u}{\partial x^2}+\frac{\partial^2 u}{\partial y^2}+\frac{\partial^2 u}{\partial z^2} = -\varrho.</mrow>
+            </md>
+        </p>
+        <p>
+            Die hier anzuwendenden Gesetze für die Bewegungen der Electricität im Innern eines homogenen ponderabeln Körpers unter den erwähnten Umständen sind nun folgende:
+        </p>
+        <p>
+            I. Die electromotorische Kraft im Punkte <m>(x, y, z)</m> zur Zeit <m>t</m> setzt sich zusammen aus zwei Bestandtheilen, aus einem dem Coulomb'schen Gesetz gemässen, dessen Componenten proportional
+            <md>
+                <mrow>-\frac{\partial u}{\partial x},\ -\frac{\partial u}{\partial y},\ -\frac{\partial u}{\partial z}</mrow>
+            </md>
+            sind, und einem andern, dessen Componenten proportional sind
+            <md>
+                <mrow>-\frac{\partial\varrho}{\partial x},\ -\frac{\partial\varrho}{\partial y},\ -\frac{\partial\varrho}{\partial z},</mrow>
+            </md>
+            so dass ihre Componenten gleichgesetzt werden können
+            <md>
+                <mrow>-\frac{\partial u}{\partial x}-\beta\beta\frac{\partial\varrho}{\partial x},\ -\frac{\partial u}{\partial y}-\beta\beta\frac{\partial\varrho}{\partial y},\ -\frac{\partial u}{\partial z}-\beta\beta\frac{\partial\varrho}{\partial z},</mrow>
+            </md>
+            wo <m>\beta\beta</m> nur von der Natur des ponderabeln Körpers abhängt.
+        </p>
+        <p>
+            II. Die Stromintensität ist der electromotorischen Kraft proportional, also
+            <md>
+                <mrow>-\frac{\partial u}{\partial x}-\beta\beta\frac{\partial\varrho}{\partial x} = \alpha\xi,\ -\frac{\partial u}{\partial y}-\beta\beta\frac{\partial\varrho}{\partial y} = \alpha\eta,\ -\frac{\partial u}{\partial z}-\beta\beta\frac{\partial\varrho}{\partial z} = \alpha\zeta,</mrow>
+            </md>
+            wenn <m>\alpha</m> eine von der Natur des ponderabeln Körpers abhängige Constante und <m>\xi</m>, <m>\eta</m>, <m>\zeta</m> die Componenten der Stromintensität sind.
+        </p>
+        <!-- page 369 (PDF 385) -->
+        <p>
+            Mit Zuziehung der phoronomischen Gleichung
+            <md>
+                <mrow>\frac{\partial\varrho}{\partial t}+\frac{\partial\xi}{\partial x}+\frac{\partial\eta}{\partial y}+\frac{\partial\zeta}{\partial z} = 0</mrow>
+            </md>
+            erhält man daher für <m>u</m> die Gleichungen
+            <md>
+                <mrow>\frac{\partial^2 u}{\partial x^2}+\frac{\partial^2 u}{\partial y^2}+\frac{\partial^2 u}{\partial z^2} = -\varrho</mrow>
+            </md>
+            <!-- The page shows a faint speck low after ϱ, well apart from it; read as no punctuation, since "und" follows. -->
+            und
+            <md>
+                <mrow>\alpha\frac{\partial\varrho}{\partial t}+\varrho-\beta\beta\left(\frac{\partial^2\varrho}{\partial x^2}+\frac{\partial^2\varrho}{\partial y^2}+\frac{\partial^2\varrho}{\partial z^2}\right) = 0</mrow>
+            </md>
+            <!-- Original: the footnote mark *) stands at the end of the display above, after "= 0"; PreTeXt allows no footnote inside a display, so the note hangs on the first word after it. -->
+            oder<fn xml:id="ch20-fn-gleichgewicht">Hiernach sind die Gleichungen für das Gleichgewicht (in einem electrisirten isolirten Leiter) <m>\displaystyle -\frac{\partial u}{\partial x}-\beta\beta\frac{\partial\varrho}{\partial x} = 0,\ -\frac{\partial u}{\partial y}-\beta\beta\frac{\partial\varrho}{\partial y} = 0,\ -\frac{\partial u}{\partial z}-\beta\beta\frac{\partial\varrho}{\partial z} = 0,</m> oder <m>\displaystyle u-\beta\beta\left(\frac{\partial^2 u}{\partial x^2}+\frac{\partial^2 u}{\partial y^2}+\frac{\partial^2 u}{\partial z^2}\right) = \text{const.},</m> für die Stromausgleichung oder das bewegliche Gleichgewicht im Schliessungsbogen constanter Ketten <m>\displaystyle \frac{\partial\varrho}{\partial t} = 0</m> oder <m>\displaystyle \varrho-\beta\beta\left(\frac{\partial^2\varrho}{\partial x^2}+\frac{\partial^2\varrho}{\partial y^2}+\frac{\partial^2\varrho}{\partial z^2}\right) = 0.</m><!-- The page sets each of these four formulas as a centred display inside the footnote; PreTeXt allows no display in a footnote, so each is an inline formula in display style. --> Wenn die Länge <m>\beta</m> gegen die Dimensionen des Körpers sehr klein ist, so nimmt <m>u - \text{const.}</m> im ersteren Falle, und <m>\varrho</m> im zweiten von der Oberfläche ab sehr schnell ab und ist im Innern allenthalben sehr klein, und zwar ändern sich die Grössen mit dem Abstande <m>p</m> von der Oberfläche, so lange deren Krümmungshalbmesser gegen <m>\beta</m> sehr gross bleibt, nahe wie <m>e^{-\frac{p}{\beta}}</m>. Dieser Fall wird bei den metallischen Leitern angenommen werden müssen.</fn>, wenn man die Länge <m>\beta</m> und die Zeit <m>\alpha</m> zur Einheit nimmt,
+            <md>
+                <mrow>\frac{\partial\varrho}{\partial t}+\varrho-\left(\frac{\partial^2\varrho}{\partial x^2}+\frac{\partial^2\varrho}{\partial y^2}+\frac{\partial^2\varrho}{\partial z^2}\right) = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Dies giebt für <m>u</m> eine partielle Differentialgleichung, welche in Bezug auf <m>t</m> vom ersten, in Bezug auf die Raumcoordinaten vom vierten Grade ist, und um von einem bestimmten Zeitpunkte an <m>u</m> allenthalben im Innern des ponderabeln Körpers zu bestimmen, werden ausser dieser Gleichung noch eine Bedingung in jedem Punkte desselben für die Anfangszeit und für die Folge in jedem Oberflächenpunkte zwei Bedingungen erforderlich sein.
+        </p>
+    </section>
+
+    <!-- page 370 (PDF 386) -->
+    <!-- Original: 3. Plausible Auffassung dieses Gesetzes. The whole article is set in small type (the editors' footnote at its end says that Riemann struck it out in the manuscript). -->
+    <section xml:id="ch20-art-3">
+        <title>Plausible Auffassung dieses Gesetzes</title>
+        <p>
+            Das Bewegungsgesetz der Electricität ist unter voriger Nummer durch Begriffe, welche jetzt in der Lehre von der Electricität gebräuchlich sind, ausgedrückt worden. Diese Auffassung desselben ist jedoch einer Umarbeitung fähig, durch welche, wie es scheint, ein etwas treueres und vollständigeres Bild des wirklichen Zusammenhangs gewonnen wird.
+        </p>
+        <p>
+            Statt eine Ursache anzunehmen, welche im Punkte <m>(x, y, z)</m> die positive Electricität in den Richtungen der drei Axen mit den Kräften
+            <md>
+                <mrow>-\beta\beta\frac{\partial\varrho}{\partial x},\ -\beta\beta\frac{\partial\varrho}{\partial y},\ -\beta\beta\frac{\partial\varrho}{\partial z}</mrow>
+            </md>
+            und die negative mit den entgegengesetzten treibt, kann man auch eine Ursache annehmen, welche im Punkte <m>(x, y, z)</m> die positive Electricität mit der Intensität <m>\beta\beta\varrho</m> zu vermindern und die negative zu vermehren strebt, und diese Ursache kann man in einem Widerstreben des Ponderabile gegen das Enthalten von Spannungselectricität oder den electrischen Zustand suchen.
+        </p>
+        <p>
+            Ebenso kann man auch die electromotorische Kraft, deren Componenten
+            <md>
+                <mrow>-\frac{\partial u}{\partial x},\ -\frac{\partial u}{\partial y},\ -\frac{\partial u}{\partial z}</mrow>
+            </md>
+            sind, durch eine Ursache von der Intensität <m>u</m> im Punkte <m>(x, y, z)</m> ersetzen, welche die Dichtigkeit der Electricität gleichen Zeichens zu vermindern und die der entgegengesetzten zu vermehren strebt.
+        </p>
+        <p>
+            Es ist aber dann, um der Grösse <m>\varrho</m> eine reelle Bedeutung zu geben, nicht nöthig zweierlei Electricitäten anzunehmen und <m>\varrho\,dx\,dy\,dz</m> als den Ueberschuss der positiven Electricität des Elements <m>dx\,dy\,dz</m> über die negative zu betrachten, sondern man kann im Wesentlichen zu der Franklin'schen Auffassung der electrischen Erscheinungen zurückkehren, am einfachsten wohl durch folgende Annahme:
+        </p>
+        <p>
+            Das Ponderabile, welches Sitz der Electricität ist, erfüllt den Raum stetig<!-- Original: footnote *) --><fn xml:id="ch20-fn-ponderabile">Auf einem andern Blatt findet sich hierzu folgende Bemerkung: Insofern dies Ponderabile (Kupfer, Glas) als Sitz der Electricität betrachtet und ihm eine bestimmte electrische Capacität und ein bestimmter Leitungswiderstand beigelegt wird, muss als von ihm eingenommener Raum der ganze Raum, in welchem sich die specifische Eigenthümlichkeit desselben geltend macht, nicht etwa der Ort von Kupfer- oder Glasmoleculen angesehen werden.</fn> und mit gleichmässiger electrischer Capacität, welche seinem Leitungswiderstande umgekehrt proportional ist, und von welcher die Dichtigkeit der wirklich in ihm enthaltenen Electricität immer nur um einen unmerklich kleinen Bruchtheil abweicht. Bei überschüssiger oder fehlender Electricität (positiver oder negativer Spannungselectricität) geräth das Ponderabile in einen positiv oder negativ electrischen Zustand, vermöge dessen es die Dichtigkeit der in ihm enthaltenen Electricität zu vermindern oder zu vermehren strebt und zwar mit einem Drucke, welcher gleich ist der Dichtigkeit seiner Spannungselectricität, <m>\varrho</m>, multiplicirt in einen von der Natur des Ponderabile abhängigen Factor (seine <term>antelectrische Kraft</term>). Ihrerseits geräth bei auftretender Spannungselectricität
+            <!-- page 371 (PDF 387) -->
+            die Electricität in einen Zustand, <term>Spannung</term>, vermöge dessen sie ihre Dichtigkeit zu vermindern (oder bei negativer Spannung zu vermehren) strebt und dessen Grösse <m>u</m> in jedem Augenblicke abhängt von sämmtlichen Massen Spannungselectricität nach der Formel
+            <md>
+                <mrow>u = \frac{1}{4\pi}\int\frac{\varrho'\,dx'\,dy'\,dz'}{\sqrt{(x-x')^2+(y-y')^2+(z-z')^2}}</mrow>
+            </md>
+            oder auch vermittelst des Gesetzes
+            <md>
+                <mrow>\frac{\partial^2 u}{\partial x^2}+\frac{\partial^2 u}{\partial y^2}+\frac{\partial^2 u}{\partial z^2} = -\varrho</mrow>
+            </md>
+            und der Bedingung, dass <m>u</m> in unendlicher Entfernung von Spannungselectricität unendlich klein bleibt. Die Electricität bewegt sich gegen die ponderabeln Körper mit einer Geschwindigkeit, welche in jedem Augenblicke der aus diesen Ursachen hervorgehenden electromotorischen Kraft gleich ist.
+        </p>
+        <p>
+            Uebrigens müssen diese Bewegungsgesetze der Electricität, wenn deren Verhältniss zu Wärme und Magnetismus in Rechnung gezogen werden soll, vorbemerktermassen selbst noch abgeändert und umgeformt werden, und dann wird eine veränderte Auffassung dieser Erscheinungen nöthig.<!-- Original: footnote *) --><fn xml:id="ch20-fn-durchgestrichen">Dieser ganze Artikel ist im Manuscript durchgestrichen, wahrscheinlich nur aus dem Grunde, weil der Verfasser durch die Eigenthümlichkeit der hier vorgetragenen Auffassung, welche auf das Innigste mit seinen naturphilosophischen Principien zusammenhängt, bei den Physikern damals Anstoss zu erregen befürchtete.</fn>
+        </p>
+    </section>
+
+    <!-- Original: 4. Behandlung des Problems der Rückstandsbildung. Ausdruck der zu bestimmenden Grössen durch das Potential. -->
+    <section xml:id="ch20-art-4">
+        <title>Behandlung des Problems der Rückstandsbildung. Ausdruck der zu bestimmenden Grössen durch das Potential</title>
+        <p>
+            Indem ich mich nun zur Untersuchung der Rückstandsbildung wende, beschäftige ich mich zunächst damit, die zu bestimmenden Grössen durch das Potential, oder vielmehr, was die Rechnung vereinfacht, durch die ihm proportionale Function <m>u</m> auszudrücken. Zu grösserer Bequemlichkeit für die an abstracte Grössenbetrachtung minder gewöhnten Physiker habe ich das Potential als das Maass einer Ursache, <term>Spannung</term>, betrachtet, welche die Dichtigkeit der Electricität im Punkte <m>(x, y, z)</m> zu vermindern strebt, und diese im Punkte <m>(x, y, z) = u</m>, also die Componenten der durch sie bewirkten electromotorischen Kraft
+            <md>
+                <mrow>= -\frac{\partial u}{\partial x},\ -\frac{\partial u}{\partial y},\ -\frac{\partial u}{\partial z}</mrow>
+            </md>
+            gesetzt. Man muss dann als Spannungseinheit die im Innern einer Kugel vom Radius 1 durch auf der Oberfläche vertheilte Electricität von der Dichtigkeit 1 entstehende Spannung annehmen oder als Einheit der electromotorischen Kräfte die von der Masse <m>4\pi</m> in der
+            <!-- page 372 (PDF 388) -->
+            Entfernungseinheit erzeugte. Zur Vereinfachung der Rechnung ist ferner als Zeiteinheit <m>\alpha</m>, als Längeneinheit <m>\beta</m> eingeführt worden; macht man die Einheit der electromotorischen Kräfte auf die hier angenommene Weise von der electrischen Masseneinheit abhängig, so sind <m>\alpha</m> und <m>\beta\beta</m> die Maasse für den Leitungswiderstand <m>\left(= \dfrac{\text{electromotorische Kraft}}{\text{Stromintensität}}\right)</m> und die antelectrische Kraft <m>\left(= \dfrac{\text{Druck des Ponderabile}}{\text{Dichtigkeit der Spannungselectricität}}\right)</m> des ponderabeln Sitzes.
+            <!-- The two fractions in words are set inside the text lines, not as displays. -->
+        </p>
+        <p>
+            Zur Discussion der vorliegenden Beobachtungen genügt die Lösung der Aufgabe: die Aenderungen der Spannungselectricität im Innern einer überall gleich dicken homogenen Wand zu bestimmen, wenn die Oberflächen mit vollkommenen Leitern belegt sind, gleiche Mengen entgegengesetzter Electricität empfangen und keine electromotorische Kraft besitzen (keine Contactwirkung in ihnen stattfindet), und ihre Dimensionen gegen die Dicke der Wand als unendlich gross betrachtet werden dürfen (d. h. der Einfluss des Randes und der Krümmung vernachlässigt werden darf).
+        </p>
+        <p>
+            Legt man den Anfangspunkt der Coordinaten in die Mitte der Wand, die <m>x</m>-Axe auf ihre Oberflächen senkrecht und bezeichnet ihre halbe Dicke durch <m>a</m>, so wird der Ausdruck für die Wand <m>a > x > -a</m>, <m>u</m> eine blosse Function von <m>x</m> und<!-- A speck stands between "eine" and "blosse"; not a character. -->
+            <md>
+                <mrow>\varrho = -\frac{\partial^2 u}{\partial x^2},</mrow>
+            </md>
+            folglich
+            <md>
+                <mrow>\int_{x'}^{x''}\varrho\,\partial x = \left(\frac{\partial u}{\partial x}\right)_{x'}-\left(\frac{\partial u}{\partial x}\right)_{x''}.</mrow>
+            </md>
+            <!-- The integral is written with ∂x, as printed, here and on PDF 389. -->
+            Die zwischen zwei Werthen von <m>x</m> über der Flächeneinheit enthaltene Electricitätsmenge ist also, geometrisch ausgedrückt, gleich der Differenz zwischen den Tangenten der Neigungen der <term>Spannungscurve</term>, d. h. der Curve, deren Ordinate für die Abscisse <m>x</m> gleich <m>u</m> ist; diese Curve ist gerade, wo keine Spannungselectricität vorhanden ist, nach oben (oder für Orte mit grösseren Ordinaten) convex, wo positive, nach unten, wo negative stetig vertheilt ist, und gebrochen für einen Werth von <m>x</m>, bei welchem eine endliche Menge angehäuft ist.
+        </p>
+        <p>
+            Die durch eine Ladung erzeugte oder durch eine Entladung vernichtete Spannung wird daher stets dargestellt durch eine Curve von der Form <m>A</m>, d. h. ist sie in den Belegungen <m>u_a</m>, <m>u_{-a}</m> und folglich in der Mitte
+            <md>
+                <mrow>\frac{u_a+u_{-a}}{2} = u_0,</mrow>
+            </md>
+            <!-- page 373 (PDF 389) -->
+            so ist sie im Innern
+            <md>
+                <mrow>= u_0+\frac{x}{a}(u_a-u_0).</mrow>
+            </md>
+            <!-- The first u_0 is broken on the page (it looks like a v_0 with only a thin right stroke); read u_0, the value in the middle defined just above. -->
+            Durch das Eindringen der Electricität ins Innere erhält die Spannungscurve die Form <m>B</m>. Für die Flächeneinheit ist die Gesammtmenge der geschiedenen Electricitäten gleich der Tangente ihrer Neigung in der Mitte
+            <md>
+                <mrow>\left(\frac{\partial u}{\partial x}\right)_0,</mrow>
+            </md>
+            das electrische Moment
+            <md>
+                <mrow>\int_{-a}^{+a}\varrho x\,\partial x = u_a-u_{-a}-a\left(\left(\frac{\partial u}{\partial x}\right)_a+\left(\frac{\partial u}{\partial x}\right)_{-a}\right) = u_a-u_{-a},</mrow>
+            </md>
+            also gleich der Spannungsdifferenz der Oberflächen.
+        </p>
+        <p>
+            Durch eine Entladung wird die Spannung in den Belegungen aufgehoben. Die vernichtete Spannung ist daher in den Belegungen <m>= u_a</m>, <m>u_{-a}</m><fn xml:id="ch20-corrected-2">The original prints <m>u_{-\alpha}</m>, an apparent misprint for <m>u_{-a}</m>. The two coatings are the surfaces <m>x = \pm a</m>, whose tensions article 4 writes with the subscripts <m>a</m> and <m>-a</m>; <m>\alpha</m> is the unit of time.</fn>, im Innern
+            <md>
+                <mrow>= u_0+\frac{x}{a}(u_a-u_0),</mrow>
+            </md>
+            die disponible Ladung für die Flächeneinheit
+            <md>
+                <mrow>= \frac{1}{a}(u_a-u_0),</mrow>
+            </md>
+            die bleibende Spannung im Innern
+            <md>
+                <mrow>= u-u_0-\frac{x}{a}(u_a-u_0),</mrow>
+            </md>
+            <!-- Both u_0 here are broken on the page (the first looks like a v_0); read u_0, as in the displays around it. -->
+            und für die Flächeneinheit der verborgene Rückstand
+            <md>
+                <mrow>= \left(\frac{\partial u}{\partial x}\right)_0-\frac{1}{a}(u_a-u_0),</mrow>
+            </md>
+            die der Oberfläche <m>(x = a)</m> durch die Entladung mitgetheilte Electricitätsmenge
+            <md>
+                <mrow>= -\frac{1}{a}(u_a-u_0).</mrow>
+            </md>
+        </p>
+        <!-- Original: the four curves A, B, C, D side by side, with the key below them; no figure number. -->
+        <figure xml:id="ch20-figure-1">
+            <!-- Original: the key is set as four lines under the figure; in lines 2) and 3) a ditto mark („, standing for "Spannungscurve") is kept as printed. -->
+            <caption>1) Spannungscurve der Gesammtladung, 2) „ der disponiblen Ladung, 3) „ des Rückstandes. Gesammtladung: <m>= ac</m>, disponible Ladung: <m>ab</m>, Rückstand: <m>= bc</m>.</caption>
+            <image source="ch20-figure-1" width="80%">
+                <description>
+                    <p>Four panels side by side, labelled <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m>. Each shows a vertical strip between two pairs of vertical lines: the thick outer lines and thin inner lines mark the two coated surfaces of the wall. In <m>A</m> a straight line rises from a short horizontal stub low at the left surface to a short stub high at the right surface. In <m>B</m> a smooth S-shaped curve rises from a level at the left to a higher level at the right. In <m>C</m> three curves cross at the centre of the wall: a dashed straight line, a thick S-shaped curve marked 1 and a thin curve marked 2; a dotted horizontal line through the centre meets the right surface at <m>a</m>, the thin and thick curves end at <m>b</m> on the right surface, and the dashed line reaches <m>c</m> above it. In <m>D</m> a wavy curve marked 3 dips below and rises above a dotted horizontal line through the middle.</p>
+                </description>
+            </image>
+        </figure>
+    </section>
+
+    <!-- page 374 (PDF 390) -->
+    <!-- Original: 5. Lösung der Aufgabe im einfachsten Falle, wo kein Ab- und Zufluss durch die Oberflächen stattfindet. -->
+    <section xml:id="ch20-art-5">
+        <title>Lösung der Aufgabe im einfachsten Falle, wo kein Ab- und Zufluss durch die Oberflächen stattfindet</title>
+        <p>
+            Nach dieser Uebersicht und geometrischen Darstellung der gesuchten Grössen gehe ich zu ihrer Bestimmung durch Rechnung nach dem angegebenen Gesetze über. Ich behandle zunächst den Fall, wo anfangs im Innern keine freie Electricität vorhanden ist, und den Oberflächen auf der Flächeneinheit die Masseneinheit mitgetheilt wird, später aber kein Ab- und Zufluss durch die Oberflächen stattfindet.
+        </p>
+        <p>
+            Die Bedingungen zur Bestimmung von <m>u</m> sind:
+            <md>
+                <mrow>\text{für } t > 0,\ a > x > -a \amp \qquad \frac{\partial^2 u}{\partial x^2} = -\varrho,\ \frac{\partial\varrho}{\partial t}+\varrho-\frac{\partial^2\varrho}{\partial x^2} = 0</mrow>
+                <mrow>t = 0,\ a > x > -a \amp \qquad \frac{\partial u}{\partial x} = 1</mrow>
+                <mrow>t > 0,\ x = \pm a \amp \qquad \frac{\partial u}{\partial x} = 0,\ \frac{\partial u}{\partial x}+\frac{\partial\varrho}{\partial x} = 0,</mrow>
+            </md>
+            welche letzteren ausdrücken, dass in den Oberflächen sowohl die Electricitätsmengen, als der Durchfluss, und folglich die electromotorische Kraft <m>= 0</m> sein soll.
+        </p>
+        <p>
+            Diesen Bedingungen genügen zwei Ausdrücke, der eine für kleine, der andere für grosse Werthe von <m>t</m> brauchbar.
+        </p>
+        <p>
+            Setzt man zur Abkürzung
+            <md>
+                <mrow>\int_\lambda^\infty e^{-\lambda\lambda}\,d\lambda = \varphi(\lambda)</mrow>
+            </md>
+            und
+            <md>
+                <mrow>\int_\lambda^\infty\varphi(\lambda)\,d\lambda = \tfrac{1}{2}e^{-\lambda\lambda}-\lambda\varphi(\lambda) = \psi(\lambda),</mrow>
+            </md>
+            so genügt <em>erstens</em>
+            <md>
+                <mrow>u-u_0 = e^{-t}\left[x+\frac{4\sqrt{t}}{\sqrt{\pi}}\sum_{1,\infty}^{n}(-1)^n\left(\psi\left(\frac{a(2n-1)-x}{2\sqrt{t}}\right)-\psi\left(\frac{a(2n-1)+x}{2\sqrt{t}}\right)\right)\right],</mrow>
+            </md>
+            <!-- The page shows a raised speck after the closing bracket, before the comma; not read as a character. -->
+            <em>zweitens</em>
+            <md>
+                <mrow>u-u_0 = e^{-t}\sum\frac{(-1)^{n-1}\,2a}{\pi\pi(n-\frac{1}{2})^2}\,e^{-(n-\frac{1}{2})^2\frac{\pi\pi}{aa}t}\sin(n-\tfrac{1}{2})\frac{x\pi}{a}.</mrow>
+            </md>
+        </p>
+        <p>
+            Die hieraus sich ergebenden Bestimmungen sind:
+        </p>
+        <p>
+            für die Vertheilung der Electricität<!-- Original: footnote *) --><fn xml:id="ch20-fn-jacobi">Vergl. Jacobi. <pubtitle>Fundamenta nova theoriae functionum ellipticarum</pubtitle>. §§. 61, 63.</fn>
+            <!-- page 375 (PDF 391) -->
+            <md>
+                <mrow>\varrho = -\frac{\partial^2 u}{\partial x^2} = \frac{e^{-t}}{\sqrt{\pi t}}\sum(-1)^{n-1}\left(e^{-\frac{(a(2n-1)-x)^2}{4t}}-e^{-\frac{(a(2n-1)+x)^2}{4t}}\right)</mrow>
+                <mrow>= \frac{2e^{-t}}{a}\sum(-1)^{n-1}e^{-(n-\frac{1}{2})^2\frac{\pi\pi}{aa}t}\sin(n-\tfrac{1}{2})\frac{x\pi}{a},</mrow>
+            </md>
+            <!-- The ∂ of ∂^2 u in the first fraction is broken on the page (it looks like a dotted c). -->
+            für die Gesammtladung
+            <md>
+                <mrow>Q_t^* = \left(\frac{\partial u}{\partial x}\right)_0 = e^{-t}\left(1+\frac{4}{\sqrt{\pi}}\sum(-1)^n\varphi\left(\frac{(n-\frac{1}{2})a}{\sqrt{t}}\right)\right)</mrow>
+                <mrow>= e^{-t}\sum\frac{(-1)^{n-1}\,2}{(n-\frac{1}{2})\pi}\,e^{-(n-\frac{1}{2})^2\frac{\pi\pi}{aa}t},</mrow>
+            </md>
+            für die disponible Ladung
+            <md>
+                <mrow>L_t^* = \frac{u_a-u_{-a}}{2a} = e^{-t}\left\{1-\frac{2\sqrt{t}}{a\sqrt{\pi}}\left(1+4\sum(-1)^n\psi\left(\frac{an}{\sqrt{t}}\right)\right)\right\}</mrow>
+                <mrow>= e^{-t}\sum\frac{2}{\pi\pi(n-\frac{1}{2})^2}\,e^{-(n-\frac{1}{2})^2\frac{\pi\pi}{aa}t},</mrow>
+            </md>
+            für den Rückstand
+            <md>
+                <mrow>r_t^* = \left(\frac{\partial u}{\partial x}\right)_0-\frac{u_a-u_{-a}}{2a}</mrow>
+                <mrow>= \frac{2\sqrt{t}\,e^{-t}}{a\sqrt{\pi}}\left\{1+4\sum(-1)^n\left(\psi\left(\frac{an}{\sqrt{t}}\right)+\frac{a}{2\sqrt{t}}\varphi\left(\frac{(n-\frac{1}{2})a}{\sqrt{t}}\right)\right)\right\}</mrow>
+                <mrow>= e^{-t}\sum\frac{2}{\pi(n-\frac{1}{2})}\left((-1)^{n-1}-\frac{1}{\pi(n-\frac{1}{2})}\right)e^{-(n-\frac{1}{2})^2\frac{\pi\pi}{aa}t}.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: 6. Zurückführung der allgemeinen Aufgabe auf diesen einfachsten Fall. -->
+    <section xml:id="ch20-art-6">
+        <title>Zurückführung der allgemeinen Aufgabe auf diesen einfachsten Fall</title>
+        <p>
+            Um auf diesen einfachsten Fall den Fall zurückzuführen, wo Ab- und Zufluss durch die Oberflächen stattfindet, bezeichne <m>\chi(t)</m> den Ausdruck für die Spannungsdifferenz <m>u - u_0</m> zur Zeit <m>t</m> in diesem einfachsten Falle; für negative Werthe von <m>t</m> sei <m>\chi(t) = 0</m>.
+        </p>
+        <p>
+            Soll nun die Spannung bestimmt werden, welche entsteht, wenn den Oberflächen <m>(x = \pm a)</m> zur Zeit 0 die Mengen <m>\pm\mu</m>, darauf zur Zeit <m>t'</m> die Mengen <m>\pm\mu'</m>, zur Zeit <m>t''</m> die Mengen <m>\pm\mu''</m>, <ellipsis/> mitgetheilt werden, so hat man
+            <md>
+                <mrow>u-u_0 = \mu\chi(t)+\mu'\chi(t-t')+\mu''\chi(t-t'')+\cdots;</mrow>
+            </md>
+            denn dieser Werth genügt sämmtlichen zu seiner Bestimmung gegebenen Bedingungen.
+        </p>
+        <p>
+            Findet ein stetiger Ab- und Zufluss von Electricität statt, so wird
+            <md>
+                <mrow>u-u_0 = \int_0^t\chi(t-\tau)\,\frac{d\mu}{d\tau}\,d\tau,</mrow>
+            </md>
+            <!-- page 376 (PDF 392) -->
+            wenn <m>\pm\dfrac{d\mu}{d\tau}</m> die im Zeitelement <m>d\tau</m> durch die Oberfläche <m>(x = \pm a)</m> nach Innen strömende Electricitätsmenge bezeichnet.
+        </p>
+        <p>
+            Beide Ausdrücke kann man zusammenfassen in dem Ausdruck
+            <md>
+                <mrow>u-u_0 = \int_0^t\chi(t-\tau)\,d\mu,</mrow>
+            </md>
+            wenn man durch <m>\pm d\mu</m> die im Zeitelement <m>d\tau</m> auf der Oberfläche <m>(x = \pm a)</m> hinzukommende Electricitätsmenge bezeichnet, wo diese dann einen endlichen Werth hat oder <m>d\tau</m> proportional ist, je nachdem eine plötzliche Ladung oder Entladung, oder ein stetiger Ab- oder Zufluss stattfindet.
+        </p>
+        <p>
+            Aus diesem Ausdrucke für die Spannung folgt
+            <md>
+                <mrow>Q_t = \int_0^t Q_{t-\tau}^*\,d\mu,\quad L_t = \int_0^t L_{t-\tau}^*\,d\mu,\quad r_t = \int_0^t r_{t-\tau}^*\,d\mu.</mrow>
+            </md>
+        </p>
+        <p>
+            In diesen Formeln sind die Zeiten in Theilen von <m>\alpha</m>, die Längen in Theilen von <m>\beta</m> ausgedrückt; um bekannte Maasse einzuführen, hat man nur <m>a</m> und <m>x</m> durch <m>\dfrac{a}{\beta}</m>, <m>\dfrac{x}{\beta}</m>; <m>t</m> und <m>\tau</m> durch <m>\dfrac{t}{\alpha}</m>, <m>\dfrac{\tau}{\alpha}</m> zu ersetzen.
+        </p>
+    </section>
+
+    <!-- Original: 7. Vergleichung der Rechnung mit den Beobachtungen. -->
+    <section xml:id="ch20-art-7">
+        <title>Vergleichung der Rechnung mit den Beobachtungen</title>
+        <p>
+            Um nun die erhaltenen Formeln mit dem wirklichen Verlaufe der Rückstandsbildung zu vergleichen, wie er durch die in <pubtitle>Poggendorff's Annalen</pubtitle> veröffentlichten Messungen des Herrn Professor Kohlrausch mit so grosser Genauigkeit festgestellt worden ist, geht man wohl am zweckmässigsten von der Thatsache aus, dass die Ladungscurve einer Parabel nahe kommt mit allmählich abnehmendem Parameter, d. h. dass die Grösse <m>\dfrac{L_0-L_t}{\sqrt{t}}</m> langsam abnimmt.
+        </p>
+        <p>
+            Zufolge der für <m>L_t</m> abgeleiteten Formel ist <m>L_0 - L_t</m> für sehr kleine Werthe von <m>t</m> proportional <m>\sqrt{t}</m> und zwar
+            <md>
+                <mrow>\frac{L_0-L_t}{\sqrt{t}} = L_0\frac{2}{\sqrt{\pi}}\sqrt{\frac{\beta\beta}{aa\alpha}}.</mrow>
+            </md>
+            Zufolge der Messungen muss man annehmen, dass diese Proportionalität näherungsweise noch während der Beobachtungen stattfindet.
+        </p>
+        <p>
+            Man wird daher die Zeit <m>\dfrac{aa}{\beta\beta}\alpha</m> in roher Annäherung aus den Beobachtungen bestimmen können, und dann ist in der That
+            <md>
+                <mrow>\frac{L_0^*-e^{\frac{t}{\alpha}}L_t^*}{\sqrt{t}} =</mrow>
+                <mrow>L_0^*\frac{2}{\sqrt{\pi}}\sqrt{\frac{\beta\beta}{aa\alpha}}\left(1-4\psi\left(\sqrt{\frac{aa\alpha}{\beta\beta t}}\right)+4\psi\left(2\sqrt{\frac{aa\alpha}{\beta\beta t}}\right)-4\psi\left(3\sqrt{\frac{aa\alpha}{\beta\beta t}}\right)+\cdots\right)</mrow>
+            </md>
+            <!-- page 377 (PDF 393) -->
+            eine Function, welche mit wachsendem <m>t</m> langsam abnimmt. Nichtsdestoweniger würde <m>\dfrac{L_0-L_t}{\sqrt{t}}</m> mit wachsendem <m>t</m> zunehmen, wenn man <m>\dfrac{1}{\alpha}</m> einen merklichen Werth beilegte. Dasselbe scheint sich auch zu ergeben, wenn man einen beträchtlichen Verlust durch die Luft annimmt, wenigstens wenn man dafür das Coulomb'sche Gesetz zu Grunde legt.<!-- A raised speck after "Gesetz" is not a character. -->
+        </p>
+        <p>
+            Man wird daher für die erste Bearbeitung der Beobachtungen die Zeit <m>\alpha</m> (d. h. den Leitungswiderstand des Glases für die dem Coulomb'schen Gesetz gemässen electromotorischen Kräfte) unendlich gross annehmen, den Verlust durch die Luft vernachlässigen und sich zunächst darauf beschränken müssen, zu untersuchen, in wie weit sich durch gehörige Bestimmung von <m>\dfrac{aa}{\beta\beta}\alpha</m> den Beobachtungen genügen lässt.
+        </p>
+        <p>
+            Sobald man sich überzeugt hat, dass die Voraussetzungen der Rechnung näherungsweise richtig sind, ist eine schärfere Vergleichung der Rechnung mit den Beobachtungen verlorene Arbeit, wenn man nicht die Gelegenheit hat, die Quellen der Differenzen zwischen Rechnung und Beobachtung an der Hand der Erfahrung aufzusuchen, um die wegen der Abweichungen von den Voraussetzungen der Rechnung nöthigen Correctionen anzubringen. Da mir nun zu einem experimentellen Studium des Gegenstandes die Mittel fehlen, so musste ich von einer weiteren Verfolgung desselben vorläufig abstehen.
+        </p>
+    </section>
+
+    <!-- Original: 8. Verhältniss dieses Problems zur Electrometrie und zur Theorie verwandter Erscheinungen. -->
+    <section xml:id="ch20-art-8">
+        <title>Verhältniss dieses Problems zur Electrometrie und zur Theorie verwandter Erscheinungen</title>
+        <p>
+            Die Grösse <m>\dfrac{\beta\beta}{aa\alpha}</m>, bei der Flasche <m>b</m> etwa <m>\dfrac{1}{2000}</m>, giebt den Quotienten <m>\dfrac{\text{antelectrische Kraft}}{\text{Leitungswiderstand}}</m> des Glases der Flasche in <em>absolutem</em> Maass, wenn als Längeneinheit die Flaschendicke, als Zeiteinheit die Secunde angenommen wird. Für diese Bestimmung ist es gleichgültig, wie man die Einheit der electromotorischen Kräfte von der Einheit der electrischen Massen abhängig macht; die Constanten <m>\alpha</m> und <m>\beta\beta</m> würden aber den Leitungswiderstand und die antelectrische Kraft in einem andern Maasse als dem Weber'schen geben, wo die Einheit der electromotorischen Kräfte durch die dem Ampère'schen Gesetz gemässen Wirkungen der Masseneinheit festgesetzt wird.
+        </p>
+        <p>
+            Zur Vergleichung des hier untersuchten Falles mit den Erscheinungen an guten Leitern kann die Betrachtung des Beharrungszustandes
+            <!-- page 378 (PDF 394) -->
+            bei constant erhaltener Spannungsdifferenz der Oberflächen (oder constantem Zufluss) dienen. Für diesen ist
+        </p>
+        <!-- Original: the results are set as indented lines, each a label in words followed on the same line by its formula; two formulas stand centred on lines of their own (displays). -->
+        <p>
+            die Dichtigkeit im Innern: <m>\varrho = -\dfrac{\partial^2 u}{\partial x^2} = e^x - e^{-x}</m>,
+        </p>
+        <p>
+            die Spannung: <m>u = u_0 - e^x + e^{-x} + x(e^a + e^{-a})</m>,
+        </p>
+        <p>
+            die Spannungsdifferenz der Oberflächen:
+            <md>
+                <mrow>u_a-u_{-a} = 2\big(a(e^a+e^{-a})-(e^a-e^{-a})\big),</mrow>
+            </md>
+        </p>
+        <p>
+            die Gesammtladung: <m>\left(\dfrac{\partial u}{\partial x}\right)_0 = e^a + e^{-a} - 2</m>,
+        </p>
+        <p>
+            der Rückstand: <m>\left(\dfrac{\partial u}{\partial x}\right)_0 - \dfrac{u_a - u_{-a}}{2a} = \dfrac{e^a - e^{-a}}{a} - 2</m>,
+        </p>
+        <p>
+            die in der Zeiteinheit durchfliessende Menge<fn xml:id="ch20-reading-1">As printed, the bracket <m>\frac{\partial u}{\partial x}+\frac{\partial\varrho}{\partial x}</m> equals <m>e^a+e^{-a}</m> by the expressions for <m>u</m> and <m>\varrho</m> just above, not <m>-(e^a+e^{-a})</m>. Probably a minus sign before the bracket has been lost (by article 2 the current equals the electromotive force <m>-\frac{\partial u}{\partial x}-\beta\beta\frac{\partial\varrho}{\partial x}</m>, with <m>\beta\beta = 1</m> here); the text is left as printed. <url href="https://github.com/Porism-library/riemann-gesammelte-mathematische-werke-1892/issues/27" visual="the question on GitHub">See the question on GitHub</url></fn>:
+            <md>
+                <mrow>= \left(\frac{\partial u}{\partial x}+\frac{\partial\varrho}{\partial x}\right) = -(e^a+e^{-a}),</mrow>
+            </md>
+            oder gleich proportionalen Grössen, wobei zur Vereinfachung, wie oben, als Zeiteinheit <m>\alpha</m>, als Längeneinheit <m>\beta</m>, als Spannungseinheit die Spannung im Innern einer Kugel vom Radius 1 bei auf der Oberfläche vertheilter Electricität von der Dichtigkeit 1 angenommen ist.
+        </p>
+        <p>
+            Besonders wichtig scheint mir die Prüfung des vermutheten Gesetzes und eventualiter die Bestimmung der Constanten <m>\alpha</m> und <m>\beta</m> bei den Gasen zu sein. Die Beobachtungen von Riess<!-- Original: footnote *) --><fn xml:id="ch20-fn-riess"><pubtitle>Pogg. Ann.</pubtitle> Bd. 71. pag. 359.</fn> und Kohlrausch<!-- Original: footnote **) --><fn xml:id="ch20-fn-kohlrausch"><pubtitle>Pogg. Ann.</pubtitle> Bd. 72. pag. 374.</fn>, nach welchen für den Electricitätsverlust an die Luft in einem geschlossenen Raume das Gesetz Coulomb's nicht gilt, können vielleicht als Ausgangspunkt für diese Untersuchung dienen und es wäre für dieselben wohl zunächst ein System von Messungen über den Electricitätsverlust im Innern eines einigermassen regelmässigen geschlossenen Raumes zu wünschen.
+        </p>
+    </section>
 </chapter>

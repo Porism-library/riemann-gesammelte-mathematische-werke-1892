@@ -1,0 +1,62 @@
+entry: ch20
+decisions:
+  - pdf_page: 384
+    where: "art. 2, Laplace equation after 'Man hat dann'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: '\frac{\partial^2 u}{dz^2}'
+    corrected: '\frac{\partial^2 u}{\partial z^2}'
+    prints: '$dz^2$ in the third denominator'
+    means: '$\partial z^2$'
+    reason: 'The other two terms of the equation have $\partial$, as does the same equation where it recurs in articles 2 and 3.'
+    note: "the 300 dpi zoom shows an upright d in the third denominator; the same Laplace equation on PDF 385 and 387 prints ∂z². The 'As printed' comment is replaced by CORRECTED 1."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 389
+    where: "art. 4, 'Die vernichtete Spannung ist daher in den Belegungen = u_a, u_{-α}, im Innern'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: 'u_{-\alpha}'
+    corrected: 'u_{-a}'
+    prints: '$u_{-\alpha}$'
+    means: '$u_{-a}$'
+    reason: 'The two coatings are the surfaces $x = \pm a$, whose tensions article 4 writes with the subscripts $a$ and $-a$; $\alpha$ is the unit of time.'
+    note: "the zoom shows a Greek α in the subscript, clearly unlike the italic a of u_a beside it; u_{-a} is the tension at x = -a, as on PDF 388 and in the electric-moment display above. The 'As printed' comment is replaced by CORRECTED 2."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 389
+    where: "art. 4, displays '= u_0 + x/a (u_a - u_0).' and '= u - u_0 - x/a (u_a - u_0),'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "at 300 dpi the first u_0 of each display (and the last of the second) is a broken u that looks like a v_0 with only a thin right stroke; u_0 is certainly meant (defined just above), so the reading stays and comments now record the damaged glyphs."
+  - pdf_page: 394
+    where: "art. 8, results list, 'die in der Zeiteinheit durchfliessende Menge' display"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    about: reading
+    note: "the full-size zoom shows clearly '= (∂u/∂x + ∂ϱ/∂x) = − (e^a + e^{-a})', as transcribed: nothing stands between the first = and the bracket, and the minus before the last bracket is sure. From u and ϱ two lines above, ∂u/∂x + ∂ϱ/∂x = e^a + e^{-a}, so the equation contradicts itself. Either a minus before the first bracket dropped out (by art. 2 the current is −∂u/∂x − ββ∂ϱ/∂x, ββ = 1 here; and since (∂u/∂x)_0 > 0 the flow runs towards negative x, so the printed negative value fits), or the last member should be +(e^a+e^{-a}) (the amount taken as a magnitude). Two corrections work, so the text stays as printed; a person decides whether to correct, and which way."
+    card:
+      ask: "This line, the current through the wall, is false as printed: the bracket equals $e^a+e^{-a}$, not $-(e^a+e^{-a})$. Should it be corrected, and how?"
+      place: "art. 8, the last line of the list of results"
+      after: "die in der Zeiteinheit durchfliessende Menge:"
+      box: [250, 428, 320, 48]
+      marks: [[262, 440, 48, 40], [430, 446, 26, 22]]
+      ours: "$= \\left(\\frac{\\partial u}{\\partial x}+\\frac{\\partial\\varrho}{\\partial x}\\right) = -(e^a+e^{-a})$, with $u = u_0 - e^x + e^{-x} + x(e^a+e^{-a})$ and $\\varrho = e^x - e^{-x}$ given just above"
+      choices:
+        - "Keep it as printed, with a note to the reader."
+        - "A minus before the first bracket was lost. The text changes to $= -\\left(\\frac{\\partial u}{\\partial x}+\\frac{\\partial\\varrho}{\\partial x}\\right) = -(e^a+e^{-a})$."
+        - "The last member has the wrong sign. The text changes to $= \\left(\\frac{\\partial u}{\\partial x}+\\frac{\\partial\\varrho}{\\partial x}\\right) = e^a+e^{-a}$."
+      suggest: B
+      why: "Article 2 gives the current as $-\\frac{\\partial u}{\\partial x}-\\beta\\beta\\frac{\\partial\\varrho}{\\partial x}$ (here $\\beta\\beta = 1$), and the printed negative value fits, because $u$ increases with $x$, so the current flows towards negative $x$."
+    reading: 1
+    reader_note: 'As printed, the bracket $\frac{\partial u}{\partial x}+\frac{\partial\varrho}{\partial x}$ equals $e^a+e^{-a}$ by the expressions for $u$ and $\varrho$ just above, not $-(e^a+e^{-a})$. Probably a minus sign before the bracket has been lost (by article 2 the current equals the electromotive force $-\frac{\partial u}{\partial x}-\beta\beta\frac{\partial\varrho}{\partial x}$, with $\beta\beta = 1$ here); the text is left as printed.'
+    number: 1
+    printed_page: '378'
+    asked: https://github.com/Porism-library/riemann-gesammelte-mathematische-werke-1892/issues/27
+summary: "All four findings confirmed on the scan: two clear slips of the original (dz² for ∂z² on PDF 384, u_{-α} for u_{-a} on PDF 389) are passed on for correction, the broken u_0 glyphs on PDF 389 now have comments, and the self-contradictory sign in the flow display on PDF 394 is left as printed as a question with a reader note."
