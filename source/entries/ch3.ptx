@@ -168,21 +168,19 @@
             <md>
                 <mrow>u = \sum_{-\infty,\,\infty}(-1)^m\left(\frac{1}{\sqrt{rr + (z + 2m\beta - \alpha)^2}} - \frac{1}{\sqrt{rr + (z + 2m\beta + \alpha)^2}}\right)</mrow>
             </md>
-            auf
+            auf<fn xml:id="ch3-corrected-1">The original prints <m>(z - \alpha)^3</m>, an apparent misprint for <m>(z - \alpha)^2</m>. The expression is the <m>m = 0</m> term of the series for <m>u</m> just above, whose terms all have a squared distance under the root.</fn>
             <md>
-                <!-- As printed: the exponent of (z - alpha) looks like a 3 (zoomed, PDF 77); 2 is meant, as in the line above. -->
-                <mrow>\frac{1}{\sqrt{rr + (z - \alpha)^3}} - \frac{1}{\sqrt{rr + (z + \alpha)^2}}</mrow>
+                <mrow>\frac{1}{\sqrt{rr + (z - \alpha)^2}} - \frac{1}{\sqrt{rr + (z + \alpha)^2}}</mrow>
             </md>
             und folglich
             <md>
                 <mrow>\left(\frac{\partial u}{\partial z}\right)_0 \text{ auf } \frac{2\alpha}{\sqrt{rr + \alpha\alpha}^{\,3}}</mrow>
             </md>
-            reducirt. Die Vermuthung aber, aus welcher derselbe dieses Resultat abgeleitet hat, dass nämlich die Strömungslinien als gerade betrachtet werden dürften, bestätigt sich keineswegs. Die Gleichung der Strömungslinien ist
+            reducirt. Die Vermuthung aber, aus welcher derselbe dieses Resultat abgeleitet hat, dass nämlich die Strömungslinien als gerade betrachtet werden dürften, bestätigt sich keineswegs. Die Gleichung der Strömungslinien ist<fn xml:id="ch3-corrected-2">The original prints <m>\frac{\partial u}{\partial z}</m> in the second term, an apparent misprint for <m>\frac{\partial u}{\partial r}</m>. For the axially symmetric flow the stream function satisfies <m>dv = r\frac{\partial u}{\partial z}dr - r\frac{\partial u}{\partial r}dz</m>; this is what gives the stated <m>v</m> for <m>u = 1/\sqrt{rr + (z - \alpha)^2}</m>.</fn>
             <md>
-                <!-- As printed: both terms have du/dz; the second is presumably du/dr. -->
-                <mrow>\int\left(r\frac{\partial u}{\partial z}\,dr - r\frac{\partial u}{\partial z}\,dz\right) = v = \text{const.},</mrow>
+                <mrow>\int\left(r\frac{\partial u}{\partial z}\,dr - r\frac{\partial u}{\partial r}\,dz\right) = v = \text{const.},</mrow>
             </md>
-            und zwar ist die Constante, multiplicirt mit <m>\frac{2\pi}{w}</m>, wenn man das Integral so nimmt, dass es für <m>r = 0</m> verschwindet, gleich dem innerhalb der Umdrehungsfläche (<m>v = \text{const.}</m>) fliessenden Theile des Stromes. In unserem Falle also sind die Strömungslinien die in der Gleichung
+            und zwar ist die Constante, multiplicirt mit <m>\frac{2\pi}{w}</m>, wenn man das Integral so nimmt, dass es für <m>r = 0</m> verschwindet, gleich dem innerhalb der Umdrehungsfläche (<m>v = \text{const.}</m>) fliessenden Theile des Stromes. In unserem Falle also sind die Strömungslinien die in der Gleichung<fn xml:id="ch3-reading-1">The original prints <m>\pm</m> between the two fractions. Integrating the streamline equation above for <m>u = 1/\sqrt{rr + (z - \alpha)^2} - 1/\sqrt{rr + (z + \alpha)^2}</m>, so that <m>v</m> vanishes on the axis <m>r = 0</m>, gives only the sign <m>+</m>. It is unclear whether <m>\pm</m> is a misprint for <m>+</m>. <url href="https://github.com/Porism-library/riemann-gesammelte-mathematische-werke-1892/issues/42" visual="the question on GitHub">See the question on GitHub</url></fn>
             <md>
                 <!-- The sign between the two fractions is printed as a plus-minus sign (zoomed, PDF 77). -->
                 <mrow>v = 2 - \frac{z + \alpha}{\sqrt{rr + (z + \alpha)^2}} \pm \frac{z - \alpha}{\sqrt{rr + (z - \alpha)^2}} = \text{const.}</mrow>
@@ -306,11 +304,11 @@
                 durch Entwicklung von <m>\left(\frac{t}{2q} + 2\right)^{-\frac{1}{2}}</m> nach steigenden Potenzen von <m>t</m> nach dem Taylor'schen Lehrsatz mit Rücksicht auf das Restglied. Die zweite dieser Formeln aber bot Schwierigkeiten, die bereits H. Hankel in einer Arbeit über die Cylinderfunctionen (Bd. I der <pubtitle>Mathem. Annalen</pubtitle>) hervorhob. Zur Aufklärung sollen mit Bezugnahme auf eine Abhandlung des Herausgebers (Zur Theorie der Bessel'schen Functionen, <pubtitle>Mathem. Annalen</pubtitle> Bd. XXXVII, S. 404) die folgenden Bemerkungen hier Platz finden.
             </p>
             <p>
-                Definirt man mit Benutzung einer jetzt üblichen Bezeichnung zwei Functionen des complexen Argumentes <m>x</m>
+                Definirt man mit Benutzung einer jetzt üblichen Bezeichnung zwei Functionen des complexen Argumentes <m>x</m><fn xml:id="ch3-corrected-3">The original prints <m>\left(\frac{x}{2}\right)^{-2m}</m>, an apparent misprint for <m>\left(\frac{x}{2}\right)^{2m}</m>. Only with the positive exponent does <m>f(q) = -\frac{1}{2}Y(2iq) + \frac{\pi i}{2}J(2iq)</m>, stated just below, reproduce the series <m>F(q)</m> of note (3).</fn>
                 <md>
                     <mrow>J(x) = \sum_{0,\,\infty}^{m}\frac{(-1)^m\left(\frac{x}{2}\right)^{2m}}{\Pi(m)\,\Pi(m)},</mrow>
-                    <!-- As printed: the exponent of x/2 is -2m (zoomed, PDF 81); 2m is presumably meant, as in J(x). Specks above (-1)^m are blemishes. -->
-                    <mrow>Y(x) = 2\sum_{0,\,\infty}^{m}\frac{(-1)^m\left(\frac{x}{2}\right)^{-2m}\left(\log\frac{x}{2} - \Psi(m)\right)}{\Pi(m)\,\Pi(m)},</mrow>
+                    <!-- Specks above (-1)^m in Y(x) (PDF 81) are blemishes. -->
+                    <mrow>Y(x) = 2\sum_{0,\,\infty}^{m}\frac{(-1)^m\left(\frac{x}{2}\right)^{2m}\left(\log\frac{x}{2} - \Psi(m)\right)}{\Pi(m)\,\Pi(m)},</mrow>
                 </md>
                 wobei, um <m>Y(x)</m> eindeutig zu bestimmen, <m>\log\frac{x}{2}</m> für reelle positive Werthe von <m>x</m> reell und die <m>x</m>-Ebene durch einen längs des negativen Theils der reellen Axe verlaufenden Schnitt begrenzt angenommen sei, so wird, indem wir <m>q</m> als reell und positiv voraussetzen,
                 <md>
@@ -326,8 +324,7 @@
                 </md>
                 definirt, durch die sich <m>J(x)</m>, <m>Y(x)</m> und folglich auch <m>\varphi(q)</m>, <m>f(q)</m> ausdrücken lassen:
                 <md>
-                    <!-- As printed: the base of the power in the first line is a c (no cross-stroke, zoomed, PDF 81); e is meant, as in the second line and on PDF 82. -->
-                    <mrow>\sqrt{\frac{4q}{\pi}}\,c^{2q}f(q) = S_1(2iq),</mrow>
+                    <mrow>\sqrt{\frac{4q}{\pi}}\,e^{2q}f(q) = S_1(2iq),</mrow>
                     <mrow>\sqrt{\frac{4q}{\pi}}\,e^{-2q}\varphi(q) = S_2(2iq) - ie^{-4q}S_1(2iq).</mrow>
                 </md>
             </p>
@@ -350,7 +347,7 @@
                 <md>
                     <mrow>\sqrt{\frac{4q}{\pi}}\,e^{2q}f(q), \qquad \sqrt{\frac{4q}{\pi}}\,e^{-2q}\varphi(q)</mrow>
                 </md>
-                durch dieselben Ausdrücke darstellen, in Uebereinstimmuug<!-- As printed: "Uebereinstimmuug" (a turned n, zoomed, PDF 82); should be "Uebereinstimmung". --> mit den Formeln des Textes.
+                durch dieselben Ausdrücke darstellen, in Uebereinstimmung<fn xml:id="ch3-corrected-4">The original prints <q>Uebereinstimmuug</q>, an apparent typo for <q>Uebereinstimmung</q>.</fn> mit den Formeln des Textes.
             </p>
             <p>
                 Es darf hier natürlich<!-- A speck over the h of "natürlich" (PDF 82), taken as a blemish. --> der Begriff der halbconvergenten Reihe nicht in dem beschränkten Sinne gebraucht werden, wonach die Summe der <m>n</m> ersten Glieder einem bestimmten Werthe so sich nähert, dass der Unterschied immer kleiner ist als das zuletzt hinzugefügte Glied. Eine divergente Reihe mit nur positiven Gliedern kann selbstverständlich jeden beliebigen positiven Werth in dem Sinne genähert darstellen, dass der Werth der Summe den darzustellenden Werth durch Hinzufügung <em>eines</em> weiteren Gliedes überschreitet, und dass also, wenn man unmittelbar vor oder nach diesem Gliede abbricht, der Fehler kleiner ist als dies Glied, und dann wieder fortwährend wächst. Es kommt also nur darauf an, die am zweckmässigsten anzuwendende Gliederzahl und die ungefähre Grösse des letzten dieser Glieder zu ermitteln. In dem vorliegenden Fall ist dieser Zweck erreicht, wenn man die Gliederzahl <m>n</m> möglichst nahe an <m>4q</m> heranrückt.
