@@ -1,0 +1,26 @@
+entry: anhang-2
+decisions:
+  - pdf_page: 540
+    where: "Causalität, thesis III: 'andere Betrebungen widerstreiten'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'Betrebungen'
+    corrected: 'Bestrebungen'
+    prints: '"Betrebungen"'
+    means: '"Bestrebungen"'
+    note: "the page image clearly prints 'Betrebungen', which is not a German word; 'dieser Bestrebung' just before it shows that 'Bestrebungen' is meant. I took out the 'As printed' comment and put CORRECTED 1 after the word."
+  - pdf_page: 541
+    where: "Arago quotation: 'dans la region des conjectures'"
+    reviewers: [claude]
+    severity: minor
+    verdict: as-printed
+    source: page
+    printed: 'region'
+    corrected: 'région'
+    prints: '"region"'
+    means: '"région"'
+    note: "the page prints 'region' with no accent, while 's'élança' in the same line has its accents; the French word is 'région'. I took out the 'As printed' comment and put CORRECTED 2 after the word. I could only check this on the 150 dpi page image, because running ./scan zoom was not permitted in this session; the reviewer says a zoom also shows no accent. Left as printed: PreTeXt allows no note there."
+summary: "The one reviewer reported two misspellings in the original, 'Betrebungen' (PDF 540) and French 'region' (PDF 541). Both are confirmed on the page and passed on as misprint corrections 1 and 2. I compared all five page images with the transcription and found nothing else to fix."
