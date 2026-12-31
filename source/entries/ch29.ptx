@@ -2,7 +2,177 @@
 <!-- Original: XXIX. Fragment aus der Analysis Situs -->
 <chapter xml:id="ch29" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Fragment aus der Analysis Situs</title>
-    <p>
-        Not yet transcribed (printed pages 479-482).
-    </p>
+
+    <introduction>
+        <!-- page 479 (PDF 495) -->
+        <p>
+            Zwei Einstrecke werden derselben oder verschiedenen Gruppen zugerechnet, je nachdem das eine stetig in das andere übergehen kann oder nicht.
+        </p>
+
+        <p>
+            Je zwei Einstrecke, welche durch dasselbe Punktepaar begrenzt werden, bilden zusammen ein zusammenhängendes unbegrenztes Einstreck und zwar kann dies die ganze Begrenzung eines Zweistrecks bilden oder nicht, je nachdem<!-- The page shows a small hyphen-like mark between "je" and "nachdem" (PDF 495); read as a printing speck, since the first paragraph prints "je nachdem". --> sie derselben oder verschiedenen Gruppen angehören.
+        </p>
+
+        <p>
+            Ein inneres, zusammenhängendes, unbegrenztes Einstreck kann, einmal genommen, entweder zur ganzen Begrenzung eines innern Zweistrecks ausreichen oder nicht.
+        </p>
+
+        <!-- Original: a short centred horizontal rule separates this from what follows. -->
+
+        <p>
+            Es seien <m>a_1, a_2, \ldots, a_m</m> <m>m</m> innere zusammenhängende unbegrenzte <m>n</m>-Strecke, welche, einmal genommen, weder einzeln noch in Verbindung ein inneres <m>(n + 1)</m>-Streck vollständig begrenzen können, und <m>b_1, b_2, \ldots, b_m</m> <m>m</m> ebenso beschaffene <m>n</m>-Strecke, deren jedes mit einem oder einigen der <m>a</m> zusammengenommen ein inneres <m>(n + 1)</m>-Streck vollständig begrenzen kann, so kann jedes innere zusammenhängende <m>n</m>-Streck, welches mit den <m>a</m> die ganze Begrenzung eines inneren <m>(n + 1)</m>-Strecks bilden kann, dies auch mit den <m>b</m> und umgekehrt.
+        </p>
+
+        <p>
+            Bildet irgend ein unbegrenztes inneres <m>n</m>-Streck mit den <m>a</m> zusammengenommen die ganze Begrenzung eines inneren <m>(n + 1)</m>-Strecks, so können in Folge der Voraussetzungen die <m>a</m> nach und nach eliminirt und durch die <m>b</m> ersetzt werden.
+        </p>
+
+        <p>
+            Ein <m>n</m>-Streck <m>A</m> heisst in ein anderes <m>B</m> <term>veränderlich</term>, wenn durch <m>A</m> und durch Stücke von <m>B</m> ein inneres <m>(n + 1)</m>-Streck vollständig begrenzt werden kann.
+        </p>
+
+        <p>
+            Wenn im Innern einer stetig ausgedehnten Mannigfaltigkeit mit Hülfe von <m>m</m> festen, für sich nicht begrenzenden, <m>n</m>-Strecksstücken jedes unbegrenzte <m>n</m>-Streck begrenzend ist, so hat diese Mannigfaltigkeit einen <term><m>(m + 1)</m>-fachen Zusammenhang <m>n</m>ter Dimension</term>.
+        </p>
+
+        <!-- page 480 (PDF 496) -->
+        <p>
+            Eine stetig ausgedehnte zusammenhängende Mannigfaltigkeit heisst <term>einfach zusammenhängend</term>, wenn der Zusammenhang jeder Dimension einfach ist.
+        </p>
+
+        <p>
+            Ein <term>Querschnitt</term> einer begrenzten stetig ausgedehnten Mannigfaltigkeit <m>A</m> heisst jede im Innern derselben verlaufende zusammenhängende Mannigfaltigkeit <m>B</m> von weniger Dimensionen, deren Begrenzung ganz in die Begrenzung von <m>A</m> fällt.
+        </p>
+
+        <p>
+            Der Zusammenhang eines <m>n</m>-Strecks wird durch jeden einfach zusammenhängenden <m>(n - m)</m>-streckigen Querschnitt entweder in der <m>m</m>ten Dimension um 1 erniedrigt oder in der <m>(m - 1)</m>ten Dimension um 1 erhöht.
+        </p>
+
+        <p>
+            Der Zusammenhang <m>\mu</m>ter Dimension kann nur geändert werden, indem entweder unbegrenzte nicht begrenzende <m>\mu</m>-Strecke in begrenzte oder begrenzende in nicht begrenzende verwandelt werden, ersteres in sofern zur Begrenzung eines <m>\mu</m>-Strecks, letzteres in sofern zur Begrenzung eines <m>(\mu + 1)</m>-Strecks neue Theile hinzukommen.
+        </p>
+    </introduction>
+
+    <section xml:id="ch29-sec-abhaengigkeit">
+        <title>Abhängigkeit des Zusammenhangs der Begrenzung <m>B</m> einer stetig ausgedehnten Mannigfaltigkeit <m>A</m> von dem Zusammenhang derselben</title>
+
+        <p>
+            Die unbegrenzten innerhalb <m>B</m> nicht begrenzenden Vielstrecke zerfallen in solche, welche innerhalb <m>A</m> nicht begrenzen, und solche, welche innerhalb <m>A</m> begrenzen. Untersuchen wir zunächst, wie der Zusammenhang von <m>B</m> durch einen einfach zusammenhängenden Querschnitt von <m>A</m> geändert wird.
+        </p>
+
+        <p>
+            <m>A</m> sei von der <m>n</m>ten, der Querschnitt <m>q</m> von der <m>m</m>ten Dimension, <m>a</m> eine Hülle eines Punktes von <m>q</m> von der <m>(n - 1 - m)</m>ten Dimension, welche <m>q</m> nicht schneidet, <m>p</m> die Begrenzung von <m>q</m>.
+        </p>
+
+        <p>
+            Der Zusammenhang von <m>A</m> wird in der <m>(n - 1 - m)</m>ten Dimension um 1 vermehrt, wenn <m>a</m> innerhalb <m>A'</m> nicht begrenzt, in der <m>(n - m)</m>ten Dimension um 1 vermindert, wenn <m>a</m> innerhalb <m>A'</m> begrenzt,
+            <!-- The labels (α) and (β) are printed right after the words of each line, not at the margin; kept there as text. -->
+            <md>
+                <mrow>A' - A \amp = \begin{pmatrix} m + 1 \\ + 1 \end{pmatrix} \text{ wenn } a \text{ innerhalb } A' \text{ nicht begrenzt } (\alpha)</mrow>
+                <mrow>\amp = \begin{pmatrix} m \\ - 1 \end{pmatrix} \text{ wenn } a \text{ innerhalb } A' \text{ begrenzt } (\beta)</mrow>
+            </md>
+        </p>
+
+        <!-- Original: a centred row of dots stands for signs in the manuscript that the editor could not read (his footnote). -->
+        <p>
+            . . . . . . . . . . . . . . . . . .<fn xml:id="ch29-fn-1">Es finden sich im Manuscript hier noch einige Zeichen, deren Bedeutung und Zusammenhang ich nicht entziffern konnte.</fn>
+        </p>
+
+        <!-- page 481 (PDF 497) -->
+        <!-- Original: a table without rules: on the left the three cases I., II., III., each of three lines;
+             on the right, under the common head "Aenderung", the columns "von A" and "von B", each entry a
+             bracketed two-row array set beside the case's lines. -->
+        <tabular>
+            <row>
+                <cell/>
+                <cell colspan="2" halign="center">Aenderung</cell>
+            </row>
+            <row>
+                <cell/>
+                <cell halign="center">von <m>A</m></cell>
+                <cell halign="center">von <m>B</m></cell>
+            </row>
+            <row>
+                <cell>
+                    <line>I. <m>a</m> innerhalb <m>A'</m> nicht begrenzend</line>
+                    <line><m>a</m> innerhalb <m>B'</m> nicht begrenzend</line>
+                    <line>folglich <m>p</m> innerhalb <m>B</m> begrenzend.</line>
+                </cell>
+                <cell halign="center"><m>\begin{pmatrix} m + 1 \\ + 1 \end{pmatrix}</m></cell>
+                <cell halign="center"><m>\begin{pmatrix} n - m - 1 \amp m \\ + 1 \amp + 1 \end{pmatrix}</m></cell>
+            </row>
+            <row>
+                <cell>
+                    <line>II. <m>a</m> innerhalb <m>A'</m> begrenzend</line>
+                    <line><m>a</m> innerhalb <m>B'</m> nicht begrenzend</line>
+                    <line>folglich <m>p</m> innerhalb <m>B</m> begrenzend.</line>
+                </cell>
+                <cell halign="center"><m>\begin{pmatrix} m \\ - 1 \end{pmatrix}</m></cell>
+                <cell halign="center"><m>\begin{pmatrix} n - m - 1 \amp m \\ + 1 \amp + 1 \end{pmatrix}</m></cell>
+            </row>
+            <row>
+                <cell>
+                    <line>III. <m>a</m> innerhalb <m>A'</m> begrenzend</line>
+                    <line><m>a</m> innerhalb <m>B'</m> begrenzend</line>
+                    <line>folglich <m>p</m> innerhalb <m>B</m> nicht begrenzend.</line>
+                </cell>
+                <cell halign="center"><m>\begin{pmatrix} m \\ - 1 \end{pmatrix}</m></cell>
+                <cell halign="center"><m>\begin{pmatrix} n - m \amp m - 1 \\ - 1 \amp - 1 \end{pmatrix}</m></cell>
+            </row>
+        </tabular>
+
+        <!-- Original: a short centred horizontal rule separates this from what follows. -->
+
+        <p>
+            Zwei Vielstreckstheile (Raumtheile) heissen <term>zusammenhängend</term> oder <term>einem Stück gehörig</term>, wenn sich von einem inneren Punkt des einen durch das Innere des Vielstrecks (Raumes) eine Linie nach einem inneren Punkt des andern ziehen lässt.
+        </p>
+    </section>
+
+    <section xml:id="ch29-sec-lehrsaetze">
+        <title>Lehrsätze aus der Theoria Situs</title>
+
+        <!-- Original: (1.) -->
+        <theorem xml:id="ch29-thm-1">
+            <statement>
+                <p>
+                    Ein Vielstreck von weniger als <m>n - 1</m> Dimensionen kann nicht Theile eines <m>n</m>-Strecks von einander scheiden. Ein zusammenhängendes <m>n</m>-Streck hat entweder die Eigenschaft, durch jeden <m>(n - 1)</m>-streckigen Querschnitt in Stücke zu zerfallen oder nicht. Den Inbegriff der ersteren bezeichnen wir durch <m>a</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Wird ein unter <m>a</m> gehöriges <m>n</m>-Streck durch einen <m>(n - 2)</m>-streckigen Querschnitt in ein anderes verwandelt, so ist dies zusammenhängend und gehört entweder zu <m>a</m> oder nicht.
+        </p>
+
+        <p>
+            Diejenigen <m>n</m>-Strecke <m>a</m>, welche durch jeden <m>(n - 2)</m>-streckigen Querschnitt unter die Nicht-<m>a</m> versetzt werden, bezeichnen wir durch <m>a_1</m>.
+        </p>
+
+        <!-- Original: (2.) -->
+        <theorem xml:id="ch29-thm-2">
+            <statement>
+                <p>
+                    Wird ein Vielstreck <m>A</m> durch einen <m>\mu</m>-streckigen Querschnitt in ein anderes <m>A'</m> verwandelt, so bildet jeder Querschnitt von mehr als <m>\mu + 1</m> Dimensionen von <m>A</m> einen Querschnitt von <m>A'</m> und umgekehrt.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Wird eins der <m>n</m>-Strecke <m>a_1</m> durch einen <m>(n - 3)</m>-streckigen Querschnitt in ein anderes verwandelt, so gehört dies zu den <m>a</m> (<xref ref="ch29-thm-2" text="custom">2</xref>), kann aber entweder zu den <m>a_1</m> gehören oder nicht.
+        </p>
+
+        <p>
+            Diejenigen unter den <m>a_1</m>, welche durch jeden <m>(n - 3)</m>-streckigen Querschnitt unter die Nicht-<m>a_1</m> versetzt werden, bezeichnen wir durch <m>a_2</m>.
+        </p>
+
+        <p>
+            Fährt man auf diese Weise fort, so erhält man zuletzt eine Kategorie <m>a_{n-2}</m> von <m>n</m>-Strecken, welche diejenigen der <m>a_{n-3}</m> umfasst, die durch jeden einstreckigen (linearen) Querschnitt unter die Nicht-<m>a_{n-3}</m> versetzt werden. Diese <m>n</m>-Strecke <m>a_{n-2}</m> nennen wir <term>einfach zusammenhängend</term>.<!-- page 482 (PDF 498) --><!-- The page turns inside "zusammen-hängend". --> Die <m>n</m>-Strecke <m>a_\mu</m> sind also einfach zusammenhängend, in sofern von Querschnitten von <m>n - \mu - 2</m> oder weniger Dimensionen abgesehen wird und sollen <term>bis zur <m>(n - \mu - 2)</m>ten Dimension einfach zusammenhängend</term> genannt werden<fn xml:id="ch29-fn-2">In Uebereinstimmung mit dem Folgenden sollten wohl die <m>n</m>-Strecke <m>a_\mu</m> als zusammenhängend bis zur <m>(n - \mu - 1)</m>ten Dimension bezeichnet sein.</fn>.
+        </p>
+
+        <p>
+            Ein <m>n</m>-Streck, welches nicht bis zur <m>(n - 1)</m>ten Dimension einfach zusammenhängend ist, kann durch einen <m>(n - 1)</m>-streckigen Querschnitt zerlegt werden, ohne in Stücke zu zerfallen. Das entstandene <m>n</m>-Streck kann, wenn es nicht bis zur <m>(n - 1)</m>ten Dimension einfach zusammenhängend ist, durch einen ähnlichen Querschnitt weiter zerlegt werden, und offenbar lässt sich dies Verfahren fortsetzen, so lange man nicht zu einem bis zur <m>(n - 1)</m>ten Dimension einfach zusammenhängenden gelangt ist. Die Anzahl der Querschnitte, durch welche eine solche Zerlegung des <m>n</m>-Strecks in ein bis zur ersten Dimension einfach zusammenhängendes bewerkstelligt wird, kann zwar nach der Wahl derselben verschieden ausfallen, offenbar aber muss sie für eine Gattung von Zerlegungen am kleinsten werden<fn xml:id="ch29-fn-3">Zu erwähnen ist zu diesem Fragmente ein Aufsatz von Betti (<articletitle>Sopra gli spazi di un numero qualunque di dimensioni</articletitle>, <pubtitle>Annali di Matematica</pubtitle> ser. 2, vol. IV, 1871) der mir zur Zeit des Erscheinens der ersten Auflage von Riemann's Werken noch nicht bekannt war, und der verwandte Gedanken und Ausführungen enthält. W.</fn><fn xml:id="ch29-corrected-1">The original prints <q>in Aufsatz</q>, an apparent typo for <q>ein Aufsatz</q>.</fn>.
+        </p>
+
+        <!-- Original: a short centred horizontal rule ends the entry. -->
+    </section>
 </chapter>

@@ -1,0 +1,22 @@
+entry: ch29
+decisions:
+  - pdf_page: 497
+    where: "Lehrsätze aus der Theoria Situs, paragraph after theorem (2.): 'so gehört dies zu den a (2)'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: reference
+    note: "The zoom shows italic a, a space, then upright (2). Read as a, then a reference to Lehrsatz (2.) just above: by (2.) with μ = n−3, every (n−1)-dimensional cross-section of A is still one of A', so the cut a_1 stays among the a. 'a(2)' as a single symbol means nothing in the text, which writes a_1, a_2 with subscripts. Now <m>a</m> (<xref ref=\"ch29-thm-2\" text=\"custom\">2</xref>)."
+  - pdf_page: 498
+    where: "footnote **): 'Zu erwähnen ist zu diesem Fragmente in Aufsatz von Betti'"
+    reviewers: []
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'Fragmente in Aufsatz'
+    corrected: 'Fragmente ein Aufsatz'
+    prints: '"in Aufsatz"'
+    means: '"ein Aufsatz"'
+    note: "The zoom clearly shows 'in Aufsatz'. The sentence needs a subject ('Zu erwähnen ist ... ein Aufsatz von Betti'), and 'ein' is the only reading that works. Removed the old as-printed comment and put CORRECTED 1 after the footnote."
+summary: "The one finding is fixed: the '(2)' on PDF 497 is a reference to Lehrsatz (2.) and is now an xref after the letter a. The slip 'in Aufsatz' for 'ein Aufsatz' in Weber's footnote on PDF 498 is passed on as misprint correction 1. No other errors found."
