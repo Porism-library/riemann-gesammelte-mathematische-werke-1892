@@ -1,8 +1,507 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: V. Berichte -->
 <chapter xml:id="nachtraege-5" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 109 (PDF 691) -->
     <title>Berichte</title>
-    <p>
-        Not yet transcribed (printed pages 109-116).
-    </p>
+
+    <!-- Original: bold centred heading, with the line "(niedergeschrieben von W. v. Bezold)." under it in roman type -->
+    <section xml:id="nachtraege-5-bezold">
+        <title>Bericht über das Heft: <q>Vorlesungen über die hypergeometrische Reihe, S.-S. 1859</q></title>
+        <p>
+            (niedergeschrieben von W. v. Bezold).
+        </p>
+        <p>
+            Cod. Msc. Riemann 29. Gr. 8. 136 Seiten, in Gabelsberger Stenographie, sogenanntes Pandektenpapier. Die einzelnen Vorlesungen sind nicht äußerlich getrennt und die Trennung nicht mehr festzustellen. Das Heft bezieht sich wahrscheinlich auf die W.-S. 1858/59 gehaltene Vorlesung (vgl. <xref ref="nachtraege-vorrede" text="custom">Vorrede</xref> dieser <q>Nachträge</q>).
+        </p>
+        <p>
+            S. 1<ndash/>26 enthält eine ziemlich ausführliche Einleitung über komplexe Größen und Funktionen, Integrale und Integrierbarkeit im allgemeinen, den Cauchyschen Satz und seine Anwendung zu Reihenentwicklungen und Auswertung bestimmter Integrale.
+        </p>
+        <p>
+            S. 27<ndash/>35. Die Konvergenz und die gliedweise Integration von Reihen, Potenzreihen, Hinweis auf Briot und Bouquet, <articletitle>Études des fonctions avec des variables imaginaires</articletitle>, <pubtitle>J. d. l'école polytechnique</pubtitle>, Cah. 36 (1856).
+        </p>
+        <p>
+            S. 36<ndash/>42. Das Unendlichwerden der Funktionen, Definition der Ordnung desselben durch <m>\int d \log y</m>, die algebraischen Funktionen und ihre Verzweigung.
+        </p>
+        <p>
+            S. 43<ndash/>60. Allgemeine Sätze über Verzweigung und lineare Substitutionen, das Funktionensystem <m>Q\left(\begin{matrix} a, \amp b, \amp c \cdots \\ A, \amp B, \amp C \cdots \end{matrix}\; x\right)</m>. Im wesentlichen der Inhalt des Fragmentes <xref ref="ch21" text="custom">XXI</xref> bis etwa S. 385<!-- XREF: ch21, page 385 (PDF 401), the second Lehrsatz on systems with the same substitutions and exponents --> (363 der 1. Aufl.) der Werke. Eingeschoben ein kurzer Abriß der Determinantentheorie unter Hinweis auf Vandermonde und Cramer.
+        </p>
+        <p>
+            S. 61. Es werden zunächst nur zwei Verzweigungspunkte angenommen und gezeigt, daß das ganze Funktionensystem <m>Q</m> sich dann zusammensetzen läßt aus Funktionen der Form <m>(x - a)^{\mu}\, (x - b)^{-\varkappa - \mu}\, g_{\varkappa}(x)</m>, wo <m>g_{\varkappa}(x)</m> eine ganze Funktion <m>\varkappa^{\text{ten}}</m> Grades von <m>x</m> ist.
+        </p>
+        <p>
+            S. 61<ndash/>83. Gibt etwa den Inhalt der Abhandlung über die hypergeometrische Reihe (<xref ref="ch4" text="custom">Werke IV</xref>). Eingeschoben sind S. 71, 72 die Haupteigenschaften der Eulerschen Integrale und namentlich der <m>\Pi</m>-Funktion, insbesondere die Darstellung von <m>\Pi(\mu)</m> als Schlingenintegral. (Die Formel
+            <md>
+                <mrow>\frac{2\pi i}{\Pi(\mu)} = \int_{\infty}^{\infty} e^{-x} (-x)^{-\mu - 1}\, dx</mrow>
+            </md>
+            findet sich bereits in einer Vorlesungspräparation von 1855, Akt <m>19_3</m>, <q>Best. Integrale. Funktionentheorie</q>. Vgl. auch Werke, S. 146<!-- XREF: ch7, page 146 (PDF 162), the loop integral for Π(s - 1)ζ(s) --> (137 der 1. Aufl.).)
+        </p>
+        <!-- page 110 (PDF 692) -->
+        <p>
+            Die in diesen Nachträgen unter <xref ref="nachtraege-3-a" text="custom">III, A</xref> mitgeteilten Ausführungen finden sich von S. 75 an.
+        </p>
+        <p>
+            S. 84<ndash/>97 enthält die Herleitung des Gaußschen Kettenbruches, insbesondere S. 89<ndash/>94 die Entwicklungen des Fragmentes, <xref ref="ch23" text="custom">Werke XXIII</xref>. (Der Anfang der Untersuchung, einschließlich des Beginnes der Herleitung der asymptotischen Formel, findet sich bereits auf den letzten Seiten und der Innenseite des Einbandes des Scheringschen Heftes über die Vorlesung W.-S. 1856/57, sodaß also diese Entwicklungen spätestens in diese Zeit zu datieren sind. Es sei bei der Gelegenheit bemerkt, daß aus der ganzen Fassung namentlich bei Schering hervorgeht, daß es sich bei der asymptotischen Formel um eine Weiterentwicklung der von Laplace herrührenden Methode zur Gewinnung asymptotischer Ausdrücke handelt. Man vergleiche <pubtitle>Théorie analytique des probabilités</pubtitle>, livre I, 2. partie. Mit diesen Gedanken stehen auch im Zusammenhang die Entwicklungen im <xref ref="ch12-art-13" text="custom">§ 13</xref> der <xref ref="ch12" text="custom">Habilitationsschrift</xref> [Werke, <xref ref="ch12-art-13" text="custom">S. 260</xref> (246)], welchen man übrigens in dieser Zeit auch bei andern Autoren z. B. Hamilton begegnet.)
+        </p>
+        <p>
+            Der Abschnitt enthält noch Anwendungen der Kettenbruchentwicklungen auf das Wahrscheinlichkeitsintegral und das Integral <m>\int_y^{\infty} e^{-t} t^{c-1}\, dt</m>, sowie Bemerkungen über semikonvergente Reihen und den Integrallogarithmus.
+        </p>
+        <p>
+            S. 97<ndash/>106 enthält der Hauptsache nach die Anwendung der allgemeinen Theoreme auf die <foreign xml:lang="la">functiones contiguas</foreign> und eine Andeutung, wie die Kettenbrüche zu benutzen seien zur wirklichen Herstellung der Relationen zwischen diesen.
+        </p>
+        <p>
+            S. 107 gibt die 24 Ausdrücke der <m>P</m>-Funktion durch die hypergeometrische Reihe und die Konvergenzverhältnisse.
+        </p>
+        <p>
+            S. 108<ndash/>114 gibt als Beispiel die Anwendung der vorgetragenen Theorie auf die ganzen elliptischen Integrale, die Kugelfunktionen, die Entwicklungskoeffizienten von <m>(1 - 2r \cos \varphi + r^2)^{-1/2}</m> nach <m>\cos n\varphi</m> durch hypergeometrische Reihen.
+        </p>
+        <p>
+            S. 114<ndash/>118 reproduziert den Hauptinhalt der Arbeiten Heines, <pubtitle>Crelles J.</pubtitle> 32, 34.
+        </p>
+        <p>
+            S. 118<ndash/>136 ist im vorstehenden unter <xref ref="nachtraege-3-b" text="custom">III, B</xref> wiedergegeben.
+            <!-- Original: the signature "W." is set flush right on the last line. -->
+            W.
+        </p>
+    </section>
+
+    <!-- Original: bold centred heading -->
+    <section xml:id="nachtraege-5-akten">
+        <title>Bericht über die Akten Nr. 19, 25 (mit 18), 26, 4 des Riemannschen Nachlasses</title>
+        <introduction>
+            <p>
+                Die auf der kgl. Universitätsbibliothek zu Göttingen aufbewahrten Nachlaßpapiere Riemanns, welche zum größeren Teil aus losen Bogen und Blättern bestehen, sind von Herrn Weber behufs Herausgabe der Werke zu Konvoluten zusammengefaßt und benutzt worden. Da auf die Aktenhefte, nun bezeichnet als Nr. 19, 25, 26, 4, in unsern <q>Nachträgen</q> wiederholt Bezug genommen ist, und da wir vorstehend einige Riemannsche Untersuchungen aus diesen Papieren mitgeteilt haben, so sei über dieselben hier kurz berichtet, als Ergänzung zu dem bereits in den <q>Anmerkungen</q> zu den <q>Vorlesungen</q> und <q>Noten</q> angeführten.
+            </p>
+        </introduction>
+
+        <!-- Original: centred heading in spaced type -->
+        <subsection xml:id="nachtraege-5-akt-19">
+            <title>Akt Nr. 19</title>
+            <p>
+                Dieser Akt zerfällt in 5 Hefte, die mit <m>19_1</m><ndash/><m>19_5</m> bezeichnet seien.
+            </p>
+            <p>
+                <em>Heft <m>19_1</m>:</em> In 4<m>^{\circ}</m>, <q><m>P</m>-Funktion</q>, aus Wintersemester 1856/57. Lose, datierte Vorbereitungen zur Vorlesung und zur Abhandlung, <xref ref="ch4" text="custom">Werke IV</xref>.
+            </p>
+            <p>
+                <em>Heft <m>19_2</m>:</em> In 4<m>^{\circ}</m>, <q><m>P</m>-Funktion durch bestimmte Integrale</q>, 12. Februar 1857. Nur einige lose Blätter.
+            </p>
+            <!-- page 111 (PDF 693) -->
+            <p>
+                <em>Heft <m>19_3</m>:</em> In 4<m>^{\circ}</m>, <q>Bestimmte Integrale. Funktionentheorie</q>. Teilweise datierte Vorbereitungen zur Vorlesung über Funktionentheorie, Winter 1855/56, den Gang der Abhandlung über Abelsche Funktionen, <xref ref="ch6" text="custom">Werke VI</xref>, bis zum Abelschen Theorem gehend. Ferner Blätter zur Vorlesung über die Theorie der Funktionen einer komplexen Größe, Winter 1856/57, ausmündend in Betrachtung von Funktionen, die einer linearen Differentialgleichung 2. Ordnung genügen, wozu Hefte <m>19_1</m>, <m>19_2</m> gehören.
+            </p>
+            <p>
+                <em>Einige Notizen.</em> 7. Nov. 1855: <q>In der Mathematik muß man solche Begriffe, wie Stetigkeit, Unendlichkeit, Ähnlichkeit und Unähnlichkeit immer auf Gleichheiten und Ungleichheiten zurückzuführen suchen. Nur dadurch können die Methoden, durch welche man sie der Rechnung (Untersuchung) unterwirft, zur völligen Klarheit gebracht werden. Es werden die Beweise der Fundamentalsätze der Infinitesimalrechnung dadurch, daß man zugleich diese Aufgabe zu lösen hat, etwas umständlicher.</q>
+            </p>
+            <p>
+                15. Nov. 1855: <q>Die Erkenntnis des Umstandes, daß die unendlichen Reihen und die mehrfachen Integrale in zwei Klassen zerfallen [je nachdem der Grenzwert unabhängig von der Anordnung, bezw. von der Art, wie man das Gebiet, wenn es ins Unendliche geht, wachsen läßt; oder nicht], bildet einen Wendepunkt in der Auffassung des Unendlichen in der Mathematik.</q>
+            </p>
+            <p>
+                28. Febr. 1856, auf Jacobis Bemerkung über die Umkehrung eines Abelschen Integrals bezüglich: <q>Vielleicht etwas unvorsichtig, es lasse sich keine mehr als zweifach periodische Funktion von einer Variabeln denken.</q>
+            </p>
+            <p>
+                <em>Heft <m>19_4</m>:</em> In 4<m>^{\circ}</m>, <q>Elliptische und Abelsche Funktionen. Funktionentheorie.</q> Vorbereitung zur Vorlesung über elliptische Funktionen, von Sommer 1856, an Legendre anknüpfend und bis zur Transformationstheorie und Darstellung durch die Thetafunktionen gehend; sodann Fortsetzung über Abelsche Funktionen, von Sommer 1856. Ferner Manuskriptentwürfe und Abklatsch von <xref ref="ch6" text="custom">Abhandlung VI</xref>. Zusatz zum ersten Absatz von <xref ref="ch14" text="custom">XIV</xref>. Anfang der Vorlesung von Sommer 1859 über elliptische und Abelsche Funktionen.
+            </p>
+            <p>
+                <em>Heft <m>19_5</m>:</em> In 2<m>^{\circ}</m>, in blauem Umschlag mit Aufschrift <q>Abelsche Funktionen VI, 19</q>. Dieses Heft zerfällt wieder in vier einzelne Konvolute:
+                <ol marker="a)">
+                    <li>
+                        <p>
+                            Entwurf zu <xref ref="ch11" text="custom">Abhandlung XI</xref> <q>Über das Verschwinden der Thetafunktionen</q>; der Abhandlung fast wörtlich entsprechend. Mit Briefentwurf an Dedekind, aus Italien 1865. <mdash/> Einige Seiten aus der algebraischen Theorie von Weierstraß über Integrale erster und zweiter Gattung; sehr wahrscheinlich aus einer Mitteilung von Weierstraß an Riemann<!-- Original: footnote *) --><fn xml:id="nachtraege-5-fn-1">Diese Blätter sind Herrn Mittag-Leffler zur Publikation in den <pubtitle>Acta Mathematica</pubtitle> übergeben.</fn>.
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            51 lose Bogen und Blätter, mit Bleistift nochmals überschrieben: <q>Abelsche Funktionen</q>. Dieses Konvolut enthält hauptsächlich Vorbereitungen und Rechnungen zu der hier herausgegebenen Vorlesung von 1861/62, besonders über <m>p = 3</m>, auch 4; beginnend 1858, wo schon die Gleichungen <xref ref="ch31-eq-17" text="custom">(17)</xref><ndash/><xref ref="ch31-eq-20" text="custom">(20)</xref> von <xref ref="ch31" text="custom">Werke XXXI</xref> (XXX der 1. Aufl.) auftreten. Dazu zahlreiche zerstreute Notizen anderer Art. (Dies ist das in den Anmerkungen zitierte Konvolut <m>19_5</m>, b), Bogen 1<ndash/>51.)
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Überschrieben: <q>Abelsche Funktionen. Entwürfe zu der großen Abhandlung</q>. Bleistiftentwürfe zu <xref ref="ch6" text="custom">VI</xref>.
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Überschrieben: <q><m>\vartheta</m>-Funktionen</q>, innen: <q>Italien. <m>\vartheta</m>-Funktionen</q>. 6 Bogen, teilweise aus der italienischen Zeit (in den Anmerkungen mit <m>19_5</m>, d), Bogen <m>1'</m><ndash/><m>6'</m> zitiert).
+                            <!-- Original: the signature "N." is set flush right on the last line. -->
+                            N.
+                        </p>
+                    </li>
+                </ol>
+            </p>
+        </subsection>
+
+        <!-- page 112 (PDF 694) -->
+        <!-- Original: centred heading in spaced type -->
+        <subsection xml:id="nachtraege-5-akt-25">
+            <title>Akt Nr. 25, <q>Varia</q>, mit Akt Nr. 18</title>
+            <p>
+                Der Akt Nr. 25 enthält 47 lose Bogen und Blätter und eine Reihe besondere Konvolute. Die Blätter gehören mit Akt <m>19_5</m>, b) zusammen. Einige der Hefte enthalten Notizen aus der Frühzeit, besonders physikalischen Inhalts. Ferner naturphilosophisch-mechanische Rechnungen: Variationsformeln bei sich zeitlich fortpflanzendem Potential; über Kräfte, die das <q>Widerstreben eines Raumatoms gegen die Verschmelzung mit einem benachbarten</q> messen; wobei es sich um die Zurückführung von Fernwirkungen auf Aktionen von zwischenliegenden materiellen Atomen zu handeln scheint. Ferner einige Bogen mit historisch-litterarischen Anmerkungen über Leibniz' Leben und Schriften. Heftchen über Zahlentheorie, Vorlesungsheft über Elastizität und Elektrizität von 1858, Entwürfe zur <xref ref="ch12" text="custom">Habilitationsschrift XII</xref> und zum Habilitationsgesuch, mit den [Werke, 2. Aufl. S. 547<!-- XREF: lebenslauf, page 547 (PDF 563), the passage on the three topics proposed for the trial lecture --> (1. Aufl. S. 515) berührten] drei zur Probevorlesung vorgeschlagenen Thematen:
+                <ol marker="1)">
+                    <li>
+                        <p>
+                            Geschichte der Frage über die Darstellbarkeit einer Funktion durch eine trigonometrische Reihe.
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Über die Auflösung zweier Gleichungen zweiten Grades mit zwei unbekannten Größen.
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Über die Hypothesen, welche der Geometrie zu Grunde liegen.
+                        </p>
+                    </li>
+                </ol>
+            </p>
+            <p>
+                Akt Nr. 18, <q>Naturphilosophisches</q>, gehört eigentlich zu den Heften des Aktes Nr. 25; er enthält auch noch Blätter zu <xref ref="ch12" text="custom">XII</xref> der Werke.
+                <!-- Original: the signature "N." is set flush right on the last line. -->
+                N.
+            </p>
+            <p>
+                An einigen Stellen finden sich Rechnungen über das Integral
+                <md>
+                    <mrow>\int e^{-av}\, \vartheta(v - a)^{\alpha}\, \vartheta(v - b)^{\beta}\, \vartheta(v - c)^{\gamma}\, \vartheta(v - d)^{\delta}\, dv,</mrow>
+                </md>
+                wo <m>\vartheta</m> die elliptische Thetafunktion bezeichnet, <m>\alpha + \beta + \gamma + \delta = 0</m> und die Integration zwischen singulären Stellen zu verstehen ist. Doch ist ein bestimmtes Resultat nicht erkennbar.
+                <!-- Original: the signature "W." is set flush right on the last line. -->
+                W.
+            </p>
+        </subsection>
+
+        <!-- Original: centred heading in spaced type -->
+        <subsection xml:id="nachtraege-5-akt-26">
+            <title>Akt Nr. 26, <q>Varia</q></title>
+            <p>
+                Enthält, außer wenigen Rechnungen <mdash/> so über die Reihe
+                <md>
+                    <mrow>\varphi(b) = \sum_{-\infty}^{+\infty} e^{an^4 + bn^3 + cn^2 + dn},</mrow>
+                </md>
+                in der <m>c</m> und <m>d</m> als Funktionen von <m>b</m> angesehen werden <mdash/>, ein frühes Heft mit einem Aufsatz: <q>Über den Gang des Potentials auf der Achse einer Franklinschen Tafel mit kreisförmigen Belegungen</q> und ähnlichem, nach Clausius; ferner ein Heft: <q><m>\vartheta</m>-Funktionen, Nobilische Ringe, Attraktion des elliptischen Zylinders. Reziprozitätsgesetz</q>. Dann den Vorschlag zu einer von der Fakultät zu stellenden hydrodynamischen Preisfrage; Berichtsentwürfe bez. der Hannoverschen Gradmessungsarbeiten und Arbeiten in Bezug auf die Gestalt der Erde, an denen sich Riemann theoretisch beteiligen will; und die folgenden Thesenentwürfe zur Doktor-Disputation:
+                <ol marker="1)">
+                    <li>
+                        <p>
+                            Es existieren keine magnetischen Fluida.
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Faradays <q><foreign xml:lang="en">Induction in curved lines</foreign></q> ist nicht haltbar.
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Man kann ohne der Allgemeinheit zu schaden die Differentialrechnung der Analysis vorausschicken.
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Das Reversionspendel ist nicht das geeignetste Mittel um die Pendellängen zu bestimmen.
+                        </p>
+                    </li>
+                    <!-- page 113 (PDF 695) -->
+                    <li>
+                        <p>
+                            Die Lehre von der Erhaltung der Kraft ist experimentell noch nicht genügend erwiesen.
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Der Begriff Spannung ist bisher in der Elektrizitätslehre noch nicht mit der gehörigen Schärfe aufgefaßt worden.
+                            <!-- Original: the signature "N." is set flush right on the last line. -->
+                            N.
+                        </p>
+                    </li>
+                </ol>
+            </p>
+        </subsection>
+
+        <!-- Original: centred heading in spaced type -->
+        <subsection xml:id="nachtraege-5-akt-4">
+            <title>Akt Nr. 4: <q><m>P</m>-Funktionen, Svolgimento XXIII. 4.</q></title>
+            <p>
+                Enthält 101 lose Blätter, darunter Entwürfe zu dem <xref ref="ch23" text="custom">Fragment XXIII</xref> der Werke von H. Weber, und Korrespondenz, welche sich auf die Herausgabe bezieht. Auf einigen schlecht erhaltenen Blättern finden sich nicht näher zu entziffernde Ansätze und Rechnungen über <m>P</m>-Funktionen mit 4 und 5 Verzweigungspunkten. Auf einem Blatt ist die unter IV, E<!-- XREF: nachtraege-4, E --> mitgeteilte Untersuchung skizziert.
+                <!-- Original: the signature "W." is set flush right on the last line. -->
+                W.
+            </p>
+        </subsection>
+
+        <!-- Original: centred heading in spaced type -->
+        <subsection xml:id="nachtraege-5-persoenliches">
+            <title>Persönliches</title>
+            <p>
+                In den hier besprochenen Papieren Riemanns finden sich mitten unter Rechnungen auf einigen Blättern Zitate aus der antiken und deutschen Litteratur, welche, da er sie bei der Arbeit vor sich hatte, seinen Stimmungen und Anschauungen besonders entsprochen haben dürften. Einige darunter sind recht bezeichnend und wir setzen sie darum her.
+            </p>
+            <!-- Original: six quotations numbered 1. to 6., each with its source in parentheses set flush right
+                 (no. 5 centred, its source on the line of its last verse). The schema allows no verse
+                 inside a list item, so each quotation is a block of its own: the prose ones are
+                 blockquotes with the printed number at the start, the verse ones poems titled with it. -->
+            <blockquote>
+                <p>
+                    1. <foreign xml:lang="la">Non hoc praecipuum amicorum munus est, prosequi defunctum ignavo questu, sed quae voluerit meminisse, quae mandaverit consequi.</foreign>
+                </p>
+                <attribution>(Tacitus, <pubtitle>Annales</pubtitle> II. 71.)</attribution>
+            </blockquote>
+            <blockquote>
+                <p>
+                    2. Wo es die Sache leidet, halte ich es immer für besser, nicht mit dem Anfang anzufangen, der immer das Schwerste ist.
+                </p>
+                <attribution>(Schiller, <pubtitle>Briefwechsel mit Goethe</pubtitle> vom 5./II. 1796.)</attribution>
+            </blockquote>
+            <!-- Original: in smaller type, centred under the source of no. 2 -->
+            <p>
+                (Das Original enthält nach <q>Schwerste</q> noch die Worte <q>und Leerste</q>.)
+            </p>
+                        <poem>
+                            <title>3.</title>
+                            <author>(Klopstock, <pubtitle>Werke</pubtitle>, Epigramm 62.)</author>
+                            <stanza>
+                                <line>Wenn Du Wissenschaft lehrst und sie nicht mit lebender Anmut</line>
+                                <line>Vorträgst, gehet der Jüngling, der hört, zu dem lieberen Buche.</line>
+                                <line>Schneller lernt er sie dort und besser, weil er sie froh lernt.</line>
+                                <line>Aber es kann auch kein Buch den erfreuenden Lehrer verdrängen,</line>
+                                <line>Der mit Beredtsamkeit sprechend den horchenden Jüngling begeistert.</line>
+                                <line>Er bereitet sich vor, wie, wer gefällt auf dem Schauplatz.</line>
+                                <line>Dies hat er oft zwei Stunden gethan, um eine zu lehren.</line>
+                            </stanza>
+                        </poem>
+                        <poem>
+                            <title>4.</title>
+                            <author>(Klopstock, <pubtitle>Werke</pubtitle>, Epigramm 67.)</author>
+                            <stanza>
+                                <line>Sei, wenn neues du wagst, so bestimmt als möglich; doch sei auch</line>
+                                <line indent="1">Völlig gewiss, man seh's schief und erkläre dich falsch.</line>
+                                <line>Denn du begehst ja nur einmal den schrecklichen Fehler der Neuheit,</line>
+                                <line indent="1">Und kein Leisten ist noch, dem man sie passe, gemacht.</line>
+                            </stanza>
+                        </poem>
+                        <poem halign="center">
+                            <title>5.</title>
+                            <author>(Franz Kugler.)</author>
+                            <stanza>
+                                <line>Die Wissenschaft hat dreierlei Thun:</line>
+                                <line>Suchen, Binden, Gestalten.</line>
+                                <line>Sie denken, sie könnten lorbeerruhn,</line>
+                                <line>Wenn sie's mit <em>einem</em> gehalten.</line>
+                            </stanza>
+                        </poem>
+            <blockquote>
+                <p>
+                    6. <foreign xml:lang="grc">Ταράσσει τοὺς ἀνθρώπους οὐ τὰ πράγματα ἀλλὰ τὰ περὶ τῶν πραγμάτων δόγματα.</foreign>
+                </p>
+                <attribution>(Epictet, <pubtitle>Enchiridion</pubtitle> c. 5.)</attribution>
+            </blockquote>
+            <p>
+                Das Interesse Riemanns an physiologischer Optik bezeugen zwei von ihm selbst angefertigte Aufnahmen des blinden Fleckes in beiden Augen.
+                <!-- Original: the signature "W. N." is set flush right on the last line. -->
+                W. N.
+            </p>
+        </subsection>
+    </section>
+
+    <!-- page 114 (PDF 696) -->
+    <!-- Original: bold centred heading, with the mark (1) on it -->
+    <section xml:id="nachtraege-5-verzeichnis">
+        <title>Verzeichnis der von Riemann angekündigten Vorlesungen</title>
+        <introduction>
+        <!-- Original: the Anmerkung mark (1) is printed on the heading; moved here, since a title holds no reference mark. -->
+        <p>
+            <xref ref="nachtraege-5-anm-1" text="custom">(1)</xref>
+        </p>
+        <!-- Original: a two-column list without rules: the semester on the left, the announcement on the right;
+             a repeated semester is printed as a ditto mark, written here as a closing double quotation mark. -->
+        <tabular>
+            <col/>
+            <col width="80%"/>
+            <row>
+                <cell>W.-S. 1854/55:</cell>
+                <cell>Die Theorie der Integration der partiellen Differentialgleichungen nebst Anwendung derselben auf verschiedene Probleme der Physik.<xref ref="nachtraege-5-anm-2" text="custom">(2)</xref></cell>
+            </row>
+            <row>
+                <cell>S.-S. 1855:</cell>
+                <cell>Bestimmte Integrale. 4 Std. wöch.</cell>
+            </row>
+            <row>
+                <cell>W.-S. 1855/56:</cell>
+                <cell>Die Funktionen einer veränderlichen komplexen Größe, insbesondere elliptische und Abelsche.<xref ref="nachtraege-5-anm-3" text="custom">(3)</xref> 3 Std. wöch.</cell>
+            </row>
+            <row>
+                <cell>S.-S. 1856:</cell>
+                <cell>Die mathematische Theorie der Elastizität fester Körper. 4 Std. wöch., morgens um 7 Uhr.</cell>
+            </row>
+            <row>
+                <cell halign="center"><rq/></cell>
+                <cell>Auserlesene physikalische Probleme. 2 Std. wöch., unentgeltlich.</cell>
+            </row>
+            <row>
+                <cell>W.-S. 1856/57:</cell>
+                <cell>Die Funktionen einer veränderlichen komplexen Größe, insbesondere hypergeometrische Reihen und verwandte Transcendenten.<xref ref="nachtraege-5-anm-4" text="custom">(4)</xref> Freit. von 12<ndash/>1 Uhr, Sonnab. von 11<ndash/>1 Uhr.</cell>
+            </row>
+            <row>
+                <cell>S.-S. 1857:</cell>
+                <cell>Die Theorie der elliptischen und Abelschen Funktionen. 5 Std. wöch. um 11 Uhr.</cell>
+            </row>
+            <row>
+                <cell>W.-S. 1857/58:</cell>
+                <cell>Die Theorie der elliptischen und Abelschen Funktionen. 4 Std. wöch. um 8 Uhr.</cell>
+            </row>
+            <row>
+                <cell>S.-S. 1858:</cell>
+                <cell>Die mathematische Theorie der Elektrizität und des Magnetismus.<xref ref="nachtraege-5-anm-6" text="custom">(6)</xref> 4 Std. wöch. um 9 Uhr.</cell>
+            </row>
+            <row>
+                <cell halign="center"><rq/></cell>
+                <cell>Ausgewählte physikalische Probleme. Mittw. um 9 Uhr öffentlich.</cell>
+            </row>
+            <row>
+                <cell>W.-S. 1858/59:</cell>
+                <cell>Über Funktionen einer veränderlichen Größe, insbesondere über hypergeometrische Reihen und verwandte Transcendenten.<xref ref="nachtraege-5-anm-5" text="custom">(5)</xref> 4 Std. wöch. um 10 Uhr.</cell>
+            </row>
+            <row>
+                <cell halign="center"><rq/></cell>
+                <cell>Die höhere Mechanik. 4 Std. wöch. um 9 Uhr.</cell>
+            </row>
+            <row>
+                <cell>S.-S. 1859:</cell>
+                <cell>Die mathematische Theorie der Schwere, des Magnetismus und der Elektrizität.<xref ref="nachtraege-5-anm-6" text="custom">(6)</xref> Mont., Dienst., Donnerst., Freit. um 9 Uhr.</cell>
+            </row>
+            <row>
+                <cell halign="center"><rq/></cell>
+                <cell>Über elliptische Funktionen. Mont., Dienst., Donnerst., Freit. um 5 Uhr.</cell>
+            </row>
+            <row>
+                <cell>W.-S. 1859/60:</cell>
+                <cell>Die mathematische Theorie der Elastizität fester Körper. 4 Std. wöch. um 11 Uhr.</cell>
+            </row>
+            <row>
+                <cell>S.-S. 1860:</cell>
+                <cell>Die mathematische Theorie der Schwere, der Elektrizität und des Magnetismus.<xref ref="nachtraege-5-anm-6" text="custom">(6)</xref> Mont., Dienst., Mittw. u. Donnerst. um 9 Uhr.</cell>
+            </row>
+            <row>
+                <cell halign="center"><rq/></cell>
+                <cell>Die Methode der kleinsten Quadrate. 2 Std. wöch. um 5 Uhr öffentl.</cell>
+            </row>
+            <row>
+                <cell>W.-S. 1860/61:</cell>
+                <cell>Die Theorie der partiellen Differentialgleichungen mit Anwendung auf physikalische Probleme.<xref ref="nachtraege-5-anm-2" text="custom">(2)</xref> Mont., Dienst., Mittw., Donnerst. u. Freit. um 11 Uhr.</cell>
+            </row>
+            <row>
+                <cell>S.-S. 1861:</cell>
+                <cell>Die mathematische Theorie der Schwere, der Elektrizität und des Magnetismus.<xref ref="nachtraege-5-anm-6" text="custom">(6)</xref> 5 Std. wöch. um 9 Uhr.</cell>
+            </row>
+            <row>
+                <cell halign="center"><rq/></cell>
+                <cell>Über Funktionen einer veränderlichen komplexen Größe, insbesondere elliptische und Abelsche.<xref ref="nachtraege-5-anm-7" text="custom">(7)</xref> 4 Std. wöch. um 10 Uhr.</cell>
+            </row>
+            <row>
+                <cell>W.-S. 1861/62:</cell>
+                <!-- A speck stands low after "3" ("3, Std."); read as no mark. -->
+                <cell>Fortsetzung der Vorlesungen über die Theorie der Funktionen einer veränderlichen komplexen Größe.<xref ref="nachtraege-5-anm-8" text="custom">(8)</xref> 3 Std. wöch. um 11 Uhr, unentgeltlich.</cell>
+            </row>
+            <row>
+                <cell>S.-S. 1862:</cell>
+                <cell>Die Theorie der partiellen Differentialgleichungen mit Anwendungen auf physikalische Fragen.<xref ref="nachtraege-5-anm-2" text="custom">(2)</xref> 5 Std. wöch. um 9 Uhr.</cell>
+            </row>
+            <row>
+                <cell>W.-S. 1862/63:</cell>
+                <cell>Die mathematische Theorie der Schwere, des Magnetismus und der Elektrizität. 5 Std. wöch. um 11 Uhr.</cell>
+            </row>
+            <row>
+                <cell>S.-S. 1863:</cell>
+                <cell>[wie ad S.-S. 1862].</cell>
+            </row>
+            <row>
+                <cell>W.-S. 1863/64:</cell>
+                <cell>Ausgewählte Kapitel der mathematischen Physik.</cell>
+            </row>
+            <!-- page 115 (PDF 697) -->
+            <row>
+                <cell>S.-S. 1864:</cell>
+                <cell>[wie ad S.-S. 1862].</cell>
+            </row>
+            <row>
+                <!-- Original: the list of semesters runs from the left column into the right one. -->
+                <cell colspan="2">W.-S. 1864/65, S.-S. 1865, W.-S. 1865/66 (und W.-S. 1866/67): Ankündigung soll nach Rückkehr von der Reise erfolgen.</cell>
+            </row>
+            <row>
+                <cell>S.-S. 1866:</cell>
+                <cell>Ankündigung wird erfolgen, sobald seine Gesundheit Riemann zu lesen erlaubt.<xref ref="nachtraege-5-anm-9" text="custom">(9)</xref></cell>
+            </row>
+        </tabular>
+        </introduction>
+
+        <!-- Original: "Anmerkungen." centred heading in spaced type; the notes are set with a hanging indent. -->
+        <subsection xml:id="nachtraege-5-anmerkungen">
+            <title>Anmerkungen</title>
+            <!-- Original: (1) -->
+            <paragraphs xml:id="nachtraege-5-anm-1">
+                <title>(1)</title>
+                <p>
+                    Das Verzeichnis ist aus den <q><pubtitle>Göttinger Nachrichten</pubtitle></q>, Jahrg. 1854<ndash/>1866, gezogen.
+                </p>
+            </paragraphs>
+            <!-- Original: (2) -->
+            <paragraphs xml:id="nachtraege-5-anm-2">
+                <title>(2)</title>
+                <p>
+                    Auf diese Vorlesung bezieht sich K. Hattendorffs Herausgabe: <q><pubtitle>Partielle Differentialgleichungen und deren Anwendung auf physikalische Fragen. Vorlesungen von Bernh. Riemann</pubtitle>,</q> Braunschweig, Fr. Vieweg u. Sohn, 1869, von der jetzt, statt einer 4. Ausgabe, eine völlige Neugestaltung durch Herrn H. Weber vorliegt. Die Hattendorffsche Nachschrift (vgl. die Vorrede dieses Buches) war die der Vorlesung von W.-S. 1860/61. Das von Riemann herrührende Manuskript der Vorlesung, datiert Michaelis 1854, welches Hattendorff benutzt hat, liegt bei den Göttinger Papieren (vgl. F. Klein in <pubtitle>Gött. Nachr.</pubtitle> 1897, H. 2, S. 189).
+                </p>
+            </paragraphs>
+            <!-- Original: (3) -->
+            <paragraphs xml:id="nachtraege-5-anm-3">
+                <title>(3)</title>
+                <p>
+                    <!-- A speck stands after "Abhandlung" on the first line; read as no mark. -->
+                    An diese Vorlesung schließt Riemanns Abhandlung über die Theorie der Abelschen Funktionen (<xref ref="ch6" text="custom">Werke VI</xref>) an. Nach einer Bemerkung in der Einleitung zu dieser Abhandlung (Werke, S. 102<!-- XREF: ch6, page 102 (PDF 118), the introduction of the Theorie der Abel'schen Functionen --> der 2., S. 95 der 1. Ausgabe) hat sich die Vorlesung noch auf das Sommersemester 1856 ausgedehnt, obwohl für dieses Semester keine Fortsetzung angekündigt war. Auf diese Vorlesung bezieht sich ferner der erste und größere Teil, S. 1<ndash/>192, des bei den Göttinger Papieren als Akt Nr. 37 liegenden Heftes von E. Schering (vgl. F. Klein in <pubtitle>Gött. Nachr., Gesch. Mitteil.</pubtitle> 1898, H. 1, S. 18 Anm.). Aus dem ersten Stück des Heftes sei hervorgehoben, daß die Einleitung Begriff und Bedeutung der komplexen Größen eingehend bespricht und daß einige Ausführungen zum Dirichletschen Prinzip gegeben werden, welche in den ersten Versuchen etwas abweichen von der Ausführung in der Abhandlung; aus dem letzten Stück, neben dem von H. Stahl benutzten Teil über elliptische Funktionen (Sommer 1856), eine eingehende Diskussion der Abbildung der zweiblättrigen Riemannschen Fläche durch ein Integral erster Gattung, sowie für diesen nämlichen Fall die Erledigung der algebraischen Darstellung einfacher Thetaquotienten mit vollständiger Konstantenbestimmung. Diese letzteren Diskussionen scheinen nachträgliche Bearbeitungen Scherings zu sein. Eine kürzere Nachschrift der Vorlesung durch Herrn R. Dedekind erwähnt Herr H. Stahl in dem Vorwort zu seinen <q><pubtitle>Elliptische Funktionen, Vorlesungen von B. Riemann</pubtitle></q>, Leipzig, B. G. Teubner 1899.
+                </p>
+            </paragraphs>
+            <!-- Original: (4) -->
+            <paragraphs xml:id="nachtraege-5-anm-4">
+                <title>(4)</title>
+                <p>
+                    An diese Vorlesung schließen <xref ref="ch4" text="custom">IV</xref>, <xref ref="ch21" text="custom">XXI</xref> und <xref ref="ch23" text="custom">XXIII</xref> der Ges. Werke an; ferner <xref ref="nachtraege-2" text="custom">II</xref> dieser <q>Nachträge</q>. Auf sie bezieht sich der zweite Teil des in Anm. <xref ref="nachtraege-5-anm-3" text="custom">(3)</xref> angeführten Scheringschen Heftes, von S. 193<ndash/>276. (Vgl. <xref ref="nachtraege-vorrede" text="custom">Vorrede</xref> und <xref ref="nachtraege-2-anmerkung" text="custom">Anm.</xref> zu <xref ref="nachtraege-2" text="custom">II</xref> dieser <q>Nachträge</q>.)
+                </p>
+            </paragraphs>
+            <!-- Original: (5) -->
+            <paragraphs xml:id="nachtraege-5-anm-5">
+                <title>(5)</title>
+                <p>
+                    Zu dieser Vorlesung gehört <xref ref="nachtraege-3-a" text="custom">III, A</xref> und <xref ref="nachtraege-3-b" text="custom">III, B</xref> dieser <q>Nachträge</q>. Über die bezügliche v. Bezoldsche Nachschrift, Akt Nr. 29 der Göttinger Papiere, vgl. den besonderen Bericht auf <xref ref="nachtraege-5-bezold" text="custom">S. 109</xref> und die <xref ref="nachtraege-vorrede" text="custom">Vorrede</xref>.
+                </p>
+            </paragraphs>
+            <!-- Original: (6) -->
+            <paragraphs xml:id="nachtraege-5-anm-6">
+                <title>(6)</title>
+                <p>
+                    Von dieser 1858<ndash/>1861 viermal angekündigten Vorlesung existiert eine Bearbeitung durch K. Hattendorff: <q><pubtitle>Schwere, Elektrizität und Magnetismus. Nach den Vorlesungen von B. Riemann</pubtitle></q>, Hannover 1876, C. Rümpler, welche, nach der Vorrede dieser Bearbeitung, auf einer Nachschrift der letzten Vorlesung von Sommer 1861 beruht.
+                </p>
+            </paragraphs>
+            <!-- page 116 (PDF 698) -->
+            <!-- Original: (7) -->
+            <paragraphs xml:id="nachtraege-5-anm-7">
+                <title>(7)</title>
+                <p>
+                    Zu dieser Vorlesung gehört die bei den Göttinger Papieren liegende Nachschrift von K. Hattendorff; einige jetzt nachträglich nach Göttingen abgegebene Bogen beziehen sich auf den Anfang der anschließenden Vorlesung von W.-S. 1861/62. Aus dieser Nachschrift ist das in einer kleineren Anzahl von Exemplaren autographisch vervielfältigte Heft von Herrn F. Prym entstanden, ebenso eine Reihe weiterer noch existierender Vorlesungshefte; das Rochsche Heft (vgl. Ges. Werke, <xref ref="ch30-fn-title" text="custom">S. 483</xref> (456 der 1. Aufl.)) ist in diesem Teile vielleicht selbständige Nachschrift. Aus dem Hattendorff-Prymschen Hefte, in Verbindung mit dem in <xref ref="nachtraege-5-anm-3" text="custom">(3)</xref> angeführten Scheringschen, ist dann das ebenda angeführte Buch von Herrn H. Stahl (vgl. das Vorwort dieses Buches) hervorgegangen.
+                </p>
+            </paragraphs>
+            <!-- Original: (8) -->
+            <paragraphs xml:id="nachtraege-5-anm-8">
+                <title>(8)</title>
+                <p>
+                    Aus dieser Vorlesung stammen <xref ref="ch30" text="custom">XXX</xref> und <xref ref="ch31" text="custom">XXXI</xref> (XXIX u. XXX der 1. Aufl.) der Ges. Werke und <xref ref="nachtraege-1" text="custom">I</xref> der <q>Nachträge</q>. Vgl. darüber die <xref ref="nachtraege-vorrede" text="custom">Vorrede</xref> zu diesen Nachträgen, ebenso über die bezüglichen Nachschriften von Herrn F. Prym und B. Minnigerode, und die Bearbeitung eines Teils derselben durch G. Roch. Diese Vorlesung war zugleich die letzte <em>vollständig</em> gehaltene Vorlesung Riemanns.
+                </p>
+            </paragraphs>
+            <!-- Original: (9) -->
+            <paragraphs xml:id="nachtraege-5-anm-9">
+                <title>(9)</title>
+                <p>
+                    Von den angekündigten Vorlesungen S.-S. 1855 (Bestimmte Integrale), S.-S. 1856 und W.-S. 1859/60 (Elastizität fester Körper), S.-S. 1857 und W.-S. 1857/58 (Elliptische und Abelsche Funktionen), W.-S. 1858/59 (Höhere Mechanik), S.-S. 1859 (Elliptische Funktionen), S.-S. 1860 (Methode der kleinsten Quadrate) liegen bis jetzt keine Nachschriften vor.
+                    <!-- Original: the signature "N." is set flush right on the last line. -->
+                    N.
+                </p>
+            </paragraphs>
+            <!-- Original: a short centred rule ends the volume's text. -->
+        </subsection>
+    </section>
 </chapter>
