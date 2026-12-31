@@ -1,0 +1,118 @@
+entry: ch7
+decisions:
+  - pdf_page: 170
+    where: "Anmerkung (1), display"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    about: mathematics
+    note: >-
+      The full-size photograph clearly prints "2 ζ(s) = πi Π(−s) ∫_∞^∞ …", and the transcription matches it.
+      Multiplying Riemann's equation 2 sin πs Π(s−1) ζ(s) = i ∫_∞^∞ … (PDF 162) by Π(−s) and using
+      Π(−s)Π(s−1) = π/sin πs gives 2π ζ(s) = i Π(−s) ∫_∞^∞ …, so the printed formula is off by a factor π².
+      The correct formula is certain, but not the form the editors meant: the π could belong on the left
+      (2πζ(s) = i Π(−s) …) or under the i (2ζ(s) = (i/π) Π(−s) …), so it is not marked as a misprint. The
+      note's argument (ζ vanishes at the negative even integers) does not depend on the constant factor.
+      Text kept as printed with a reader note. A mathematician decides whether to correct it.
+    reading: 1
+    reader_note: 'The formula is printed $2\zeta(s) = \pi i\,\Pi(-s)\int_\infty^\infty \frac{(-x)^{s-1}\,dx}{e^x-1}$, which we keep. Multiplying the equation on p. 146 by $\Pi(-s)$ and using $\Pi(-s)\Pi(s-1) = \pi/\sin\pi s$ gives $2\pi\zeta(s) = i\,\Pi(-s)\int_\infty^\infty \frac{(-x)^{s-1}\,dx}{e^x-1}$, so the factor $\pi$ belongs on the left side, not on the right.'
+    card:
+      ask: "The editors' note clearly prints $2\\zeta(s) = \\pi i\\,\\Pi(-s)\\int_\\infty^\\infty \\frac{(-x)^{s-1}\\,dx}{e^x-1}$. Riemann's own equation, $2\\sin\\pi s\\,\\Pi(s-1)\\,\\zeta(s) = i\\int_\\infty^\\infty \\frac{(-x)^{s-1}\\,dx}{e^x-1}$, gives $2\\pi\\zeta(s) = i\\,\\Pi(-s)\\int\\ldots$ instead, a factor $\\pi^2$ apart. Should the printed formula be corrected?"
+      place: "Anmerkungen, note (1)"
+      after: "der zweiten Form dieser Function"
+      box: [255, 800, 345, 84]
+      marks: [[346, 828, 30, 22]]
+      ours: "$2\\zeta(s) = \\pi i\\,\\Pi(-s)\\int_\\infty^\\infty \\frac{(-x)^{s-1}\\,dx}{e^x-1}$, with a note for readers saying that the factor $\\pi$ belongs on the left"
+      choices:
+        - "Keep it as printed, with that note for readers. The text stays as it is."
+        - "Correct it. The text changes to $2\\pi\\zeta(s) = i\\,\\Pi(-s)\\int_\\infty^\\infty \\frac{(-x)^{s-1}\\,dx}{e^x-1}$, with a note giving what was printed."
+        - "Keep it as printed, with no note."
+      suggest: A
+      why: "The correct formula is certain, but the editors could also have meant $2\\zeta(s) = \\frac{i}{\\pi}\\Pi(-s)\\int\\ldots$, so the correction is not unique. The note's argument does not depend on the constant factor."
+    number: 1
+    printed_page: '154'
+    asked: https://github.com/Porism-library/riemann-gesammelte-mathematische-werke-1892/issues/50
+  - pdf_page: 170
+    where: "Anmerkung (2), inline formula πy^{−α}(h(y) ± h(1/y))"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    about: mathematics
+    source: page
+    printed: '\pi y^{-\alpha}'
+    corrected: '\pi y^{-a}'
+    prints: '$\pi y^{-\alpha}$'
+    means: '$\pi y^{-a}$'
+    reason: 'The note comments on the result $\pi h(y) y^{-a}$ on p. 149, where $a$ is the real part of $s$; the roots of $\xi$ are called $\alpha$ in this paper.'
+    note: >-
+      The full-size photograph clearly shows a Greek α in the exponent, with an open loop like "wachsenden α"
+      higher on the same page, unlike the tailed italic a of "a + bi" there. So the page is clear, and the
+      doubt is about the mathematics. The text it comments on (p. 149) has π h(y) y^{-a}, where a is the real
+      part of s, so α is surely wrong for a. But changing α to a does not make the formula exact: with
+      H(u) = h(e^u) e^{-au}, the cosine and sine equations, each multiplied by (cos + i sin)(b log y) db and
+      integrated over b, give π(H(t) ± H(−t)) with t = log y. That is π(y^{-a} h(y) ± y^{a} h(1/y)), not
+      y^{-a}(h(y) ± h(1/y)). A second reviewer is therefore not certain that α → a is the intended correction.
+      Text kept as printed with a reader note.
+    reading: 2
+    reader_note: The original prints $\pi y^{-\alpha}$, perhaps a misprint for $\pi y^{-a}$. The note comments on the result $\pi h(y) y^{-a}$ on p. 149, where $a$ is the real part of $s$; the roots of $\xi$ are called $\alpha$ in this paper.
+    card:
+      ask: "The editors' note clearly prints $\\pi y^{-\\alpha}\\left(h(y) \\pm h\\left(\\frac{1}{y}\\right)\\right)$. In this paper $\\alpha$ names the roots of $\\xi$, and the passage it comments on has $\\pi h(y)\\,y^{-a}$, with $a$ the real part of $s$. Should $\\alpha$ be corrected to $a$?"
+      place: "Anmerkungen, note (2)"
+      after: "auf log x bezogen werden,"
+      box: [115, 1000, 670, 52]
+      marks: [[619, 1012, 12, 12]]
+      ours: "$\\pi y^{-\\alpha}\\left(h(y) \\pm h\\left(\\frac{1}{y}\\right)\\right)$, with a note for readers saying that $\\alpha$ is perhaps a misprint for $a$"
+      choices:
+        - "Keep it as printed, with that note for readers. The text stays as it is."
+        - "Correct it. The text changes to $\\pi y^{-a}\\left(h(y) \\pm h\\left(\\frac{1}{y}\\right)\\right)$, with a note giving what was printed."
+        - "Keep it as printed, with no note."
+      suggest: A
+      why: "Even with $a$ the formula is not exact: the two equations give $\\pi\\left(y^{-a}h(y) \\pm y^{a}h\\left(\\frac{1}{y}\\right)\\right)$. So changing one letter would not be a sure correction."
+    number: 2
+    printed_page: '154'
+    asked: https://github.com/Porism-library/riemann-gesammelte-mathematische-werke-1892/issues/50
+  - pdf_page: 171
+    where: "Anmerkung (3), Scheibner's series"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: '\sum_{1,\, \infty}^{x}'
+    corrected: '\sum_{1,\, \infty}^{n}'
+    prints: '$x$ above the summation sign'
+    means: '$n$ above the summation sign'
+    reason: 'The book writes the summation variable above the sign and its range below, and the series $\sum (\log x)^n/(n \cdot n!)$ runs over $n$ from $1$ to $\infty$.'
+    note: "the zoom shows a clear x above Σ; with n the series is the known expansion Li(x) = log log x − Γ'(1) + Σ_{n≥1} (log x)^n/(n·n!). The old 'As printed' comment is replaced by CORRECTED 2."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 171
+    where: "Anmerkung (3), last sentence, \"da ζ(0) = ½ ist\""
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    about: mathematics
+    note: >-
+      Possible mathematical error: the editors' note states ζ(0) = ½, but ζ(0) = −½. The page clearly prints
+      "= ½" with no minus sign, so the transcription matches it. The editors' argument (log ½ in place of
+      log ξ(0), explained as a slip for log ζ(0)) depends on the printed value, so it cannot be corrected as
+      a misprint: with ζ(0) = −½, log ζ(0) is not log ½. A mathematician decides whether readers get a note.
+      No reading marker added.
+    card:
+      ask: "The editors' note clearly prints $\\zeta(0) = \\frac{1}{2}$, but $\\zeta(0) = -\\frac{1}{2}$. Their argument that Riemann's $\\log \\xi(0)$ is a slip for $\\log \\zeta(0)$ relies on the printed value, so it cannot be corrected silently. Should readers get a note pointing this out?"
+      place: "Anmerkungen, note (3), last sentence"
+      after: "an Stelle von log ζ(0), da"
+      box: [90, 344, 600, 40]
+      marks: [[575, 345, 62, 38]]
+      ours: "$\\zeta(0) = \\frac{1}{2}$, as printed, with no note"
+      choices:
+        - "Add a note for readers: $\\zeta(0) = -\\frac{1}{2}$, so the editors' explanation does not hold as stated. The text stays as it is."
+        - "Leave it as printed, with no note."
+      suggest: A
+      why: "The value is plainly wrong, and the editors draw a conclusion from it. A reader who trusts the sentence would be misled."
+    number: 3
+    printed_page: '155'
+    asked: https://github.com/Porism-library/riemann-gesammelte-mathematische-werke-1892/issues/50
+summary: >-
+  The transcription matches the scan on PDF 161-171; all four findings are slips in the original.
+  Two are marked for correction (Greek α for Latin a in note (2); x for n above Σ in note (3)), and two
+  are questions: the misplaced π in note (1), with a reader note, and the editors' false ζ(0) = ½.
