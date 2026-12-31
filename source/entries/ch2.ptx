@@ -1,8 +1,139 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Original: II. Ueber die Gesetze der Vertheilung von Spannungselectricität in ponderablen Körpern, wenn diese nicht als vollkommene Leiter oder Nichtleiter, sondern als dem Enthalten von Spannungselectricität mit endlicher Kraft widerstrebend betrachtet werden -->
+<!-- Original: II. Ueber die Gesetze der Vertheilung von Spannungselectricität in ponderabeln Körpern, wenn diese nicht als vollkommene Leiter oder Nichtleiter, sondern als dem Enthalten von Spannungselectricität mit endlicher Kraft widerstrebend betrachtet werden -->
 <chapter xml:id="ch2" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Ueber die Gesetze der Vertheilung von Spannungselectricität in ponderablen Körpern, wenn diese nicht als vollkommene Leiter oder Nichtleiter, sondern als dem Enthalten von Spannungselectricität mit endlicher Kraft widerstrebend betrachtet werden</title>
+    <title>Ueber die Gesetze der Vertheilung von Spannungselectricität in ponderabeln Körpern, wenn diese nicht als vollkommene Leiter oder Nichtleiter, sondern als dem Enthalten von Spannungselectricität mit endlicher Kraft widerstrebend betrachtet werden</title>
+    <!-- page 49 (PDF 65) -->
+    <!-- No byline: Riemann's own lecture, in his collected works. -->
+    <!-- The line below is set in small type under the title, centred. -->
     <p>
-        Not yet transcribed (printed pages 49-54).
+        (Amtlicher Bericht über die 31. Versammlung deutscher Naturforscher und Aerzte zu Göttingen im September 1854.<!-- Original: footnote *) --><fn>Vortrag gehalten am 21. Sept. 1854.</fn>)
     </p>
+
+    <p>
+        Mittelst der sinnreichen Werkzeuge für Spannungselectricität, welche Herr Prof. Kohlrausch in der gestrigen Sitzung dieser Section erwähnte, hat derselbe auch die Bildung des Rückstandes in der Leydener Flasche und in andern Apparaten zur Bindung von Electricität untersucht. Diese Erscheinung ist im Wesentlichen folgende: Wenn man eine Leydener Flasche, nachdem sie längere Zeit geladen gestanden hat, entladet und sie dann eine Zeit lang isolirt stehen lässt, so tritt nach einiger Zeit eine merkliche Ladung wieder auf. Sie führt zu der Annahme, dass bei der ersten Entladung nur ein Theil der geschiedenen Electricitätsmenge sich wieder vereinigte, ein Theil aber in der Flasche zurückblieb. Den ersten Theil nennt man die <term>disponible Ladung</term>, den zweiten den <term>Rückstand</term>. Die Genauigkeit der Messungen, welche Herr Prof. Kohlrausch über das Sinken der disponibeln Ladung und über das Wiederauftreten des Rückstandes angestellt hat, reizte mich, an derselben ein aus andern Gründen wahrscheinliches Gesetz zu prüfen, welches eine in der bisherigen Theorie der Spannungselectricität vorhandene Lücke ausfüllt.
+    </p>
+    <p>
+        Bekanntlich beziehen sich die mathematischen Untersuchungen über Spannungselectricität auf ihre Vertheilung in vollkommenen und völlig isolirten Leitern; man betrachtet also die ponderabeln Körper entweder als absolute Leiter oder als absolute Nichtleiter. Eine Folge davon ist, dass nach dieser Theorie sich beim Gleichgewicht die gesammte
+        <!-- page 50 (PDF 66) -->
+        Spannungselectricität nur an den Grenzflächen der Leiter und Isolatoren ansammelt. Zugestandenermassen aber ist dies eine blosse Fiction. In der Natur wird es weder einen Körper geben, in welchen durchaus keine Spannungselectricität eindringen kann, noch einen Körper, in welchem sich die gesammte Spannungselectricität auf eine mathematische Fläche zusammenziehen kann. Man muss vielmehr annehmen, dass die ponderabeln Körper dem Aufnehmen oder dem Enthalten von Spannungselectricität mit endlicher Kraft widerstreben, und zwar ist die Annahme, deren Consequenzen sich der Erfahrung gemäss zeigen, die, dass sie nicht dem electrisch Werden oder dem Aufnehmen von Spannungselectricität, sondern dem electrisch Sein oder dem Enthalten von Spannungselectricität widerstreben. Das Gesetz dieses Widerstrebens ist, je nach der dualistischen oder unitarischen Vorstellungsart, folgendes. Nach der dualistischen Vorstellungsart, nach welcher die Spannungselectricität der Ueberschuss der positiven Electricität über die negative ist, muss man in jedem Punkte des ponderabeln Körpers eine Ursache annehmen, welche mit einer der Dichtigkeit dieses Ueberschusses proportionalen Intensität die Dichtigkeit der Electricität gleichen Zeichens <mdash/> derjenigen, welche im Ueberschuss vorhanden ist <mdash/> zu vermindern und die der entgegengesetzten zu vermehren strebt. Nach der unitarischen Auffassungsweise, nach welcher die Spannungselectricität der Ueberschuss der in dem Körper enthaltenen Electricität über die ihm natürliche ist, muss man in jedem Punkte desselben eine Ursache annehmen, welche mit einer der Dichtigkeit dieses Ueberschusses proportionalen Intensität die Dichtigkeit der Electricität zu vermindern oder bei negativem Ueberschuss zu vermehren strebt. Ausser dieser Bewegungsursache hat man nun, wenn keine merklichen thermischen oder magnetischen oder voltainductorischen Wirkungen und Einflüsse<!-- The page shows a faint raised speck after "Einflüsse", taken as a blemish. --> stattfinden, und die ponderabeln Körper gegen einander ruhen, nur noch die dem Coulomb'schen Gesetz gemässe electromotorische Kraft in Rechnung zu ziehen. Unter denselben Umständen kann man für die Abhängigkeit der erfolgten Bewegung von den Bewegungsursachen Proportionalität zwischen electromotorischer Kraft und Stromintensität annehmen.
+    </p>
+    <p>
+        Um diese Bewegungsgesetze in Formeln auszudrücken, seien <m>x, y, z</m> rechtwinklige Coordinaten und im Punkte <m>(x, y, z)</m> zur Zeit <m>t</m> die Dichtigkeit der Spannungselectricität <m>\varrho</m>, und <m>u</m> der <m>4\pi^{\text{te}}</m> Theil des Potentials der gesammten Spannungselectricität nach Gauss'scher Definition, nach welcher das Potential in einem bestimmten Punkte gleich ist dem Integral über sämmtliche Massen Spannungselectricität, jede dividirt durch die Entfernung von diesem Punkte. Die dem Coulomb'schen Gesetz
+        <!-- page 51 (PDF 67) -->
+        gemässe electromotorische Kraft ist dann, nach den Richtungen der drei Axen zerlegt, proportional
+        <md>
+            <mrow>-\frac{\partial u}{\partial x},\quad -\frac{\partial u}{\partial y},\quad -\frac{\partial u}{\partial z},</mrow>
+        </md>
+        die von der Reaction des ponderabeln Körpers herrührende proportional
+        <md>
+            <mrow>-\frac{\partial \varrho}{\partial x},\quad -\frac{\partial \varrho}{\partial y},\quad -\frac{\partial \varrho}{\partial z}.</mrow>
+        </md>
+        Die Componenten der electromotorischen Kraft können also gleich gesetzt werden
+        <md>
+            <mrow>-\frac{\partial u}{\partial x} - \beta^2 \frac{\partial \varrho}{\partial x},\quad -\frac{\partial u}{\partial y} - \beta^2 \frac{\partial \varrho}{\partial y},\quad -\frac{\partial u}{\partial z} - \beta^2 \frac{\partial \varrho}{\partial z},</mrow>
+        </md>
+        wo <m>\beta^2</m> nur von der Natur des ponderabeln Körpers abhängt. Diesen sind nun die Componenten der Stromintensität proportional, sie sind also <m>= \alpha\xi, \alpha\eta, \alpha\zeta</m>, wenn man durch <m>\xi, \eta, \zeta</m> die Componenten der Stromintensität und durch <m>\alpha</m> eine von der Natur des ponderabeln Körpers abhängige Constante bezeichnet.
+    </p>
+    <p>
+        Verbindet man hiermit die phoronomische Gleichung
+        <md>
+            <mrow>\frac{\partial \varrho}{\partial t} + \frac{\partial \xi}{\partial x} + \frac{\partial \eta}{\partial y} + \frac{\partial \zeta}{\partial z} = 0,</mrow>
+        </md>
+        welche man erhält, indem man die in das Raumelement <m>dx\,dy\,dz</m> im Zeitelement <m>dt</m> einströmende Electricitätsmenge auf doppelte Weise ausdrückt, und die Gleichung
+        <md>
+            <mrow>\frac{\partial^2 u}{\partial x^2} + \frac{\partial^2 u}{\partial y^2} + \frac{\partial^2 u}{\partial z^2} = -\varrho,</mrow>
+        </md>
+        welche aus dem Begriffe des Potentials folgt, so erhält man, indem man erstere mit <m>\alpha</m> multiplicirt und für <m>\xi, \eta, \zeta</m> ihre Werthe setzt, die Gleichung
+        <md>
+            <mrow>\alpha \frac{\partial \varrho}{\partial t} + \varrho - \beta^2 \left\{\frac{\partial^2 \varrho}{\partial x^2} + \frac{\partial^2 \varrho}{\partial y^2} + \frac{\partial^2 \varrho}{\partial z^2}\right\} = 0.</mrow>
+        </md>
+    </p>
+    <p>
+        Diese giebt für <m>u</m> eine partielle Differentialgleichung, welche in Bezug auf <m>t</m> vom ersten, in Bezug auf die Raumcoordinaten vom vierten Grade ist, und um von einem bestimmten Zeitpunkte an <m>u</m> innerhalb des ponderabeln Körpers allenthalben vollständig zu bestimmen, werden ausser dieser Gleichung in jedem Punkte desselben Eine Bedingung für die Anfangszeit und für die Folge in jedem Oberflächenpunkte zwei Bedingungen erforderlich sein.
+    </p>
+    <p>
+        Ich werde nun die Consequenzen dieser Gesetze in einigen besonderen Fällen mit der Erfahrung vergleichen.
+    </p>
+    <p>
+        Für das Gleichgewicht (in einem System isolirter Leiter) ist
+        <!-- page 52 (PDF 68) -->
+        <md>
+            <mrow>\frac{\partial u}{\partial x} + \beta^2 \frac{\partial \varrho}{\partial x} = 0,\quad \frac{\partial u}{\partial y} + \beta^2 \frac{\partial \varrho}{\partial y} = 0,\quad \frac{\partial u}{\partial z} + \beta^2 \frac{\partial \varrho}{\partial z} = 0</mrow>
+        </md>
+        oder
+        <md>
+            <mrow>u + \beta^2 \varrho = \text{Const.},</mrow>
+        </md>
+        oder, da
+        <md>
+            <mrow>-\varrho = \frac{\partial^2 u}{\partial x^2} + \frac{\partial^2 u}{\partial y^2} + \frac{\partial^2 u}{\partial z^2},</mrow>
+        </md>
+        <md>
+            <mrow>u - \beta^2 \left(\frac{\partial^2 u}{\partial x^2} + \frac{\partial^2 u}{\partial y^2} + \frac{\partial^2 u}{\partial z^2}\right) = \text{Const.}</mrow>
+        </md>
+        Für die Stromausgleichung oder den Beharrungszustand der Vertheilung (im Schliessungsbogen constanter Ketten) ist
+        <md>
+            <mrow>\frac{\partial \varrho}{\partial t} = 0</mrow>
+        </md>
+        oder
+        <md>
+            <mrow>\varrho - \beta^2 \left(\frac{\partial^2 \varrho}{\partial x^2} + \frac{\partial^2 \varrho}{\partial y^2} + \frac{\partial^2 \varrho}{\partial z^2}\right) = 0.</mrow>
+        </md>
+    </p>
+    <p>
+        Wenn nun die Länge <m>\beta</m> gegen die Dimensionen des ponderabeln Körpers sehr klein ist, so nimmt <m>u - \text{Const.}</m> im erstern Falle und <m>\varrho</m> im zweiten von der Oberfläche ab sehr schnell ab und ist im Innern überall sehr klein, und zwar ändern sich diese Grössen mit dem Abstande <m>p</m> von der Oberfläche nahe wie <m>e^{-\frac{p}{\beta}}</m>. Dieser Fall wird bei den metallischen Leitern angenommen werden müssen; wird <m>\beta = 0</m> gesetzt, so erhält man die bekannten Formeln für vollkommene Leiter.
+    </p>
+    <p>
+        Bei der Anwendung dieser Gesetze auf die Rückstandsbildung in der Leydener Flasche musste ich, da Angaben über die Dimensionen der Apparate fehlten, annehmen, dass die Dimensionen derselben gegen den Abstand der Belegungen als unendlich gross betrachtet werden dürften. Mit der Ausführung der Rechnung wage ich die verehrten Anwesenden nicht zu ermüden und begnüge mich das Resultat derselben anzugeben.
+    </p>
+    <p>
+        Aus den Messungen des Herrn Prof. Kohlrausch hatte sich ergeben, dass die disponible Ladung, als Function der Zeit betrachtet, nahe durch eine Parabel dargestellt wird, dass jedoch der Parameter der Parabel, welche sich der Ladungscurve am nächsten anschliesst, langsam abnimmt, so dass wenn man die anfängliche Ladung durch <m>L_0</m>, die zur Zeit <m>t</m> durch <m>L_t</m> bezeichnet, <m>\frac{L_0 - L_t}{\sqrt{t}}</m> eine Grösse ist, welche mit wachsendem <m>t</m> allmählich abnimmt.
+    </p>
+    <p>
+        Dasselbe ergab sich auch aus der Rechnung, wenn angenommen wurde, dass sowohl <m>\alpha</m> als <m>\beta^2</m> beim Glase, wie dies von vorn herein zu erwarten war, sehr gross sei und als unendlich gross betrachtet
+        <!-- page 53 (PDF 69) -->
+        werden dürfe, während ihr Quotient endlich bleibt. Eine schärfere Vergleichung der Rechnung mit den Beobachtungen habe ich nicht angestellt, namentlich aus dem Grunde, weil mir Angaben über die Dimensionen der Apparate und überhaupt alle Mittel fehlten, die wegen der Abweichungen von den Voraussetzungen der Rechnung nöthigen Correctionen zu bestimmen. Es wäre eine solche namentlich zur Bestimmung der electrischen Constanten des Glases zu wünschen. Doch halte ich das hier aufgestellte Gesetz für die Vertheilung der Spannungselectricität für vollkommen durch die Messungen des Herrn Prof. Kohlrausch bestätigt.
+    </p>
+    <p>
+        Ich darf wohl noch in der Kürze die Anwendung dieses Gesetzes auf einen andern Gegenstand besprechen.
+    </p>
+    <p>
+        Bekanntlich wird die Fortpflanzung der galvanischen Ströme in metallischen Leitern und die in Folge derselben stattfindende Stromausgleichung bei constanten oder langsam sich ändernden electromotorischen Kräften durch die dabei auftretende Spannungselectricität bewirkt. Dieser Vorgang ist wegen seiner ungemein kurzen Dauer und der hinzukommenden thermischen und magnetischen Wirkungen nur in seinen Resultaten der experimentalen Forschung zugänglich, und die einzigen experimentellen Bestimmungen, welche wir darüber haben, sind die Messungen der Fortpflanzungsgeschwindigkeit in Telegraphendrähten und die Ohm'schen Gesetze der Stromausgleichung. Eine genauere Analyse der Ohm'schen Gesetze führt indess ebenfalls zu der hier gemachten Annahme, und ich wurde in der That dadurch zuerst auf sie geführt.
+    </p>
+    <p>
+        Ohm bestimmt die Stromvertheilung bei der Stromausgleichung durch folgende zwei Bedingungen:
+        <ol marker="1)">
+            <li>
+                <p>
+                    Um die den wirklich erfolgten Stromintensitäten proportionalen electromotorischen Kräfte zu erhalten, muss man zu den äussern electromotorischen Kräften Kräfte hinzufügen, welche die Differentialquotienten Einer Function des Orts, der Spannung, sind.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Bei der Stromausgleichung strömt in jeden Theil des ponderabeln Leiters eben so viel Electricität ein als aus.
+                </p>
+            </li>
+        </ol>
+    </p>
+    <p>
+        Ohm glaubte nun, dass die Spannung, diese Function des Orts, von welcher die inneren electromotorischen Kräfte die Differentialquotienten sind, von der Spannungselectricität so abhinge, dass sie ihrer Dichtigkeit proportional sei, welche Annahme in der That das Zustandekommen beider Bedingungen erklärt. Aber es haben schon, fast gleichzeitig, Herr Prof. Weber<!-- Original: footnote *) --><fn><pubtitle>Abhandlungen d. k. sächs. Ges. d. W.</pubtitle> 1852, I. S. 293.</fn> und Kirchhoff<!-- Original: footnote **) --><fn><pubtitle>Poggendorff's Annalen</pubtitle>. Bd. 79, S. 506.</fn> darauf aufmerksam
+        <!-- page 54 (PDF 70) -->
+        gemacht, dass dann die Electricität im Gleichgewicht sein müsste, wenn sie den ponderabeln Körper mit gleichmässiger Dichtigkeit erfüllte, während sie doch der Erfahrung nach beim Gleichgewicht auf der Oberfläche vertheilt ist. Die Spannung muss eine Function sein, welche beim Gleichgewicht im ganzen Leiter constant ist, und also vielmehr dem Potential der Spannungselectricität proportional sein, und diese innern electromotorischen Kräfte sind mit den dem Coulomb'schen<!-- Printed "Coulomb-" / "schen" across a line break; joined to the entry's spelling "Coulomb'schen" (PDF 66, 70). --> Gesetz gemässen identisch.
+    </p>
+    <p>
+        Diese Ansicht über die Spannung wurde auch von den meisten Forschern angenommen. Dabei aber blieb es ununtersucht, durch welche Ursachen bei der Stromausgleichung die zweite Bedingung hergestellt wurde, dass in jedem ponderabeln Körpertheil die Electricitätsmenge constant bleibe.
+    </p>
+    <p>
+        Nach der dualistischen Auffassung muss sowohl die positive als die negative Electricitätsmenge constant bleiben; dass kein merklicher Ueberschuss Einer Electricität sich bilde, scheint man, wenigstens so lange man auf die Grössenverhältnisse nicht näher eingeht, aus der Anziehung der entgegengesetzten Electricitäten nach dem Coulomb'schen Gesetz erklären zu können, und man muss dann noch eine Ursache, dass die neutrale Electricität in jedem Körpertheil constant bleibe, also einen Druck des Ponderabile auf sie, annehmen. Diese Annahme habe ich auf Anregung des Herrn Prof. Weber schon vor mehreren Jahren der Rechnung zu unterwerfen gesucht, ohne zu einem befriedigenden Resultat zu gelangen.
+    </p>
+    <p>
+        Nach unitarischer Auffassung bedarf es nur einer Ursache, welche die in einem ponderabeln Körpertheil enthaltene Electricitätsmenge constant zu erhalten strebt. Man wird so geradeswegs zu der obigen Annahme geführt, dass jeder ponderabele Körper Electricität von bestimmter Dichtigkeit zu besitzen strebt und sowohl einem grösseren als einem geringeren erfüllt Sein widerstrebt. Das Gesetz dieses Widerstrebens kann man so annehmen, wie es sich für das Glas durch die Erfahrung bestätigt hat.
+    </p>
+    <p>
+        Diese Betrachtungen führen also dazu, die ursprüngliche Franklin'sche Auffassung der electrischen Erscheinungen als diejenige anzunehmen, welche man für das tiefere Eindringen in den Zusammenhang dieser Erscheinungen unter sich und mit andern Erscheinungen zu Grunde zu legen und der weitern Aus- und Umbildung nach den Geboten und Winken der Erfahrung zu unterwerfen hat.
+    </p>
+    <p>
+        Möchten sie in dem Kreise bewährter Forscher, vor denen ich sie zu entwickeln die Ehre hatte, einer nähern Prüfung werth gefunden werden.
+    </p>
+    <!-- Original: a short rule closes the entry (PDF 70). -->
 </chapter>
