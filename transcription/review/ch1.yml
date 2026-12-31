@@ -1,0 +1,97 @@
+entry: ch1
+decisions:
+  - pdf_page: 24
+    where: "Art. 5, p. 8, line 4: 'auf der Rechten mit a_1, a'_2, ... a'_n'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: "a_1, a'_2, \\ldots a'_n"
+    corrected: "a'_1, a'_2, \\ldots a'_n"
+    prints: "$a_1$"
+    means: "$a'_1$"
+    reason: "The surface parts on the right of the line are the primed $a'_1, \\ldots, a'_n$; the same sentence goes on with $a'_1, a'_2, \\ldots a'_n$ and a point entering $a'_1$ from $a_1$."
+    note: "the 300-dpi zoom shows a_1 with no prime, while a'_2 and a'_n beside it have one; the left-hand parts are a_1 ... a_n, the right-hand ones a'_1 ... a'_n everywhere else. The 'As printed' comment is taken out."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 42
+    where: "Art. 14, p. 26, 'denke man sich um den Punkt O in der Ebene A ... einen Kreis beschrieben'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: "denke man sich um den Punkt <m>O</m>"
+    corrected: "denke man sich um den Punkt <m>O'</m>"
+    prints: "$O$"
+    means: "$O'$"
+    reason: "The circle has its centre at the branch point: along its diameter $z - z'$ is real, it cuts out the piece round the branch point, and the polar coordinates are $z - z' = \\varrho e^{\\varphi i}$ with radius $R$."
+    note: "the zoom shows a clear O with no prime. The diameter where z - z' is real passes through z' only, so the centre must be O'. The 'As printed' comment is taken out."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 51
+    where: "Art. 19, p. 35, 'Halten wir uns zunächt an einen bestimmten Fall'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: "zunächt"
+    corrected: "zunächst"
+    prints: '"zunächt"'
+    means: '"zunächst"'
+    note: "the page prints 'zunächt' (zoomed; the reviewer gave PDF 52, the line is on PDF 51). The 'As printed' comment is taken out."
+  - pdf_page: 60
+    where: "Inhalt, item 7: 'wenn X und Y beliebige in allen Punkten von T stetige Functionen'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: added
+    note: "the full-size photograph prints a plain T with no prime ('in allen Punkten von T stetige'), as Art. 7 itself has ('in allen Punkten der ... Fläche T'). The prime-like mark on the 150-dpi image is a speck, not print. The page decides it; the sense agrees. Changed T' to T and took out the READING mark; no misprint."
+  - pdf_page: 47
+    where: "Art. 16, p. 31, 'man hat also M' ≦ M und M ≦ M', folglich M = M''"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: glyph
+    glyphs: ["\\lt", "\\leqq"]
+    note: "the full-size photograph shows the first sign with the same double bar above it as the second; on the 150-dpi image the bar was worn to a faint dash. Both are ≦ on the page, which is also what the argument needs (M' is a minimum too, so M' ≦ M, and with M ≦ M' that gives M = M'). Changed \\lt to \\leqq, replaced the 'As printed' comment and took out the READING mark."
+  - pdf_page: 64
+    where: "Anmerkung (6), first display on p. 48: '... ϱ dφ > ∫_r^R a/ϱ dϱ > a(log R − log r)'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    about: reading
+    note: "the full-size photograph prints both signs as plain '>', with no bar (compare the double-barred signs on PDF 47). But ∫_r^R (a/ϱ) dϱ equals a(log R − log r) exactly, so the second strict sign is false as written. '=' is the natural correction, but '≧' would also be true, and the first '>' is strictly a '≧' too (a is a minimum), so it may be Riemann's own loose writing rather than a slip. The conclusion '> C' holds either way. The text keeps '>'."
+    reading: 2
+    reader_note: "The second $>$ in this display is printed so. But $\\int_r^R \\frac{a}{\\varrho}\\,d\\varrho$ equals $a(\\log R - \\log r)$ exactly, so the sign is probably a slip for $=$. The conclusion $> C$ is unaffected."
+    card:
+      ask: "The last sign in this display is printed as a strict >, but the integral before it equals $a(\\log R - \\log r)$ exactly. Is it a slip that should be corrected to =?"
+      place: "Anmerkungen, note (6), first display on p. 48"
+      after: "enthaltenen Kreisringes zu L"
+      box: [150, 98, 570, 85]
+      marks: [[539, 130, 20, 20]]
+      ours: "$\\ldots\\,\\varrho\\,d\\varphi > \\int_r^R \\frac{a}{\\varrho}\\,d\\varrho > a(\\log R - \\log r)$"
+      choices:
+        - "Riemann's own loose writing. The text stays as printed, with no note."
+        - "A misprint for =. The text changes to $\\int_r^R \\frac{a}{\\varrho}\\,d\\varrho = a(\\log R - \\log r)$, with a note giving the printed >."
+        - "A misprint for a non-strict sign. The text changes to $\\int_r^R \\frac{a}{\\varrho}\\,d\\varrho \\geqq a(\\log R - \\log r)$, with a note."
+      suggest: B
+      why: "The integral is elementary and equals $a(\\log R - \\log r)$; the next line chooses $r = Re^{-C/a}$ to make exactly that quantity equal to $C$."
+    number: 1
+    printed_page: '48'
+    asked: https://github.com/Porism-library/riemann-gesammelte-mathematische-werke-1892/issues/5
+  - pdf_page: 48
+    where: "Art. 17, p. 32, 'innerhalb der durch π_1 > p_1 ≧ 0 und π_2 < p_2 ≦ 0'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: convention
+    note: "new rule. The zoom shows '>' with a single bar below, beside a '<' with a double bar above in the same line. The book prints non-strict signs in several forms (bars below or above, one or two), so conventions.md now writes all of them \\leqq/\\geqq. Changed \\geq to \\geqq and updated the comment."
+  - pdf_page: 44
+    where: "Art. 15, p. 28, 'überall schlicht über B ausgebreitet, d. h. es findet nirgends eine Spaltung ...'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: markup
+    note: "the 'd. h.' clause defines 'schlicht' as Riemann uses it ('no splitting into layers and no folding'), the same pattern as 'Querschnitte, d. h. Linien ...', which is a term. Marked <term>schlicht</term>. The word is not spaced on the page."
+summary: "One reviewer, eight findings. Four slips of the original are passed on as misprints (a_1 for a'_1 on PDF 24, O for O' on PDF 42, 'zunächt' on PDF 51, T' for T in the Inhalt on PDF 60). Two inequality doubts go to a person with reader notes: M' < M on PDF 47, where the sign may be worn, and the second '>' on PDF 64. The \\geq on PDF 48 became \\geqq under a new rule, and 'schlicht' on PDF 44 is now a term. Of the transcriber's proposed rules, all were added to conventions.md except '>' with a single bar below as \\geq: one rule now writes every non-strict sign \\leqq/\\geqq, whatever its bars, because the book mixes the forms within one line (PDF 48). The notes' other doubts are not slips: '(cb)' and '(bc)' on PDF 62 name the same segment, and 'z, Q' on PDF 57 is not clearly wrong."

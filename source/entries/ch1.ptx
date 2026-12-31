@@ -2,7 +2,1346 @@
 <!-- Original: I. Grundlagen für eine allgemeine Theorie der Functionen einer veränderlichen complexen Grösse -->
 <chapter xml:id="ch1" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Grundlagen für eine allgemeine Theorie der Functionen einer veränderlichen complexen Grösse</title>
-    <p>
-        Not yet transcribed (printed pages 3-48).
-    </p>
+    <!-- page 3 (PDF 19) -->
+    <!-- No byline: Riemann's own dissertation, in his collected works. -->
+    <introduction>
+        <p>
+            (Inauguraldissertation, Göttingen, 1851; zweiter unveränderter Abdruck, Göttingen 1867.)
+        </p>
+    </introduction>
+
+    <!-- Original: 1. -->
+    <section xml:id="ch1-art-1">
+        <title/>
+        <p>
+            Denkt man sich unter <m>z</m> eine veränderliche Grösse, welche nach und nach alle möglichen reellen Werthe annehmen kann, so wird, wenn jedem ihrer Werthe ein einziger Werth der unbestimmten Grösse <m>w</m> entspricht, <m>w</m> eine <term>Function</term> von <m>z</m> genannt, und wenn, während <m>z</m> alle zwischen zwei festen Werthen gelegenen Werthe stetig durchläuft, <m>w</m> ebenfalls stetig sich ändert, so heisst diese Function innerhalb dieses Intervalls <term>stetig</term> oder <term>continuirlich</term>. <xref ref="ch1-anm-1" text="custom">(1)</xref>
+        </p>
+        <p>
+            Diese Definition setzt offenbar zwischen den einzelnen Werthen der Function durchaus kein Gesetz fest, indem, wenn über diese Function für ein bestimmtes Intervall verfügt ist, die Art ihrer Fortsetzung ausserhalb desselben ganz der Willkür überlassen bleibt.
+        </p>
+        <p>
+            Die Abhängigkeit der Grösse <m>w</m> von <m>z</m> kann durch ein mathematisches Gesetz gegeben sein, so dass durch bestimmte Grössenoperationen zu jedem Werthe von <m>z</m> das ihm entsprechende <m>w</m> gefunden wird. Die Fähigkeit, für alle innerhalb eines gegebenen Intervalls liegenden Werthe von <m>z</m> durch dasselbe Abhängigkeitsgesetz bestimmt zu werden, schrieb man früher nur einer gewissen Gattung von Functionen zu (<term>functiones continuae</term> nach Euler's Sprachgebrauch); neuere Untersuchungen haben indess gezeigt, dass es analytische Ausdrücke giebt, durch welche eine jede stetige Function für ein gegebenes Intervall dargestellt werden kann. Es ist daher einerlei, ob man die Abhängigkeit der Grösse <m>w</m> von der Grösse <m>z</m> als eine willkürlich gegebene oder als eine durch bestimmte Grössenoperationen
+            <!-- page 4 (PDF 20) -->
+            bedingte definirt. Beide Begriffe sind in Folge der erwähnten Theoreme congruent.
+        </p>
+        <p>
+            Anders verhält es sich aber, wenn die Veränderlichkeit der Grösse <m>z</m> nicht auf reelle Werthe beschränkt wird, sondern auch complexe von der Form <m>x + yi</m> (wo <m>i = \sqrt{-1}</m>) zugelassen werden.
+        </p>
+        <p>
+            Es seien <m>x + yi</m> und <m>x + yi + dx + dyi</m> zwei unendlich wenig verschiedene Werthe der Grösse <m>z</m>, welchen die Werthe <m>u + vi</m> und <m>u + vi + du + dvi</m> der Grösse <m>w</m> entsprechen. Alsdann wird, wenn die Abhängigkeit der Grösse <m>w</m> von <m>z</m> eine willkürlich angenommene ist, das Verhältniss <m>\frac{du + dvi}{dx + dyi}</m> sich mit den Werthen von <m>dx</m> und <m>dy</m>, allgemein zu reden, ändern, indem, wenn man <m>dx + dyi = \varepsilon e^{\varphi i}</m> setzt,
+            <md>
+                <mrow>\amp \frac{du + dvi}{dx + dyi}</mrow>
+                <mrow>\amp = \tfrac{1}{2}\left(\frac{\partial u}{\partial x} + \frac{\partial v}{\partial y}\right) + \tfrac{1}{2}\left(\frac{\partial v}{\partial x} - \frac{\partial u}{\partial y}\right)i</mrow>
+                <mrow>\amp + \tfrac{1}{2}\left[\frac{\partial u}{\partial x} - \frac{\partial v}{\partial y} + \left(\frac{\partial v}{\partial x} + \frac{\partial u}{\partial y}\right)i\right]\frac{dx - dyi}{dx + dyi}</mrow>
+                <mrow>\amp = \tfrac{1}{2}\left(\frac{\partial u}{\partial x} + \frac{\partial v}{\partial y}\right) + \tfrac{1}{2}\left(\frac{\partial v}{\partial x} - \frac{\partial u}{\partial y}\right)i</mrow>
+                <mrow>\amp + \tfrac{1}{2}\left[\frac{\partial u}{\partial x} - \frac{\partial v}{\partial y} + \left(\frac{\partial v}{\partial x} + \frac{\partial u}{\partial y}\right)i\right]e^{-2\varphi i}</mrow>
+            </md>
+            wird. Auf welche Art aber auch <m>w</m> als Function von <m>z</m> durch Verbindung der einfachen Grössenoperationen bestimmt werden möge, immer wird der Werth des Differentialquotienten <m>\frac{dw}{dz}</m> von dem besondern Werthe des Differentials <m>dz</m> unabhängig sein<!-- Original: footnote *) --><fn>Diese Behauptung ist offenbar in allen Fällen gerechtfertigt, wo sich aus dem Ausdrucke von <m>w</m> durch <m>z</m> mittelst der Regeln der Differentiation ein Ausdruck von <m>\frac{dw}{dz}</m> durch <m>z</m> finden lässt; ihre streng allgemeine Gültigkeit bleibt für jetzt dahin gestellt.</fn>. Offenbar kann also auf diesem Wege nicht jede beliebige Abhängigkeit der complexen Grösse <m>w</m> von der complexen Grösse <m>z</m> ausgedrückt werden.
+        </p>
+        <p>
+            Das eben hervorgehobene Merkmal aller irgendwie durch Grössenoperationen bestimmbaren Functionen werden wir für die folgende Untersuchung, wo eine solche Function unabhängig von ihrem Ausdrucke betrachtet werden soll, zu Grunde legen, indem wir, ohne jetzt dessen Allgemeingültigkeit und Zulänglichkeit für den Begriff einer durch Grössenoperationen ausdrückbaren Abhängigkeit zu beweisen, von folgender Definition ausgehen:
+        </p>
+        <!-- page 5 (PDF 21) -->
+        <!-- Original: unheaded definition, page 5 -->
+        <definition xml:id="ch1-art1-definition">
+            <statement>
+                <p>
+                    Eine veränderliche complexe Grösse <m>w</m> heisst eine <term>Function</term> einer andern veränderlichen complexen Grösse <m>z</m>, wenn sie mit ihr sich so ändert, dass der Werth des Differentialquotienten <m>\frac{dw}{dz}</m> unabhängig von dem Werthe des Differentials <m>dz</m> ist.
+                </p>
+            </statement>
+        </definition>
+    </section>
+
+    <!-- Original: 2. -->
+    <section xml:id="ch1-art-2">
+        <title/>
+        <p>
+            Sowohl die Grösse <m>z</m>, als die Grösse <m>w</m> werden als veränderliche Grössen betrachtet, die jeden complexen Werth annehmen können. Die Auffassung einer solchen Veränderlichkeit, welche sich auf ein zusammenhängendes Gebiet von zwei Dimensionen erstreckt, wird wesentlich erleichtert durch eine Anknüpfung an räumliche Anschauungen.
+        </p>
+        <p>
+            Man denke sich jeden Werth <m>x + yi</m> der Grösse <m>z</m> repräsentirt durch einen Punkt <m>O</m> der Ebene <m>A</m>, dessen rechtwinklige Coordinaten <m>x</m>, <m>y</m>, jeden Werth <m>u + vi</m> der Grösse <m>w</m> durch einen Punkt <m>Q</m> der Ebene <m>B</m>, dessen rechtwinklige Coordinaten <m>u</m>, <m>v</m> sind. Eine jede Abhängigkeit der Grösse <m>w</m> von <m>z</m> wird sich dann darstellen als eine Abhängigkeit der Lage des Punktes <m>Q</m> von der des Punktes <m>O</m>. Entspricht jedem Werthe von <m>z</m> ein bestimmter mit <m>z</m> stetig sich ändernder Werth von <m>w</m>, mit andern Worten, sind <m>u</m> und <m>v</m> stetige Functionen von <m>x</m>, <m>y</m>, so wird jedem Punkte der Ebene <m>A</m> ein Punkt der Ebene <m>B</m>, jeder Linie, allgemein zu reden, eine Linie, jedem zusammenhängenden Flächenstücke ein zusammenhängendes Flächenstück entsprechen. Man wird sich also diese Abhängigkeit der Grösse <m>w</m> von <m>z</m> vorstellen können als eine <term>Abbildung</term> der Ebene <m>A</m> auf der Ebene <m>B</m>.
+        </p>
+    </section>
+
+    <!-- Original: 3. -->
+    <section xml:id="ch1-art-3">
+        <title/>
+        <p>
+            Es soll nun untersucht werden, welche Eigenschaft diese Abbildung erhält, wenn <m>w</m> eine Function der complexen Grösse <m>z</m>, d. h. wenn <m>\frac{dw}{dz}</m> von <m>dz</m> unabhängig ist.
+        </p>
+        <p>
+            Wir bezeichnen durch <m>o</m> einen unbestimmten Punkt der Ebene <m>A</m> in der Nähe von <m>O</m>, sein Bild in der Ebene <m>B</m> durch <m>q</m>, ferner durch <m>x + yi + dx + dyi</m> und <m>u + vi + du + dvi</m> die Werthe der Grössen <m>z</m> und <m>w</m> in diesen Punkten. Es können dann <m>dx</m>, <m>dy</m> und <m>du</m>, <m>dv</m> als rechtwinklige Coordinaten der Punkte <m>o</m> und <m>q</m> in Bezug auf die Punkte <m>O</m> und <m>Q</m> als Anfangspunkte angesehen werden, und wenn man <m>dx + dyi = \varepsilon e^{\varphi i}</m> und <m>du + dvi = \eta e^{\psi i}</m> setzt, so werden die Grössen <m>\varepsilon</m>, <m>\varphi</m>, <m>\eta</m>, <m>\psi</m> Polarcoordinaten dieser Punkte für dieselben
+            <!-- page 6 (PDF 22) -->
+            Anfangspunkte sein. Sind nun <m>o'</m> und <m>o''</m> irgend zwei bestimmte Lagen des Punktes <m>o</m> in unendlicher Nähe von <m>O</m>, und drückt man die von ihnen abhängigen Bedeutungen der übrigen Zeichen durch entsprechende Indices aus, so giebt die Voraussetzung
+            <md>
+                <mrow>\frac{du' + dv'i}{dx' + dy'i} = \frac{du'' + dv''i}{dx'' + dy''i}</mrow>
+            </md>
+            und folglich
+            <md>
+                <mrow>\frac{du' + dv'i}{du'' + dv''i} = \frac{\eta'}{\eta''}e^{(\psi' - \psi'')i} = \frac{dx' + dy'i}{dx'' + dy''i} = \frac{\varepsilon'}{\varepsilon''}e^{(\varphi' - \varphi'')i},</mrow>
+            </md>
+            woraus <m>\frac{\eta'}{\eta''} = \frac{\varepsilon'}{\varepsilon''}</m> und <m>\psi' - \psi'' = \varphi' - \varphi''</m>, d. h. in den Dreiecken <m>o'Oo''</m> und <m>q'Qq''</m> sind die Winkel <m>o'Oo''</m> und <m>q'Qq''</m> gleich und die sie einschliessenden Seiten einander proportional.
+        </p>
+        <p>
+            Es findet also zwischen zwei einander entsprechenden unendlich kleinen Dreiecken und folglich allgemein zwischen den kleinsten Theilen der Ebene <m>A</m> und ihres Bildes auf der Ebene <m>B</m> Aehnlichkeit Statt. Eine Ausnahme von diesem Satze tritt nur in den besonderen Fällen ein, wenn die einander entsprechenden Aenderungen der Grössen <m>z</m> und <m>w</m> nicht in einem endlichen Verhältnisse zu einander stehen, was bei Herleitung desselben stillschweigend vorausgesetzt ist<!-- Original: footnote *) --><fn>Ueber diesen Gegenstand sehe man: <!-- As printed: the opening quotation mark before "Allgemeine" is never closed; only the inner quotation closes. -->„Allgemeine Auflösung der Aufgabe: Die Theile einer gegebenen Fläche so abzubilden, dass die Abbildung dem Abgebildeten in den kleinsten Theilen ähnlich wird, von C. F. Gauss. (Als Beantwortung der von der königlichen Societät der Wissenschaften in Copenhagen für 1822 aufgegebenen Preisfrage, abgedruckt in: <q><pubtitle>Astronomische Abhandlungen</pubtitle>, herausgegeben von Schumacher. Drittes Heft. Altona. 1825.</q>) (<pubtitle>Gauss Werke</pubtitle> Bd. IV, p. 189.)</fn>.
+        </p>
+    </section>
+
+    <!-- Original: 4. -->
+    <section xml:id="ch1-art-4">
+        <title/>
+        <p>
+            Bringt man den Differentialquotienten <m>\frac{du + dvi}{dx + dyi}</m> in die Form
+            <md>
+                <mrow>\frac{\left(\frac{\partial u}{\partial x} + \frac{\partial v}{\partial x}i\right)dx + \left(\frac{\partial v}{\partial y} - \frac{\partial u}{\partial y}i\right)dyi}{dx + dyi},</mrow>
+            </md>
+            so erhellt, dass er und zwar nur dann für je zwei Werthe von <m>dx</m> und <m>dy</m> denselben Werth haben wird, wenn
+            <md>
+                <mrow>\frac{\partial u}{\partial x} = \frac{\partial v}{\partial y} \quad\text{und}\quad \frac{\partial v}{\partial x} = -\frac{\partial u}{\partial y}</mrow>
+            </md>
+            ist. Diese Bedingungen sind also hinreichend und nothwendig, damit <m>w = u + vi</m> eine Function von <m>z = x + yi</m> sei. Für die einzelnen Glieder dieser Function fliessen aus ihnen die folgenden:
+            <!-- page 7 (PDF 23) -->
+            <md>
+                <mrow>\frac{\partial^2 u}{\partial x^2} + \frac{\partial^2 u}{\partial y^2} = 0, \quad \frac{\partial^2 v}{\partial x^2} + \frac{\partial^2 v}{\partial y^2} = 0,</mrow>
+            </md>
+            welche für die Untersuchung der Eigenschaften, die Einem Gliede einer solchen Function einzeln betrachtet zukommen, die Grundlage bilden. Wir werden den Beweis für die wichtigsten dieser Eigenschaften einer eingehenderen Betrachtung der vollständigen Function voraufgehen lassen, zuvor aber noch einige Punkte, welche allgemeineren Gebieten angehören, erörtern und festlegen, um uns den Boden für jene Untersuchungen zu ebenen.
+        </p>
+        <!-- Original: three asterisks (two above, one below) end Art. 4 and separate the first part (Art. 1-4) from the second; no PreTeXt element. -->
+    </section>
+
+    <!-- Original: 5. -->
+    <section xml:id="ch1-art-5">
+        <title/>
+        <p>
+            Für die folgenden Betrachtungen beschränken wir die Veränderlichkeit der Grössen <m>x</m>, <m>y</m> auf ein endliches Gebiet, indem wir als Ort des Punktes <m>O</m> nicht mehr die Ebene <m>A</m> selbst, sondern eine über dieselbe ausgebreitete Fläche <m>T</m> betrachten. Wir wählen diese Einkleidung, bei der es unanstössig sein wird, von auf einander liegenden Flächen zu reden, um die Möglichkeit offen zu lassen, dass der Ort des Punktes <m>O</m> über denselben Theil der Ebene sich mehrfach erstrecke, setzen jedoch für einen solchen Fall voraus, dass die auf einander liegenden Flächentheile nicht längs einer Linie zusammenhängen, so dass eine Umfaltung der Fläche, oder eine Spaltung in auf einander liegende Theile nicht vorkommt.
+        </p>
+        <p>
+            Die Anzahl der in jedem Theile der Ebene auf einander liegenden Flächentheile ist alsdann vollkommen bestimmt, wenn die Begrenzung der Lage und dem Sinne nach (d. h. ihre innere und äussere Seite) gegeben ist; ihr Verlauf kann sich jedoch noch verschieden gestalten.
+        </p>
+        <p>
+            In der That, ziehen wir durch den von der Fläche bedeckten Theil der Ebene eine beliebige Linie <m>l</m>, so ändert sich die Anzahl der über einander liegenden Flächentheile nur beim Ueberschreiten der Begrenzung, und zwar beim Uebertritt von Aussen nach Innen um <m>+1</m>, im entgegengesetzten Falle um <m>-1</m>, und ist also überall bestimmt. Längs des Ufers dieser Linie setzt sich nun jeder angrenzende Flächentheil auf ganz bestimmte Art fort, so lange die Linie die Begrenzung nicht trifft, da eine Unbestimmtheit jedenfalls nur in einem einzelnen Punkte und also entweder in einem Punkte der Linie selbst oder in einer endlichen Entfernung von derselben Statt hat; wir können daher, wenn wir unsere Betrachtung auf einen im Innern der Fläche verlaufenden Theil der Linie <m>l</m> und zu beiden Seiten auf einen
+            <!-- page 8 (PDF 24) -->
+            hinreichend kleinen Flächenstreifen beschränken, von <em>bestimmten</em> angrenzenden Flächentheilen reden, deren Anzahl auf jeder Seite gleich ist, und die wir, indem wir der Linie eine bestimmte Richtung beilegen, auf der Linken mit <m>a_1, a_2, \ldots a_n</m>, auf der Rechten mit <m>a'_1, a'_2, \ldots a'_n</m><fn xml:id="ch1-corrected-1">The original prints <m>a_1</m>, an apparent misprint for <m>a'_1</m>. The surface parts on the right of the line are the primed <m>a'_1, \ldots, a'_n</m>; the same sentence goes on with <m>a'_1, a'_2, \ldots a'_n</m> and a point entering <m>a'_1</m> from <m>a_1</m>.</fn> bezeichnen. Jeder Flächentheil <m>a</m> wird sich dann in einen der Flächentheile <m>a'</m> fortsetzen; dieser wird zwar im Allgemeinen für den ganzen Lauf der Linie <m>l</m> derselbe sein, kann sich jedoch für besondere Lagen von <m>l</m> in einem ihrer Punkte ändern. Nehmen wir an, dass oberhalb eines solchen Punktes <m>\sigma</m> (d. h. längs des vorhergehenden Theils von <m>l</m>) mit den Flächentheilen <m>a'_1, a'_2, \ldots a'_n</m> der Reihe nach die Flächentheile <m>a_1, a_2, \ldots a_n</m> verbunden seien, unterhalb desselben aber die Flächentheile <m>a_{\alpha_1}, a_{\alpha_2}, \ldots a_{\alpha_n}</m>, wo <m>\alpha_1, \alpha_2, \ldots \alpha_n</m> nur in der Anordnung von <m>1, 2, \ldots n</m> verschieden sind, so wird ein oberhalb <m>\sigma</m> von <m>a_1</m> in <m>a'_1</m> eintretender Punkt, wenn er unterhalb <m>\sigma</m> auf die linke Seite zurücktritt, in den Flächentheil <m>a_{\alpha_1}</m> gelangen, und wenn er den Punkt <m>\sigma</m> von der Linken zur Rechten <xref ref="ch1-anm-2" text="custom">(2)</xref> umkreiset, wird der Index des Flächentheils, in welchem er sich befindet, der Reihe nach die Zahlen
+            <md>
+                <mrow>1,\ \alpha_1,\ \alpha_{\alpha_1},\ \ldots\ \mu,\ \alpha_\mu,\ \ldots</mrow>
+            </md>
+            durchlaufen. In dieser Reihe sind, so lange das Glied 1 nicht wiederkehrt, nothwendig alle Glieder von einander verschieden, weil einem beliebigen mittlern Gliede <m>\alpha_\mu</m> nothwendig <m>\mu</m> und nach einander alle früheren Glieder bis 1 in unmittelbarer Folge vorhergehen; wenn aber nach einer Anzahl von Gliedern, die offenbar kleiner als <m>n</m> sein muss und <m>= m</m> sei, das Glied 1 wiederkehrt, so müssen die übrigen Glieder in derselben Ordnung folgen. Der um <m>\sigma</m> sich bewegende Punkt kommt alsdann nach je <m>m</m> Umläufen in denselben Flächentheil zurück und ist auf <m>m</m> der auf einander liegenden Flächentheile eingeschränkt, welche sich über <m>\sigma</m> zu einem einzigen Punkte vereinigen. Wir nennen diesen Punkt einen <term>Windungspunkt</term> <m>(m - 1)</m>ter Ordnung der Fläche <m>T</m>. Durch Anwendung desselben Verfahrens auf die übrigen <m>n - m</m> Flächentheile werden diese, wenn sie nicht gesondert verlaufen, in Systeme von <m>m_1, m_2, \ldots</m> Flächentheilen zerfallen, in welchem Falle auch noch Windungspunkte <m>(m_1 - 1)</m>ter, <m>(m_2 - 1)</m>ter<ellipsis/> Ordnung in dem Punkte <m>\sigma</m> liegen.
+        </p>
+        <p>
+            Wenn die Lage und der Sinn der Begrenzung von <m>T</m> und die Lage ihrer Windungspunkte gegeben ist, so ist <m>T</m> entweder vollkommen bestimmt oder doch auf eine endliche Anzahl verschiedener Gestalten beschränkt; Letzteres, in so fern sich diese Bestimmungsstücke auf verschiedene der auf einander liegenden Flächentheile beziehen können.
+        </p>
+        <p>
+            <!-- page 9 (PDF 25) -->
+            Eine veränderliche Grösse, die für jeden Punkt <m>O</m> der Fläche <m>T</m>, allgemein zu reden, d. h. ohne eine Ausnahme in einzelnen Linien und Punkten<!-- Original: footnote *) --><fn>Diese Beschränkung ist zwar nicht durch den Begriff einer Function an sich geboten, aber um Infinitesimalrechnung auf sie anwenden zu können erforderlich: eine Function, die in allen Punkten einer Fläche unstetig ist, wie z. B. eine Function, die für ein commensurables <m>x</m> und ein commensurables <m>y</m> den Werth 1, sonst aber den Werth 2 hat, kann weder einer Differentiation, noch einer Integration, also (unmittelbar) der Infinitesimalrechnung überhaupt nicht unterworfen werden. Die für die Fläche <m>T</m> hier willkürlich gemachte Beschränkung wird sich später (<xref ref="ch1-art-15" text="custom">Art. 15</xref>) rechtfertigen.</fn> auszuschliessen, Einen bestimmten mit der Lage desselben stetig sich ändernden Werth annimmt, kann offenbar als eine Function von <m>x</m>, <m>y</m> angesehen werden, und überall, wo in der Folge von Functionen von <m>x</m>, <m>y</m> die Rede sein wird, werden wir den Begriff derselben auf diese Art festlegen.
+        </p>
+        <p>
+            Ehe wir uns jedoch zur Betrachtung solcher Functionen wenden, schalten wir noch einige Erörterungen über den Zusammenhang einer Fläche ein. Wir beschränken uns dabei auf solche Flächen, die sich nicht längs einer Linie spalten.
+        </p>
+    </section>
+
+    <!-- Original: 6. -->
+    <section xml:id="ch1-art-6">
+        <title/>
+        <p>
+            Wir betrachten zwei Flächentheile als <term>zusammenhängend</term> oder <term>Einem Stücke angehörig</term>, wenn sich von einem Punkte des einen durch das Innere der Fläche eine Linie nach einem Punkte des andern ziehen lässt, als <term>getrennt</term>, wenn diese Möglichkeit nicht Statt findet.
+        </p>
+        <p>
+            Die Untersuchung des Zusammenhangs einer Fläche beruht auf ihrer Zerlegung durch <term>Querschnitte</term>, d. h. Linien, welche von einem Begrenzungspunkte das Innere einfach <mdash/> keinen Punkt mehrfach <mdash/> bis zu einem Begrenzungspunkte durchschneiden. Letzterer kann auch in dem zur Begrenzung hinzugekommenen Theile, also in einem frühern Punkte des Querschnitts, liegen.
+        </p>
+        <p>
+            Eine zusammenhängende Fläche heisst, wenn sie durch jeden Querschnitt in Stücke zerfällt, eine <term>einfach zusammenhängende</term>, andernfalls eine <term>mehrfach zusammenhängende</term>.
+        </p>
+        <!-- Original: Lehrsatz I. -->
+        <theorem xml:id="ch1-art6-lehrsatz-1">
+            <title>I</title>
+            <statement>
+                <p>
+                    Eine einfach zusammenhängende Fläche <m>A</m> zerfällt durch jeden Querschnitt <m>ab</m> in zwei einfach zusammenhängende Stücke.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Gesetzt, eins dieser Stücke würde durch einen Querschnitt <m>cd</m> nicht zerstückt, so erhielte man offenbar, je nachdem keiner seiner Endpunkte oder der Endpunkt <m>c</m> oder beide Endpunkte in <m>ab</m> fielen, durch Herstellung der Verbindung längs der ganzen Linie <m>ab</m> oder längs des Theils <m>cb</m> oder des Theils <m>cd</m> derselben eine zusammen<!-- page 10 (PDF 26) -->hängende Fläche, welche durch einen Querschnitt aus <m>A</m> entstände, gegen die Voraussetzung.
+        </p>
+        <!-- Original: Lehrsatz II. -->
+        <theorem xml:id="ch1-art6-lehrsatz-2">
+            <title>II</title>
+            <statement>
+                <p>
+                    Wenn eine Fläche <m>T</m> durch <m>n_1</m><!-- Original: footnote *) --><fn>Unter einer Zerlegung durch mehrere Querschnitte ist stets eine successive zu verstehen, d. h. eine solche, wo die durch einen Querschnitt <em>entstandene</em> Fläche durch einen neuen Querschnitt weiter zerlegt wird.</fn> Querschnitte <m>q_1</m> in ein System <m>T_1</m> von <m>m_1</m> einfach zusammenhängenden Flächenstücken und durch <m>n_2</m> Querschnitte <m>q_2</m> in ein System <m>T_2</m> von <m>m_2</m> Flächenstücken zerfällt, so kann <m>n_2 - m_2</m> nicht <m>\gt n_1 - m_1</m> sein.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Jede Linie <m>q_2</m> bildet, wenn sie nicht ganz in das Querschnittsystem <m>q_1</m> fällt, zugleich einen oder mehrere Querschnitte <m>q'_2</m> der Fläche <m>T_1</m>. Als Endpunkte der Querschnitte <m>q'_2</m> sind anzusehen:
+            <ol marker="1)">
+                <li>die <m>2n_2</m> Endpunkte der Querschnitte <m>q_2</m>, ausgenommen, wenn ihre Enden mit einem Theil des Liniensystems <m>q_1</m> zusammenfallen,</li>
+                <li>jeder mittlere Punkt eines Querschnitts <m>q_2</m>, in welchem er in einen mittlern Punkt einer Linie <m>q_1</m> eintritt, ausgenommen, wenn er sich schon in einer andern Linie <m>q_1</m> befindet, d. h. wenn ein Ende eines Querschnitts <m>q_1</m> mit ihm zusammenfällt.</li>
+            </ol>
+        </p>
+        <p>
+            Bezeichnet nun <m>\mu</m>, wie oft Linien beider Systeme während ihres Laufes zusammentreffen oder auseinandergehen (wo also ein einzelner gemeinsamer Punkt doppelt zu rechnen ist), <m>\nu_1</m>, wie oft ein Endstück der <m>q_1</m> mit einem mittlern Stücke der <m>q_2</m>, <m>\nu_2</m>, wie oft ein Endstück der <m>q_2</m> mit einem mittlern Stücke der <m>q_1</m>, endlich <m>\nu_3</m>, wie oft ein Endstück der <m>q_1</m> mit einem Endstücke der <m>q_2</m> zusammenfällt, so liefert Nr. 1 <m>2n_2 - \nu_2 - \nu_3</m>, Nr. 2 <m>\mu - \nu_1</m> Endpunkte der Querschnitte <m>q'_2</m>; beide Fälle zusammengenommen aber umfassen sämmtliche Endpunkte und jeden nur einmal, und die Anzahl dieser Querschnitte ist daher
+            <md>
+                <mrow>\frac{2n_2 - \nu_2 - \nu_3 + \mu - \nu_1}{2} = n_2 + s.</mrow>
+            </md>
+            Durch ganz ähnliche Schlüsse ergiebt sich die Anzahl der Querschnitte <m>q'_1</m> der Fläche <m>T_2</m>, welche durch die Linien <m>q_1</m> gebildet werden,
+            <md>
+                <mrow>= \frac{2n_1 - \nu_1 - \nu_3 + \mu - \nu_2}{2},</mrow>
+            </md>
+            also <m>= n_1 + s</m>. Die Fläche <m>T_1</m> wird nun offenbar durch die <m>n_2 + s</m> Querschnitte <m>q'_2</m> in dieselbe Fläche verwandelt, in welche <m>T_2</m> durch die <m>n_1 + s</m> Querschnitte <m>q'_1</m> zerfällt wird. Es besteht aber <m>T_1</m> aus <m>m_1</m> einfach zusammenhängenden Stücken und zerfällt daher nach <xref ref="ch1-art6-lehrsatz-1" text="custom">Satz I</xref> durch <m>n_2 + s</m> Querschnitte in <m>m_1 + n_2 + s</m> Flächenstücke; folglich müsste, wäre <m>m_2 \lt m_1 + n_2 - n_1</m>, die Zahl der Flächenstücke <m>T_2</m> durch <m>n_1 + s</m> Querschnitte um mehr als <m>n_1 + s</m> vermehrt werden, was ungereimt ist.
+        </p>
+        <p>
+            <!-- page 11 (PDF 27) -->
+            Zufolge dieses Lehrsatzes ist, wenn die Anzahl der Querschnitte unbestimmt durch <m>n</m>, die Anzahl der Stücke durch <m>m</m> bezeichnet wird, <m>n - m</m> für alle Zerlegungen einer Fläche in einfach zusammenhängende Stücke constant; denn betrachten wir irgend zwei bestimmte Zerlegungen durch <m>n_1</m> Querschnitte in <m>m_1</m> Stücke und durch <m>n_2</m> Querschnitte in <m>m_2</m> Stücke, so muss, wenn erstere einfach zusammenhängend sind, <!-- The relation sign here and in the next inequality is printed as a less-than sign with a bar above it; written \leqq (not greater than). --><m>n_2 - m_2 \leqq n_1 - m_1</m>, und wenn letztere einfach zusammenhängend sind, <m>n_1 - m_1 \leqq n_2 - m_2</m>, also wenn Beides zutrifft, <m>n_2 - m_2 = n_1 - m_1</m> sein.
+        </p>
+        <p>
+            Diese Zahl kann füglich mit dem Namen <q><term>Ordnung des Zusammenhangs</term></q> einer Fläche belegt werden; sie wird
+            <ul marker="">
+                <li>durch jeden Querschnitt um 1 erniedrigt <mdash/> nach der Definition <mdash/>,</li>
+                <li>durch eine von einem innern Punkte das Innere einfach bis zu einem Begrenzungspunkte oder einem frühern Schnittpunkte durchschneidende Linie nicht geändert und</li>
+                <li>durch einen innern allenthalben einfachen in zwei Punkten endenden Schnitt um 1 erhöht,</li>
+            </ul>
+            weil erstere durch Einen, letztere aber durch zwei Querschnitte in Einen Querschnitt verwandelt werden kann.
+        </p>
+        <p>
+            Endlich wird die Ordnung des Zusammenhangs einer aus mehreren Stücken bestehenden Fläche erhalten, wenn man die Ordnungen des Zusammenhangs dieser Stücke zu einander addirt.
+        </p>
+        <p>
+            Wir werden uns indess in der Folge meistens auf eine aus Einem Stücke bestehende Fläche beschränken, und uns für ihren Zusammenhang der kunstloseren Bezeichnung eines einfachen, zweifachen etc. bedienen, indem wir unter einer <term><m>n</m>fach zusammenhängenden Fläche</term> eine solche verstehen, die durch <m>n - 1</m> Querschnitte in eine einfach zusammenhängende zerlegbar ist.
+        </p>
+        <p>
+            In Bezug auf die Abhängigkeit des Zusammenhangs der Begrenzung von dem Zusammenhang einer Fläche erhellt leicht:
+        </p>
+        <p>
+            1) Die Begrenzung einer einfach zusammenhängenden Fläche besteht nothwendig aus Einer in sich zurücklaufenden Linie.
+        </p>
+        <p>
+            Bestände die Begrenzung aus getrennten Stücken, so würde ein Querschnitt <m>q</m>, der einen Punkt eines Stücks <m>a</m> mit einem Punkte eines andern <m>b</m> verbände, nur zusammenhängende Flächentheile von einander scheiden, da sich im Innern der Fläche längs <m>a</m> eine Linie von der einen Seite des Querschnitts <m>q</m> an die entgegengesetzte führen liesse; und folglich würde <m>q</m> die Fläche nicht zerstücken, gegen die Voraussetzung.
+        </p>
+        <p>
+            2) Durch jeden Querschnitt wird die Anzahl der Begrenzungsstücke entweder um 1 vermindert oder um 1 vermehrt.
+        </p>
+        <p>
+            Ein Querschnitt <m>q</m> verbindet entweder einen Punkt eines Begren<!-- page 12 (PDF 28) -->zungsstücks <m>a</m> mit einem Punkte eines andern <m>b</m>, <mdash/> in diesem Falle bilden alle diese Linien zusammengenommen in der Folge <m>a</m>, <m>q</m>, <m>b</m>, <m>q</m> ein einziges in sich zurücklaufendes Stück der Begrenzung <mdash/>
+        </p>
+        <p>
+            oder er verbindet zwei Punkte eines Stücks der Begrenzung, <mdash/> in diesem Falle zerfällt dieses durch seine beiden Endpunkte in zwei Stücke, deren jedes mit dem Querschnitte zusammengenommen ein in sich zurücklaufendes Begrenzungsstück bildet <mdash/>
+        </p>
+        <p>
+            oder endlich, er endet in einem seiner früheren Punkte und kann betrachtet werden als zusammengesetzt aus einer in sich zurücklaufenden Linie <m>o</m> und einer andern <m>l</m>, welche einen Punkt von <m>o</m> mit einem Punkte eines Begrenzungsstücks <m>a</m> verbindet, <mdash/> in welchem Falle <m>o</m> eines Theils, und <m>a</m>, <m>l</m>, <m>o</m>, <m>l</m> andern Theils je ein in sich zurücklaufendes Begrenzungsstück bilden.
+        </p>
+        <p>
+            Es treten also entweder <mdash/> im erstern Falle <mdash/> an die Stelle zweier Ein, oder <mdash/> in den beiden letzteren Fällen <mdash/> an die Stelle Eines zwei Begrenzungsstücke, woraus unser Satz folgt.
+        </p>
+        <p>
+            Die Anzahl der Stücke, aus welchen die Begrenzung eines <m>n</m>fach zusammenhängenden Flächenstücks besteht, ist daher entweder <m>= n</m> oder um eine gerade Zahl kleiner.
+        </p>
+        <p>
+            Hieraus ziehen wir noch das Corollar:
+        </p>
+        <!-- Original: unnumbered Corollar, page 12 -->
+        <corollary xml:id="ch1-art6-corollar">
+            <statement>
+                <p>
+                    Wenn die Anzahl der Begrenzungsstücke einer <m>n</m>fach zusammenhängenden Fläche <m>= n</m> ist, so zerfällt diese durch jeden überall einfachen im Innern in sich zurücklaufenden Schnitt in zwei getrennte Stücke.
+                </p>
+            </statement>
+        </corollary>
+        <p>
+            Denn die Ordnung des Zusammenhangs wird dadurch nicht geändert, die Anzahl der Begrenzungsstücke um 2 vermehrt; die Fläche würde also, wenn sie eine zusammenhängende wäre, einen <m>n</m>fachen Zusammenhang und <m>n + 2</m> Begrenzungsstücke haben, was unmöglich ist.
+        </p>
+    </section>
+
+    <!-- Original: 7. -->
+    <section xml:id="ch1-art-7">
+        <title/>
+        <!-- Original: unheaded statement opening Art. 7, page 12 (its proof ends "w. z. b. w." on page 14) -->
+        <theorem xml:id="ch1-art7-satz">
+            <statement>
+                <p>
+                    Sind <m>X</m> und <m>Y</m> zwei in allen Punkten der über <m>A</m> ausgebreiteten Fläche <m>T</m> stetige Functionen von <m>x</m>, <m>y</m>, so ist das über alle Elemente <m>dT</m> dieser Fläche ausgedehnte Integral
+                    <md>
+                        <mrow>\int\left(\frac{\partial X}{\partial x} + \frac{\partial Y}{\partial y}\right)dT = -\int(X\cos\xi + Y\cos\eta)\,ds,</mrow>
+                    </md>
+                    wenn in jedem Punkte der Begrenzung die Neigung einer auf sie nach Innen gezogenen Normale gegen die <m>x</m>-Axe durch <m>\xi</m>, gegen die <m>y</m>-Axe durch <m>\eta</m> bezeichnet wird, und sich diese Integration auf sämmtliche Elemente <m>ds</m> der Begrenzungslinie erstreckt.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Um das Integral <m>\int\frac{\partial X}{\partial x}\,dT</m> zu transformiren, zerlegen wir den
+            <!-- page 13 (PDF 29) -->
+            von der Fläche <m>T</m> bedeckten Theil der Ebene <m>A</m> durch ein System der <m>x</m>-Axe paralleler Linien in Elementarstreifen, und zwar so, dass jeder Windungspunkt der Fläche <m>T</m> in eine dieser Linien fällt. Unter dieser Voraussetzung besteht der auf jeden derselben fallende Theil von <m>T</m> aus einem oder mehreren abgesondert verlaufenden trapezförmigen Stücken. Der Beitrag eines unbestimmten dieser Flächenstreifen, welcher aus der <m>y</m>-Axe das Element <m>dy</m> ausscheidet, zu dem Werthe von <m>\int\frac{\partial X}{\partial x}\,dT</m> wird dann offenbar <m>= dy\int\frac{\partial X}{\partial x}\,dx</m>, wenn diese Integration durch diejenige oder diejenigen der Fläche <m>T</m> angehörigen geraden Linien ausgedehnt wird, welche auf eine durch einen Punkt von <m>dy</m> gehende Normale fallen. Sind nun die unteren Endpunkte derselben (d. h. welchen die kleinsten Werthe von <m>x</m> entsprechen) <m>O_{\prime}, O_{\prime\prime}, O_{\prime\prime\prime}, \ldots</m>, die oberen <m>O', O'', O''', \ldots</m> und bezeichnen wir mit <m>X_{\prime}, X_{\prime\prime}, \ldots X', X'', \ldots</m> die Werthe von <m>X</m> in diesen Punkten, mit <m>ds_{\prime}, ds_{\prime\prime}, \ldots ds', ds'', \ldots</m> die entsprechenden von dem Flächenstreifen aus der Begrenzung ausgeschiedenen Elemente, mit <m>\xi_{\prime}, \xi_{\prime\prime}, \ldots \xi', \xi'', \ldots</m> die Werthe von <m>\xi</m> an diesen Elementen, so wird
+            <md>
+                <mrow>\int\frac{\partial X}{\partial x}\,dx \amp = -X_{\prime} - X_{\prime\prime} - X_{\prime\prime\prime} \ldots</mrow>
+                <mrow>\amp \quad + X' + X'' + X''' \ldots</mrow>
+            </md>
+            Die Winkel <m>\xi</m> werden offenbar spitz an den unteren, stumpf an den oberen Endpunkten, und es wird daher
+            <md>
+                <mrow>dy \amp = \cos\xi_{\prime}\,ds_{\prime} = \cos\xi_{\prime\prime}\,ds_{\prime\prime} \ldots</mrow>
+                <mrow>\amp = -\cos\xi'\,ds' = -\cos\xi''\,ds'' \ldots</mrow>
+            </md>
+            Durch Substitution dieser Werthe ergiebt sich
+            <md>
+                <mrow>dy\int\frac{\partial X}{\partial x}\,dx = -\Sigma X\cos\xi\,ds,</mrow>
+            </md>
+            wo sich die Summation auf alle Begrenzungselemente bezieht, welche in der <m>y</m>-Axe <m>dy</m> zur Projection haben.
+        </p>
+        <p>
+            Durch Integration über sämmtliche in Betracht kommende <m>dy</m> werden offenbar sämmtliche Elemente der Fläche <m>T</m> und sämmtliche Elemente der Begrenzung erschöpft, und man erhält daher, in diesem Umfange genommen,
+            <md>
+                <mrow>\int\frac{\partial X}{\partial x}\,dT = -\int X\cos\xi\,ds.</mrow>
+            </md>
+            Durch ganz ähnliche Schlüsse findet man
+            <md>
+                <mrow>\int\frac{\partial Y}{\partial y}\,dT = -\int Y\cos\eta\,ds</mrow>
+            </md>
+            <!-- page 14 (PDF 30) -->
+            und folglich
+            <md>
+                <mrow>\int\left(\frac{\partial X}{\partial x} + \frac{\partial Y}{\partial y}\right)dT = -\int(X\cos\xi + Y\cos\eta)\,ds, \quad\text{w. z. b. w.}</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: 8. -->
+    <section xml:id="ch1-art-8">
+        <title/>
+        <p>
+            Bezeichnen wir in der Begrenzungslinie, von einem festen Anfangspunkte aus in einer bestimmten später festzusetzenden Richtung gerechnet, die Länge derselben bis zu einem unbestimmten Punkte <m>O_0</m> durch <m>s</m>, und in der in diesem Punkte <m>O_0</m> errichteten Normalen die Entfernung eines unbestimmten Punktes <m>O</m> von demselben und zwar nach Innen zu als positiv betrachtet durch <m>p</m>, so können offenbar die Werthe von <m>x</m> und <m>y</m> im Punkte <m>O</m> als Functionen von <m>s</m> und <m>p</m> angesehen werden, und es werden dann in den Punkten der Begrenzungslinie die partiellen Differentialquotienten
+            <md>
+                <mrow>\frac{\partial x}{\partial p} = \cos\xi, \quad \frac{\partial y}{\partial p} = \cos\eta, \quad \frac{\partial x}{\partial s} = \pm\cos\eta, \quad \frac{\partial y}{\partial s} = \mp\cos\xi,</mrow>
+            </md>
+            wo die oberen Zeichen gelten, wenn die Richtung, in welcher die Grösse <m>s</m> als wachsend betrachtet wird, mit <m>p</m> einen gleichen Winkel einschliesst, wie die <m>x</m>-Axe mit der <m>y</m>-Axe, wenn einen entgegengesetzten, die unteren. Wir werden diese Richtung in allen Theilen der Begrenzung so annehmen, dass
+            <md>
+                <mrow>\frac{\partial x}{\partial s} = \frac{\partial y}{\partial p} \quad\text{und folglich}\quad \frac{\partial y}{\partial s} = -\frac{\partial x}{\partial p}</mrow>
+            </md>
+            ist, was die Allgemeinheit unserer Resultate im Wesentlichen nicht beeinträchtigt.
+        </p>
+        <p>
+            Offenbar können wir diese Bestimmungen auch auf Linien im Innern von <m>T</m> ausdehnen; nur haben wir hier zur Bestimmung der Vorzeichen von <m>dp</m> und <m>ds</m>, wenn deren gegenseitige Abhängigkeit wie dort festgesetzt wird, noch eine Angabe hinzuzufügen, welche entweder das Vorzeichen von <m>dp</m> oder von <m>ds</m> festsetzt; und zwar werden wir bei einer in sich zurücklaufenden Linie angeben, von welchem der durch sie geschiedenen Flächentheile sie als Begrenzung gelten solle, wodurch das Vorzeichen von <m>dp</m> bestimmt wird, bei einer nicht in sich zurücklaufenden aber ihren Anfangspunkt, d. h. <em>den</em> Endpunkt, wo <m>s</m> den kleinsten Werth annimmt.
+        </p>
+        <p>
+            Die Einführung der für <m>\cos\xi</m> und <m>\cos\eta</m> erhaltenen Werthe in die im vorigen Art. bewiesene Gleichung giebt, in demselben Umfange wie dort genommen,
+            <md>
+                <mrow>\int\left(\frac{\partial X}{\partial x} + \frac{\partial Y}{\partial y}\right)dT = -\int\left(X\frac{\partial x}{\partial p} + Y\frac{\partial y}{\partial p}\right)ds = \int\left(X\frac{\partial y}{\partial s} - Y\frac{\partial x}{\partial s}\right)ds.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: 9. -->
+    <section xml:id="ch1-art-9">
+        <title/>
+        <p>
+            <!-- page 15 (PDF 31) -->
+            Durch Anwendung des Satzes am Schlusse des vorigen Art. auf den Fall, wo in allen Theilen der Fläche
+            <md>
+                <mrow>\frac{\partial X}{\partial x} + \frac{\partial Y}{\partial y} = 0</mrow>
+            </md>
+            ist, erhalten wir folgende Sätze:
+        </p>
+        <!-- Original: I. -->
+        <theorem xml:id="ch1-art9-satz-1">
+            <title>I</title>
+            <statement>
+                <p>
+                    Sind <m>X</m> und <m>Y</m> zwei in allen Punkten von <m>T</m> endliche und stetige und der Gleichung
+                    <md>
+                        <mrow>\frac{\partial X}{\partial x} + \frac{\partial Y}{\partial y} = 0</mrow>
+                    </md>
+                    genügende Functionen, so ist, durch die ganze Begrenzung von <m>T</m> ausgedehnt,
+                    <md>
+                        <mrow>\int\left(X\frac{\partial x}{\partial p} + Y\frac{\partial y}{\partial p}\right)ds = 0.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Denkt man sich eine beliebige über <m>A</m> ausgestreckte Fläche <m>T_1</m> in zwei Stücke <m>T_2</m> und <m>T_3</m> auf beliebige Art zerfällt, so kann das Integral
+            <md>
+                <mrow>\int\left(X\frac{\partial x}{\partial p} + Y\frac{\partial y}{\partial p}\right)ds</mrow>
+            </md>
+            in Bezug auf die Begrenzung von <m>T_2</m> betrachtet werden als die Differenz der Integrale in Bezug auf die Begrenzung von <m>T_1</m> und in Bezug auf die Begrenzung von <m>T_3</m>, indem, wo <m>T_3</m> sich bis zur Begrenzung von <m>T_1</m> erstreckt, beide Integrale sich aufheben, alle übrigen Elemente aber einem Elemente der Begrenzung von <m>T_2</m> entsprechen.
+        </p>
+        <p>
+            Mittelst dieser Umformung ergiebt sich aus <xref ref="ch1-art9-satz-1" text="custom">I.</xref>:
+        </p>
+        <!-- Original: II. -->
+        <theorem xml:id="ch1-art9-satz-2">
+            <title>II</title>
+            <statement>
+                <p>
+                    Der Werth des Integrals
+                    <md>
+                        <mrow>\int\left(X\frac{\partial x}{\partial p} + Y\frac{\partial y}{\partial p}\right)ds,</mrow>
+                    </md>
+                    durch die ganze Begrenzung einer über <m>A</m> ausgebreiteten Fläche erstreckt, bleibt bei beliebiger Erweiterung oder Verengerung derselben constant, wenn nur dadurch keine Flächentheile ein- oder austreten, innerhalb welcher die Voraussetzungen des <xref ref="ch1-art9-satz-1" text="custom">Satzes I.</xref> nicht erfüllt sind.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Wenn die Functionen <m>X</m>, <m>Y</m> zwar in jedem Theile der Fläche <m>T</m> der vorgeschriebenen Differentialgleichung genügen, aber in einzelnen Linien oder Punkten mit einer Unstetigkeit behaftet sind, so kann man jede solche Linie und jeden solchen Punkt mit einem beliebig kleinen Flächentheil als Hülle umgeben und erhält dann durch Anwendung des <xref ref="ch1-art9-satz-2" text="custom">Satzes II.</xref>:
+        </p>
+        <!-- page 16 (PDF 32) -->
+        <!-- Original: III. -->
+        <theorem xml:id="ch1-art9-satz-3">
+            <title>III</title>
+            <statement>
+                <p>
+                    Das Integral
+                    <md>
+                        <mrow>\int\left(X\frac{\partial x}{\partial p} + Y\frac{\partial y}{\partial p}\right)ds</mrow>
+                    </md>
+                    in Bezug auf die ganze Begrenzung von <m>T</m> ist gleich der Summe der Integrale
+                    <md>
+                        <mrow>\int\left(X\frac{\partial x}{\partial p} + Y\frac{\partial y}{\partial p}\right)ds</mrow>
+                    </md>
+                    in Bezug auf die Umgrenzungen aller Unstetigkeitsstellen, und zwar behält in Bezug auf jede einzelne dieser Stellen das Integral denselben Werth, in wie enge Grenzen man sie auch einschliessen möge.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Dieser Werth ist für einen blossen Unstetigkeitspunkt nothwendig gleich Null, wenn mit der Entfernung <m>\varrho</m> des Punktes <m>O</m> von demselben zugleich <m>\varrho X</m> und <m>\varrho Y</m> unendlich klein werden; denn führt man in Bezug auf einen solchen Punkt als Anfangspunkt und eine beliebige Anfangsrichtung Polarcoordinaten <m>\varrho</m>, <m>\varphi</m> ein und wählt zur Umgrenzung einen um denselben mit dem Radius <m>\varrho</m> beschriebenen Kreis, so wird das auf ihn bezügliche Integral durch
+            <md>
+                <mrow>\int_0^{2\pi}\left(X\frac{\partial x}{\partial p} + Y\frac{\partial y}{\partial p}\right)\varrho\,d\varphi</mrow>
+            </md>
+            ausgedrückt und kann folglich nicht einen von Null verschiedenen Werth <m>\varkappa</m> haben, weil, was auch <m>\varkappa</m> sei, <m>\varrho</m> immer so klein angenommen werden kann, dass abgesehen vom Zeichen <m>\left(X\frac{\partial x}{\partial p} + Y\frac{\partial y}{\partial p}\right)\varrho</m> für jeden Werth von <m>\varphi</m> kleiner als <m>\frac{\varkappa}{2\pi}</m> und folglich
+            <md>
+                <mrow>\int_0^{2\pi}\left(X\frac{\partial x}{\partial p} + Y\frac{\partial y}{\partial p}\right)\varrho\,d\varphi \lt \varkappa</mrow>
+            </md>
+            wird.
+        </p>
+        <!-- Original: IV. -->
+        <theorem xml:id="ch1-art9-satz-4">
+            <title>IV</title>
+            <statement>
+                <p>
+                    Ist in einer einfach zusammenhängenden über <m>A</m> ausgebreiteten Fläche für jeden Flächentheil das durch dessen ganze Begrenzung erstreckte Integral
+                    <md>
+                        <mrow>\int\left(X\frac{\partial x}{\partial p} + Y\frac{\partial y}{\partial p}\right)ds</mrow>
+                    </md>
+                    oder
+                    <md>
+                        <mrow>\int\left(Y\frac{\partial x}{\partial s} - X\frac{\partial y}{\partial s}\right)ds = 0,</mrow>
+                    </md>
+                    so erhält für irgend zwei feste Punkte <m>O_0</m> und <m>O</m> dies Integral in Bezug auf alle von <m>O_0</m> in derselben nach <m>O</m> gehende Linien denselben Werth.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <!-- page 17 (PDF 33) -->
+            Je zwei die Punkte <m>O_0</m> und <m>O</m> verbindende Linien <m>s_1</m> und <m>s_2</m> bilden zusammengenommen eine in sich zurücklaufende Linie <m>s_3</m>. Diese Linie besitzt entweder selbst die Eigenschaft, keinen Punkt mehrfach zu durchschneiden, oder man kann sie in mehrere allenthalben einfache in sich zurücklaufende Linien zerlegen, indem man von einem beliebigen Punkte aus dieselbe durchlaufend jedesmal, wenn man zu einem frühern Punkte zurückgelangt, den inzwischen durchlaufenen Theil ausscheidet und den folgenden als unmittelbare Fortsetzung des vorhergehenden betrachtet. Jede solche Linie aber zerlegt die Fläche in eine einfach und eine zweifach zusammenhängende; sie bildet daher nothwendig von Einem dieser Stücke die ganze Begrenzung, und das durch sie erstreckte Integral
+            <md>
+                <mrow>\int\left(Y\frac{\partial x}{\partial s} - X\frac{\partial y}{\partial s}\right)ds</mrow>
+            </md>
+            wird also der Voraussetzung nach <m>= 0</m>. Dasselbe gilt folglich auch von dem durch die ganze Linie <m>s_3</m> erstreckten Integrale, wenn die Grösse <m>s</m> überall in derselben Richtung als wachsend betrachtet wird; es müssen daher die durch die Linien <m>s_1</m> und <m>s_2</m> erstreckten Integrale, wenn diese Richtung ungeändert bleibt, d. h. in einer derselben von <m>O_0</m> nach <m>O</m> und in der andern von <m>O</m> nach <m>O_0</m> geht, einander aufheben, also, wenn sie in letzterer geändert wird, gleich werden.
+        </p>
+        <p>
+            Hat man nun irgend eine beliebige Fläche <m>T</m>, in welcher, allgemein zu reden,
+            <md>
+                <mrow>\frac{\partial X}{\partial x} + \frac{\partial Y}{\partial y} = 0</mrow>
+            </md>
+            ist, so schliesse man zunächst, wenn nöthig, die Unstetigkeitsstellen aus, so dass im übrigen Flächenstücke für jeden Flächentheil
+            <md>
+                <mrow>\int\left(Y\frac{\partial x}{\partial s} - X\frac{\partial y}{\partial s}\right)ds = 0</mrow>
+            </md>
+            ist, und zerlege dieses durch Querschnitte in eine einfach zusammenhängende Fläche <m>T^*</m>. Für jede im Innern von <m>T^*</m> von einem Punkte <m>O_0</m> nach einem andern <m>O</m> gehende Linie hat dann unser Integral denselben Werth; dieser Werth, für den zur Abkürzung die Bezeichnung
+            <md>
+                <mrow>\int_{O_0}^{O}\left(Y\frac{\partial x}{\partial s} - X\frac{\partial y}{\partial s}\right)ds</mrow>
+            </md>
+            gestattet sein möge, ist daher, <m>O_0</m> als fest, <m>O</m> als beweglich gedacht, für jede Lage von <m>O</m>, abgesehen vom Laufe der Verbindungslinie ein bestimmter, und kann folglich als Function von <m>x</m>, <m>y</m> betrachtet werden. Die Aenderung dieser Function wird für eine Verrückung von <m>O</m> längs eines beliebigen Linienelements <m>ds</m> durch
+            <!-- page 18 (PDF 34) -->
+            <md>
+                <mrow>\left(Y\frac{\partial x}{\partial s} - X\frac{\partial y}{\partial s}\right)ds</mrow>
+            </md>
+            ausgedrückt, ist in <m>T^*</m> überall stetig und längs eines Querschnitts von <m>T</m> zu beiden Seiten gleich;
+        </p>
+        <!-- Original: V. (begins after a semicolon, in the same sentence as the proof of IV) -->
+        <theorem xml:id="ch1-art9-satz-5">
+            <title>V</title>
+            <statement>
+                <p>
+                    das Integral
+                    <md>
+                        <mrow>Z = \int_{O_0}^{O}\left(Y\frac{\partial x}{\partial s} - X\frac{\partial y}{\partial s}\right)ds</mrow>
+                    </md>
+                    bildet daher, <m>O_0</m> als fest gedacht, eine Function von <m>x</m>, <m>y</m>, welche in <m>T^*</m> überall sich stetig, beim Ueberschreiten der Querschnitte von <m>T</m> aber um eine längs derselben von einem Zweigpunkte zum andern constante Grösse ändert, und von welcher der partielle Differentialquotient
+                    <md>
+                        <mrow>\frac{\partial Z}{\partial x} = Y, \quad \frac{\partial Z}{\partial y} = -X</mrow>
+                    </md>
+                    ist.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Die Aenderungen beim Ueberschreiten der Querschnitte sind von einer der Zahl der Querschnitte gleichen Anzahl von einander unabhängiger Grössen abhängig; denn wenn man das Querschnittsystem rückwärts <mdash/> die späteren Theile zuerst <mdash/> durchläuft, so ist diese Aenderung überall bestimmt, wenn ihr Werth beim Beginn jedes Querschnitts gegeben wird; letztere Werthe aber sind von einander unabhängig. <xref ref="ch1-anm-3" text="custom">(3)</xref>
+        </p>
+    </section>
+
+    <!-- Original: 10. -->
+    <section xml:id="ch1-art-10">
+        <title/>
+        <p>
+            Setzt man für die bisher durch <m>X</m> bezeichnete Function
+            <md>
+                <mrow>u\frac{\partial u'}{\partial x} - u'\frac{\partial u}{\partial x} \quad\text{und}\quad u\frac{\partial u'}{\partial y} - u'\frac{\partial u}{\partial y}</mrow>
+            </md>
+            für <m>Y</m>, so wird
+            <md>
+                <mrow>\frac{\partial X}{\partial x} + \frac{\partial Y}{\partial y} = u\left(\frac{\partial^2 u'}{\partial x^2} + \frac{\partial^2 u'}{\partial y^2}\right) - u'\left(\frac{\partial^2 u}{\partial x^2} + \frac{\partial^2 u}{\partial y^2}\right),</mrow>
+            </md>
+            wenn also die Functionen <m>u</m> und <m>u'</m> den Gleichungen
+            <md>
+                <mrow>\frac{\partial^2 u}{\partial x^2} + \frac{\partial^2 u}{\partial y^2} = 0, \quad \frac{\partial^2 u'}{\partial x^2} + \frac{\partial^2 u'}{\partial y^2} = 0</mrow>
+            </md>
+            genügen, so wird
+            <md>
+                <mrow>\frac{\partial X}{\partial x} + \frac{\partial Y}{\partial y} = 0,</mrow>
+            </md>
+            und es finden auf den Ausdruck
+            <md>
+                <mrow>\int\left(X\frac{\partial x}{\partial p} + Y\frac{\partial y}{\partial p}\right)ds,</mrow>
+            </md>
+            welcher
+            <!-- page 19 (PDF 35) -->
+            <md>
+                <mrow>= \int\left(u\frac{\partial u'}{\partial p} - u'\frac{\partial u}{\partial p}\right)ds</mrow>
+            </md>
+            wird, die Sätze des vorigen Art. Anwendung.
+        </p>
+        <p>
+            Machen wir nun in Bezug auf die Function <m>u</m> die Voraussetzung, dass sie nebst ihren ersten Differentialquotienten etwaige Unstetigkeiten jedenfalls nicht längs einer Linie erleidet, und für jeden Unstetigkeitspunkt zugleich mit der Entfernung <m>\varrho</m> des Punktes <m>O</m> von demselben <m>\varrho\frac{\partial u}{\partial x}</m> und <m>\varrho\frac{\partial u}{\partial y}</m> unendlich klein werden, so können die Unstetigkeiten von <m>u</m> in Folge der Bemerkung zu <xref ref="ch1-art9-satz-3" text="custom">III.</xref> des vorigen Art. ganz unberücksichtigt bleiben.
+        </p>
+        <p>
+            Denn alsdann kann man in jeder von einem Unstetigkeitspunkte ausgehenden geraden Linie einen Werth <m>R</m> von <m>\varrho</m> so annehmen, dass
+            <md>
+                <mrow>\varrho\frac{\partial u}{\partial\varrho} = \varrho\frac{\partial u}{\partial x}\frac{\partial x}{\partial\varrho} + \varrho\frac{\partial u}{\partial y}\frac{\partial y}{\partial\varrho}</mrow>
+            </md>
+            unterhalb desselben immer endlich bleibt, und bezeichnet <m>U</m> den Werth von <m>u</m> für <m>\varrho = R</m>, <m>M</m> abgesehen vom Zeichen den grössten Werth der Function <m>\varrho\frac{\partial u}{\partial\varrho}</m> in jenem Intervall, so wird, in derselben Bedeutung genommen, stets <m>u - U \lt M(\log\varrho - \log R)</m> sein, folglich <m>\varrho(u - U)</m> und also auch <m>\varrho u</m> mit <m>\varrho</m> zugleich unendlich klein werden; dasselbe gilt aber der Voraussetzung nach von <m>\varrho\frac{\partial u}{\partial x}</m> und <m>\varrho\frac{\partial u}{\partial y}</m> und folglich wenn <m>u'</m> keiner Unstetigkeit unterliegt, auch von
+            <md>
+                <mrow>\varrho\left(u\frac{\partial u'}{\partial x} - u'\frac{\partial u}{\partial x}\right) \quad\text{und}\quad \varrho\left(u\frac{\partial u'}{\partial y} - u'\frac{\partial u}{\partial y}\right);</mrow>
+            </md>
+            der im vorigen Art. erörterte Fall tritt hier also ein.
+        </p>
+        <p>
+            Wir nehmen nun ferner an, dass die den Ort des Punktes <m>O</m> bildende Fläche <m>T</m> allenthalben einfach über <m>A</m> ausgebreitet sei, und denken uns in derselben einen beliebigen festen Punkt <m>O_0</m>, wo <m>u</m>, <m>x</m>, <m>y</m> die Werthe <m>u_0</m>, <m>x_0</m>, <m>y_0</m> erhalten. Die Grösse
+            <md>
+                <mrow>\tfrac{1}{2}\log\left((x - x_0)^2 + (y - y_0)^2\right) = \log r,</mrow>
+            </md>
+            als Function von <m>x</m>, <m>y</m> betrachtet, hat alsdann die Eigenschaft, dass
+            <md>
+                <mrow>\frac{\partial^2\log r}{\partial x^2} + \frac{\partial^2\log r}{\partial y^2} = 0</mrow>
+            </md>
+            wird, und ist nur für <m>x = x_0</m>, <m>y = y_0</m>, also in unserm Falle nur für Einen Punkt der Fläche <m>T</m> mit einer Unstetigkeit behaftet.
+        </p>
+        <p>
+            Es wird daher nach <xref ref="ch1-art9-satz-3" text="custom">Art. 9, III.</xref>, wenn wir <m>\log r</m> für <m>u'</m> setzen,
+            <md>
+                <mrow>\int\left(u\frac{\partial\log r}{\partial p} - \log r\frac{\partial u}{\partial p}\right)ds</mrow>
+            </md>
+            <!-- page 20 (PDF 36) -->
+            in Bezug auf die ganze Begrenzung von <m>T</m> gleich diesem Integrale in Bezug auf eine beliebige Umgrenzung des Punktes <m>O_0</m> und also, wenn wir dazu die Peripherie eines Kreises, wo <m>r</m> einen constanten Werth hat, wählen und von einem ihrer Punkte in einer beliebigen festen Richtung den Bogen bis <m>O</m> in Theilen des Halbmessers durch <m>\varphi</m> bezeichnen, gleich
+            <md>
+                <mrow>-\int_0^{2\pi}u\frac{\partial\log r}{\partial r}\,r\,d\varphi - \log r\int\frac{\partial u}{\partial p}\,ds,</mrow>
+            </md>
+            oder da <xref ref="ch1-anm-4" text="custom">(4)</xref>
+            <md>
+                <mrow>\int\frac{\partial u}{\partial p}\,ds = 0 \text{ ist,} \quad = -\int_0^{2\pi}u\,d\varphi,</mrow>
+            </md>
+            welcher Werth, wenn <m>u</m> im Punkte <m>O_0</m> stetig ist, für ein unendlich kleines <m>r</m> in <m>-u_0 2\pi</m> übergeht.
+        </p>
+        <p>
+            Unter den in Bezug auf <m>u</m> und <m>T</m> gemachten Voraussetzungen haben wir daher für einen beliebigen Punkt <m>O_0</m> im Innern der Fläche, in welchem <m>u</m> stetig ist,
+            <md>
+                <mrow>u_0 = \frac{1}{2\pi}\int\left(\log r\frac{\partial u}{\partial p} - u\frac{\partial\log r}{\partial p}\right)ds</mrow>
+            </md>
+            in Bezug auf die ganze Begrenzung derselben und
+            <md>
+                <mrow>= \frac{1}{2\pi}\int_0^{2\pi}u\,d\varphi</mrow>
+            </md>
+            in Bezug auf einen um <m>O_0</m> beschriebenen Kreis. Aus dem ersten dieser Ausdrücke ziehen wir folgenden
+        </p>
+        <!-- Original: Lehrsatz. -->
+        <theorem xml:id="ch1-art10-lehrsatz">
+            <statement>
+                <p>
+                    Wenn eine Function <m>u</m> innerhalb einer die Ebene <m>A</m> allenthalben einfach bedeckenden Fläche <m>T</m>, allgemein zu reden, der Differentialgleichung
+                    <md>
+                        <mrow>\frac{\partial^2 u}{\partial x^2} + \frac{\partial^2 u}{\partial y^2} = 0</mrow>
+                    </md>
+                    genügt und zwar so, dass
+                    <ol marker="1)">
+                        <li>die Punkte, in welchen diese Differentialgleichung nicht erfüllt ist, keinen Flächentheil,</li>
+                        <li>die Punkte, in welchen <m>u</m>, <m>\frac{\partial u}{\partial x}</m>, <m>\frac{\partial u}{\partial y}</m> unstetig werden, keine Linie stetig erfüllen,</li>
+                        <li>für jeden Unstetigkeitspunkt zugleich mit der Entfernung <m>\varrho</m> des Punktes <m>O</m> von demselben die Grössen <m>\varrho\frac{\partial u}{\partial x}</m>, <m>\varrho\frac{\partial u}{\partial y}</m> unendlich klein werden und</li>
+                        <!-- page 21 (PDF 37) -->
+                        <li>bei <m>u</m> eine durch Abänderung ihres Werthes in einzelnen Punkten hebbare Unstetigkeit ausgeschlossen ist,</li>
+                    </ol>
+                    so ist sie nothwendig nebst allen ihren Differentialquotienten für alle Punkte im Innern dieser Fläche endlich und stetig.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            In der That, betrachten wir den Punkt <m>O_0</m> als beweglich, so ändern sich in dem Ausdrucke
+            <md>
+                <mrow>\int\left(\log r\frac{\partial u}{\partial p} - u\frac{\partial\log r}{\partial p}\right)ds</mrow>
+            </md>
+            nur die Werthe <m>\log r</m>, <m>\frac{\partial\log r}{\partial x}</m>, <m>\frac{\partial\log r}{\partial y}</m>. Diese Grössen aber sind für jedes Element der Begrenzung, so lange <m>O_0</m> im Innern von <m>T</m> bleibt, nebst allen ihren Differentialquotienten endliche und stetige Functionen von <m>x_0</m>, <m>y_0</m>, da die Differentialquotienten durch gebrochene rationale Functionen dieser Grössen ausgedrückt werden, die nur Potenzen von <m>r</m> im Nenner enthalten. Dasselbe gilt daher auch für den Werth unsres Integrals und folglich für die Function <m>u_0</m>. Denn diese könnte unter den früheren Voraussetzungen nur in einzelnen Punkten, indem sie unstetig würde, einen davon verschiedenen Werth haben, welche Möglichkeit durch die Voraussetzung 4) unsers Lehrsatzes wegfällt.
+        </p>
+    </section>
+
+    <!-- Original: 11. -->
+    <section xml:id="ch1-art-11">
+        <title/>
+        <p>
+            Unter denselben Voraussetzungen in Bezug auf <m>u</m> und <m>T</m>, wie am Schlusse des vorigen Art., haben wir folgende Sätze:
+        </p>
+        <!-- Original: I. -->
+        <theorem xml:id="ch1-art11-satz-1">
+            <title>I</title>
+            <statement>
+                <p>
+                    Wenn längs einer Linie <m>u = 0</m> und <m>\frac{\partial u}{\partial p} = 0</m> ist, so ist <m>u</m> überall <m>= 0</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Wir beweisen zunächst, dass eine Linie <m>\lambda</m>, wo <m>u = 0</m> und <m>\frac{\partial u}{\partial p} = 0</m> ist, nicht die Begrenzung eines Flächentheils <m>a</m>, wo <m>u</m> positiv ist, bilden könne.
+        </p>
+        <p>
+            Gesetzt, dies fände statt, so scheide man aus <m>a</m> ein Stück aus, welches eines Theils durch <m>\lambda</m>, andern Theils durch eine Kreislinie begrenzt wird und den Mittelpunkt <m>O_0</m> dieses Kreises nicht enthält, welche Construction allemal möglich ist. Man hat dann, wenn man die Polarcoordinaten von <m>O</m> in Bezug auf <m>O_0</m> durch <m>r</m>, <m>\varphi</m> bezeichnet, durch die ganze Begrenzung dieses Stücks ausgedehnt
+            <md>
+                <mrow>\int\log r\frac{\partial u}{\partial p}\,ds - \int u\frac{\partial\log r}{\partial p}\,ds = 0,</mrow>
+            </md>
+            also in Folge der Annahme auch für den ganzen ihr angehörigen Kreisbogen
+            <md>
+                <mrow>\int u\,d\varphi + \log r\int\frac{\partial u}{\partial p}\,ds = 0,</mrow>
+            </md>
+            <!-- page 22 (PDF 38) -->
+            oder da
+            <md>
+                <mrow>\int\frac{\partial u}{\partial p}\,ds = 0</mrow>
+            </md>
+            ist,
+            <md>
+                <mrow>\int u\,d\varphi = 0,</mrow>
+            </md>
+            was mit der Voraussetzung, dass <m>u</m> im Innern von <m>a</m> positiv sei, unverträglich ist.
+        </p>
+        <p>
+            Auf ähnliche Art wird bewiesen, dass die Gleichungen <m>u = 0</m> und <m>\frac{\partial u}{\partial p} = 0</m> nicht in einem Begrenzungstheile eines Flächenstücks <m>b</m>, wo <m>u</m> negativ ist, stattfinden können.
+        </p>
+        <p>
+            Wenn nun in der Fläche <m>T</m> in einer Linie <m>u = 0</m> und <m>\frac{\partial u}{\partial p} = 0</m> ist und in irgend einem Theile derselben <m>u</m> von Null verschieden wäre, so müsste ein solcher Flächentheil offenbar entweder durch diese Linie selbst oder durch einen Flächentheil, wo <m>u = 0</m> wäre, also jedenfalls durch eine Linie wo <m>u</m> und <m>\frac{\partial u}{\partial p} = 0</m> wäre, begrenzt werden, was nothwendig auf eine der vorhin widerlegten Annahmen führt.
+        </p>
+        <!-- Original: II. -->
+        <theorem xml:id="ch1-art11-satz-2">
+            <title>II</title>
+            <statement>
+                <p>
+                    Wenn der Werth von <m>u</m> und <m>\frac{\partial u}{\partial p}</m> längs einer Linie gegeben ist, so ist <m>u</m> dadurch in allen Theilen von <m>T</m> bestimmt.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Sind <m>u_1</m> und <m>u_2</m> irgend zwei bestimmte Functionen, welche den der Function <m>u</m> auferlegten Bedingungen genügen, so gilt dies auch, wie sich durch Substitution in diese Bedingungen sofort ergiebt, für ihre Differenz <m>u_1 - u_2</m>. Stimmten nun <m>u_1</m> und <m>u_2</m> längs einer Linie nebst ihren ersten Differentialquotienten nach <m>p</m> überein, in einem andern Flächentheile aber nicht, so würden längs dieser Linie <m>u_1 - u_2 = 0</m> und <m>\frac{\partial(u_1 - u_2)}{\partial p} = 0</m> sein, ohne überall <m>= 0</m> zu sein, dem <xref ref="ch1-art11-satz-1" text="custom">Satze I.</xref> zuwider.
+        </p>
+        <!-- Original: III. -->
+        <theorem xml:id="ch1-art11-satz-3">
+            <title>III</title>
+            <statement>
+                <p>
+                    Die Punkte im Innern von <m>T</m>, wo <m>u</m> einen constanten Werth hat, bilden, wenn <m>u</m> nicht überall constant ist, nothwendig Linien, welche Flächentheile, wo <m>u</m> grösser ist, von Flächentheilen, wo <m>u</m> kleiner ist, scheiden.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Dieser Satz ist aus folgenden zusammengesetzt:
+            <ul marker="">
+                <li><m>u</m> kann nicht in einem Punkte im Innern von <m>T</m> ein Minimum oder ein Maximum haben;</li>
+                <li><m>u</m> kann nicht <em>nur</em> in einem Theile der Fläche constant sein;</li>
+                <li>die Linien, in denen <m>u = a</m> ist, können nicht beiderseits Flächentheile begrenzen, wo <m>u - a</m> dasselbe Zeichen hat;</li>
+            </ul>
+            <!-- page 23 (PDF 39) -->
+            Sätze, deren Gegentheil, wie leicht zu sehen, allemal eine Verletzung der im vorigen Art. bewiesenen Gleichung
+            <md>
+                <mrow>u_0 = \frac{1}{2\pi}\int_0^{2\pi}u\,d\varphi</mrow>
+            </md>
+            oder
+            <md>
+                <mrow>\int_0^{2\pi}(u - u_0)\,d\varphi = 0</mrow>
+            </md>
+            herbeiführen müsste und folglich unmöglich ist.
+        </p>
+    </section>
+
+    <!-- Original: 12. -->
+    <section xml:id="ch1-art-12">
+        <title/>
+        <p>
+            Wir wenden uns jetzt zurück zur Betrachtung einer veränderlichen complexen Grösse <m>w = u + vi</m>, welche, allgemein zu reden (d. h. ohne eine Ausnahme in einzelnen Linien und Punkten auszuschliessen), für jeden Punkt <m>O</m> der Fläche <m>T</m> Einen bestimmten mit der Lage desselben stetig und den Gleichungen
+            <md>
+                <mrow>\frac{\partial u}{\partial x} = \frac{\partial v}{\partial y}, \quad \frac{\partial u}{\partial y} = -\frac{\partial v}{\partial x}</mrow>
+            </md>
+            gemäss sich ändernden Werth hat, und bezeichnen diese Eigenschaft von <m>w</m> nach dem früher Festgestellten dadurch, dass wir <m>w</m> eine Function von <m>z = x + yi</m> nennen. Zur Vereinfachung des Folgenden setzen wir dabei im Voraus fest, dass bei einer Function von <m>z</m> eine durch Abänderung ihres Werthes in einem einzelnen Punkte hebbare Unstetigkeit nicht vorkommen solle.
+        </p>
+        <p>
+            Der Fläche <m>T</m> wird vorerst ein einfacher Zusammenhang und eine allenthalben einfache Ausbreitung über die Ebene <m>A</m> beigelegt.
+        </p>
+        <!-- Original: Lehrsatz. -->
+        <theorem xml:id="ch1-art12-lehrsatz">
+            <statement>
+                <p>
+                    Wenn eine Function <m>w</m> von <m>z</m> eine Unterbrechung der Stetigkeit jedenfalls nicht längs einer Linie erleidet und ferner für jeden beliebigen Punkt <m>O'</m> der Fläche, wo <m>z = z'</m> sei, <m>w(z - z')</m> mit unendlicher Annäherung des Punktes <m>O</m> unendlich klein wird, so ist sie nothwendig nebst allen ihren Differentialquotienten in allen Punkten im Innern der Fläche endlich und stetig.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Die über die Veränderungen der Grösse <m>w</m> gemachten Voraussetzungen zerfallen, wenn <m>z - z' = \varrho e^{\varphi i}</m> gesetzt wird, für <m>u</m> und <m>v</m> in die folgenden:
+            <md>
+                <mrow>\frac{\partial u}{\partial x} - \frac{\partial v}{\partial y} = 0 \tag*{1)}</mrow>
+            </md>
+            und
+            <md>
+                <mrow>\frac{\partial u}{\partial y} + \frac{\partial v}{\partial x} = 0 \tag*{2)}</mrow>
+            </md>
+            für jeden Theil der Fläche <m>T</m>;
+        </p>
+        <!-- page 24 (PDF 40) -->
+        <p>
+            3) die Functionen <m>u</m> und <m>v</m> sind nicht längs einer Linie unstetig;
+        </p>
+        <p>
+            4) für jeden Punkt <m>O'</m> werden mit der Entfernung <m>\varrho</m> des Punktes <m>O</m> von demselben <m>\varrho u</m> und <m>\varrho v</m> unendlich klein;
+        </p>
+        <p>
+            5) für die Functionen <m>u</m> und <m>v</m> sind Unstetigkeiten, die durch Abänderung ihres Werthes in einzelnen Punkten gehoben werden könnten, ausgeschlossen.
+        </p>
+        <p>
+            In Folge der Voraussetzungen 2), 3), 4) ist für jeden Theil der Fläche <m>T</m> das über dessen ganze Begrenzung ausgedehnte Integral
+            <md>
+                <mrow>\int\left(u\frac{\partial x}{\partial s} - v\frac{\partial y}{\partial s}\right)ds</mrow>
+            </md>
+            nach <xref ref="ch1-art9-satz-3" text="custom">Art. 9, III.</xref> <m>= 0</m> und das Integral
+            <md>
+                <mrow>\int_{O_0}^{O}\left(u\frac{\partial x}{\partial s} - v\frac{\partial y}{\partial s}\right)ds</mrow>
+            </md>
+            erhält daher (nach <xref ref="ch1-art9-satz-4" text="custom">Art. 9, IV.</xref>) durch jede von <m>O_0</m> nach <m>O</m> gehende Linie erstreckt denselben Werth und bildet, <m>O_0</m> als fest gedacht, eine bis auf einzelne Punkte nothwendig stetige Function <m>U</m> von <m>x</m>, <m>y</m>, von welcher (und zwar nach 5) in jedem Punkte) der Differentialquotient <m>\frac{\partial U}{\partial x} = u</m> und <m>\frac{\partial U}{\partial y} = -v</m> ist. Durch Substitution dieser Werthe für <m>u</m> und <m>v</m> aber gehen die Voraussetzungen 1), 3), 4), in die Bedingungen des <xref ref="ch1-art10-lehrsatz" text="custom">Lehrsatzes am Schlusse des Art. 10</xref> über. Die Function <m>U</m> ist daher nebst allen ihren Differentialquotienten in allen Punkten von <m>T</m> endlich und stetig und dasselbe gilt folglich auch von der complexen Function <m>w = \frac{\partial U}{\partial x} - \frac{\partial U}{\partial y}i</m> und ihren nach <m>z</m> genommenen Differentialquotienten.
+        </p>
+    </section>
+
+    <!-- Original: 13. -->
+    <section xml:id="ch1-art-13">
+        <title/>
+        <p>
+            Es soll jetzt untersucht werden, was eintritt, wenn wir unter Beibehaltung der sonstigen Voraussetzungen des <xref ref="ch1-art-12" text="custom">Art. 12</xref> annehmen, dass für einen bestimmten Punkt <m>O'</m> im Innern der Fläche <m>(z - z')w = \varrho e^{\varphi i}w</m> bei unendlicher Annäherung des Punktes <m>O</m> nicht mehr unendlich klein wird. In diesem Falle wird also <m>w</m> bei unendlicher Annäherung des Punktes <m>O</m> an <m>O'</m> unendlich gross, und wir nehmen an, dass, wenn die Grösse <m>w</m> nicht mit <m>\frac{1}{\varrho}</m> von gleicher Ordnung bleibt, d. h. der Quotient beider sich einer endlichen Grenze nähert, wenigstens die Ordnungen beider Grössen in einem endlichen Verhältnisse zu einander stehen, so dass sich eine Potenz von <m>\varrho</m> angeben lässt, deren Product in <m>w</m> für ein unendlich kleines <m>\varrho</m> entweder unendlich
+            <!-- page 25 (PDF 41) -->
+            klein wird oder endlich bleibt. Ist <m>\mu</m> der Exponent einer solchen Potenz und <m>n</m> die nächst grössere ganze Zahl, so wird die Grösse <m>(z - z')^n w = \varrho^n e^{n\varphi i}w</m> mit <m>\varrho</m> unendlich klein, und es ist daher <m>(z - z')^{n-1}w</m> eine Function von <m>z</m> (da <m>\frac{d(z - z')^{n-1}w}{dz}</m> von <m>dz</m> unabhängig ist), welche in diesem Theile der Fläche den Voraussetzungen des <xref ref="ch1-art-12" text="custom">Art. 12</xref> genügt und folglich im Punkte <m>O'</m> endlich und stetig ist. Bezeichnen wir ihren Werth im Punkte <m>O'</m> mit <m>a_{n-1}</m>, so ist <m>(z - z')^{n-1}w - a_{n-1}</m> eine Function, die in diesem Punkte stetig und <m>= 0</m> ist und folglich mit <m>\varrho</m> unendlich klein wird, woraus man nach <xref ref="ch1-art-12" text="custom">Artikel 12</xref> schliesst, dass <m>(z - z')^{n-2}w - \frac{a_{n-1}}{z - z'}</m> eine im Punkte <m>O'</m> stetige Function ist. Durch Fortsetzung dieses Verfahrens wird offenbar <m>w</m> mittelst Subtraction eines Ausdruckes von der Form
+            <md>
+                <mrow>\frac{a_1}{z - z'} + \frac{a_2}{(z - z')^2} + \cdots + \frac{a_{n-1}}{(z - z')^{n-1}}</mrow>
+            </md>
+            in eine Function verwandelt, welche im Punkte <m>O'</m> endlich und stetig bleibt.
+        </p>
+        <!-- Original: unheaded statement closing Art. 13, page 25 (cited as "Lehrsatz im Art. 13" in Art. 19) -->
+        <theorem xml:id="ch1-art13-satz">
+            <statement>
+                <p>
+                    Wenn daher unter den Voraussetzungen des <xref ref="ch1-art-12" text="custom">Art. 12</xref> die Aenderung eintritt, dass bei unendlicher Annäherung von <m>O</m> an einen Punkt <m>O'</m> im Innern der Fläche <m>T</m> die Function <m>w</m> unendlich gross wird, so ist die Ordnung dieses unendlich Grossen (eine im verkehrten Verhältnisse der Entfernung wachsende Grösse als ein unendlich Grosses erster Ordnung betrachtet) wenn sie endlich ist, nothwendig eine ganze Zahl; und ist diese Zahl <m>= m</m>, so kann die Function <m>w</m> durch Hinzufügung einer Function, welche <m>2m</m> willkürliche Constanten enthält, in eine in diesem Punkte <m>O'</m> stetige verwandelt werden.
+                </p>
+            </statement>
+        </theorem>
+        <!-- Original: Anm. (small type) -->
+        <remark xml:id="ch1-art13-anm">
+            <title>Anm</title>
+            <p>
+                Wir betrachten eine Function als <term>Eine willkürliche Constante enthaltend</term>, wenn die möglichen Arten, sie zu bestimmen, ein stetiges Gebiet von Einer Dimension umfassen.
+            </p>
+        </remark>
+    </section>
+
+    <!-- Original: 14. -->
+    <section xml:id="ch1-art-14">
+        <title/>
+        <p>
+            Die im <xref ref="ch1-art-12" text="custom">Art. 12</xref> und <xref ref="ch1-art-13" text="custom">13</xref> in Bezug auf die Fläche <m>T</m> gemachten Beschränkungen sind für die Gültigkeit der gewonnenen Resultate nicht wesentlich. Offenbar kann man jeden Punkt im Innern einer beliebigen Fläche mit einem Stücke derselben umgeben, welches die dort vorausgesetzten Eigenschaften besitzt, mit alleiniger Ausnahme des Falles, wo dieser Punkt ein Windungspunkt der Fläche ist.
+        </p>
+        <p>
+            Um diesen Fall zu untersuchen, denken wir uns die Fläche <m>T</m> oder ein beliebiges Stück derselben, welches einen Windungspunkt <m>(n - 1)</m>ter Ordnung <m>O'</m>, wo <m>z = z' = x' + y'i</m> sei, enthält, mittelst der Function
+            <!-- page 26 (PDF 42) -->
+            <m>\zeta = (z - z')^{\frac{1}{n}}</m> auf einer andern Ebene <m>\Lambda</m> abgebildet, d. h. wir denken uns den Werth der Function <m>\zeta = \xi + \eta i</m> im Punkte <m>O</m> durch einen Punkt <m>\Theta</m>, dessen rechtwinklige Coordinaten <m>\xi</m>, <m>\eta</m> sind, in dieser Ebene vertreten, und betrachten <m>\Theta</m> als Bild des Punktes <m>O</m>. Auf diesem Wege erhält man als Abbildung dieses Theils der Fläche <m>T</m> eine zusammenhängende über <m>\Lambda</m> ausgebreitete Fläche, die im Punkte <m>\Theta'</m>, dem Bilde des Punktes <m>O'</m>, keinen Windungspunkt hat, wie sogleich gezeigt werden soll.
+        </p>
+        <p>
+            Zur Fixirung der Vorstellungen denke man sich um den Punkt <m>O'</m><fn xml:id="ch1-corrected-2">The original prints <m>O</m>, an apparent misprint for <m>O'</m>. The circle has its centre at the branch point: along its diameter <m>z - z'</m> is real, it cuts out the piece round the branch point, and the polar coordinates are <m>z - z' = \varrho e^{\varphi i}</m> with radius <m>R</m>.</fn> in der Ebene <m>A</m> mit dem Halbmesser <m>R</m> einen Kreis beschrieben und parallel mit der <m>x</m>-Axe einen Durchmesser gezogen, wo also <m>z - z'</m> reelle Werthe annehmen wird. Das durch diesen Kreis ausgeschiedene den Windungspunkt umgebende Stück der Fläche <m>T</m> wird dann zu beiden Seiten des Durchmessers in <m>n</m>, wenn <m>R</m> hinreichend klein gewählt wird, abgesondert verlaufende halbkreisförmige Flächenstücke zerfallen. Wir bezeichnen auf derjenigen Seite des Durchmessers, wo <m>y - y'</m> positiv ist, diese Flächenstücke durch <m>a_1, a_2 \ldots a_n</m>, auf der entgegengesetzten Seite durch <m>a'_1, a'_2 \ldots a'_n</m>, und nehmen an, dass für negative Werthe von <m>z - z'</m> <m>a_1, a_2 \ldots a_n</m> der Reihe nach mit <m>a'_1, a'_2 \ldots a'_n</m>, für positive dagegen mit <m>a'_n, a'_1 \ldots a'_{n-1}</m> verbunden seien, so dass ein den Punkt <m>O'</m> (im erforderlichen Sinne) umkreisender Punkt der Reihe nach die Flächen <m>a_1, a'_1, a_2, a'_2 \ldots a_n, a'_n</m> durchläuft und durch <m>a'_n</m> wieder in <m>a_1</m> zurückgelangt, welche Annahme offenbar gestattet ist. Führen wir nun für beide Ebenen Polarcoordinaten ein, indem wir <m>z - z' = \varrho e^{\varphi i}</m>, <m>\zeta = \sigma e^{\psi i}</m> setzen, und wählen zur Abbildung des Flächenstücks <m>a_1</m> denjenigen Werth von <m>(z - z')^{\frac{1}{n}} = \varrho^{\frac{1}{n}}e^{\frac{\varphi}{n}i}</m>, welchen letzterer Ausdruck unter der Annahme <!-- The first sign is printed "<"; a faint speck above it is not a bar. The second sign, and the signs in the next two inequalities, are a less-than sign with a double bar above it, written \leqq. --><m>0 \lt \varphi \leqq \pi</m> erhält, so wird für alle Punkte von <m>a_1</m> <m>\sigma \leqq R^{\frac{1}{n}}</m> und <m>0 \leqq \psi \leqq \frac{\pi}{n}</m>; die Bilder derselben in der Ebene <m>\Lambda</m> fallen also sämmtlich in einen von <m>\psi = 0</m> bis <m>\psi = \frac{\pi}{n}</m> sich erstreckenden Sector eines um <m>\Theta'</m> mit dem Radius <m>R^{\frac{1}{n}}</m> beschriebenen Kreises, und zwar entspricht jedem Punkte von <m>a_1</m> Ein zugleich mit demselben stetig fortrückender Punkt dieses Sectors und umgekehrt, woraus folgt, dass die Abbildung der Fläche <m>a_1</m> eine zusammenhängende einfach über diesen Sector ausgebreitete Fläche ist. Auf ähnliche Art erhält man für die Fläche <m>a'_1</m> als Abbildung einen von <m>\psi = \frac{\pi}{n}</m> bis <m>\psi = \frac{2\pi}{n}</m>, für <m>a_2</m> einen von <m>\psi = \frac{2\pi}{n}</m> bis
+            <!-- page 27 (PDF 43) -->
+            <m>\psi = \frac{3\pi}{n}</m>, endlich für <m>a'_n</m> einen von <m>\psi = \frac{2n - 1}{n}\pi</m> bis <m>\psi = 2\pi</m> sich erstreckenden Sector, wenn man <m>\varphi</m> für jeden Punkt dieser Flächen der Reihe nach zwischen <m>\pi</m> und <m>2\pi</m>, <m>2\pi</m> und <m>3\pi</m> <m>\ldots</m> <m>(2n - 1)\pi</m> und <m>2n\pi</m> wählt, was immer und nur auf eine Weise möglich ist. Diese Sectoren schliessen sich aber in derselben Folge an einander, wie die Flächen <m>a</m> und <m>a'</m>, und zwar so, dass den hier zusammenstossenden Punkten auch dort zusammenstossende Punkte entsprechen; sie können daher zu einer zusammenhängenden Abbildung eines den Punkt <m>O'</m> einschliessenden Stückes der Fläche <m>T</m> zusammengefügt werden, und diese Abbildung ist offenbar eine über die Ebene <m>\Lambda</m> einfach ausgebreitete Fläche.
+        </p>
+        <p>
+            Eine veränderliche Grösse, die für jeden Punkt <m>O</m> einen bestimmten Werth hat, hat dies auch für jeden Punkt <m>\Theta</m> und umgekehrt, da jedem <m>O</m> nur ein <m>\Theta</m> und jedem <m>\Theta</m> nur ein <m>O</m> entspricht; ist sie ferner eine Function von <m>z</m>, so ist sie dies auch von <m>\zeta</m>, indem, wenn <m>\frac{dw}{dz}</m> von <m>dz</m>, auch <m>\frac{dw}{d\zeta}</m> von <m>d\zeta</m> unabhängig ist, und umgekehrt. Es ergiebt sich hieraus, dass auf alle Functionen <m>w</m> von <m>z</m> auch im Windungspunkte <m>O'</m> die Sätze der <xref ref="ch1-art-12" text="custom">Art. 12</xref> und <xref ref="ch1-art-13" text="custom">13</xref> angewandt werden können, wenn man sie als Functionen von <m>(z - z')^{\frac{1}{n}}</m> betrachtet. Dies liefert folgenden Satz:
+        </p>
+        <!-- Original: unheaded "Satz" of Art. 14, page 27 -->
+        <theorem xml:id="ch1-art14-satz">
+            <statement>
+                <p>
+                    Wenn eine Function <m>w</m> von <m>z</m> bei unendlicher Annäherung von <m>O</m> an einen Windungspunkt <m>(n - 1)</m>ter Ordnung <m>O'</m> unendlich wird, so ist dieses unendlich Grosse nothwendig von gleicher Ordnung mit einer Potenz der Entfernung, deren Exponent ein Vielfaches von <m>\frac{1}{n}</m> ist, und kann, wenn dieser Exponent <m>= -\frac{m}{n}</m> ist, durch Hinzufügung eines Ausdrucks von der Form
+                    <md>
+                        <mrow>\frac{a_1}{(z - z')^{\frac{1}{n}}} + \frac{a_2}{(z - z')^{\frac{2}{n}}} + \cdots + \frac{a_m}{(z - z')^{\frac{m}{n}}},</mrow>
+                    </md>
+                    wo <m>a_1, a_2 \ldots a_m</m> willkürliche complexe Grössen sind, in eine im Punkte <m>O'</m> stetige verwandelt werden.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Dieser Satz enthält als Corollar, dass die Function <m>w</m> im Punkte <m>O'</m> stetig ist, wenn <m>(z - z')^{\frac{1}{n}}w</m> bei unendlicher Annäherung des Punktes <m>O</m> an <m>O'</m> unendlich klein wird.
+        </p>
+    </section>
+
+    <!-- Original: 15. -->
+    <section xml:id="ch1-art-15">
+        <title/>
+        <p>
+            <!-- page 28 (PDF 44) -->
+            Denken wir uns jetzt eine Function von <m>z</m>, welche für jeden Punkt <m>O</m> der beliebig über <m>A</m> ausgebreiteten Fläche <m>T</m> einen bestimmten Werth hat und nicht überall constant ist, geometrisch dargestellt, so dass ihr Werth <m>w = u + vi</m> im Punkte <m>O</m> durch einen Punkt <m>Q</m> der Ebene <m>B</m> vertreten wird, dessen rechtwinklige Coordinaten <m>u</m>, <m>v</m> sind, so ergiebt sich Folgendes:
+        </p>
+        <!-- Original: I. -->
+        <theorem xml:id="ch1-art15-satz-1">
+            <title>I</title>
+            <statement>
+                <p>
+                    Die Gesammtheit der Punkte <m>Q</m> kann betrachtet werden als eine Fläche <m>S</m> bildend, in welcher jedem Punkte Ein bestimmter mit ihm stetig in <m>T</m> fortrückender Punkt <m>O</m> entspricht.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Um dieses zu beweisen, ist offenbar nur der Nachweis erforderlich, dass die Lage des Punktes <m>Q</m> mit der des Punktes <m>O</m> sich allemal (und zwar, allgemein zu reden, stetig) ändert. Dieser ist in dem Satze enthalten:
+        </p>
+        <!-- Original: unnumbered statement inside I, page 28, followed by "Beweis:" -->
+        <theorem xml:id="ch1-art15-satz-1a">
+            <statement>
+                <p>
+                    Eine Function <m>w = u + vi</m> von <m>z</m> kann nicht längs einer Linie constant sein, wenn sie nicht überall constant ist.
+                </p>
+            </statement>
+            <!-- Original: run-in "Beweis:" -->
+            <proof>
+                <p>
+                    Hätte <m>w</m> längs einer Linie einen constanten Werth <m>a + bi</m> so wären <m>u - a</m> und <m>\frac{\partial(u - a)}{\partial p}</m>, welches <m>= -\frac{\partial v}{\partial s}</m>, für diese Linie und
+                    <md>
+                        <mrow>\frac{\partial^2(u - a)}{\partial x^2} + \frac{\partial^2(u - a)}{\partial y^2}</mrow>
+                    </md>
+                    überall <m>= 0</m>; es müsste also nach <xref ref="ch1-art11-satz-1" text="custom">Art. 11, I.</xref> <m>u - a</m> und folglich, da
+                    <md>
+                        <mrow>\frac{\partial u}{\partial x} = \frac{\partial v}{\partial y}, \quad \frac{\partial u}{\partial y} = -\frac{\partial v}{\partial x},</mrow>
+                    </md>
+                    auch <m>v - b</m> überall <m>= 0</m> sein, gegen die Voraussetzung.
+                </p>
+            </proof>
+        </theorem>
+        <!-- Original: II. -->
+        <theorem xml:id="ch1-art15-satz-2">
+            <title>II</title>
+            <statement>
+                <p>
+                    In Folge der in <xref ref="ch1-art15-satz-1" text="custom">I.</xref> gemachten Voraussetzung kann zwischen den Theilen von <m>S</m> nicht ein Zusammenhang Statt finden ohne einen Zusammenhang der entsprechenden Theile von <m>T</m>; umgekehrt kann überall, wo in <m>T</m> Zusammenhang Statt findet und <m>w</m> stetig ist, der Fläche <m>S</m> ein entsprechender Zusammenhang beigelegt werden.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Dieses vorausgesetzt entspricht die Begrenzung von <m>S</m> einestheils der Begrenzung von <m>T</m>, anderntheils den Unstetigkeitsstellen; ihre inneren Theile aber sind, einzelne Punkte ausgenommen, überall <term>schlicht</term> über <m>B</m> ausgebreitet, d. h. es findet nirgends eine Spaltung in auf einander liegende Theile und nirgends eine Umfaltung Statt.
+        </p>
+        <p>
+            Ersteres könnte, da <m>T</m> überall einen entsprechenden Zusammenhang besitzt, offenbar nur eintreten, wenn in <m>T</m> eine Spaltung vorkäme <mdash/> der Annahme zuwider <mdash/>; Letzteres soll sogleich bewiesen werden.
+        </p>
+        <p>
+            <!-- page 29 (PDF 45) -->
+            Wir beweisen zuvörderst, dass ein Punkt <m>Q'</m>, wo <m>\frac{dw}{dz}</m> endlich ist, nicht in einer Falte der Fläche <m>S</m> liegen kann.
+        </p>
+        <p>
+            In der That, umgeben wir den Punkt <m>O'</m>, welcher <m>Q'</m> entspricht, mit einem Stücke der Fläche <m>T</m> von beliebiger Gestalt und unbestimmten Dimensionen, so müssen (nach <xref ref="ch1-art-3" text="custom">Art. 3</xref>) die Dimensionen desselben stets so klein angenommen werden können, dass die Gestalt des entsprechenden Theils von <m>S</m> beliebig wenig abweicht, und folglich so klein, dass die Begrenzung desselben aus der Ebene <m>B</m> ein <m>Q'</m> einschliessendes Stück ausscheidet. Dies aber ist unmöglich, wenn <m>Q'</m> in einer Falte der Fläche <m>S</m> liegt.
+        </p>
+        <p>
+            Nun kann <m>\frac{dw}{dz}</m>, als Function von <m>z</m>, nach <xref ref="ch1-art15-satz-1" text="custom">I.</xref> nur in einzelnen Punkten <m>= 0</m>, und, da <m>w</m> in den in Betracht kommenden Punkten von <m>T</m> stetig ist, nur in den Windungspunkten dieser Fläche unendlich werden; folglich etc. w. z. b. w.
+        </p>
+        <!-- Original: III. -->
+        <theorem xml:id="ch1-art15-satz-3">
+            <title>III</title>
+            <statement>
+                <p>
+                    Die Fläche <m>S</m> ist folglich eine Fläche, für welche die im <xref ref="ch1-art-5" text="custom">Art. 5</xref> für <m>T</m> gemachten Voraussetzungen zutreffen; und in dieser Fläche hat für jeden Punkt <m>Q</m> die unbestimmte Grösse <m>z</m> Einen bestimmten Werth, welcher sich mit der Lage von <m>Q</m> stetig und so ändert, dass <m>\frac{dz}{dw}</m> von der Richtung der Ortsänderung unabhängig ist. Es bildet daher in dem früher festgelegten Sinne <m>z</m> eine stetige Function der veränderlichen complexen Grösse <m>w</m> für das durch <m>S</m> dargestellte Grössengebiet.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Hieraus folgt ferner:
+        </p>
+        <p>
+            Sind <m>O'</m> und <m>Q'</m> zwei entsprechende innere Punkte der Flächen <m>T</m> und <m>S</m> und in denselben <m>z = z'</m>, <m>w = w'</m>, so nähert sich, wenn keiner von ihnen ein Windungspunkt ist, bei unendlicher Annäherung von <m>O</m> an <m>O'</m> <m>\frac{w - w'}{z - z'}</m> einer endlichen Grenze, und die Abbildung ist daselbst eine in den kleinsten Theilen ähnliche; wenn aber <m>Q'</m> ein Windungspunkt <m>(n - 1)</m>ter, <m>O'</m> ein Windungspunkt <m>(m - 1)</m>ter Ordnung ist, so nähert sich <m>\frac{(w - w')^{\frac{1}{n}}}{(z - z')^{\frac{1}{m}}}</m> bei unendlicher Annäherung von <m>O</m> an <m>O'</m> einer endlichen Grenze, und für die anstossenden Flächentheile findet eine Abbildungsart Statt, die sich leicht aus <xref ref="ch1-art-14" text="custom">Art. 14</xref> ergiebt.
+        </p>
+        <!-- Original: three asterisks (two above, one below) end Art. 15 and separate the second part (Art. 5-15) from the third; no PreTeXt element. -->
+    </section>
+
+    <!-- Original: 16. (the heading carries the note mark "(5)", moved to the start of the Lehrsatz since a title holds no reference) -->
+    <section xml:id="ch1-art-16">
+        <title/>
+        <!-- page 30 (PDF 46) -->
+        <!-- Original: Lehrsatz. -->
+        <theorem xml:id="ch1-art16-lehrsatz">
+            <statement>
+                <p>
+                    <xref ref="ch1-anm-5" text="custom">(5)</xref> Sind <m>\alpha</m> und <m>\beta</m> zwei beliebige Functionen von <m>x</m>, <m>y</m>, für welche das Integral
+                    <md>
+                        <mrow>\int\left[\left(\frac{\partial\alpha}{\partial x} - \frac{\partial\beta}{\partial y}\right)^2 + \left(\frac{\partial\alpha}{\partial y} + \frac{\partial\beta}{\partial x}\right)^2\right]dT</mrow>
+                    </md>
+                    durch alle Theile der beliebig über <m>A</m> ausgebreiteten Fläche <m>T</m> ausgedehnt einen endlichen Werth hat, so erhält das Integral bei Aenderung von <m>\alpha</m> um stetige oder doch nur in einzelnen Punkten unstetige Functionen, die am Rande <m>= 0</m> sind, immer für eine dieser Functionen einen Minimumwerth und, wenn man durch Abänderung in einzelnen Punkten hebbare Unstetigkeiten ausschliesst, nur für Eine.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Wir bezeichnen durch <m>\lambda</m> eine unbestimmte stetige oder doch nur in einzelnen Punkten unstetige Function, welche am Rande <m>= 0</m> ist und für welche das Integral
+            <md>
+                <mrow>L = \int\left(\left(\frac{\partial\lambda}{\partial x}\right)^2 + \left(\frac{\partial\lambda}{\partial y}\right)^2\right)dT</mrow>
+            </md>
+            über die ganze Fläche ausgedehnt einen endlichen Werth erhält, durch <m>\omega</m> eine unbestimmte der Functionen <m>\alpha + \lambda</m>, endlich das über die ganze Fläche erstreckte Integral
+            <md>
+                <mrow>\int\left[\left(\frac{\partial\omega}{\partial x} - \frac{\partial\beta}{\partial y}\right)^2 + \left(\frac{\partial\omega}{\partial y} + \frac{\partial\beta}{\partial x}\right)^2\right]dT</mrow>
+            </md>
+            durch <m>\Omega</m>. Die Gesammtheit der Functionen <m>\lambda</m> bildet ein zusammenhängendes in sich abgeschlossenes Gebiet, indem jede dieser Functionen stetig in jede andere übergehen, sich aber nicht einer längs einer Linie unstetigen unendlich annähern kann, ohne dass <m>L</m> unendlich wird (<xref ref="ch1-art-17" text="custom">Art. 17</xref>); für jedes <m>\lambda</m> erhält nun, <m>\omega = \alpha + \lambda</m> gesetzt, <m>\Omega</m> einen endlichen Werth, der mit <m>L</m> zugleich unendlich wird, sich mit der Gestalt von <m>\lambda</m> stetig ändert, aber nie unter Null herabsinken kann; folglich hat <m>\Omega</m> wenigstens für Eine Gestalt der Function <m>\omega</m> ein Minimum.
+        </p>
+        <p>
+            Um den zweiten Theil unseres Satzes zu beweisen, sei <m>u</m> eine der Functionen <m>\omega</m>, welche <m>\Omega</m> einen Minimumwerth ertheilt, <m>h</m> eine unbestimmte in der ganzen Fläche constante Grösse, so dass <m>u + h\lambda</m> den der Function <m>\omega</m> vorgeschriebenen Bedingungen genügt. Der Werth von <m>\Omega</m> für <m>\omega = u + h\lambda</m>, welcher
+            <md>
+                <mrow>\amp = \int\left[\left(\frac{\partial u}{\partial x} - \frac{\partial\beta}{\partial y}\right)^2 + \left(\frac{\partial u}{\partial y} + \frac{\partial\beta}{\partial x}\right)^2\right]dT</mrow>
+                <mrow>\amp + 2h\int\left[\left(\frac{\partial u}{\partial x} - \frac{\partial\beta}{\partial y}\right)\frac{\partial\lambda}{\partial x} + \left(\frac{\partial u}{\partial y} + \frac{\partial\beta}{\partial x}\right)\frac{\partial\lambda}{\partial y}\right]dT</mrow>
+                <mrow>\amp + h^2\int\left(\left(\frac{\partial\lambda}{\partial x}\right)^2 + \left(\frac{\partial\lambda}{\partial y}\right)^2\right)dT = M + 2Nh + Lh^2 \quad\text{wird,}</mrow>
+            </md>
+            <!-- page 31 (PDF 47) -->
+            muss alsdann für jedes <m>\lambda</m> (nach dem Begriffe des Minimums) grösser als <m>M</m> werden, sobald <m>h</m> nur hinreichend klein genommen ist. Dies erfordert aber, dass für jedes <m>\lambda</m> <m>N = 0</m> sei; denn andernfalls würde
+            <md>
+                <mrow>2Nh + Lh^2 = Lh^2\left(1 + \frac{2N}{Lh}\right)</mrow>
+            </md>
+            negativ werden, wenn <m>h</m> dem <m>N</m> entgegengesetzt und abgesehen vom Zeichen <m>\lt \frac{2N}{L}</m> angenommen würde. Der Werth von <m>\Omega</m> für <m>\omega = u + \lambda</m>, in welcher Form offenbar alle möglichen Werthe von <m>\omega</m> enthalten sind, wird daher <m>= M + L</m>, und folglich kann, da <m>L</m> wesentlich positiv ist, <m>\Omega</m> für keine Gestalt der Function <m>\omega</m> einen kleinern Werth erhalten, als für <m>\omega = u</m>.
+        </p>
+        <p>
+            Findet nun für eine andere <m>u'</m> der Functionen <m>\omega</m> ein Minimumwerth <m>M'</m> von <m>\Omega</m> Statt, so muss von diesem offenbar dasselbe gelten, man hat also <!-- Both signs are "<" with a double bar above (clear on the full-size photograph), written \leqq. --><m>M' \leqq M</m> und <m>M \leqq M'</m>, folglich <m>M = M'</m>. Bringt man aber <m>u'</m> auf die Form <m>u + \lambda'</m>, so erhält man für <m>M'</m> den Ausdruck <m>M + L'</m>, wenn <m>L'</m> den Werth von <m>L</m> für <m>\lambda = \lambda'</m> bezeichnet, und die Gleichung <m>M = M'</m> giebt <m>L' = 0</m>. Dies ist nur möglich, wenn in allen Flächentheilen
+            <md>
+                <mrow>\frac{\partial\lambda'}{\partial x} = 0, \quad \frac{\partial\lambda'}{\partial y} = 0</mrow>
+            </md>
+            ist, und es hat daher, so weit <m>\lambda'</m> stetig ist, diese Function nothwendig einen constanten und folglich, da sie am Rande <m>= 0</m> und nicht längs einer Linie unstetig ist, höchstens in einzelnen Punkten einen von Null verschiedenen Werth. Zwei der Functionen <m>\omega</m>, welche <m>\Omega</m> einen Minimumwerth ertheilen, können also nur in einzelnen Punkten von einander verschieden sein, und wenn in der Function <m>u</m> alle durch Abänderung in einzelnen Punkten hebbaren Unstetigkeiten beseitigt werden, ist diese vollkommen bestimmt.
+        </p>
+    </section>
+
+    <!-- Original: 17. -->
+    <section xml:id="ch1-art-17">
+        <title/>
+        <p>
+            Es soll jetzt der Beweis nachgeliefert werden, dass <m>\lambda</m> unbeschadet der Endlichkeit von <m>L</m> sich nicht einer längs einer Linie unstetigen Function <m>\gamma</m> unendlich annähern könne, d. h. wird die Function <m>\lambda</m> der Bedingung unterworfen, ausserhalb eines die Unstetigkeitslinie einschliessenden Flächentheils <m>T'</m> mit <m>\gamma</m> übereinzustimmen, so kann <m>T'</m> stets so klein angenommen werden, dass <m>L</m> grösser als eine beliebig gegebene Grösse <m>C</m> werden muss.
+        </p>
+        <p>
+            Wir bezeichnen, <m>s</m> und <m>p</m> in Bezug auf die Unstetigkeitslinie in der gewohnten Bedeutung genommen, für ein unbestimmtes <m>s</m> die Krümmung, eine auf der Seite der positiven <m>p</m> convexe als positiv be<!-- page 32 (PDF 48) -->trachtet, durch <m>\varkappa</m>, den Werth von <m>p</m> an der Grenze von <m>T'</m> auf der positiven Seite durch <m>p_1</m>, auf der negativen Seite durch <m>p_2</m> und die entsprechenden Werthe von <m>\gamma</m> durch <m>\gamma_1</m> und <m>\gamma_2</m>. Betrachten wir nun irgend einen stetig gekrümmten Theil dieser Linie, so liefert der zwischen den Normalen in den Endpunkten enthaltene Theil von <m>T'</m>, wenn er sich nicht bis zu den Krümmungsmittelpunkten erstreckt, zu <m>L</m> den Beitrag
+            <md>
+                <mrow>\int ds\int_{p_2}^{p_1}dp\,(1 - \varkappa p)\left[\left(\frac{\partial\lambda}{\partial p}\right)^2 + \left(\frac{\partial\lambda}{\partial s}\right)^2\frac{1}{(1 - \varkappa p)^2}\right];</mrow>
+            </md>
+            der kleinste Werth des Ausdrucks
+            <md>
+                <mrow>\int_{p_2}^{p_1}\left(\frac{\partial\lambda}{\partial p}\right)^2(1 - \varkappa p)\,dp</mrow>
+            </md>
+            bei den festen Grenzwerthen <m>\gamma_1</m> und <m>\gamma_2</m> von <m>\lambda</m> findet sich aber nach bekannten Regeln
+            <md>
+                <mrow>= \frac{(\gamma_1 - \gamma_2)^2\varkappa}{\log(1 - \varkappa p_2) - \log(1 - \varkappa p_1)},</mrow>
+            </md>
+            und folglich wird jener Beitrag nothwendig, wie auch <m>\lambda</m> innerhalb <m>T'</m> angenommen werden möge,
+            <md>
+                <mrow>\gt \int\frac{(\gamma_1 - \gamma_2)^2\varkappa\,ds}{\log(1 - \varkappa p_2) - \log(1 - \varkappa p_1)}.</mrow>
+            </md>
+            Die Function <m>\gamma</m> wäre für <m>p = 0</m> stetig, wenn der grösste Werth, den <m>(\gamma_1 - \gamma_2)^2</m> für <m>\pi_1 \gt p_1 \gt 0</m> und <m>\pi_2 \lt p_2 \lt 0</m> erhalten kann, mit <m>\pi_1 - \pi_2</m> unendlich klein würde; wir können folglich für jeden Werth von <m>s</m> eine endliche Grösse <m>m</m> so annehmen, dass, wie klein auch <m>\pi_1 - \pi_2</m> angenommen werden möge, stets innerhalb der durch <!-- The sign after p_1 is ">" with a single bar below; the sign after p_2 is "<" with a double bar above. Both are written \geqq, \leqq per the conventions. --><m>\pi_1 \gt p_1 \geqq 0</m> und <m>\pi_2 \lt p_2 \leqq 0</m> (wo die Gleichheiten sich gegenseitig ausschliessen) ausgedrückten Grenzen Werthe von <m>p_1</m> und <m>p_2</m> enthalten sind, für welche <m>(\gamma_1 - \gamma_2)^2 \gt m</m> wird. Nehmen wir ferner unter den früheren Beschränkungen eine Gestalt von <m>T'</m> beliebig an, indem wir <m>p_1</m> und <m>p_2</m> bestimmte Werthe <m>P_1</m> und <m>P_2</m> beilegen, und bezeichnen den Werth des durch den in Betracht gezogenen Theil der Unstetigkeitslinie ausgedehnten Integrals
+            <md>
+                <mrow>\int\frac{m\varkappa\,ds}{\log(1 - \varkappa P_2) - \log(1 - \varkappa P_1)}</mrow>
+            </md>
+            durch <m>a</m>, so können wir offenbar
+            <md>
+                <mrow>\int\frac{(\gamma_1 - \gamma_2)^2\varkappa\,ds}{\log(1 - \varkappa p_2) - \log(1 - \varkappa p_1)} \gt C</mrow>
+            </md>
+            machen, indem wir <m>p_1</m> und <m>p_2</m> für jeden Werth von <m>s</m> so annehmen, dass den Ungleichheiten
+            <!-- page 33 (PDF 49) -->
+            <md>
+                <mrow>p_1 \lt \frac{1 - (1 - \varkappa P_1)^{\frac{a}{C}}}{\varkappa}, \quad p_2 \gt \frac{1 - (1 - \varkappa P_2)^{\frac{a}{C}}}{\varkappa} \quad\text{und}\quad (\gamma_1 - \gamma_2)^2 \gt m</mrow>
+            </md>
+            genügt wird. Dies aber hat zur Folge, dass, wie auch <m>\lambda</m> innerhalb <m>T'</m> angenommen werden möge, der aus dem in Betracht gezogenen Stücke von <m>T'</m> stammende Theil von <m>L</m> und folglich um so mehr <m>L</m> selbst <m>\gt C</m> wird, w. z. b. w. <xref ref="ch1-anm-6" text="custom">(6)</xref>
+        </p>
+    </section>
+
+    <!-- Original: 18. -->
+    <section xml:id="ch1-art-18">
+        <title/>
+        <p>
+            Nach <xref ref="ch1-art-16" text="custom">Art. 16</xref> haben wir für die dort festgelegte Function <m>u</m> und für irgend eine der Functionen <m>\lambda</m>
+            <!-- The mark after dT looks like a comma with a speck beside it; read as a comma. -->
+            <md>
+                <mrow>N = \int\left[\left(\frac{\partial u}{\partial x} - \frac{\partial\beta}{\partial y}\right)\frac{\partial\lambda}{\partial x} + \left(\frac{\partial u}{\partial y} + \frac{\partial\beta}{\partial x}\right)\frac{\partial\lambda}{\partial y}\right]dT,</mrow>
+            </md>
+            durch die ganze Fläche <m>T</m> ausgedehnt, <m>= 0</m>. Aus dieser Gleichung sollen jetzt weitere Schlüsse gezogen werden.
+        </p>
+        <p>
+            Scheidet man aus der Fläche <m>T</m> ein die Unstetigkeitsstellen von <m>u</m>, <m>\beta</m>, <m>\lambda</m> einschliessendes Stück <m>T'</m> aus, so findet sich der von dem übrigen Stücke <m>T''</m> herrührende Theil von <m>N</m> mit Hülfe der <xref ref="ch1-art-7" text="custom">Art. 7</xref>, <xref ref="ch1-art-8" text="custom">8</xref>, wenn man <m>\left(\frac{\partial u}{\partial x} - \frac{\partial\beta}{\partial y}\right)\lambda</m> für <m>X</m> und <m>\left(\frac{\partial u}{\partial y} + \frac{\partial\beta}{\partial x}\right)\lambda</m> für <m>Y</m> setzt,
+            <md>
+                <mrow>= -\int\lambda\left(\frac{\partial^2 u}{\partial x^2} + \frac{\partial^2 u}{\partial y^2}\right)dT - \int\left(\frac{\partial u}{\partial p} + \frac{\partial\beta}{\partial s}\right)\lambda\,ds.</mrow>
+            </md>
+            In Folge der der Function <m>\lambda</m> auferlegten Grenzbedingung wird der auf das mit <m>T</m> gemeinschaftliche Begrenzungsstück von <m>T''</m> bezügliche Theil von
+            <md>
+                <mrow>\int\left(\frac{\partial u}{\partial p} + \frac{\partial\beta}{\partial s}\right)\lambda\,ds</mrow>
+            </md>
+            gleich 0, so dass <m>N</m> betrachtet werden kann als zusammengesetzt aus dem Integral
+            <md>
+                <mrow>-\int\lambda\left(\frac{\partial^2 u}{\partial x^2} + \frac{\partial^2 u}{\partial y^2}\right)dT</mrow>
+            </md>
+            in Bezug auf <m>T''</m> und
+            <md>
+                <mrow>\int\left[\left(\frac{\partial u}{\partial x} - \frac{\partial\beta}{\partial y}\right)\frac{\partial\lambda}{\partial x} + \left(\frac{\partial u}{\partial y} + \frac{\partial\beta}{\partial x}\right)\frac{\partial\lambda}{\partial y}\right]dT + \int\left(\frac{\partial u}{\partial p} + \frac{\partial\beta}{\partial s}\right)\lambda\,ds</mrow>
+            </md>
+            in Bezug auf <m>T'</m>.
+        </p>
+        <p>
+            Offenbar würde nun, wenn <m>\frac{\partial^2 u}{\partial x^2} + \frac{\partial^2 u}{\partial y^2}</m> in irgend einem Theile der Fläche <m>T</m> von 0 verschieden wäre, <m>N</m> ebenfalls einen von 0 verschiedenen Werth erhalten, sobald man <m>\lambda</m>, was frei steht, innerhalb <m>T'</m> gleich 0 und innerhalb <m>T''</m> so wählte, dass <m>\lambda\left(\frac{\partial^2 u}{\partial x^2} + \frac{\partial^2 u}{\partial y^2}\right)</m> überall
+            <!-- page 34 (PDF 50) -->
+            dasselbe Zeichen hätte. Ist aber <m>\frac{\partial^2 u}{\partial x^2} + \frac{\partial^2 u}{\partial y^2}</m> in allen Theilen von <m>T = 0</m>, so verschwindet der von <m>T''</m> herrührende Bestandtheil von <m>N</m> für jedes <m>\lambda</m>, und die Bedingung <m>N = 0</m> ergiebt dann, dass die auf die Unstetigkeitsstellen bezüglichen Bestandtheile <m>= 0</m> werden.
+        </p>
+        <p>
+            Für die Functionen <m>\frac{\partial u}{\partial x} - \frac{\partial\beta}{\partial y}</m>, <m>\frac{\partial u}{\partial y} + \frac{\partial\beta}{\partial x}</m> haben wir daher, wenn wir erstere <m>= X</m> und letztere <m>= Y</m> setzen, nicht bloss allgemein zu reden die Gleichung
+            <md>
+                <mrow>\frac{\partial X}{\partial x} + \frac{\partial Y}{\partial y} = 0,</mrow>
+            </md>
+            sondern es wird auch durch die ganze Begrenzung irgend eines Theils von <m>T</m> erstreckt
+            <md>
+                <mrow>\int\left(X\frac{\partial x}{\partial p} + Y\frac{\partial y}{\partial p}\right)ds = 0,</mrow>
+            </md>
+            in so fern dieser Ausdruck überhaupt einen bestimmten Werth hat.
+        </p>
+        <p>
+            Zerlegen wir also (nach <xref ref="ch1-art9-satz-5" text="custom">Art. 9, V</xref>) die Fläche <m>T</m>, wenn sie einen mehrfachen Zusammenhang besitzt, durch Querschnitte in eine einfach zusammenhängende <m>T^*</m>, so hat das Integral
+            <md>
+                <mrow>-\int_{O_0}^{O}\left(\frac{\partial u}{\partial p} + \frac{\partial\beta}{\partial s}\right)ds</mrow>
+            </md>
+            für jede im Innern von <m>T^*</m> von <m>O_0</m> nach <m>O</m> gehende Linie denselben Werth und bildet, <m>O_0</m> als fest gedacht, eine Function von <m>x</m>, <m>y</m>, welche in <m>T^*</m> überall eine stetige und längs eines Querschnitts beiderseits eine gleiche Aenderung erleidet. Diese Function <m>\nu</m> zu <m>\beta</m> hinzugefügt, liefert uns eine Function <m>v = \beta + \nu</m>, von welcher der Differentialquotient <m>\frac{\partial v}{\partial x} = -\frac{\partial u}{\partial y}</m> und <m>\frac{\partial v}{\partial y} = \frac{\partial u}{\partial x}</m> ist.
+        </p>
+        <p>
+            Wir haben daher folgenden
+        </p>
+        <!-- Original: Lehrsatz. -->
+        <theorem xml:id="ch1-art18-lehrsatz">
+            <statement>
+                <p>
+                    Ist in einer zusammenhängenden, durch Querschnitte in eine einfach zusammenhängende <m>T^*</m> zerlegten Fläche <m>T</m> eine complexe Function <m>\alpha + \beta i</m> von <m>x</m>, <m>y</m> gegeben, für welche
+                    <md>
+                        <mrow>\int\left[\left(\frac{\partial\alpha}{\partial x} - \frac{\partial\beta}{\partial y}\right)^2 + \left(\frac{\partial\alpha}{\partial y} + \frac{\partial\beta}{\partial x}\right)^2\right]dT</mrow>
+                    </md>
+                    durch die ganze Fläche ausgedehnt einen endlichen Werth hat, so kann sie immer und nur auf Eine Art in eine Function von <m>z</m> verwandelt werden durch Hinzufügung einer Function <m>\mu + \nu i</m> von <m>x</m>, <m>y</m>, welche folgenden Bedingungen genügt:
+                    <ol marker="1)">
+                        <li><m>\mu</m> ist am Rande <m>= 0</m> oder doch nur in einzelnen Punkten davon verschieden, <m>\nu</m> in einem Punkte beliebig gegeben,</li>
+                        <li>
+                            <!-- page 35 (PDF 51) -->
+                            <p>
+                                die Aenderungen von <m>\mu</m> sind in <m>T</m>, von <m>\nu</m> in <m>T^*</m> nur in einzelnen Punkten und nur so unstetig, dass
+                                <md>
+                                    <mrow>\int\left[\left(\frac{\partial\mu}{\partial x}\right)^2 + \left(\frac{\partial\mu}{\partial y}\right)^2\right]dT \quad\text{und}\quad \int\left[\left(\frac{\partial\nu}{\partial x}\right)^2 + \left(\frac{\partial\nu}{\partial y}\right)^2\right]dT</mrow>
+                                </md>
+                                durch die ganze Fläche erstreckt endlich bleiben, und letztere längs der Querschnitte beiderseits gleich.
+                            </p>
+                        </li>
+                    </ol>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Die Zulänglichkeit der Bedingungen zur Bestimmung von <m>\mu + \nu i</m> folgt daraus, dass <m>\mu</m>, durch welches <m>\nu</m> bis auf eine additive Constante bestimmt ist, stets zugleich ein Minimum des Integrals <m>\Omega</m> liefert, da, <m>u = \alpha + \mu</m> gesetzt, offenbar für jedes <m>\lambda</m> <m>N = 0</m> wird; eine Eigenschaft, die nach <xref ref="ch1-art-16" text="custom">Art. 16</xref> nur Einer Function zukommen kann.
+        </p>
+    </section>
+
+    <!-- Original: 19. -->
+    <section xml:id="ch1-art-19">
+        <title/>
+        <p>
+            Die Principien, welche dem <xref ref="ch1-art18-lehrsatz" text="custom">Lehrsatze am Schlusse des vorigen Art.</xref> zu Grunde liegen, eröffnen den Weg, <em>bestimmte</em> Functionen einer veränderlichen complexen Grösse (unabhängig von einem Ausdrucke für dieselben) zu untersuchen.
+        </p>
+        <p>
+            Zur Orientirung auf diesem Felde wird ein Ueberschlag über den Umfang der zur Bestimmung einer solchen Function innerhalb eines gegebenen Grössengebiets erforderlichen Bedingungen dienen.
+        </p>
+        <p>
+            Halten wir uns zunächst<fn xml:id="ch1-corrected-3">The original prints <q>zunächt</q>, an apparent typo for <q>zunächst</q>.</fn> an einen bestimmten Fall, so kann, wenn die über <m>A</m> ausgebreitete Fläche, durch welche dies Grössengebiet dargestellt wird, eine einfach zusammenhängende ist, die Function <m>w = u + vi</m> von <m>z</m> folgenden Bedingungen gemäss bestimmt werden:
+            <ol marker="1)">
+                <li>für <m>u</m> ist in allen Begrenzungspunkten ein Werth gegeben, der sich für eine unendlich kleine Ortsänderung um eine unendlich kleine Grösse von derselben Ordnung, übrigens aber beliebig ändert<!-- Original: footnote *) --><fn>An sich sind die Aenderungen dieses Werthes nur der Beschränkung unterworfen, nicht längs eines <em>Theils</em> der Begrenzung unstetig zu sein; eine weitere Beschränkung ist nur gemacht, um hier unnöthige Weitläufigkeiten zu vermeiden.</fn>;</li>
+                <li>der Werth von <m>v</m> ist in irgend einem Punkte beliebig gegeben;</li>
+                <li>die Function soll in allen Punkten endlich und stetig sein.</li>
+            </ol>
+            Durch diese Bedingungen aber ist sie vollkommen bestimmt.
+        </p>
+        <p>
+            In der That folgt dies aus dem <xref ref="ch1-art18-lehrsatz" text="custom">Lehrsatze des vorigen Art.</xref>, wenn man, was immer möglich sein wird, <m>\alpha + \beta i</m> so bestimmt, dass <m>\alpha</m> am Rande dem gegebenen Werth gleich und in der ganzen Fläche für jede unendlich kleine Ortsänderung die Aenderung von <m>\alpha + \beta i</m> unendlich klein von derselben Ordnung ist.
+        </p>
+        <p>
+            <!-- page 36 (PDF 52) -->
+            Es kann also, allgemein zu reden, <m>u</m> am Rande als eine ganz willkürliche Function von <m>s</m> gegeben werden, und dadurch ist <m>v</m> überall mit bestimmt; umgekehrt kann aber auch <m>v</m> in jedem Begrenzungspunkte beliebig angenommen werden, woraus dann der Werth von <m>u</m> folgt. Der Spielraum für die Wahl der Werthe von <m>w</m> am Rande umfasst daher eine Mannigfaltigkeit von Einer Dimension für jeden Begrenzungspunkt, und die vollständige Bestimmung derselben erfordert für jeden Begrenzungspunkt Eine Gleichung, wobei es indess nicht wesentlich sein wird, dass jede dieser Gleichungen sich auf den Werth Eines Gliedes in Einem Begrenzungspunkte allein bezieht. Es wird diese Bestimmung auch so geschehen können, dass für jeden Begrenzungspunkt Eine mit der Lage dieses Punktes ihre Form stetig ändernde, beide Glieder enthaltende Gleichung gegeben ist, oder für mehrere Theile der Begrenzung gleichzeitig so, dass jedem Punkte eines dieser Theile <m>n - 1</m> bestimmte Punkte, aus jedem der übrigen Theile einer, zugesellt und für je <m>n</m> solcher Punkte gemeinschaftlich <m>n</m> mit ihrer Lage stetig veränderliche Gleichungen gegeben sind. Diese Bedingungen, deren Gesammtheit eine stetige Mannigfaltigkeit bildet und welche durch Gleichungen zwischen willkürlichen Functionen ausgedrückt werden, werden aber, um für die Bestimmung einer im Innern des Grössengebiets überall stetigen Function zulässig und hinreichend zu sein, allgemein zu reden, noch einer Beschränkung oder Ergänzung durch einzelne Bedingungsgleichungen <mdash/> Gleichungen für willkürliche Constanten <mdash/> bedürfen, indem bis auf diese sich die Genauigkeit unserer Schätzung offenbar nicht erstreckt.
+        </p>
+        <p>
+            Für den Fall, wo das Gebiet der Veränderlichkeit der Grösse <m>z</m> durch eine mehrfach zusammenhängende Fläche dargestellt wird, erleiden diese Betrachtungen keine wesentliche Abänderung, indem die Anwendung des <xref ref="ch1-art18-lehrsatz" text="custom">Lehrsatzes in Art. 18</xref> eine bis auf die Aenderungen beim Ueberschreiten der Querschnitte ebenso wie vorhin beschaffene Function liefert <mdash/> Aenderungen, welche <m>= 0</m> gemacht werden können, wenn die Grenzbedingungen eine der Anzahl der Querschnitte gleiche Anzahl verfügbarer Constanten enthalten.
+        </p>
+        <p>
+            Der Fall, wo im Innern längs einer Linie auf Stetigkeit verzichtet wird, ordnet sich dem vorigen unter, wenn man diese Linie als einen Schnitt der Fläche betrachtet.
+        </p>
+        <p>
+            Wenn endlich in einem einzelnen Punkte eine Verletzung der Stetigkeit, also nach <xref ref="ch1-art-12" text="custom">Art. 12</xref> ein Unendlichwerden der Function, zugelassen wird, so kann unter Beibehaltung der sonstigen in unserm Anfangsfalle gemachten Voraussetzungen für diesen Punkt eine Function von <m>z</m>, nach deren Subtraction die zu bestimmende Function stetig
+            <!-- page 37 (PDF 53) -->
+            werden soll, beliebig gegeben werden; dadurch aber ist sie völlig bestimmt. Denn nimmt man die Grösse <m>\alpha + \beta i</m> in einem beliebig kleinen um den Unstetigkeitspunkt beschriebenen Kreise gleich dieser gegebenen Function, übrigens aber den früheren Vorschriften gemäss an, so wird das Integral
+            <md>
+                <mrow>\int\left(\left(\frac{\partial\alpha}{\partial x} - \frac{\partial\beta}{\partial y}\right)^2 + \left(\frac{\partial\alpha}{\partial y} + \frac{\partial\beta}{\partial x}\right)^2\right)dT</mrow>
+            </md>
+            über diesen Kreis erstreckt <m>= 0</m>, über den übrigen Theil erstreckt einer endlichen Grösse gleich, und man kann also den <xref ref="ch1-art18-lehrsatz" text="custom">Lehrsatz des vorigen Art.</xref> anwenden, wodurch man eine Function mit den verlangten Eigenschaften erhält. Hieraus kann man mit Hülfe des <xref ref="ch1-art13-satz" text="custom">Lehrsatzes im Art. 13</xref> folgern, dass im Allgemeinen, wenn in einem einzelnen Unstetigkeitspunkte die Function unendlich gross von der Ordnung <m>n</m> werden darf, eine Anzahl von <m>2n</m> Constanten verfügbar wird.
+        </p>
+        <p>
+            Geometrisch dargestellt liefert (nach <xref ref="ch1-art-15" text="custom">Art. 15</xref>) eine Function <m>w</m> einer innerhalb eines gegebenen Grössengebiets von zwei Dimensionen veränderlichen complexen Grösse <m>z</m> von einer gegebenen <m>A</m> bedeckenden Fläche <m>T</m> ein ihr in den kleinsten Theilen, einzelne Punkte ausgenommen, ähnliches, <m>B</m> bedeckendes Abbild <m>S</m>. Die Bedingungen, welche so eben zur Bestimmung der Function hinreichend und nothwendig befunden worden sind, beziehen sich auf ihren Werth entweder in Begrenzungs- oder in Unstetigkeitspunkten; sie erscheinen also (<xref ref="ch1-art-15" text="custom">Art. 15</xref>) sämmtlich als Bedingungen für die Lage der Begrenzung von <m>S</m>, und zwar geben sie für jeden Begrenzungspunkt Eine Bedingungsgleichung. Bezieht sich jede derselben nur auf Einen Begrenzungspunkt, so werden sie durch eine Schaar von Curven repräsentirt, von denen für jeden Begrenzungspunkt Eine den geometrischen Ort bildet. Werden zwei mit einander stetig fortrückende Begrenzungspunkte gemeinschaftlich zwei Bedingungsgleichungen unterworfen, so entsteht dadurch zwischen zwei Begrenzungstheilen eine solche Abhängigkeit, dass, wenn die Lage des einen willkürlich angenommen wird, die Lage des andern daraus folgt. Aehnlicher Weise ergiebt sich für andere Formen der Bedingungsgleichungen eine geometrische Bedeutung, was wir indess nicht weiter verfolgen wollen.
+        </p>
+    </section>
+
+    <!-- Original: 20. -->
+    <section xml:id="ch1-art-20">
+        <title/>
+        <p>
+            Die Einführung der complexen Grössen in die Mathematik hat ihren Ursprung und nächsten Zweck in der Theorie einfacher<!-- Original: footnote *), running from page 37 onto page 38 --><fn>Wir betrachten hier als <term>Elementaroperationen</term> Addition und Subtraction, Multiplication und Division, Integration und Differentiation, und ein Abhängigkeitsgesetz als desto <term>einfacher</term>, durch je weniger Elementaroperationen die Abhängigkeit bedingt wird. In der That lassen sich durch eine endliche Anzahl dieser Operationen alle bis jetzt in der Analysis benutzten Functionen definiren.</fn> durch
+            <!-- page 38 (PDF 54) -->
+            Grössenoperationen ausgedrückter Abhängigkeitsgesetze zwischen veränderlichen Grössen. Wendet man nämlich diese Abhängigkeitsgesetze in einem erweiterten Umfange an, indem man den veränderlichen Grössen, auf welche sie sich beziehen, complexe Werthe giebt, so tritt eine sonst versteckt bleibende Harmonie und Regelmässigkeit hervor. Die Fälle, in denen dies geschehen ist, umfassen zwar bis jetzt erst ein kleines Gebiet <mdash/> sie lassen sich fast sämmtlich auf diejenigen Abhängigkeitsgesetze zwischen zwei veränderlichen Grössen zurückführen, wo die eine entweder eine algebraische<!-- Original: footnote *) --><fn>D. h. wo zwischen beiden eine algebraische Gleichung Statt findet.</fn> Function der andern ist oder eine solche Function, deren Differentialquotient eine algebraische Function ist <mdash/>, aber beinahe jeder Schritt, der hier gethan ist, hat nicht bloss den ohne Hülfe der complexen Grössen gewonnenen Resultaten eine einfachere, geschlossenere Gestalt gegeben, sondern auch zu neuen Entdeckungen die Bahn gebrochen, wozu die Geschichte der Untersuchungen über algebraische Functionen, Kreis- oder Exponentialfunctionen, elliptische und Abel'sche Functionen den Beleg liefert.
+        </p>
+        <p>
+            Es soll kurz angedeutet werden, was durch unsere Untersuchung für die Theorie solcher Functionen gewonnen ist.
+        </p>
+        <p>
+            Die bisherigen Methoden, diese Functionen zu behandeln, legten stets als Definition einen <em>Ausdruck</em> der Function zu Grunde, wodurch ihr Werth für <em>jeden</em> Werth ihres Arguments gegeben wurde; durch unsere Untersuchung ist gezeigt, dass, in Folge des allgemeinen Charakters einer Function einer veränderlichen complexen Grösse, in einer Definition dieser Art ein Theil der Bestimmungsstücke eine Folge der übrigen ist, und zwar ist der Umfang der Bestimmungsstücke auf die zur Bestimmung nothwendigen zurückgeführt worden. Dies vereinfacht die Behandlung derselben wesentlich. Um z. B. die Gleichheit zweier Ausdrücke derselben Function zu beweisen, musste man sonst den einen in den andern transformiren, d. h. zeigen, dass beide für jeden Werth der veränderlichen Grösse übereinstimmten; jetzt genügt der Nachweis ihrer Uebereinstimmung in einem weit geringern Umfange.
+        </p>
+        <p>
+            Eine Theorie dieser Functionen auf den hier gelieferten Grundlagen würde die Gestaltung der Function (d. h. ihren Werth für jeden Werth ihres Arguments) unabhängig von einer Bestimmungsweise derselben durch Grössenoperationen festlegen, indem zu dem allgemeinen Begriffe einer Function einer veränderlichen complexen Grösse nur die
+            <!-- page 39 (PDF 55) -->
+            zur Bestimmung der Function nothwendigen Merkmale hinzugefügt würden, und dann erst zu den verschiedenen Ausdrücken deren die Function fähig ist übergehen. Der gemeinsame Charakter einer Gattung von Functionen, welche auf ähnliche Art durch Grössenoperationen ausgedrückt werden, stellt sich dann dar in der Form der ihnen auferlegten Grenz- und Unstetigkeitsbedingungen. Wird z. B. das Gebiet der Veränderlichkeit der Grösse <m>z</m> über die ganze unendliche Ebene <m>A</m> einfach oder mehrfach erstreckt, und innerhalb derselben der Function nur in einzelnen Punkten eine Unstetigkeit, und zwar nur ein Unendlichwerden, dessen Ordnung endlich ist, gestattet (wobei für ein unendliches <m>z</m> diese Grösse selbst, für jeden endlichen Werth <m>z'</m> derselben aber <m>\frac{1}{z - z'}</m> als ein unendlich Grosses erster Ordnung gilt), so ist die Function nothwendig algebraisch, und umgekehrt erfüllt diese Bedingung jede algebraische Function.
+        </p>
+        <p>
+            Die Ausführung dieser Theorie, welche, wie bemerkt, einfache durch Grössenoperationen bedingte Abhängigkeitsgesetze ins Licht zu setzen bestimmt ist, unterlassen wir indess jetzt, da wir die Betrachtung des Ausdruckes einer Function gegenwärtig ausschliessen.
+        </p>
+        <p>
+            Aus demselben Grunde befassen wir uns hier auch nicht damit, die Brauchbarkeit unserer Sätze als Grundlagen einer <em>allgemeinen</em> Theorie dieser Abhängigkeitsgesetze darzuthun, wozu der Beweis erfordert wird, dass der hier zu Grunde gelegte Begriff einer Function einer veränderlichen complexen Grösse mit dem einer durch Grössenoperationen ausdrückbaren Abhängigkeit<!-- Original: footnote *) --><fn>Es wird darunter jede durch eine endliche oder unendliche Anzahl der vier einfachsten Rechnungsoperationen, Addition und Subtraction, Multiplication und Division, ausdrückbare Abhängigkeit begriffen. Der Ausdruck <term>Grössenoperationen</term> soll (im Gegensatze zu Zahlenoperationen) solche Rechnungsoperationen andeuten, bei denen die Commensurabilität der Grössen nicht in Betracht kommt.</fn> völlig zusammenfällt. <xref ref="ch1-anm-7" text="custom">(7)</xref>
+        </p>
+    </section>
+
+    <!-- Original: 21. -->
+    <section xml:id="ch1-art-21">
+        <title/>
+        <p>
+            Es wird jedoch zur Erläuterung unserer allgemeinen Sätze ein ausgeführtes Beispiel ihrer Anwendung von Nutzen sein.
+        </p>
+        <p>
+            Die im vorigen Artikel bezeichnete Anwendung derselben ist, obwohl die bei ihrer Aufstellung zunächst beabsichtigte, doch nur eine specielle. Denn wenn die Abhängigkeit durch eine endliche Anzahl der dort als Elementaroperationen betrachteten Grössenoperationen bedingt ist, so enthält die Function nur eine endliche Anzahl von Parametern, was für die Form eines Systems von einander unabhängiger Grenz- und Unstetigkeitsbedingungen, die zu ihrer Bestimmung hin<!-- page 40 (PDF 56) -->reichen, den Erfolg hat, dass unter ihnen längs einer Linie in jedem Punkte willkürlich zu bestimmende Bedingungen gar nicht vorkommen können. Für unsern jetzigen Zweck schien es daher geeigneter, nicht ein dorther entnommenes Beispiel zu wählen, sondern vielmehr ein solches, wo die Function der complexen Veränderlichen von einer willkürlichen Function abhängt.
+        </p>
+        <p>
+            Zur Veranschaulichung und bequemeren Fassung geben wir demselben die am Schlusse des <xref ref="ch1-art-19" text="custom">Art. 19</xref> gebrauchte geometrische Einkleidung. Es erscheint dann als eine Untersuchung über die Möglichkeit, von einer gegebenen Fläche ein zusammenhängendes in den kleinsten Theilen ähnliches Abbild zu liefern, dessen Gestalt gegeben ist, wo also in obiger Form ausgedrückt, für jeden Begrenzungspunkt des Abbildes eine Ortscurve, und zwar für alle dieselbe, ausserdem aber (<xref ref="ch1-art-5" text="custom">Art. 5</xref>) der Sinn der Begrenzung und die Windungspunkte desselben gegeben sind. Wir beschränken uns auf die Lösung dieser Aufgabe in dem Falle, wo jedem Punkte der einen Fläche nur Ein Punkt der andern entsprechen soll und die Flächen einfach zusammenhängend sind, für welchen Fall sie in folgendem Lehrsatz enthalten ist.
+        </p>
+        <!-- Original: unheaded Lehrsatz, page 40 -->
+        <theorem xml:id="ch1-art21-lehrsatz">
+            <statement>
+                <p>
+                    Zwei gegebene einfach zusammenhängende ebene Flächen können stets so auf einander bezogen werden, dass jedem Punkte der einen Ein mit ihm stetig fortrückender Punkt der andern entspricht und ihre entsprechenden kleinsten Theile ähnlich sind; und zwar kann zu Einem innern Punkte und zu Einem Begrenzungspunkte der entsprechende beliebig gegeben werden; dadurch aber ist für alle Punkte die Beziehung bestimmt.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Wenn zwei Flächen <m>T</m> und <m>R</m> auf eine dritte <m>S</m> so bezogen sind, dass zwischen den entsprechenden kleinsten Theilen Aehnlichkeit Statt findet, so ergiebt sich daraus eine Beziehung zwischen den Flächen <m>T</m> und <m>R</m>, von welcher offenbar dasselbe gilt. Die Aufgabe, zwei beliebige Flächen auf einander so zu beziehen, dass Aehnlichkeit in den kleinsten Theilen Statt findet, ist dadurch auf die zurückgeführt, jede beliebige Fläche durch Eine bestimmte in den kleinsten Theilen ähnlich abzubilden. Wir haben hiernach, wenn wir in der Ebene <m>B</m> um den Punkt, wo <m>w = 0</m> ist, mit dem Radius 1 einen Kreis <m>K</m> beschreiben, um unsern Lehrsatz darzuthun, nur nöthig zu beweisen: Eine beliebige einfach zusammenhängende <m>A</m> bedeckende Fläche <m>T</m> kann durch den Kreis <m>K</m> stets zusammenhängend und in den kleinsten Theilen ähnlich abgebildet werden und zwar nur auf Eine Art so, dass dem Mittelpunkte ein beliebig gegebener innerer Punkt <m>O_0</m> und einem beliebig gegebenen Punkte der Peripherie ein beliebig gegebener Begrenzungspunkt <m>O'</m> der Fläche <m>T</m> entspricht.
+        </p>
+        <p>
+            <!-- page 41 (PDF 57) -->
+            Wir bezeichnen die bestimmten Bedeutungen von <m>z</m>, <m>Q</m> für die Punkte <m>O_0</m>, <m>O'</m> durch entsprechende Indices und beschreiben in <m>T</m> um <m>O_0</m> als Mittelpunkt einen beliebigen Kreis <m>\Theta</m>, welcher sich nicht bis zur Begrenzung von <m>T</m> erstreckt und keinen Windungspunkt enthält. Führen wir Polarcoordinaten ein, indem wir <m>z - z_0 = re^{\varphi i}</m> setzen, so wird die Function <m>\log(z - z_0) = \log r + \varphi i</m>. Der reelle Werth ändert sich daher im ganzen Kreise mit Ausnahme des Punktes <m>O_0</m>, wo er unendlich wird, stetig. Der imaginäre aber erhält, wenn überall unter den möglichen Werthen von <m>\varphi</m> der kleinste positive gewählt wird, längs des Radius, wo <m>z - z_0</m> reelle positive Werthe annimmt, auf der einen Seite den Werth 0, auf der andern den Werth <m>2\pi</m>, ändert sich aber dann in allen übrigen Punkten stetig. Offenbar kann dieser Radius durch eine ganz beliebige vom Mittelpunkte nach der Peripherie gezogene Linie <m>l</m> ersetzt werden, so dass die Function <m>\log(z - z_0)</m> beim Uebertritt des Punktes <m>O</m> von der negativen (d. h. wo nach <xref ref="ch1-art-8" text="custom">Art. 8</xref> <m>p</m> negativ wird) auf die positive Seite dieser Linie eine plötzliche Verminderung um <m>2\pi i</m> erleidet, übrigens aber sich mit dessen Lage im ganzen Kreise <m>\Theta</m> stetig ändert. Nehmen wir nun die complexe Function <m>\alpha + \beta i</m> von <m>x</m>, <m>y</m> im Kreise <m>\Theta = \log(z - z_0)</m>, ausserhalb desselben aber, indem wir <m>l</m> beliebig bis an den Rand verlängern, so an, dass sie
+            <ol marker="1)">
+                <li>an der Peripherie von <m>\Theta = \log(z - z_0)</m>, am Rande von <m>T</m> bloss imaginär wird,</li>
+                <li>beim Uebertritt von der negativen auf die positive Seite der Linie <m>l</m> sich um <m>-2\pi i</m>, sonst aber bei jeder unendlich kleinen Ortsänderung um eine unendlich kleine Grösse von derselben Ordnung ändert,</li>
+            </ol>
+            was immer möglich sein wird, so erhält das Integral
+            <md>
+                <mrow>\int\left(\left(\frac{\partial\alpha}{\partial x} - \frac{\partial\beta}{\partial y}\right)^2 + \left(\frac{\partial\alpha}{\partial y} + \frac{\partial\beta}{\partial x}\right)^2\right)dT,</mrow>
+            </md>
+            über <m>\Theta</m> ausgedehnt den Werth Null, über den ganzen übrigen Theil erstreckt einen endlichen Werth, und es kann daher <m>\alpha + \beta i</m> durch Hinzufügung einer bis auf einen bloss imaginären constanten Rest bestimmten stetigen Function von <m>x</m>, <m>y</m>, welche am Rande bloss imaginär ist, in eine Function <m>t = m + ni</m> von <m>z</m> verwandelt werden. Der reelle Theil <m>m</m> dieser Function wird am Rande <m>= 0</m>, im Punkte <m>O_0 = -\infty</m> und ändert sich im ganzen übrigen <m>T</m> stetig. Für jeden zwischen 0 und <m>-\infty</m> liegenden Werth <m>a</m> von <m>m</m> zerfällt daher <m>T</m> durch eine Linie, wo <m>m = a</m> ist, in Theile, wo <m>m \lt a</m> ist und die <m>O_0</m> im Innern enthalten, einerseits und andererseits in Theile, wo <m>m \gt a</m> ist und deren
+            <!-- page 42 (PDF 58) -->
+            Begrenzung theils durch den Rand von <m>T</m>, theils durch Linien, wo <m>m = a</m> ist, gebildet wird. Die Ordnung des Zusammenhangs der Fläche <m>T</m> wird durch diese Zerfällung entweder nicht geändert oder erniedrigt, die Fläche zerfällt daher, da diese Ordnung <m>= -1</m> ist, entweder in zwei Stücke von der Ordnung des Zusammenhangs 0 und <m>-1</m>, oder in mehr als zwei Stücke. Letzteres aber ist unmöglich, weil dann wenigstens in Einem dieser Stücke <m>m</m> überall endlich und stetig und in allen Theilen der Begrenzung constant sein müsste, folglich entweder in einem Flächentheil einen constanten Werth, oder irgendwo <mdash/> in einem Punkte oder längs einer Linie <mdash/> einen Maximum- oder Minimumwerth haben müsste, gegen <xref ref="ch1-art11-satz-3" text="custom">Art. 11, III.</xref> Die Punkte, wo <m>m</m> constant ist, bilden also in sich zurücklaufende allenthalben einfache Linien, welche ein den Punkt <m>O_0</m> einschliessendes Stück begrenzen, und zwar nimmt <m>m</m> nach Innen zu nothwendig ab, woraus folgt, dass bei einem positiven Umlaufe (wo nach <xref ref="ch1-art-8" text="custom">Art. 8</xref> <m>s</m> wächst) <m>n</m> soweit es stetig ist, stets zunimmt, und also, da es nur beim Uebertritt von der negativen auf die positive Seite der Linie <m>l</m> eine plötzliche Aenderung um <m>-2\pi</m><!-- Original: footnote *) --><fn>Da die Linie <m>l</m> von einem im Innern des Stücks gelegenen Punkte bis zu einem äussern führt, so muss sie, wenn sie dessen Begrenzung mehrmals schneidet, Einmal mehr von Innen nach Aussen, als von Aussen nach Innen gehen, und die Summe der plötzlichen Aenderungen von <m>n</m> während eines positiven Umlaufs ist daher stets <m>= -2\pi</m>.</fn> erleidet, jedem Werth zwischen 0 und <m>2\pi</m> Einmal von einem Vielfachen von <m>2\pi</m> abgesehen gleich wird. Setzen wir nun <m>e^t = w</m>, so werden <m>e^m</m> und <m>n</m> Polarcoordinaten des Punktes <m>Q</m> in Bezug auf den Mittelpunkt des Kreises <m>K</m>. Die Gesammtheit der Punkte <m>Q</m> bildet dann offenbar eine über <m>K</m> allenthalben einfach ausgebreitete Fläche <m>S</m>; der Punkt <m>Q_0</m> derselben fällt auf den Mittelpunkt des Kreises; der Punkt <m>Q'</m> aber kann vermittelst der in <m>n</m> noch verfügbaren Constante auf einen beliebig gegebenen Punkt der Peripherie gerückt werden, w. z. b. w.
+        </p>
+        <p>
+            In dem Falle, wo der Punkt <m>O_0</m> ein Windungspunkt <m>(n - 1)</m>ter Ordnung ist, gelangt man, wenn nur <m>\log(z - z_0)</m> durch <m>\frac{1}{n}\log(z - z_0)</m> ersetzt wird, durch ganz ähnliche Schlüsse zum Ziele, deren weitere Ausführung man indess aus <xref ref="ch1-art-14" text="custom">Art. 14</xref> leicht ergänzen wird.
+        </p>
+    </section>
+
+    <!-- Original: 22. -->
+    <section xml:id="ch1-art-22">
+        <title/>
+        <p>
+            Die vollständige Durchführung der Untersuchung des vorigen Artikels für den allgemeinern Fall, wo Einem Punkte der einen Fläche
+            <!-- page 43 (PDF 59) -->
+            mehrere Punkte der andern entsprechen sollen, und ein einfacher Zusammenhang für dieselben nicht vorausgesetzt wird, unterlassen wir hier, zumal da, aus geometrischem Gesichtspunkte aufgefasst, unsere ganze Untersuchung sich in einer allgemeinern Gestalt hätte führen lassen. Die Beschränkung auf ebene, einzelne Punkte ausgenommen, schlichte Flächen, ist nämlich für dieselbe nicht wesentlich; vielmehr gestattet die Aufgabe, eine beliebig gegebene Fläche auf einer andern beliebig gegebenen in den kleinsten Theilen ähnlich abzubilden, eine ganz ähnliche Behandlung. Wir begnügen uns, hierüber auf zwei Gauss'sche Abhandlungen, die zu <xref ref="ch1-art-3" text="custom">Art. 3</xref> citirte und die <pubtitle>disquis. gen. circa superf.</pubtitle> art. 13, zu verweisen.
+        </p>
+    </section>
+
+    <!-- page 44 (PDF 60) -->
+    <!-- Original: Inhalt.*) (the heading's footnote is hung on the first words of item 1, since a title holds no footnote; the page numbers of the column "Seite" are references to the articles) -->
+    <section xml:id="ch1-inhalt">
+        <title>Inhalt</title>
+        <p>
+            Seite
+        </p>
+        <p>
+            <ol marker="1.">
+                <li>Eine<!-- Original: footnote *) on the heading "Inhalt." --><fn>Diese Inhaltsübersicht rührt fast vollständig von Riemann her.</fn> veränderliche complexe Grösse <m>w = u + vi</m> heisst eine Function einer andern veränderlichen Grösse <m>z = x + yi</m>, wenn sie mit ihr sich so ändert, dass <m>\frac{dw}{dz}</m> von <m>dz</m> unabhängig ist. Diese Definition wird begründet durch die Bemerkung, dass dies immer stattfindet, wenn die Abhängigkeit der Grösse <m>w</m> von <m>z</m> durch einen analytischen Ausdruck gegeben ist <xref ref="ch1-art-1" text="custom">3</xref></li>
+                <li>Die Werthe der veränderlichen complexen Grössen <m>z</m> und <m>w</m> werden dargestellt durch die Punkte <m>O</m> und <m>Q</m> zweier Ebenen <m>A</m> und <m>B</m>, ihre Abhängigkeit von einander als eine Abbildung der einen Ebene auf die andere. <xref ref="ch1-art-2" text="custom">5</xref></li>
+                <li>Ist die Abhängigkeit eine solche (<xref ref="ch1-art-1" text="custom">Art. 1</xref>), dass <m>\frac{dw}{dz}</m> von <m>dz</m> unabhängig ist, so findet zwischen dem Original und seinem Bilde Aehnlichkeit in den kleinsten Theilen statt <xref ref="ch1-art-3" text="custom">5</xref></li>
+                <li>Die Bedingung, dass <m>\frac{dw}{dz}</m> von <m>dz</m> unabhängig ist, ist identisch mit folgenden: <m>\frac{\partial u}{\partial x} = \frac{\partial v}{\partial y}</m>, <m>\frac{\partial u}{\partial y} = -\frac{\partial v}{\partial x}</m>. Aus ihnen folgen <m>\frac{\partial^2 u}{\partial x^2} + \frac{\partial^2 u}{\partial y^2} = 0</m>, <m>\frac{\partial^2 v}{\partial x^2} + \frac{\partial^2 v}{\partial y^2} = 0</m> <xref ref="ch1-art-4" text="custom">6</xref></li>
+                <li>Als Ort des Punktes <m>O</m> wird für die Ebene <m>A</m> eine begrenzte über dieselbe ausgebreitete Fläche <m>T</m> substituirt. Windungspunkte dieser Fläche. <xref ref="ch1-art-5" text="custom">7</xref></li>
+                <li>Ueber den Zusammenhang einer Fläche <xref ref="ch1-art-6" text="custom">9</xref></li>
+                <li>Das Integral <m>\int\left(\frac{\partial X}{\partial x} + \frac{\partial Y}{\partial y}\right)dT</m>, durch die ganze Fläche <m>T</m> erstreckt, ist gleich <m>-\int(X\cos\xi + Y\cos\eta)\,ds</m> durch ihre ganze Begrenzung, wenn <m>X</m> und <m>Y</m> beliebige in allen Punkten von <m>T</m> stetige Functionen von <m>x</m> und <m>y</m> sind <xref ref="ch1-art-7" text="custom">12</xref></li>
+                <li>Einführung der Coordinaten <m>s</m> und <m>p</m> des Punktes <m>O</m> in Bezug auf eine beliebige Linie. Die gegenseitige Abhängigkeit des Vorzeichens von <m>ds</m> und <m>dp</m> wird so festgesetzt, dass <m>\frac{\partial x}{\partial s} = \frac{\partial y}{\partial p}</m> ist <xref ref="ch1-art-8" text="custom">14</xref></li>
+                <li>
+                    <p>
+                        Anwendung des Satzes im <xref ref="ch1-art-7" text="custom">Art. 7</xref>, wenn in allen Flächentheilen
+                        <md>
+                            <mrow>\frac{\partial X}{\partial x} + \frac{\partial Y}{\partial y} = 0</mrow>
+                        </md>
+                        ist <xref ref="ch1-art-9" text="custom">15</xref>
+                    </p>
+                </li>
+                <li>Bedingungen, unter welchen im Innern einer <m>A</m> einfach bedeckenden Fläche <m>T</m> eine Function <m>u</m>, welche, allgemein zu reden, der Gleichung <m>\frac{\partial^2 u}{\partial x^2} + \frac{\partial^2 u}{\partial y^2} = 0</m> genügt, nebst allen ihren Differentialquotienten überall endlich und stetig ist <xref ref="ch1-art-10" text="custom">18</xref></li>
+                <!-- page 45 (PDF 61) -->
+                <li>Eigenschaften einer solchen Function <xref ref="ch1-art-11" text="custom">21</xref></li>
+                <li>Bedingungen, unter welchen im Innern einer <m>A</m> einfach bedeckenden einfach zusammenhängenden Fläche <m>T</m> eine Function <m>w</m> von <m>z</m> überall nebst allen ihren Differentialquotienten endlich und stetig ist <xref ref="ch1-art-12" text="custom">23</xref></li>
+                <li>Unstetigkeiten einer solchen Function in einem inneren Punkte <xref ref="ch1-art-13" text="custom">24</xref></li>
+                <li>Ausdehnung der Sätze der <xref ref="ch1-art-12" text="custom">Art. 12</xref> und <xref ref="ch1-art-13" text="custom">13</xref> auf Punkte im Innern einer beliebigen ebenen Fläche <xref ref="ch1-art-14" text="custom">25</xref></li>
+                <li>Allgemeine Eigenschaften der Abbildung einer in der Ebene <m>A</m> ausgebreiteten Fläche <m>T</m> auf eine in der Ebene <m>B</m> ausgebreitete Fläche <m>S</m>, durch welche die Werthe einer Function <m>w</m> von <m>z</m> geometrisch dargestellt werden. <xref ref="ch1-art-15" text="custom">28</xref></li>
+                <li>Das Integral <m>\int\left[\left(\frac{\partial\alpha}{\partial x} - \frac{\partial\beta}{\partial y}\right)^2 + \left(\frac{\partial\alpha}{\partial y} + \frac{\partial\beta}{\partial x}\right)^2\right]dT</m>, durch die ganze Fläche <m>T</m> erstreckt, erhält bei Aenderung von <m>\alpha</m> um stetige oder doch nur in einzelnen Punkten unstetige Functionen, die am Rande <m>= 0</m> sind, immer für Eine einen Minimumswerth und wenn man durch Abänderung in einzelnen Punkten hebbare Unstetigkeiten ausschliesst, nur für Eine <xref ref="ch1-art-16" text="custom">30</xref></li>
+                <li>Begründung eines im vorigen Art. vorausgesetzten Satzes mittelst der Grenzmethode <xref ref="ch1-art-17" text="custom">31</xref></li>
+                <li>
+                    <p>
+                        Ist in einer beliebigen zusammenhängenden, durch Querschnitte in eine einfach zusammenhängende <m>T^*</m> zerlegten ebenen Fläche <m>T</m> eine Function <m>\alpha + \beta i</m> von <m>x</m>, <m>y</m> gegeben, für welche
+                        <md>
+                            <mrow>\int\left[\left(\frac{\partial\alpha}{\partial x} - \frac{\partial\beta}{\partial y}\right)^2 + \left(\frac{\partial\alpha}{\partial y} + \frac{\partial\beta}{\partial x}\right)^2\right]dT,</mrow>
+                        </md>
+                        durch die ganze Fläche erstreckt, endlich ist, so kann sie immer und nur auf eine Art in eine Function von <m>z</m> verwandelt werden durch Hinzufügung einer Function <m>\mu + \nu i</m> von <m>x</m>, <m>y</m>, welche so bedingt ist: 1) <m>\mu</m> ist am Rande <m>= 0</m>, <m>\nu</m> in Einem Punkte gegeben. 2) Die Aenderungen von <m>\mu</m> sind in <m>T</m>, die von <m>\nu</m> in <m>T^*</m> nur in einzelnen Punkten und nur so unstetig, dass <m>\int\left[\left(\frac{\partial\mu}{\partial x}\right)^2 + \left(\frac{\partial\mu}{\partial y}\right)^2\right]dT</m> und <m>\int\left[\left(\frac{\partial\nu}{\partial x}\right)^2 + \left(\frac{\partial\nu}{\partial y}\right)^2\right]dT</m> durch die ganze Fläche endlich bleiben und letztere an den Querschnitten beiderseits gleich <xref ref="ch1-art-18" text="custom">33</xref>
+                    </p>
+                </li>
+                <li>Ueberschlag über die hinreichenden und nothwendigen Bedingungen zur Bestimmung einer Function complexen Arguments innerhalb eines gegebenen Grössengebiets <xref ref="ch1-art-19" text="custom">35</xref></li>
+                <li>Die frühere Bestimmungsweise einer Function durch Grössenoperationen enthält überflüssige Bestandtheile. Durch die hier durchgeführten Betrachtungen ist der Umfang der Bestimmungsstücke einer Function auf das nothwendige Mass zurückgeführt <xref ref="ch1-art-20" text="custom">37</xref></li>
+                <li>Zwei gegebene einfach zusammenhängende Flächen können stets so auf einander bezogen werden, dass jedem Punkte der einen Ein mit ihm stetig fortrückender Punkt der andern entspricht und ihre entsprechenden kleinsten Theile ähnlich sind; und zwar kann zu Einem inneren Punkt und zu Einem Begrenzungspunkt der entsprechende beliebig gegeben werden. Dadurch ist für alle Punkte die Beziehung bestimmt. <xref ref="ch1-art-21" text="custom">39</xref></li>
+                <li>Schlussbemerkungen <xref ref="ch1-art-22" text="custom">42</xref></li>
+            </ol>
+        </p>
+    </section>
+
+    <!-- page 46 (PDF 62) -->
+    <!-- Original: Anmerkungen. (the editors' notes, keyed (1)-(7) in the text) -->
+    <section xml:id="ch1-anmerkungen">
+        <title>Anmerkungen</title>
+        <!-- Original: (1) -->
+        <paragraphs xml:id="ch1-anm-1">
+            <title>(1)</title>
+            <p>
+                (zu <xref ref="ch1-art-1" text="custom">Seite 3</xref>.) In Riemann's Papieren findet sich der folgende an diese Stelle gehörige Zusatz:
+            </p>
+            <p>
+                <q>Unter dem Ausdruck: die Grösse <m>w</m> ändert sich stetig mit <m>z</m> zwischen den Grenzen <m>z = a</m> und <m>z = b</m> verstehen wir: in diesem Intervall entspricht jeder unendlich kleinen Aenderung von <m>z</m> eine unendlich kleine Aenderung von <m>w</m> oder, greiflicher ausgedrückt: für eine beliebig gegebene Grösse <m>\varepsilon</m> lässt sich stets die Grösse <m>\alpha</m> so annehmen, dass innerhalb eines Intervalls für <m>z</m>, welches kleiner als <m>\alpha</m> ist, der Unterschied zweier Werthe von <m>w</m> nie grösser als <m>\varepsilon</m> ist. Die Stetigkeit einer Function führt hiernach, auch wenn dies nicht besonders hervorgehoben ist, ihre beständige Endlichkeit mit sich.</q>
+            </p>
+        </paragraphs>
+        <!-- Original: (2) -->
+        <paragraphs xml:id="ch1-anm-2">
+            <title>(2)</title>
+            <p>
+                (zu <xref ref="ch1-art-5" text="custom">Seite 8</xref>.) Wenn hier nicht ein Versehen vorliegt, so ist der Ausdruck <q>von der Linken zur Rechten</q> in einer der gewöhnlichen entgegengesetzten Bedeutung gebraucht, wonach der Sinn des Umkreisens vom Standpunkt eines im Mittelpunkt aufgestellten den kreisenden Punkt mit den Augen verfolgenden Beobachters beurtheilt wird.
+            </p>
+        </paragraphs>
+        <!-- Original: (3) -->
+        <paragraphs xml:id="ch1-anm-3">
+            <title>(3)</title>
+            <p>
+                (zu <xref ref="ch1-art-9" text="custom">Seite 18</xref>.) Zur Erläuterung dieser im Ausdruck etwas dunkeln Stelle kann folgendes Beispiel dienen:
+            </p>
+            <!-- The figure stands at the left of the next lines in the original. -->
+            <figure xml:id="ch1-figure-1">
+                <caption/>
+                <image source="ch1-figure-1" width="37%">
+                    <description>
+                        <p>A shaded rectangle with a large white oval inside it: the white oval is the surface <m>T</m>, its outer rim the outer boundary. Inside the oval are two dark blobs, holes in the surface, one on the left and one on the right. A thin line joins a point <m>a</m> on the left hole to a point <m>b</m> on the right hole; from a point <m>c</m> on this line a second thin line runs down to a point <m>d</m> on the outer boundary. The letter <m>T</m> stands above <m>c</m>.</p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                In der beistehenden Figur ist <m>T</m> eine dreifach zusammenhängende Fläche. <m>(ab)</m> sei der erste Querschnitt <m>q_1</m>, <m>(cd)</m> der zweite <m>q_2</m>. Man hat hier drei verschiedene constante Werthdifferenzen der Function
+                <md>
+                    <mrow>Z = \int_{O_0}^{O}\left(Y\frac{\partial x}{\partial s} - X\frac{\partial y}{\partial s}\right)ds</mrow>
+                </md>
+                zu unterscheiden. Diese seien: an der Strecke <m>(ac)</m>: <m>A</m>, an der Strecke <m>(cb)</m>: <m>B</m>, an der Strecke <m>(cd)</m>: <m>C</m>. Durchläuft man also zuerst <m>(cd)</m>, so kann hier <m>C</m> irgend einen Werth haben. Durchläuft man hierauf <m>(bc)</m>, so kann hier <m>B</m> einen andern beliebigen Werth haben. An <m>(ac)</m> ist aber hiernach die constante Werthdifferenz <m>A</m> der Function <m>Z</m> völlig bestimmt, nämlich (wenn die Vorzeichen passend bestimmt werden) <m>A = B + C</m>. Auf ähnliche Weise schliesst man allgemein, dass, so oft beim Rückwärtsdurchlaufen des Querschnittsystems ein schon durchlaufener Querschnitt einmündet, die Aenderung, welche die constante Werthdifferenz der Function dadurch erfährt, vollkommen bestimmt ist.
+            </p>
+        </paragraphs>
+        <!-- Original: (4) -->
+        <paragraphs xml:id="ch1-anm-4">
+            <title>(4)</title>
+            <p>
+                (zu <xref ref="ch1-art-10" text="custom">Seite 20</xref>.) Die Formel
+                <md>
+                    <mrow>\int\frac{\partial u}{\partial p}\,ds = 0</mrow>
+                </md>
+                wird erhalten, wenn man in dem Integral
+                <!-- page 47 (PDF 63) -->
+                <md>
+                    <mrow>\int\left(u\frac{\partial u'}{\partial p} - u'\frac{\partial u}{\partial p}\right)ds</mrow>
+                </md>
+                <m>u' = 1</m> annimmt, wodurch es, über die Begrenzung eines Flächenstücks ausgedehnt, in dem <m>u</m> die Voraussetzungen des <xref ref="ch1-art-10" text="custom">Art. 10</xref> erfüllt, verschwindet.
+            </p>
+        </paragraphs>
+        <!-- Original: (5) -->
+        <paragraphs xml:id="ch1-anm-5">
+            <title>(5)</title>
+            <p>
+                (zu <xref ref="ch1-art-16" text="custom">Seite 30</xref>.) Das Beweisverfahren des <xref ref="ch1-art-16" text="custom">Art. 16</xref> wird von Riemann später (<pubtitle>Theorie der Abel'schen Functionen</pubtitle>, <xref ref="ch6" text="custom">Abh. VI</xref> dieser Ausgabe Nr. 3<!-- XREF: ch6, Nr. 3 --> und Nr. 4, Art. 1<!-- XREF: ch6, Nr. 4, Art. 1 -->) als <term>Dirichlet'sches Princip</term> bezeichnet (auf Grund Dirichlet'scher Vorlesungen). Auch Gauss wendet ähnliche Schlüsse an (<articletitle>Allgemeine Lehrsätze in Beziehung auf die im verkehrten Verhältnisse des Quadrats der Entfernung wirkenden Anziehungs- und Abstossungskräfte</articletitle>, <pubtitle>Werke</pubtitle> Bd. V). In späterer Zeit ist die Bündigkeit dieser Schlussweise angefochten worden; besonders wird, und mit Recht, die Evidenz der Existenz eines Minimums für das Integral <m>\Omega</m> bestritten. Die Richtigkeit des Satzes selbst, der durch diesen Schluss bewiesen werden soll, der den functionentheoretischen Arbeiten von Riemann ihren eigenthümlich einfachen und allgemeinen Charakter verleiht, ist durch neuere Forschungen auf anderer Grundlage bewiesen. (Vgl. besonders die einschlagenden Arbeiten von H. A. Schwarz, <pubtitle>Monatsberichte der Berliner Akademie</pubtitle>, October 1870, <pubtitle>Journal f. Mathematik</pubtitle> Bd. 74, auch <pubtitle>gesammelte Abhandlungen</pubtitle>, und C. Neumann, <pubtitle>Untersuchungen über das logarithmische und Newton'sche Potential</pubtitle>, Leipzig 1877; <pubtitle>Vorlesungen über Riemann's Theorie der Abel'schen Integrale</pubtitle>, 2. Auflage, Leipzig 1884.)
+            </p>
+        </paragraphs>
+        <!-- Original: (6) -->
+        <paragraphs xml:id="ch1-anm-6">
+            <title>(6)</title>
+            <p>
+                (zu <xref ref="ch1-art-17" text="custom">Seite 33</xref>.) Die folgenden Bemerkungen sind fast wörtlich den in Riemann's handschriftlichem Nachlass gefundenen Entwürfen zu <xref ref="ch1-art-17" text="custom">Art. 17</xref> entnommen und dienen theils zur Erläuterung, theils zur Ergänzung der Untersuchung.
+            </p>
+            <p>
+                Von den Werthen <m>P_1</m> und <m>P_2</m> kann auch einer überall <m>= 0</m> genommen werden, wenn nur <m>T'</m> eine endliche Breite behält, wodurch unser Beweis auf den Fall anwendbar wird, wo die Unstetigkeit längs eines Theils der Begrenzung einträte, oder durch Abänderung von <m>\gamma</m> längs einer Linie im Innern entstanden wäre. Für <m>m</m> ist deshalb nicht geradezu der kleinste Werth von <m>(\gamma_1 - \gamma_2)^2</m> in dem angegebenen Intervall von <m>p_1</m> und <m>p_2</m> gesetzt, damit der Beweis auch auf den Fall anwendbar ist, wo <m>\gamma</m> unendlich viele Maxima und Minima, also z. B. in der Nähe der Unstetigkeitslinie den Werth <m>\sin\frac{1}{p}</m>, hätte.
+            </p>
+            <p>
+                In ähnlicher Weise lässt sich zeigen, dass <m>L</m> über alle Grenzen wächst, wenn <m>\lambda</m> sich einer Function <m>\gamma</m> unbegrenzt nähert, die in einem Punkt <m>O'</m> so unstetig wird, dass in einem Theil einer mit dem Radius <m>\varrho</m> um <m>O'</m> beschriebenen Kreislinie <m>\varrho\frac{\partial\gamma}{\partial x}</m>, <m>\varrho\frac{\partial\gamma}{\partial y}</m> für ein unendlich kleines <m>\varrho</m> sich einer endlichen Grenze nähern oder unendlich werden.
+            </p>
+            <p>
+                Es lässt sich in diesem Fall ein Werth <m>R</m> von <m>\varrho</m> so annehmen, dass unterhalb desselben
+                <md>
+                    <mrow>\varrho^2\int_0^{2\pi}\left[\left(\frac{\partial\gamma}{\partial x}\right)^2 + \left(\frac{\partial\gamma}{\partial y}\right)^2\right]d\varphi</mrow>
+                </md>
+                nicht 0 wird. Bezeichnen wir den kleinsten Werth dieser Grösse in diesem Intervall durch <m>a</m>, so wird der Beitrag eines zwischen <m>\varrho = R</m> und <m>\varrho = r</m> (wo <m>r \lt R</m>) enthaltenen Kreisringes zu <m>L</m><fn xml:id="ch1-reading-1">The second <m>&gt;</m> in this display is printed so. But <m>\int_r^R \frac{a}{\varrho}\,d\varrho</m> equals <m>a(\log R - \log r)</m> exactly, so the sign is probably a slip for <m>=</m>. The conclusion <m>&gt; C</m> is unaffected. <url href="https://github.com/Porism-library/riemann-gesammelte-mathematische-werke-1892/issues/5" visual="the question on GitHub">See the question on GitHub</url></fn>
+                <!-- page 48 (PDF 64) -->
+                <md>
+                    <mrow>\int_r^R d\varrho\int_0^{2\pi}\left[\left(\frac{\partial\gamma}{\partial x}\right)^2 + \left(\frac{\partial\gamma}{\partial y}\right)^2\right]\varrho\,d\varphi \gt \int_r^R\frac{a}{\varrho}\,d\varrho \gt a(\log R - \log r)</mrow>
+                </md>
+                und folglich, wenn man <m>r = Re^{-\frac{C}{a}}</m> annimmt, <m>\gt C</m>. Wählt man also zur Begrenzung von <m>T'</m> einen Kreis, wo <m>\varrho \lt Re^{-\frac{C}{a}}</m>, so wird der aus dem übrigen <m>T</m> stammende Theil von <m>L</m> und folglich <m>L</m> selbst, wie auch <m>\lambda</m> im Innern des Kreises angenommen werden möge, <m>\gt C</m>.
+            </p>
+            <p>
+                (Diese Untersuchung bezieht sich zwar zunächst auf einen Punkt, der kein Windungspunkt und kein Begrenzungspunkt ist, erleidet aber eine wesentliche Aenderung nur für einen Begrenzungspunkt, wo die Fläche eine Spitze, d. h. ihre Begrenzung einen Rückkehrpunkt hat. Die Bestimmung eines Grades der Unstetigkeit, welchen <m>\lambda</m> nicht erreichen kann, beruht indess auch hier auf denselben Principien und wir begnügen uns daher mit der Andeutung dieses Falles.)
+            </p>
+            <p>
+                Es liefert also, wenn der Flächentheil, wo <m>\lambda</m> und <m>\gamma</m> verschieden sind, unendlich klein wird, im Fall einer Unstetigkeitslinie <m>T'</m> selbst, im Fall eines Unstetigkeitspunktes der übrige Theil von <m>T</m> einen unendlichen Beitrag zu <m>L</m>, und unsere Behauptung ist daher, wenn die Unstetigkeit den hier vorausgesetzten Grad erreicht, gerechtfertigt. Ihre Gültigkeit in diesem Umfang genügt für uns und in der That wird sie für leichtere Unstetigkeiten unrichtig, wie z. B. wenn <m>\gamma</m> in der Entfernung <m>\varrho</m> des Punktes <m>O</m> vom Unstetigkeitspunkt <m>= \left(\log\frac{1}{\varrho}\right)^\mu</m> und <m>\mu \lt \tfrac{1}{2}</m> ist. Wir geben daher dem ersten Theil des Satzes im <xref ref="ch1-art-16" text="custom">Art. 16</xref> folgende Beschränkung: Das Integral <m>\Omega</m> hat, <m>\omega = \alpha + \lambda</m> gesetzt, entweder für eine der Functionen <m>\lambda</m> ein Minimum, oder <m>\lambda</m> nimmt, während <m>\Omega</m> sich einem kleinsten Grenzwerth nähert, doch nur in einzelnen Punkten eine Unstetigkeit an, bei welcher die Ordnung von <m>\frac{\partial\lambda}{\partial x}</m>, <m>\frac{\partial\lambda}{\partial y}</m>, wenn sie unendlich werden, die Einheit nicht erreicht.
+            </p>
+            <p>
+                Eine Unstetigkeit der Function <m>\omega</m>, die durch Abänderung eines Werthes in einem Punkt hebbar ist, muss z. B. eintreten, wenn in der Fläche irgendwo ein Stich, also ein einzelner Begrenzungspunkt, wo <m>\lambda = 0</m> sein müsste, angenommen würde.
+            </p>
+        </paragraphs>
+        <!-- Original: (7) -->
+        <paragraphs xml:id="ch1-anm-7">
+            <title>(7)</title>
+            <p>
+                (zu <xref ref="ch1-art-20" text="custom">Seite 39</xref>.) Spätere Untersuchungen haben dargethan, dass die Kraft analytischer Ausdrücke weiter reicht, als es nach diesem Ausspruch von Riemann den Anschein hat. Merkwürdige Beispiele hiervon hat zuerst Seidel gegeben; (<pubtitle>Crelles Journal</pubtitle> Bd. 73, S. 279), der unter anderem analytische Ausdrücke, die von <m>z</m> abhängen, aufgestellt hat, die in einem Kreis gleich einer beliebigen Function von <m>z</m>, <em>ausserhalb</em> <m>= 0</m> sind, oder die überall mit Ausnahme einer Kreisperipherie <m>= 0</m>, auf der Kreisperipherie <m>= 1</m> sind. Lässt man bestimmte Integrale zu, so kann man sogar noch weiter gehen und z. B. <m>x</m> oder <m>y</m> oder <m>\sqrt{x^2 + y^2}</m> als Function von <m>z = x + yi</m> darstellen.
+            </p>
+            <p>
+                Weierstrass hat gezeigt (<articletitle>zur Functionentheorie</articletitle>, <pubtitle>Monatsberichte der Berliner Akademie</pubtitle>, August 1880, auch in der <pubtitle>Sammlung von Abhandlungen aus der Functionenlehre</pubtitle>, Berlin 1886), wie man unendliche Reihen finden kann, deren Glieder rationale Functionen von <m>z</m> sind, die in einer beliebigen Anzahl verschiedener Gebiete der Variablen <m>z</m> verschiedene beliebig gegebene Functionen von <m>z</m> darstellen.
+            </p>
+        </paragraphs>
+    </section>
+
 </chapter>
