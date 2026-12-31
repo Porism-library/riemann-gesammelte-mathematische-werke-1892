@@ -390,10 +390,9 @@
                     <md>
                         <mrow>A_\nu\log r_\nu + B_\nu r_\nu^{-1} + C_\nu r_\nu^{-2} + \cdots = \varphi_\nu(r_\nu),</mrow>
                     </md>
-                    worin <m>A_\nu</m>, <m>B_\nu</m>, <m>C_\nu</m>, <m>\ldots</m> willkürliche Constanten sind. Man ziehe ferner nach einem beliebigen Punkte von allen Punkten <m>\varepsilon</m>, für welche die Grösse <m>A</m> von Null verschieden ist, einander nicht schneidende Linien durch das Innere von <m>T'</m>, von <m>\varepsilon_\nu</m> die Linie <m>l_\nu</m>. Man nehme endlich die Function in der ganzen noch übrigen Fläche <m>T</m> so an, dass sie ausser den Linien <m>l</m> und den Querschnitten überall stetig, auf der positiven (linken) Seite der Linie <m>l_\nu</m> um <m>-2\pi iA_\nu</m> und auf der positiven Seite des <m>\nu</m>ten Querschnitts um die gegebene Constante <m>h^{(\nu)}</m> grösser ist, als auf der andern, und dass das Integral
-                    <!-- As printed: the first square is followed by an extra closing bracket, ")^2) + (", which leaves the brackets unbalanced; the same integral on page 97 reads "((...)^2 + (...)^2) dT". -->
+                    worin <m>A_\nu</m>, <m>B_\nu</m>, <m>C_\nu</m>, <m>\ldots</m> willkürliche Constanten sind. Man ziehe ferner nach einem beliebigen Punkte von allen Punkten <m>\varepsilon</m>, für welche die Grösse <m>A</m> von Null verschieden ist, einander nicht schneidende Linien durch das Innere von <m>T'</m>, von <m>\varepsilon_\nu</m> die Linie <m>l_\nu</m>. Man nehme endlich die Function in der ganzen noch übrigen Fläche <m>T</m> so an, dass sie ausser den Linien <m>l</m> und den Querschnitten überall stetig, auf der positiven (linken) Seite der Linie <m>l_\nu</m> um <m>-2\pi iA_\nu</m> und auf der positiven Seite des <m>\nu</m>ten Querschnitts um die gegebene Constante <m>h^{(\nu)}</m> grösser ist, als auf der andern, und dass das Integral<fn xml:id="ch6-corrected-1">The original prints a closing parenthesis after the first square, <m>\bigl(\frac{\partial\alpha}{\partial x} - \frac{\partial\beta}{\partial y}\bigr)^2\bigr)</m>, an apparent misprint for <m>\bigl(\frac{\partial\alpha}{\partial x} - \frac{\partial\beta}{\partial y}\bigr)^2</m>. The brackets as printed do not balance; the integrand is the sum of the two squares, as the same integral reads on pages 97 and 99.</fn>
                     <md>
-                        <mrow>\int\Bigl(\Bigl(\frac{\partial\alpha}{\partial x} - \frac{\partial\beta}{\partial y}\Bigr)^2\Bigr) + \Bigl(\frac{\partial\alpha}{\partial y} + \frac{\partial\beta}{\partial x}\Bigr)^2\Bigr)dT</mrow>
+                        <mrow>\int\Bigl(\Bigl(\frac{\partial\alpha}{\partial x} - \frac{\partial\beta}{\partial y}\Bigr)^2 + \Bigl(\frac{\partial\alpha}{\partial y} + \frac{\partial\beta}{\partial x}\Bigr)^2\Bigr)dT</mrow>
                     </md>
                     durch die Fläche <m>T</m> ausgedehnt einen endlichen Werth erhält. Dies ist wie leicht zu sehen immer möglich, wenn die Summe sämmtlicher
                     <!-- page 105 (PDF 121) -->
@@ -713,10 +712,9 @@
                     <md>
                         <mrow>\alpha_1\varphi_1 + \alpha_2\varphi_2 + \cdots + \alpha_p\varphi_p,</mrow>
                     </md>
-                    worin <m>\varphi_1, \varphi_2, \ldots, \varphi_p</m> besondere Functionen <m>\varphi</m>, von denen keine eine lineare Function der übrigen ist, und <m>\alpha_1, \alpha_2, \ldots \alpha_p</m> beliebige Constanten sind. Als allgemeiner Ausdruck von <m>w</m> ergiebt sich, wie oben auf anderem Wege
-                    <!-- As printed: "\cdots +" is missing between the second and the last term (compare page 105). -->
+                    worin <m>\varphi_1, \varphi_2, \ldots, \varphi_p</m> besondere Functionen <m>\varphi</m>, von denen keine eine lineare Function der übrigen ist, und <m>\alpha_1, \alpha_2, \ldots \alpha_p</m> beliebige Constanten sind. Als allgemeiner Ausdruck von <m>w</m> ergiebt sich, wie oben auf anderem Wege<fn xml:id="ch6-corrected-2">The original prints no <m>+ \cdots</m> between <m>\alpha_2 w_2</m> and <m>\alpha_p w_p</m>, an apparent misprint. The general <m>w</m> is a combination of all <m>p</m> integrals <m>w_1, \ldots, w_p</m>, as in the sum of the <m>\alpha_\pi\varphi_\pi</m> just above and on page 105.</fn>
                     <md>
-                        <mrow>\alpha_1 w_1 + \alpha_2 w_2 + \alpha_p w_p + \text{const.}</mrow>
+                        <mrow>\alpha_1 w_1 + \alpha_2 w_2 + \cdots + \alpha_p w_p + \text{const.}</mrow>
                     </md>
                 </p>
                 <p>
@@ -760,7 +758,7 @@
                     statt, worin <m>F_1</m> eine Potenz einer unzerfällbaren ganzen Function von <m>s_1</m> und <m>z_1</m> ist, und es lassen sich, wenn diese Potenz die erste ist, alle wie <m>T_1</m> verzweigten Functionen von <m>z_1</m>, folglich alle rationalen Functionen von <m>s</m> und <m>z</m> rational in <m>s_1</m> und <m>z_1</m> ausdrücken (<xref ref="ch6-art-8" text="custom">§. 8</xref>).
                 </p>
                 <p>
-                    Die Gleichung <m>F(\overset{n}{s}, \overset{m}{z}) = 0</m> kann also durch eine rationale Substitution in <m>F(\overset{n_1}{s_1}, \overset{m_1}{z_1}) = 0</m> und diese in jene transformirt werden.
+                    Die Gleichung <m>F(\overset{n}{s}, \overset{m}{z}) = 0</m> kann also durch eine rationale Substitution in <m>F_1(\overset{n_1}{s_1}, \overset{m_1}{z_1}) = 0</m><fn xml:id="ch6-corrected-3">The original prints <m>F</m> before <m>(s_1, z_1)</m>, an apparent misprint for <m>F_1</m>. The equation between <m>s_1</m> and <m>z_1</m> is the <m>F_1(s_1, z_1) = 0</m> of the display just above, as also in § 12.</fn> und diese in jene transformirt werden.
                 </p>
                 <p>
                     Die Grössengebiete <m>(s, z)</m> und <m>(s_1, z_1)</m> sind gleichvielfach zusammenhängend, da jedem Punkte des einen <em>ein</em> Punkt des andern entspricht. Bezeichnet daher <m>r_1</m> die Anzahl der Fälle, in welchen <m>s_1</m> und <m>z_1</m> für zwei verschiedene Punkte des Grössengebiets <m>(s_1, z_1)</m> beide denselben Werth annehmen und folglich gleichzeitig <m>F_1</m>, <m>\frac{\partial F_1}{\partial s_1}</m> und <m>\frac{\partial F_1}{\partial z_1}</m> gleich 0 und
@@ -975,7 +973,7 @@
                     wie sich sofort ergiebt, wenn man in der Reihe für <m>\vartheta</m> den Stellenzeiger <m>m_\mu</m> in <m>m_\mu + 1</m> verwandelt, wodurch sie, während ihr Werth ungeändert bleibt, in den Ausdruck zur Rechten übergeht.
                 </p>
                 <p>
-                    Die Function <m>\vartheta</m> ist durch diese Relationen und durch die Eigenschaft, allenthalben endlich zu bleiben, bis auf einen constanten Factor bestimmt. Denn in Folge der letzteren Eigenschaft und der Relationen <xref ref="ch6-eq-2" text="custom">(2.)</xref> ist sie eine einwerthige, für endliche <m>v</m> endliche Function von <m>e^{2v_1}, e^{2v_2}, \ldots, v^{2v_p}</m><!-- As printed: the last term reads v^{2v_p}, a misprint for e^{2v_p}. --> und folglich in eine <m>p</m>fach unendliche Reihe von der Form
+                    Die Function <m>\vartheta</m> ist durch diese Relationen und durch die Eigenschaft, allenthalben endlich zu bleiben, bis auf einen constanten Factor bestimmt. Denn in Folge der letzteren Eigenschaft und der Relationen <xref ref="ch6-eq-2" text="custom">(2.)</xref> ist sie eine einwerthige, für endliche <m>v</m> endliche Function von <m>e^{2v_1}, e^{2v_2}, \ldots, e^{2v_p}</m><fn xml:id="ch6-corrected-4">The original prints <m>v^{2v_p}</m>, an apparent misprint for <m>e^{2v_p}</m>. The list runs over the exponentials <m>e^{2v_\mu}</m>, in which the series that follows is expanded.</fn> und folglich in eine <m>p</m>fach unendliche Reihe von der Form
                     <md>
                         <mrow>\left(\sum_{-\infty}^{\infty}\right)^p A_{m_1, m_2, \ldots, m_p} e^{2\sum_1^p v_\mu m_\mu}</mrow>
                     </md>
@@ -1128,7 +1126,7 @@
                     Die Function <m>\vartheta</m> bleibt ungeändert, wenn man sämmtliche Grössen <m>v</m> in's Entgegengesetzte verwandelt; denn verwandelt man in der Reihe für <m>\vartheta(v_1, v_2, \ldots, v_p)</m> sämmtliche Indices <m>m</m> in's Entgegengesetzte, wodurch der Werth der Reihe ungeändert bleibt, da <m>-m_\nu</m> dieselben Werthe wie <m>m_\nu</m> durchläuft, so geht <m>\vartheta(v_1, v_2, \ldots, v_p)</m> über in <m>\vartheta(-v_1, -v_2, \ldots, -v_p)</m>.
                 </p>
                 <p>
-                    Nimmt man nun die Punkte <m>\eta_1, \eta_2, \ldots, \eta_{p-1}</m> beliebig an, so wird <m>\vartheta\left(-\sum_1^{p-1}\alpha_1^{(\nu)}, \ldots, -\sum_1^{p-1}\alpha_p^{(\nu)}\right) = 0</m> und folglich, da die Function <m>\vartheta</m> wie eben bemerkt gerade ist, auch <m>\vartheta\left(\sum_1^{p-1}\alpha_1^{(\nu)}, \ldots, \sum_1^{p-1}\alpha_p^{(\nu)}\right) = 0</m>. Es lassen sich also die <m>p - 1</m> Punkte <m>\eta_p, \eta_{p-1}, \ldots, \eta_{2p-2}</m><!-- As printed: the second index reads p - 1, where p + 1 is meant (the p - 1 points η_p, ..., η_{2p-2}; η_{p-1} is one of the first p - 1 points). --> so bestimmen, dass
+                    Nimmt man nun die Punkte <m>\eta_1, \eta_2, \ldots, \eta_{p-1}</m> beliebig an, so wird <m>\vartheta\left(-\sum_1^{p-1}\alpha_1^{(\nu)}, \ldots, -\sum_1^{p-1}\alpha_p^{(\nu)}\right) = 0</m> und folglich, da die Function <m>\vartheta</m> wie eben bemerkt gerade ist, auch <m>\vartheta\left(\sum_1^{p-1}\alpha_1^{(\nu)}, \ldots, \sum_1^{p-1}\alpha_p^{(\nu)}\right) = 0</m>. Es lassen sich also die <m>p - 1</m> Punkte <m>\eta_p, \eta_{p+1}, \ldots, \eta_{2p-2}</m><fn xml:id="ch6-corrected-5">The original prints <m>\eta_{p-1}</m>, an apparent misprint for <m>\eta_{p+1}</m>. These are the <m>p - 1</m> new points <m>\eta_p</m> to <m>\eta_{2p-2}</m> over which the sums <m>\sum_p^{2p-2}</m> in the next display run; <m>\eta_{p-1}</m> is one of the first <m>p - 1</m> points, chosen arbitrarily.</fn> so bestimmen, dass
                     <md>
                         <mrow>\left(\sum_1^{p-1}\alpha_1^{(\nu)}, \ldots, \sum_1^{p-1}\alpha_p^{(\nu)}\right) \equiv \left(-\sum_p^{2p-2}\alpha_1^{(\nu)}, \ldots, -\sum_p^{2p-2}\alpha_p^{(\nu)}\right)</mrow>
                     </md>
