@@ -2,7 +2,234 @@
 <!-- Original: XXIII. Sullo svolgimento del quoziente di due serie ipergeometriche in frazione continua infinita -->
 <chapter xml:id="ch23" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Sullo svolgimento del quoziente di due serie ipergeometriche in frazione continua infinita</title>
-    <p>
-        Not yet transcribed (printed pages 424-430).
-    </p>
+    <!-- No byline: Riemann's fragment, worked up by H. A. Schwarz (footnote to the heading); the survey lists no authors. -->
+    <!-- Structure: the three articles headed "I.", "II." and "[III.]" (the third numeral in the editor's brackets) are sections with empty titles (23.1, 23.2, 23.3). The heading's footnote hangs on the first word of article I. -->
+    <!-- Square brackets [ ... ] in the text are the editor's (Schwarz's) insertions; they are printed characters and are kept as printed, also where they open or close inside a display. -->
+    <!-- page 424 (PDF 440) -->
+
+    <!-- Original: I. -->
+    <section xml:id="ch23-section-1">
+        <title/>
+        <p>
+            Avendo<!-- Original: footnote *) on the heading, moved to the first word of the text --><fn xml:id="ch23-fn-1">Die Bearbeitung dieses Fragments, dessen Entstehung in den October 1863 fällt, rührt von H. A. Schwarz her.</fn> una frazione continua infinita della forma
+            <md>
+                <mrow>a + \cfrac{b_1 x}{1 + \cfrac{b_2 x}{1 + \cfrac{b_3 x}{1 + \cdots}}},</mrow>
+            </md>
+            che per valori di <m>x</m> abbastanza piccoli converge e rappresenta la funzione <m>f(x)</m>, si vede facilmente, che la ridotta <m>m^{\text{esima}}</m> è uguale al quoziente <m>\frac{p_m}{q_m}</m> di due funzioni intere <m>p_m</m> e <m>q_m</m>, i cui gradi sono ambedue <m>n</m>, se <m>m = 2n + 1</m>, e <m>n</m> e <m>n - 1</m>, se <m>m = 2n</m>. La differenza tra la ridotta e la funzione <m>f(x)</m>, se <m>x</m> è infinitesimo, è infinitesima dell' ordine <m>m^{\text{esimo}}</m>. Ma affinchè questo avvenga, debbono essere sodisfatte tante condizioni, quante sono le quantità arbitrarie contenute nella funzione fratta uguale alla ridotta.
+        </p>
+        <p>
+            Dunque la ridotta <m>m^{\text{esima}}</m> può determinarsi mediante la condizione di coincidere nei primi <m>m</m> termini dello svolgimento secondo le potenze di <m>x</m> colla funzione da svolgere e mediante i gradi del numeratore e del denominatore, che sono per <m>m = 2n + 1</m> ambedue <m>n</m>, e <m>n</m> e <m>n - 1</m> per <m>m = 2n</m>.
+        </p>
+    </section>
+
+    <!-- Original: II. -->
+    <section xml:id="ch23-section-2">
+        <title/>
+        <p>
+            Questo modo di determinare la ridotta conduce immediatamente all' espressione della ridotta, quando si tratta di svolgere il quoziente delle serie ipergeometriche
+            <md>
+                <mrow>P^{\alpha}\left(\begin{matrix}\alpha \amp \beta \amp \gamma\\ \alpha' \amp \beta' \amp \gamma'\end{matrix}\; x\right) = P \text{ e } P^{\alpha}\left(\begin{matrix}\alpha \amp \beta + 1 \amp \gamma\\ \alpha' - 1 \amp \beta' \amp \gamma'\end{matrix}\; x\right) = Q,</mrow>
+            </md>
+            <!-- page 425 (PDF 441) -->
+            ove si faccia uso delle proprietà caratteristiche esposte nella memoria [<xref ref="ch4" text="custom">Beiträge zur Theorie der durch die Gauss'sche Reihe <m>F(\alpha, \beta, \gamma, x)</m> darstellbaren Functionen</xref>].
+        </p>
+        <p>
+            Infatti, poichè per <m>x</m> infinitesimo <m>\frac{P}{Q} - \frac{p_m}{q_m}</m> divieni<!-- As printed: "divieni"; "diviene" is meant. --> infinitesimo dell' ordine <m>m</m> e <m>Qq_m</m> dell' ordine <m>\alpha</m>, l'espressione <m>q_m P - p_m Q</m> diviene infinitesima dell' ordine <m>m + \alpha</m>, e si dimostra facilmente, che questa espressione ha tutte le proprietà caratteristiche di una funzione sviluppabile in serie ipergeometrica in modo che si abbia
+            <!-- Original: (1), one label for the three lines -->
+            <md xml:id="ch23-eq-1" number="yes">
+                \begin{aligned}
+                \amp q_{2n+1} P - p_{2n+1} Q\\
+                \amp = P\left(\begin{matrix}\alpha + 2n + 1 \amp \beta - n \amp \gamma\\ \alpha' - 1 \amp \beta' - n \amp \gamma'\end{matrix}\; x\right) = x^n P\left(\begin{matrix}\alpha + n + 1 \amp \beta \amp \gamma\\ \alpha' - n - 1 \amp \beta' \amp \gamma'\end{matrix}\; x\right) = x^n P_{n+1}\\
+                q_{2n} P - p_{2n} Q \amp = P\left(\begin{matrix}\alpha + 2n \amp \beta + 1 - n \amp \gamma\\ \alpha' - 1 \amp \beta' - n \amp \gamma'\end{matrix}\; x\right) = x^n Q_n
+                \end{aligned}
+            </md>
+            dove <m>P_n</m>, <m>Q_n</m> denotano ciò che divengono <m>P</m>, <m>Q</m>, quando si mutano <m>\alpha</m>, <m>\alpha'</m> in <m>\alpha + n</m>, <m>\alpha' - n</m>. Ora, se facciamo variare continuamente<!-- A speck over "ua" of "continuamente" on PDF 441; no accent. --> <m>x</m> e le funzioni di <m>x</m>, in modo che l'indice del valore complesso <m>x</m> percorra un giro intorno l'indice di 1, <m>q_m</m>, <m>p_m</m> riprendono gli stessi valori, mentre <m>P</m>, <m>Q</m>, <m>P_n</m>, <m>Q_n</m> si convertono in altri rami di queste funzioni.
+        </p>
+        <p>
+            Dunque: se designiamo con <m>P'</m>, <m>Q'</m>, <m>P'_n</m>, <m>Q'_n</m> altri rami corrispondenti di queste funzioni, abbiamo anche
+            <!-- Original: (2), one label for the two lines -->
+            <md xml:id="ch23-eq-2" number="yes">
+                \begin{aligned}
+                q_{2n+1} P' - p_{2n+1} Q' \amp = x^n P'_{n+1}\\
+                q_{2n} P' - p_{2n} Q' \amp = x^n Q'_n.
+                \end{aligned}
+            </md>
+        </p>
+        <p>
+            Dalle equazioni <xref ref="ch23-eq-1"/> e <xref ref="ch23-eq-2"/> s'ottiene:
+            <md>
+                <mrow>\frac{p_{2n+1}}{q_{2n+1}} = \frac{PP'_{n+1} - P'P_{n+1}}{QP'_{n+1} - Q'P_{n+1}}, \quad \frac{p_{2n}}{q_{2n}} = \frac{PQ'_n - P'Q_n}{QQ'_n - Q'Q_n}.</mrow>
+            </md>
+            Dunque, per trovare per quali valori di <m>x</m>, <m>\frac{p_{2n}}{q_{2n}}</m> e <m>\frac{p_{2n+1}}{q_{2n+1}}</m> convergano verso <m>\frac{P}{Q}</m>, basta ricercare quando <m>\frac{P_n}{P'_n}</m> e <m>\frac{Q_n}{Q'_n}</m> col crescere indefinito di <m>n</m> convergano verso zero.
+        </p>
+    </section>
+
+    <!-- Original: [III.] (the numeral in the editor's brackets) -->
+    <section xml:id="ch23-section-3">
+        <title/>
+        <p>
+            A questo scopo conviene introdurre l'espressioni di <m>P_n</m> e <m>Q_n</m> per integrali definiti. Ponendo
+            <md>
+                <mrow>[- \alpha' - \beta' - \gamma' \amp = a</mrow>
+                <mrow>- \alpha' - \beta - \gamma \amp = b</mrow>
+                <mrow>- \alpha - \beta' - \gamma \amp = c]</mrow>
+            </md>
+            può esprimersi
+            <!-- page 426 (PDF 442) -->
+            <md>
+                <mrow>P_n \text{ per } \left[x^{\alpha + n} (1 - x)^{\gamma} \int\limits_0^1 s^{a + n} (1 - s)^{b + n} (1 - xs)^{c - n}\, ds\right]</mrow>
+            </md>
+            e
+            <md>
+                <mrow>Q_n \text{ per } \left[x^{\alpha + n} (1 - x)^{\gamma} \int\limits_0^1 s^{a + 1 + n} (1 - s)^{b + n} (1 - xs)^{c - n}\, ds\right].</mrow>
+            </md>
+        </p>
+        <p>
+            Per avere il valore generale delle funzioni <m>P_n</m>, <m>Q_n</m> bisognerebbe moltiplicare gli integrali per fattori costanti, ma possiamo sostituire nelle equazioni <xref ref="ch23-eq-1"/> gli integrali comprendendo i fattori costanti nelle funzioni intere <m>p_m</m>, <m>q_m</m>. Quanto ai valori delle funzioni sotto il segno integrale, è indifferente qualunque valore si prenda, purchè si prendano per <m>s^a</m>, <m>(1 - s)^b</m>, <m>(1 - xs)^c</m> gli stessi valori in ogni integrale.
+        </p>
+        <p>
+            [Nun bleiben die Ausdrücke für <m>\frac{p_m}{q_m}</m> auch unverändert, wenn für <m>P'</m>, <m>Q'</m>, <m>P'_n</m>, <m>Q'_n</m> dieselben linearen Verbindungen dieser Grössen und der Grössen <m>P</m>, <m>Q</m>, <m>P_n</m>, <m>Q_n</m>: <m>AP + BP'</m>, <m>AQ + BQ'</m>, <m>AP_n + BP'_n</m>, <m>AQ_n + BQ'_n</m> gesetzt werden, wo <m>A</m> und <m>B</m> zwei Constanten bezeichnen, von welchen <m>B</m> nicht gleich Null ist. Solche correspondirende Functionen ergeben sich, wenn die obigen Integrale anstatt von 0 bis 1 von irgend einem der vier Werthe 0, 1, <m>\frac{1}{x}</m>, <m>\infty</m> zu irgend einem dieser vier Werthe und zwar alle auf demselben Wege erstreckt werden.]
+        </p>
+        <p>
+            Dunque si possono prendere per <m>P'_n</m>, <m>Q'_n</m> gli stessi integrali estesi da uno ad uno intorno di <m>\frac{1}{x}</m>.
+        </p>
+        <p>
+            Gli integrali [durch welche der letzten Annahme zufolge <m>P_n</m>, <m>Q_n</m>, <m>P'_n</m>, <m>Q'_n</m> ausgedrückt sind, ändern bei einer continuirlichen Variation des Weges der Integration zwischen den angegebenen Grenzen ihren Werth nicht] purchè il cammino d'integrazione non oltrepassi l'indice di <m>\frac{1}{x}</m>, e possiamo disporre del cammino dell' integrazione in modo che si possa più facilmente trovare il limite verso il quale converge il valore dell' integrale col crescere di <m>n</m>.
+        </p>
+        <p>
+            A questo scopo <m>\frac{s(1 - s)}{1 - xs}</m> . : .<!-- Original: after the fraction, a dot, a colon and a dot (". : ."), marking where Riemann's text breaks off. -->
+        </p>
+        <p>
+            [Hier bricht der Text ab. Es lassen sich aber aus einigen Handzeichnungen und Formeln die Schlüsse, deren Riemann sich bedient hat, etwa in folgender Weise herstellen.
+        </p>
+        <p>
+            Man setze:]
+            <md>
+                <mrow>\frac{s(1 - s)}{1 - xs} = e^{f(s)}</mrow>
+            </md>
+            [und betrachte in der Ebene der complexen Grösse <m>s</m> die Curven, längs denen der Modul von <m>e^{f(s)}</m> einen constanten Werth hat. Für
+            <!-- page 427 (PDF 443) -->
+            sehr kleine Werthe dieses Moduls umgeben diese Curven die Punkte 0 und 1 nahezu wie concentrische Kreise mit kleinen Radien. Für sehr grosse Werthe des Moduls umgeben diese Curven den Punkt <m>s = \frac{1}{x}</m> und den Punkt <m>s = \infty</m>. In beiden Fällen bestehen die Curven also aus zwei getrennten Theilen. Lässt man den Modul von kleinen Werthen an wachsen, so werden die getrennten Theile, welche die Punkte 0 und 1 umgeben und demselben Werthe des Moduls entsprechen, einander immer näher rücken, bis sie nur eine Curve bilden, welche einen Doppelpunkt hat. Für diesen Doppelpunkt muss <m>f'(s)</m> gleich Null sein. Eine ähnliche Betrachtung findet statt, wenn man den erwähnten Modul von sehr grossen Werthen an abnehmen lässt.
+        </p>
+        <p>
+            Es ergeben sich folgende Gleichungen:]
+            <md>
+                <mrow>f(s) = \log(1 - s) - \log\left(\frac{1}{s} - x\right),</mrow>
+                <mrow>f'(s) = -\frac{1}{1 - s} + \frac{1}{\frac{1}{s} - x}\,\frac{1}{ss} = \frac{1 - 2s + xs^2}{s(1 - s)(1 - xs)}.</mrow>
+            </md>
+            [Für <m>f'(s) = 0</m> ist also]
+            <md>
+                <mrow>1 - 2s + xs^2 = 0,\quad s(1 - xs) = 1 - s,\quad 1 - 2s + s^2 = (1 - x)s^2 = (1 - s)^2</mrow>
+                <mrow>\frac{1}{s} - 1 = \sqrt{1 - x} = 1 - xs</mrow>
+                <mrow>\frac{1 - s}{1 - xs} = s.</mrow>
+            </md>
+        </p>
+        <p>
+            [Es werde nun mit <m>\sqrt{1 - x}</m> derjenige Werth der Quadratwurzel bezeichnet, dessen reeller Bestandtheil <em>positiv</em> ist, wobei der Fall, dass <m>x</m> reell und <m>\geqq 1</m> ist, von der Betrachtung ausgeschlossen wird. Ferner mögen <m>\sigma</m>, <m>\sigma'</m> die beiden Wurzeln der quadratischen Gleichung
+            <md>
+                <mrow>1 - 2s + xs^2 = 0,</mrow>
+                <mrow>\sigma = \frac{1}{1 + \sqrt{1 - x}},\quad \sigma' = \frac{1}{1 - \sqrt{1 - x}}</mrow>
+            </md>
+            bezeichnen, so dass der Modul von <m>\sigma</m> <em>kleiner</em> ist als der Modul von <m>\sigma'</m>.
+        </p>
+        <p>
+            Dann ist
+            <md>
+                <mrow>e^{f(\sigma)} = \sigma^2 = \left(\frac{1}{1 + \sqrt{1 - x}}\right)^2,\quad e^{f(\sigma')} = \sigma'^2 = \left(\frac{1}{1 - \sqrt{1 - x}}\right)^2.</mrow>
+            </md>
+        </p>
+        <p>
+            Man denke sich nun den Punkt <m>s = 0</m> mit dem Punkte <m>s = 1</m> so durch eine Linie verbunden, dass dieselbe den Punkt <m>s = \sigma</m> enthält und dass bei dem Fortschreiten auf dieser Linie der Modul von <m>e^{f(s)}</m> auf dem Wege von <m>s = 0</m> bis <m>s = \sigma</m> beständig im Zunehmen, auf dem
+            <!-- page 428 (PDF 444) -->
+            Wege von <m>s = \sigma</m> bis <m>s = 1</m> aber beständig im Abnehmen begriffen ist. Eine solche Linie kann als Integrationsweg für die von <m>s = 0</m> bis <m>s = 1</m> zu erstreckenden Integrale dienen, durch welche die Functionen <m>P_n</m>, <m>Q_n</m> ausgedrückt werden.
+        </p>
+        <p>
+            Für diejenigen Integrale hingegen, welche an die Stelle der Functionen <m>P'_n</m>, <m>Q'_n</m> gesetzt werden, kann ein Integrationsweg dienen, welcher vom Punkte <m>s = 1</m> zunächst nach dem Punkte <m>s = \sigma'</m> führt, von dort nach dem Punkte <m>s = 1</m> zurückführt und hierbei den Punkt <m>s = \frac{1}{x}</m> umschliesst. Dieser Integrationsweg kann so gewählt werden, dass der Modul von <m>e^{f(s)}</m> sein Maximum auf dieser Linie nur im Punkte <m>s = \sigma'</m> erreicht.
+        </p>
+        <p>
+            In den nachstehenden Figuren, zu denen sich Entwürfe von Riemann's Hand vorgefunden haben, sind die Integrationswege durch punktirte Linien angedeutet.
+        </p>
+        <!-- Original: two drawings side by side, without number or caption. -->
+        <figure xml:id="ch23-figure-paths">
+            <caption/>
+            <image source="ch23-figure-1" width="90%">
+                <description><p>Two drawings of curves of constant modulus of e to the f of s in the plane of s, with the integration paths dotted. Left: a figure-eight curve with its double point at sigma, its large loop round the point 0 and its small loop round the point 1, a straight line from 0 through sigma to 1; to the right, a second curve with a double point at sigma prime, its loop round the point 1 over x, and its two branches running off upward and downward; a dotted circle through sigma prime encloses 1 and 1 over x. Right: the same configuration drawn differently, a figure-eight with double point sigma round the points 0 and 1 below, a loop with double point sigma prime round 1 over x above, and dotted paths from 0 to 1 and from 1 round 1 over x through sigma prime.</p></description>
+            </image>
+        </figure>
+        <p>
+            Es handelt sich nun darum, einen Ausdruck zu finden, welcher den Werth des Integrals
+            <md>
+                <mrow>\int\limits_0^1 s^{a + n} (1 - s)^{b + n} (1 - xs)^{c - n}\, ds</mrow>
+            </md>
+            für unendlich grosse Werthe von <m>n</m> asymptotisch darstellt.
+        </p>
+        <p>
+            Man setze
+            <md>
+                <mrow>s^a (1 - s)^b (1 - xs)^c = \varphi(s),</mrow>
+            </md>
+            so ist zu berechnen <m>\int\limits_0^1 e^{nf(s)} \varphi(s)\, ds</m> für <m>n = \infty</m>.
+        </p>
+        <p>
+            Diejenigen Theile des Integrationsweges, welche nicht in der Nähe des singulären Werthes <m>s = \sigma</m> liegen, ergeben zu dem Werthe des Integrales einen Beitrag, welcher für unendlich grosse Werthe von <m>n</m> nicht allein unendlich klein wird, sondern auch <mdash/> weil der reelle Bestandtheil von <m>n(f(\sigma) - f(s))</m> unter den angegebenen Voraussetzungen über jedes Maass hinaus wächst <mdash/> unendlich klein wird im Verhältniss
+            <!-- page 429 (PDF 445) -->
+            zu dem Theile des Integrals, welches sich auf einen in der Nähe des Werthes <m>s = \sigma</m> liegenden Theil des Integrationsweges bezieht. Aus diesem Grunde genügt es zur Auffindung eines für <m>\lim n = \infty</m> geltenden asymptotischen Ausdruckes für das erwähnte Integral, die Summation auf einen in der Nähe des Werthes <m>s = \sigma</m> liegenden Theil des Integrationsweges zu beschränken. Man setze daher, mit <m>h</m> eine Grösse bezeichnend, deren Modul nur kleine Werthe annehmen soll:]
+            <md>
+                <mrow>s = \sigma + h</mrow>
+                <mrow>f(s) = f(\sigma) + \tfrac{1}{2} f''(\sigma) h^2 + (h^3)</mrow>
+                <mrow>nf(s) = nf(\sigma) + n\frac{f''(\sigma)}{2} h^2 + n(h^3)</mrow>
+                <mrow>-n\frac{f''(\sigma)}{2} h^2 = z^2</mrow>
+                <mrow>dh = \frac{dz}{\sqrt{-n\frac{f''(\sigma)}{2}}}</mrow>
+                <mrow>e^{nf(s)} = e^{nf(\sigma)} e^{-z^2 + \left(\frac{z^3}{\sqrt{n}}\right)}</mrow>
+                <mrow>e^{nf(s)} \varphi(s)\, ds = e^{nf(\sigma)} \varphi\left(\sigma + \frac{z}{\sqrt{-n\frac{f''(\sigma)}{2}}}\right) e^{-z^2} \frac{dz}{\sqrt{-n\frac{f''(\sigma)}{2}}}.</mrow>
+            </md>
+        </p>
+        <p>
+            [Wird nun der in der Nähe des Punktes <m>s = \sigma</m> liegende Theil des Integrationsweges geradlinig angenommen und zwar so, dass der von den beiden Tangenten der Curve
+            <md>
+                <mrow>\operatorname{mod} e^{f(s)} = \operatorname{mod} e^{f(\sigma)}</mrow>
+            </md>
+            im Punkte <m>s = \sigma</m> gebildete rechte Winkel durch denselben halbirt wird, so convergiren für <m>\lim n = \infty</m> die Grenzen der auf die Variable <m>z</m> sich beziehenden Integration beziehlich gegen die Werthe <m>-\infty</m> und <m>+\infty</m>, und es ist daher der Beitrag, den die in der Nähe des Werthes <m>s = \sigma</m> liegenden Elemente des betrachteten Integrales für sehr grosse Werthe von <m>n</m> zu dem Werthe des Integrals ergeben, asymptotisch gleich
+            <md>
+                <mrow>\frac{e^{nf(\sigma)} \varphi(\sigma)}{\sqrt{-n\frac{f''(\sigma)}{2}}} \int\limits_{-\infty}^{+\infty} e^{-z^2}\, dz = \sqrt{\frac{\pi}{-\frac{f''(\sigma)}{2}}}\, \frac{e^{nf(\sigma)}}{\sqrt{n}}\, \varphi(\sigma).</mrow>
+            </md>
+            Nun ist
+            <md>
+                <mrow>e^{nf(\sigma)} = \sigma^{2n} = \left(\frac{1}{1 + \sqrt{1 - x}}\right)^{2n}</mrow>
+                <mrow>-\frac{f''(\sigma)}{2} = \frac{1}{\sigma(1 - \sigma)} = \frac{1}{\sigma^2 \sqrt{1 - x}}</mrow>
+                <mrow>\varphi(\sigma) = \sigma^{a + b} (1 - x)^{\frac{b + c}{2}}.</mrow>
+            </md>
+        </p>
+        <!-- page 430 (PDF 446) -->
+        <p>
+            Es ist demnach der asymptotische Werth von <m>\int\limits_0^1 e^{nf(s)} \varphi(s)\, ds</m> gleich
+            <md>
+                <mrow>\frac{\sqrt{\pi}}{\sqrt{n}} \left(\frac{1}{1 + \sqrt{1 - x}}\right)^{2n + a + b + 1} (1 - x)^{\frac{b + c}{2} + \frac{1}{4}}.</mrow>
+            </md>
+            Durch analoge Schlüsse wird der asymptotische Werth von <m>\int\limits_1^1 e^{nf(s)} \varphi(s)\, ds</m> als
+            <md>
+                <mrow>\frac{\sqrt{\pi}}{\sqrt{n}} \left(\frac{1}{1 - \sqrt{1 - x}}\right)^{2n + a + b + 1} (1 - x)^{\frac{b + c}{2} + \frac{1}{4}}</mrow>
+            </md>
+            gefunden.
+        </p>
+        <p>
+            Unter den angegebenen Voraussetzungen ergiebt sich also für den Quotienten <m>P_n : P'_n</m> der asymptotische Werth:]
+            <md>
+                <mrow>\left(\frac{1 - \sqrt{1 - x}}{1 + \sqrt{1 - x}}\right)^{2n + a + b + 1}.</mrow>
+            </md>
+        </p>
+        <p>
+            [Für alle Werthe von <m>x</m>, mit Ausnahme derjenigen, welche reell und grösser als 1 sind, sowie mit Ausnahme des Werthes <m>x = 1</m>, convergirt daher der Quotient <m>P_n : P'_n</m> mit unendlich zunehmendem <m>n</m> gegen Null.
+        </p>
+        <p>
+            Dasselbe gilt, wenn <m>a</m> in <m>a + 1</m> verwandelt wird, von dem Quotienten <m>Q_n : Q'_n</m>.
+        </p>
+        <p>
+            Hiermit ist bewiesen, dass die Näherungswerthe des Kettenbruches von der in <xref ref="ch23-section-1" text="custom">I.</xref> angegebenen Form, in welchen der Quotient
+            <md>
+                <mrow>\frac{P^{\alpha}\left(\begin{matrix}\alpha \amp \beta \amp \gamma\\ \alpha' \amp \beta' \amp \gamma'\end{matrix}\; x\right)}{P^{\alpha}\left(\begin{matrix}\alpha \amp \beta + 1 \amp \gamma\\ \alpha' - 1 \amp \beta' \amp \gamma'\end{matrix}\; x\right)}</mrow>
+            </md>
+            entwickelt werden kann, für alle Werthe von <m>x</m>, welche nicht reell und <m>\geqq 1</m> sind, mit wachsendem Index gegen den Werth dieses Quotienten convergiren.]
+        </p>
+    </section>
 </chapter>
