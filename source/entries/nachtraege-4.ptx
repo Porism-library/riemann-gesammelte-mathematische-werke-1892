@@ -2,7 +2,907 @@
 <!-- Original: IV. Mathematische Noten -->
 <chapter xml:id="nachtraege-4" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Mathematische Noten</title>
-    <p>
-        Not yet transcribed (printed pages 95-108).
-    </p>
+    <!-- No byline is printed; the notes are signed "N." (M. Noether) and "W." (W. Wirtinger) at their ends. -->
+    <!-- page 95 (PDF 677) -->
+    <!-- Original: the line below is set centred in small type, in parentheses, under the title
+         (PreTeXt allows no subtitle on a chapter). -->
+    <introduction>
+        <p>
+            (ausgezogen aus dem Nachlaß).
+        </p>
+    </introduction>
+
+    <!-- Original: A. (a lettered note; PreTeXt numbers it as a section) -->
+    <section xml:id="nachtraege-4-a">
+        <title>Über eine Verallgemeinerung der sechs Gleichungen (19)<!-- XREF: ch31, (19) --> der Abhandlung Ges. Werke 2. Aufl. <xref ref="ch31" text="custom">XXXI</xref> (XXX der 1. Aufl.)</title>
+        <!-- Original: the source line is set centred in small type under the heading. -->
+        <p>
+            (Aus Akt Nr. 19, Konv. <m>19_5</m>, d) und Konv. <m>19_5</m>, b), Bogen 4<ndash/>6; Akt Nr. 25,
+            Bogen 1, 24.)
+        </p>
+        <!-- Original: the quotation opened by „Wenn below runs over several paragraphs and displays
+             and closes on page 96 (PDF 678); the marks are <lq/> and <rq/>, since <q> cannot span paragraphs. -->
+        <p>
+            Indem sich Riemann eine Abelsche Funktion für <m>p = 3</m> in der Form
+            <md>
+                <mrow>\sqrt{\alpha x + \alpha' x' + \alpha'' x''}, \quad \text{wo} \quad \alpha\alpha'\alpha'' = 1,</mrow>
+            </md>
+            geschrieben denkt, nimmt er die 6 Verhältnisse
+            <md>
+                <mrow>\alpha : \beta : \gamma : \delta, \quad \alpha' : \beta' : \gamma' : \delta'</mrow>
+            </md>
+            aus den Koeffizienten von 4 Abelschen Funktionen
+            <md>
+                <mrow>\sqrt{\alpha x + \alpha' x' + \alpha'' x''}, \quad \sqrt{\beta x + \beta' x' + \beta'' x''}, \quad \sqrt{\gamma x + \gamma' x' + \gamma'' x''},</mrow>
+                <mrow>\sqrt{\delta x + \delta' x' + \delta'' x''}</mrow>
+            </md>
+            als Klassenmoduln, und stellt bezüglich der 6 Paare von Abelschen
+            Funktionen, welche in einer <q>Gruppe</q> enthalten sind, die Aufgabe:
+        </p>
+        <p>
+            <lq/>Wenn die Größen <m>a, b, c, d</m>; <m>a', b', c', d'</m>; <m>a'', b'', c'', d''</m> beliebig gegeben
+            sind, die Lösungen der 6 Gleichungen
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="nachtraege-4-a-eq-1" number="yes">\alpha a + \beta b + \gamma c + \delta d = 0, \quad \frac{a}{\alpha} + \frac{b}{\beta} + \frac{c}{\gamma} + \frac{d}{\delta} = 0;</mrow>
+                <!-- Original: (2) -->
+                <mrow xml:id="nachtraege-4-a-eq-2" number="yes">\alpha' a' + \beta' b' + \gamma' c' + \delta' d' = 0, \quad \frac{a'}{\alpha'} + \frac{b'}{\beta'} + \frac{c'}{\gamma'} + \frac{d'}{\delta'} = 0;</mrow>
+                <!-- Original: (3) -->
+                <mrow xml:id="nachtraege-4-a-eq-3" number="yes">\alpha\alpha' a'' + \beta\beta' b'' + \gamma\gamma' c'' + \delta\delta' d'' = 0, \quad \frac{a''}{\alpha\alpha'} + \frac{b''}{\beta\beta'} + \frac{c''}{\gamma\gamma'} + \frac{d''}{\delta\delta'} = 0</mrow>
+            </md>
+            zu finden, d. h. die ihnen genügenden Wertsysteme der 6 Größen
+            <md>
+                <mrow>\frac{\beta}{\alpha}, \frac{\gamma}{\alpha}, \frac{\delta}{\alpha}; \quad \frac{\beta'}{\alpha'}, \frac{\gamma'}{\alpha'}, \frac{\delta'}{\alpha'}</mrow>
+            </md>
+            zu bestimmen.
+        </p>
+        <p>
+            Die Aufgabe hat 6 Lösungssysteme. Um sie zu finden, sei die
+            Bezeichnung eingeführt:
+            <!-- page 96 (PDF 678) -->
+            <md>
+                <mrow>(\beta a'b'' - \alpha a''b')\left(\frac{a'b''}{\beta} - \frac{a''b'}{\alpha}\right) \equiv a'^2 b''^2 + a''^2 b'^2 - a'a''b'b''\left(\frac{\alpha}{\beta} + \frac{\beta}{\alpha}\right)</mrow>
+                <mrow>= (ab) = (ba), \quad \text{etc.};</mrow>
+            </md>
+            so ergibt die Elimination von <m>\alpha', \beta', \gamma', \delta'</m> aus <xref ref="nachtraege-4-a-eq-2"/>, <xref ref="nachtraege-4-a-eq-3"/>:
+            <md>
+                <!-- Original: (4), one number for the four lines -->
+                <mrow>(ab)(cd)[(ab) + (cd) - (ad) - (bc) - (ac) - (bd)]</mrow>
+                <mrow xml:id="nachtraege-4-a-eq-4" number="yes">+ (ac)(bd)[(ac) + (bd) - (ad) - (bc) - (ab) - (cd)]</mrow>
+                <mrow>+ (ad)(bc)[(ad) + (bc) - (ac) - (bd) - (ab) - (cd)]</mrow>
+                <mrow>+ (ab)(ac)(ad) + (ba)(bc)(bd) + (ca)(cb)(cd) + (da)(db)(dc) = 0.</mrow>
+            </md>
+            Aus den Gleichungen <xref ref="nachtraege-4-a-eq-1"/> folgt
+            <md>
+                <mrow>a^2 + d^2 + ad\left(\frac{\alpha}{\delta} + \frac{\delta}{\alpha}\right) \equiv b^2 + c^2 + bc\left(\frac{\beta}{\gamma} + \frac{\gamma}{\beta}\right) = r,</mrow>
+                <mrow>a^2 + c^2 + ac\left(\frac{\alpha}{\gamma} + \frac{\gamma}{\alpha}\right) \equiv b^2 + d^2 + bd\left(\frac{\beta}{\delta} + \frac{\delta}{\beta}\right) = s,</mrow>
+                <mrow>a^2 + b^2 + ab\left(\frac{\alpha}{\beta} + \frac{\beta}{\alpha}\right) \equiv c^2 + d^2 + cd\left(\frac{\gamma}{\delta} + \frac{\delta}{\gamma}\right) = t.</mrow>
+            </md>
+        </p>
+        <p>
+            Man führe statt <m>\alpha : \beta : \gamma : \delta</m> die Unbekannten <m>r</m>, <m>s</m>, <m>t</m> ein, so folgt
+            aus <xref ref="nachtraege-4-a-eq-1"/>
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="nachtraege-4-a-eq-5" number="yes">r + s + t = a^2 + b^2 + c^2 + d^2;</mrow>
+            </md>
+            und aus der identischen Relation
+            <md>
+                <mrow>l^2 + m^2 + n^2 - lmn - 4 = 0</mrow>
+            </md>
+            zwischen
+            <md>
+                <mrow>l = \frac{\beta}{\gamma} + \frac{\gamma}{\beta}, \quad m = \frac{\gamma}{\alpha} + \frac{\alpha}{\gamma}, \quad n = \frac{\alpha}{\beta} + \frac{\beta}{\alpha}</mrow>
+            </md>
+            folgt mit Hilfe von <xref ref="nachtraege-4-a-eq-5"/>
+            <md>
+                <!-- Original: (6), one number for the two lines -->
+                <mrow xml:id="nachtraege-4-a-eq-6" number="yes">rst - s(a^2 - b^2)(c^2 - d^2) - t(a^2 - c^2)(b^2 - d^2) - a^2 d^2 (a^2 + d^2)</mrow>
+                <mrow>- b^2 c^2 (b^2 + c^2) + b^2 c^2 d^2 + a^2 c^2 d^2 + a^2 b^2 d^2 + a^2 b^2 c^2 = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Da <xref ref="nachtraege-4-a-eq-4"/>, entwickelt, in den Gliedern 3. Dimension nur <m>r \cdot s \cdot t</m> enthält,
+            so erhält man aus <xref ref="nachtraege-4-a-eq-4"/> mit Hilfe von <xref ref="nachtraege-4-a-eq-6"/> eine Gleichung 2. Grades
+            in <m>r</m>, <m>s</m>, <m>t</m>; dieser Gleichung, und <xref ref="nachtraege-4-a-eq-5"/>, <xref ref="nachtraege-4-a-eq-6"/> genügen also 6 Wertsysteme
+            von <m>r</m>, <m>s</m>, <m>t</m>; und jedem derselben entsprechen 2 zueinander reziproke
+            Wertsysteme der Größen <m>\frac{\beta}{\alpha}, \frac{\gamma}{\alpha}, \frac{\delta}{\alpha}; \frac{\beta'}{\alpha'}, \frac{\gamma'}{\alpha'}, \frac{\delta'}{\alpha'}</m>.<rq/>
+        </p>
+        <p>
+            Um <xref ref="nachtraege-4-a-eq-4"/> zu erhalten, sei gesetzt:
+            <md>
+                <mrow>\beta a'b'' - \alpha a''b' = (AB) = -(BA), \quad \frac{a'b''}{\beta} - \frac{a''b'}{\alpha} = (A_1 B_1) = -(B_1 A_1),</mrow>
+            </md>
+            wo
+            <md>
+                <mrow>(AB)(A_1 B_1) = (ab),</mrow>
+            </md>
+            so wird aus <xref ref="nachtraege-4-a-eq-2"/>, <xref ref="nachtraege-4-a-eq-3"/>:
+            <md>
+                <mrow>\beta'(AB) + \gamma'(AC) + \delta'(AD) = 0, \quad \frac{(A_1 B_1)}{\beta'} + \frac{(A_1 C_1)}{\gamma'} + \frac{(A_1 D_1)}{\delta'} = 0,</mrow>
+            </md>
+            <!-- page 97 (PDF 679) -->
+            also
+            <md>
+                <mrow>(ad) - (ab) - (ac) = \frac{\beta'}{\gamma'}(AB)(A_1 C_1) + \frac{\gamma'}{\beta'}(AC)(A_1 B_1); \quad \text{etc.}</mrow>
+            </md>
+        </p>
+        <p>
+            Setzt man
+            <md>
+                <mrow>(ad) - (ab) - (ac) = l', \quad (bd) - (ba) - (bc) = m', \quad (cd) - (ca) - (cb) = n',</mrow>
+                <mrow>(AB)(A_1 C_1) = \lambda, \quad (AC)(A_1 B_1) = \lambda'; \quad (BC)(B_1 A_1) = \mu, \quad (BA)(B_1 C_1) = \mu';</mrow>
+                <mrow>(CA)(C_1 B_1) = \nu, \quad (CB)(C_1 A_1) = \nu',</mrow>
+            </md>
+            also
+            <md>
+                <mrow>\lambda'\mu'\nu' = \lambda\mu\nu = -(ab)(ac)(bc),</mrow>
+            </md>
+            und betrachtet die 3 Gleichungen
+            <md>
+                <mrow>l' = \lambda\frac{\beta'}{\gamma'} + \lambda'\frac{\gamma'}{\beta'}, \quad m' = \mu\frac{\gamma'}{\alpha'} + \mu'\frac{\alpha'}{\gamma'}, \quad n' = \nu\frac{\alpha'}{\beta'} + \nu'\frac{\beta'}{\alpha'},</mrow>
+            </md>
+            so hat man die identische Relation
+            <md>
+                <mrow>l'm'n' - \lambda\mu\nu\left(\frac{l'^2}{\lambda\lambda'} + \frac{m'^2}{\mu\mu'} + \frac{n'^2}{\nu\nu'} - 4\right) = 0,</mrow>
+            </md>
+            daher
+            <md>
+                <mrow>[(ad) - (ab) - (ac)][(bd) - (ba) - (bc)][(cd) - (ca) - (cb)] - 4(ab)(ac)(bc)</mrow>
+                <mrow>+ (bc)[(ad) - (ab) - (ac)]^2 + (ca)[(bd) - (ba) - (bc)]^2</mrow>
+                <!-- As printed: the last bracket has no exponent 2, unlike the two before it; [(cd) - (ca) - (cb)]^2 seems meant. -->
+                <mrow>+ (ab)[(cd) - (ca) - (cb)] = 0,</mrow>
+            </md>
+            was mit Gleichung <xref ref="nachtraege-4-a-eq-4"/> übereinstimmt.
+            <!-- Original: the signature "N." is set at the right margin. -->
+            N.
+        </p>
+    </section>
+
+    <!-- Original: B. (a lettered note; PreTeXt numbers it as a section) -->
+    <section xml:id="nachtraege-4-b">
+        <title>Bedingungen für die Klassenmoduln von <m>p = 3</m> zur Reduktion auf den Fall <m>p = 2</m></title>
+        <!-- Original: the source line is set centred in small type under the heading. -->
+        <p>
+            (Aus Akt Nr. 19, Konv. <m>19_5</m>, b), Bogen 30; Akt Nr. 25, Blatt 18.)
+        </p>
+        <p>
+            <q>Die notwendige und hinreichende Bedingung dafür, daß für sämtliche
+            6 Paare von Abelschen Funktionen <em>einer</em> Gruppe die beiden
+            Glieder einander gleich werden (und folglich sich die 6-fach periodischen
+            Thetareihen auf 4-fach periodische reduzieren lassen), ist die, daß eine
+            lineäre Gleichung zwischen drei Gliedern verschiedener Paare einer
+            Gruppe stattfindet</q> [d. h. daß sich für die Kurve 4. Ordnung drei
+            Doppeltangenten mit ungeraden Charakteristiken, deren Summe gerade
+            ist, in einem Punkte treffen].
+        </p>
+        <!-- Original: the five cases (1) to (5) are a quotation that opens before (1) and closes after
+             "in sich selbst." in the paragraph that follows; since <q> cannot span a display and a
+             paragraph, the opening mark is typed inside the display (where no element can go) and the
+             closing one is <rq/>. The case labels are hand tags (they restart the note's own count and
+             are list labels rather than equation numbers). The ditto marks of case (2) stand for
+             "im ganzen ... ähnliche Fälle". -->
+        <p>
+            [Je nach der Gruppe hat man für die Moduln folgende Möglichkeiten:]
+            <md>
+                <mrow xml:id="nachtraege-4-b-case-1">\text{„}(\alpha, \beta, \gamma) = 0\colon\ \alpha'' = \beta'' = \gamma'' = 0; \quad \text{im ganzen 32 ähnliche Fälle.} \tag{1}</mrow>
+                <mrow xml:id="nachtraege-4-b-case-2">\alpha = \beta\colon\ \alpha'\beta' = \alpha''\beta''; \qquad \text{„} \quad \text{„} \quad 18 \quad \text{„} \quad \text{„} \tag{2}</mrow>
+                <mrow xml:id="nachtraege-4-b-case-3">\frac{\alpha + \frac{1}{\alpha} - \beta - \frac{1}{\beta}}{\alpha' + \frac{1}{\alpha'} - \beta' - \frac{1}{\beta'}} = \frac{\alpha + \frac{1}{\alpha} - \gamma - \frac{1}{\gamma}}{\alpha' + \frac{1}{\alpha'} - \gamma' - \frac{1}{\gamma'}}\colon\ \alpha'' = \beta'' = \gamma'' = 1; \tag{3}</mrow>
+                <mrow>\text{im ganzen 6 ähnliche Fälle.}</mrow>
+            </md>
+            <!-- page 98 (PDF 680) -->
+            <md>
+                <mrow xml:id="nachtraege-4-b-case-4">\alpha = \beta, \ \alpha' = \beta', \ \alpha'' = \beta''; \quad \text{im ganzen 6 ähnliche Fälle.} \tag{4}</mrow>
+                <mrow xml:id="nachtraege-4-b-case-5">\alpha = \alpha' = \beta = \beta' = \gamma = \gamma' = 1; \quad \text{1 Fall.} \tag{5}</mrow>
+            </md>
+        </p>
+        <p>
+            Wenn man die halbe Gruppe, von der man ausgeht, mit der zuletzt
+            erhaltenen vertauscht, geht <xref ref="nachtraege-4-b-case-3" text="custom">(3)</xref> in <xref ref="nachtraege-4-b-case-4" text="custom">(4)</xref> über, <xref ref="nachtraege-4-b-case-1" text="custom">(1)</xref>, <xref ref="nachtraege-4-b-case-2" text="custom">(2)</xref>, <xref ref="nachtraege-4-b-case-5" text="custom">(5)</xref> in sich
+            selbst.<rq/>
+        </p>
+        <p>
+            Über letzteren Punkt enthält <m>19_5</m>, b), 30 noch einige Rechnungen.
+        </p>
+        <!-- Original: the paragraph below is set in small type. -->
+        <p>
+            (Cf. Roch, in <pubtitle>Crelles Journ.</pubtitle> Bd. 66, S. 111; ferner Cayley in <pubtitle>Crelles J.</pubtitle> 94,
+            S. 107 ff. (<pubtitle>Werke</pubtitle> XII, S. 87 ff.), F. Klein in <pubtitle>Math. Ann.</pubtitle> Bd. 36, S. 59 ff.)
+            <!-- Original: the signature "N." is set at the right margin. -->
+            N.
+        </p>
+    </section>
+
+    <!-- Original: C. (a lettered note; PreTeXt numbers it as a section) -->
+    <section xml:id="nachtraege-4-c">
+        <title>Die Riemannsche Thetaformel</title>
+        <!-- Original: the source line is set centred in small type under the heading. -->
+        <p>
+            (Aus Akt Nr. 19, Konv. <m>19_5</m>, d); Nr. 25, Bogen 17; Andeutungen in Nr. 19, Konv. <m>19_5</m>, b),
+            Bogen 33, 34; Nr. 25, Bogen 10, 16.)
+        </p>
+        <p>
+            Die von Prym (<q><pubtitle>Untersuchungen über die Riemannsche Thetaformel etc.</pubtitle></q> Leipzig, Teubner 1882, und <pubtitle>Crelles J.</pubtitle> Bd. 93) sogenannte
+            <q><term>Riemannsche Thetaformel</term></q> findet sich in folgender Gestalt vor:
+            <md>
+                <mrow>\sum_{\varepsilon} \sum_{\varepsilon'} (-1)^{\sum(\varepsilon_\nu \eta_\nu' + \varepsilon_\nu' \eta_\nu)} \vartheta\left(x_\nu' + \varepsilon_\nu' \frac{\pi i}{2} + \sum \varepsilon_\mu \frac{a_{\mu,\nu}}{2}\right) e^{\sum \varepsilon_\nu x_\nu' + \sum \varepsilon_\mu \varepsilon_\nu \frac{a_{\mu,\nu}}{4}}</mrow>
+                <mrow>\times (y_\nu') \cdot (z_\nu') \cdot (t_\nu')</mrow>
+                <mrow>= 2^p \cdot \vartheta\left(x_\nu + \eta_\nu' \frac{\pi i}{2} + \sum \eta_\mu \frac{a_{\mu,\nu}}{2}\right) e^{\sum \eta_\nu x_\nu + \sum \eta_\mu \eta_\nu \frac{a_{\mu,\nu}}{4}} \cdot (y_\nu) \cdot (z_\nu) \cdot (t_\nu),</mrow>
+            </md>
+            wo
+            <md>
+                <mrow>2x_\nu' = x_\nu + y_\nu + z_\nu + t_\nu, \quad 2y_\nu' = x_\nu + y_\nu - z_\nu - t_\nu,</mrow>
+                <mrow>2z_\nu' = x_\nu - y_\nu + z_\nu - t_\nu, \quad 2t_\nu' = x_\nu - y_\nu - z_\nu + t_\nu.</mrow>
+            </md>
+        </p>
+        <p>
+            Nur steht an beiden Orten
+            <md>
+                <mrow>\sum {\varepsilon_\nu}^2 \frac{a_{\nu,\nu}}{4} \quad \text{statt} \quad \sum \varepsilon_\mu \varepsilon_\nu \frac{a_{\mu,\nu}}{4},</mrow>
+                <mrow>\sum {\eta_\nu}^2 \frac{a_{\nu,\nu}}{4} \quad \text{statt} \quad \sum \eta_\mu \eta_\nu \frac{a_{\mu,\nu}}{4}.</mrow>
+            </md>
+        </p>
+        <p>
+            Von hier geht Riemann durch die Substitutionen
+            <md>
+                <mrow>x_\nu = 2s_\nu' + s_\nu, \qquad y_\nu = s_\nu + m_\nu' \frac{\pi i}{2} + \sum m_\mu \frac{a_{\mu,\nu}}{2}.</mrow>
+                <mrow>z_\nu = s_\nu + n_\nu' \frac{\pi i}{2} + \sum n_\mu \frac{a_{\mu,\nu}}{2}, \quad t_\nu = s_\nu - (m_\nu' + n_\nu') \frac{\pi i}{2} - \sum (m_\mu + n_\mu) \frac{a_{\mu,\nu}}{2}</mrow>
+            </md>
+            weiter (cf. auch Prym, <pubtitle>Acta Math.</pubtitle> III, Formel (R'')) und zu Additionsformeln
+            für die Nullwerte über.
+            <!-- Original: the signature "N." is set at the right margin. -->
+            N.
+        </p>
+    </section>
+
+    <!-- page 99 (PDF 681) -->
+    <!-- Original: D. (a lettered note; PreTeXt numbers it as a section) -->
+    <section xml:id="nachtraege-4-d">
+        <title>Integrale einfacher totaler Differentialien erster Gattung, bezüglich einer algebraischen Fläche</title>
+        <!-- Original: the source line is set centred in small type under the heading. -->
+        <p>
+            (Aus Akt Nr. 19, Konv. <m>19_5</m>, d); Nr. 26, Bogen 1.)
+        </p>
+        <p>
+            An einigen Stellen der Papiere (Nr. <m>19_5</m>, b), Bogen 44, 45; Nr. 25,
+            Bogen 27, 30) finden sich Bildungen von Integralen erster Gattung,
+            die zu einer vollständigen <em>Schnittkurve</em> zweier algebraischer Flächen,
+            oder zu der Kurve, die aus <m>q</m> Gleichungen mit <m>q + 1</m> Variabeln entsteht,
+            gehören; mit Abzählungen über die Zahl der Verzweigungspunkte.
+        </p>
+        <p>
+            Ebenso findet sich schon (Nr. 25, Bogen 27) der <em>Begriff eines zu
+            einer algebraischen Fläche <m>F = 0</m> gehörigen Doppelintegrals erster Gattung</em>,
+            mit Normierung für die nicht-homogene und für die homogene Form
+            der Gleichung <m>F = 0</m>. Dabei ist aber nur an isolierte Doppelpunkte
+            der Fläche gedacht, und irrtümlich angenommen, daß die Zählerfunktion
+            <m>\varphi</m> des Differentialausdrucks für diese Doppelpunkte verschwinden müsse.
+            Analog (Nr. <m>19_5</m>, b)) das <m>m</m>-fache Integral 1. Gattung für eine algebraische
+            Gleichung mit <m>m + 1</m> Variabeln.
+        </p>
+        <p>
+            Der Begriff des <em>totalen einfachen Differentials erster Gattung für
+            eine algebraische Fläche</em> ist von Riemann gefaßt und in einigen Rechnungen
+            verfolgt worden.
+        </p>
+        <p>
+            Für die nicht-homogene Gleichungsform
+            <md>
+                <mrow>F(\overset{m}{x}, \overset{n}{y}, \overset{r}{z}) = 0</mrow>
+            </md>
+            finden sich die Formeln (Nr. <m>19_5</m>, d)):
+            <md>
+                <mrow>du = \frac{\xi\,dy - \eta\,dx}{F'(z)} = \frac{\eta\,dz - \zeta\,dy}{F'(x)} = \frac{\zeta\,dx - \xi\,dz}{F'(y)},</mrow>
+            </md>
+            wo <m>\xi = \xi(\overset{m-1}{x}, \overset{n-2}{y}, \overset{r-2}{z})</m> etc., und
+            <md>
+                <mrow>\xi F'(x) + \eta F'(y) + \zeta F'(z) = F \cdot \varphi(\overset{m-2}{x}, \overset{n-2}{y}, \overset{r-2}{z});</mrow>
+            </md>
+            und aus der Integrabilitätsbedingung:
+            <md>
+                <mrow>\frac{\partial\xi}{\partial x} + \frac{\partial\eta}{\partial y} + \frac{\partial\zeta}{\partial z} = \varphi,</mrow>
+                <mrow>\xi F'(x) + \eta F'(y) + \zeta F'(z) = F \cdot \left(\frac{\partial\xi}{\partial x} + \frac{\partial\eta}{\partial y} + \frac{\partial\zeta}{\partial z}\right).</mrow>
+            </md>
+        </p>
+        <p>
+            Aus der homogenen Form von
+            <md>
+                <mrow>F(x, \overset{n}{y}, z) = 0,</mrow>
+            </md>
+            nämlich
+            <md>
+                <mrow>t^n F\left(\frac{x}{t}, \frac{y}{t}, \frac{z}{t}\right) \equiv f(x, \overset{n}{y}, z, t)</mrow>
+            </md>
+            wird
+            <!-- page 100 (PDF 682) -->
+            <md>
+                <mrow>du = \frac{\xi'\,dy - \eta'\,dx}{f'(z)} = \cdots, \quad \xi', \eta', \zeta' \text{ homogen vom Grade } n - 2,</mrow>
+            </md>
+            abgeleitet; und aus dem Verhalten für <m>t = 0</m> wird geschlossen:
+            <md>
+                <mrow>\xi' = -\psi_4 x + \psi_1 t, \quad \eta' = -\psi_4 y + \psi_2 t, \quad \zeta' = -\psi_4 z + \psi_3 t,</mrow>
+            </md>
+            und hieraus auf die Form der obigen <m>\xi</m>, <m>\eta</m>, <m>\zeta</m> für die Gleichung
+            <m>F(x, \overset{n}{y}, z) = 0</m>:
+            <md>
+                <mrow>\xi = -\psi_4 x + \psi_1, \quad \eta = -\psi_4 y + \psi_2, \quad \zeta = -\psi_4 z + \psi_3,</mrow>
+            </md>
+            wo <m>\psi_1, \psi_2, \psi_3, \psi_4</m> vom Grade <m>n - 3</m> in <m>x, y, z</m> werden. Ferner die
+            Formeln:
+            <md>
+                <mrow>\psi_1 f'(x) + \psi_2 f'(y) + \psi_3 f'(z) + \psi_4 f'(t) = f \cdot \varphi,</mrow>
+                <mrow>\varphi = \frac{\partial\psi_1}{\partial x} + \frac{\partial\psi_2}{\partial y} + \frac{\partial\psi_3}{\partial z} + \frac{\partial\psi_4}{\partial t}.</mrow>
+            </md>
+            Auch Versuche der Konstantenzählung für die Anzahl der durch diese
+            Relationen hervorgebrachten Bedingungen. Sodann (ibid. und Nr. 26,
+            Bogen 1) Anwendung auf die Bedingungen für vollständige Differentialien,
+            bezüglich einer Gleichung
+            <md>
+                <mrow>F(x_1, \overset{n}{x_2}, \cdots, x_m) = 0</mrow>
+            </md>
+            mit mehr als 2 unabhängigen Variabeln.
+        </p>
+        <p>
+            Endlich wird (Nr. 26, Bogen 1) zur Anwendung eine Fläche
+            <md>
+                <mrow>F(t, y, z) = 0</mrow>
+            </md>
+            berechnet, deren Punkte den Punktpaaren einer Kurve mit <m>p = 2</m> zugeordnet
+            sind, vermöge
+            <md>
+                <mrow>{s_1}^2 = f(\overset{6}{x_1}), \quad {s_2}^2 = f(\overset{6}{x_2}),</mrow>
+                <mrow>t = s_1 + s_2, \quad y = x_1 + x_2, \quad z = x_1 x_2;</mrow>
+            </md>
+            und dafür werden die beiden Integralsummen <m>u_1</m>, <m>u_2</m> des Umkehrproblems
+            als zugehörige Integrale erster Gattung totaler Differentialien angegeben.
+        </p>
+        <!-- Original: the paragraph below is set in small type. -->
+        <p>
+            (Cf. Picard in <pubtitle>Journ. de Math.</pubtitle>, sér. IV, t. 1, 1885.)
+            <!-- Original: the signature "N." is set at the right margin. -->
+            N.
+        </p>
+    </section>
+
+    <!-- Original: E. (a lettered note; PreTeXt numbers it as a section) -->
+    <section xml:id="nachtraege-4-e">
+        <title>Die Perioden der hyperelliptischen Integrale erster Gattung als Funktionen eines Verzweigungspunktes</title>
+        <!-- Original: the source line is set centred in small type under the heading. -->
+        <p>
+            (Akt Nr. 4.)
+        </p>
+        <p>
+            Die Werte der Funktion <m>s = \sqrt{(z - \alpha)(z - \beta)(z - \gamma)(z - \delta)(z - x)}</m>
+            seien auf der doppelt überdeckten <m>z</m>-Ebene derart ausgebreitet, daß die
+            beiden Blätter längs der Verzweigungsschnitte <m>\alpha\beta</m>, <m>\gamma\delta</m>, <m>x\infty</m>, zusammenhängen
+            <!-- As printed: no full stop after "zusammenhängen" before "Ist dann". -->
+            Ist dann <m>w</m> ein zur Fläche gehöriges Integral erster Gattung,
+            so sind
+            <!-- page 101 (PDF 683) -->
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="nachtraege-4-e-eq-1" number="yes">y_1 = 2\int_{\infty}^{\alpha} dw, \quad y_2 = 2\int_{\alpha}^{\beta} dw, \quad y_3 = 2\int_{\gamma}^{\delta} dw, \quad y_4 = 2\int_{\delta}^{x} dw</mrow>
+            </md>
+            die Perioden desselben. Dabei sollen die Integrale im ersten Blatt auf
+            der obern Seite des Verzweigungsschnittes genommen werden.
+        </p>
+        <!-- Original: Fig. 7 is set across the page between display (2) and the words "so erhält man";
+             it is placed after the paragraph. -->
+        <p>
+            Wird dann noch gesetzt
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="nachtraege-4-e-eq-2" number="yes">u = \int_{\beta}^{\gamma} dw, \quad v = \int_{x}^{\infty} dw,</mrow>
+            </md>
+            so erhält man die Relationen
+            <md>
+                <!-- Original: (3), one number for the two lines -->
+                <mrow xml:id="nachtraege-4-e-eq-3" number="yes">y_1 + y_2 + u + y_3 + y_4 + v = 0</mrow>
+                <mrow>y_1 - y_2 + u - y_3 + y_4 - v = 0</mrow>
+            </md>
+            oder
+            <md>
+                <!-- Original: (4), one number for the two lines -->
+                <mrow xml:id="nachtraege-4-e-eq-4" number="yes">u + y_1 + y_4 = 0</mrow>
+                <mrow>v + y_2 + y_3 = 0,</mrow>
+            </md>
+            indem man einmal an der obern Seite einer von <m>-\infty</m> nach <m>\alpha\beta\gamma\delta</m> und
+            <m>+\infty</m> ziehenden Linie integriert, das andere Mal an der untern Seite
+            derselben Linie.
+        </p>
+        <figure xml:id="nachtraege-4-figure-7">
+            <!-- Original: Fig. 7. -->
+            <caption/>
+            <image source="nachtraege-4-figure-7" width="95%">
+                <description>
+                    <p>Five horizontal rows of paths on the doubly covered plane. The top row is a straight line marked, from left to right, <m>\infty</m>, <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m>, <m>\delta</m>, <m>x</m>, with the branch cuts <m>\alpha\beta</m>, <m>\gamma\delta</m> and the part beyond <m>x</m> drawn doubled and small arcs where the line passes each point. The four rows below are labelled <m>(\delta)</m>, <m>(\gamma)</m>, <m>(\beta)</m>, <m>(\alpha)</m> at the left, each beginning at <m>\infty</m>. In row <m>(\delta)</m> the line from <m>\gamma</m> runs past <m>\delta</m> and loops round to <m>x</m>, part of the loop dashed. In row <m>(\gamma)</m> a long loop starts near <m>\gamma</m>, encloses <m>\delta</m>, and returns round <m>x</m>, with dashed parallel strands. In row <m>(\beta)</m> the loop starts at <m>\alpha</m>, passes round <m>\beta</m>, runs under the cut <m>\gamma\delta</m> and bends round <m>x</m>, with dashed strands. In row <m>(\alpha)</m> the line from <m>\infty</m> dips down and runs in a long loop from round <m>\alpha</m> under <m>\beta</m>, <m>\gamma</m>, <m>\delta</m> to round <m>x</m>, small dashed circles at <m>\alpha</m> and <m>x</m>. Dashed lines are the parts running in the second sheet.</p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            <!-- page 102 (PDF 684) -->
+            Setzt man
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="nachtraege-4-e-eq-5" number="yes">w = \int \frac{(z - x)}{s}\,dz,</mrow>
+            </md>
+            so wird <m>\frac{dw}{dx} = -\frac{1}{2}\int \frac{dz}{s}</m> das zweite Integral erster Gattung mit den
+            Perioden <m>y_1', y_2', y_3', y_4'</m>, und es ist
+            <md>
+                <!-- Original: (6) -->
+                <mrow xml:id="nachtraege-4-e-eq-6" number="yes">y_1 y_2' - y_2 y_1' + y_3 y_4' - y_4 y_3' = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Vollzieht nun <m>x</m> der Reihe nach einen positiven Umlauf um
+            <m>\delta, \gamma, \beta, \alpha</m>, so daß der Integrationsweg der <m>y</m> beständig vor dem Punkte <m>x</m>
+            ausweicht, so erhält man die Substitutionen, welche die Perioden bei
+            diesen Umläufen erleiden, indem man die Integrale auf dem abgeänderten
+            Weg mit Hilfe von <xref ref="nachtraege-4-e-eq-4"/> durch die ursprünglichen ausdrückt.
+            (In der Figur sind die im zweiten Blatt verlaufenden Linien gestrichelt.)
+            Man erhält so
+        </p>
+        <!-- Original: a table with vertical rules after the first column and between the columns;
+             the last entry of the α column runs onto a second line ("+ y_4"). -->
+        <tabular halign="center">
+            <col right="minor"/>
+            <col right="minor"/>
+            <col right="minor"/>
+            <col right="minor"/>
+            <col/>
+            <row>
+                <cell/>
+                <cell><m>\delta</m></cell>
+                <cell><m>\gamma</m></cell>
+                <cell><m>\beta</m></cell>
+                <cell><m>\alpha</m></cell>
+            </row>
+            <row>
+                <cell halign="left"><m>y_1</m> geht über in</cell>
+                <cell><m>y_1</m></cell>
+                <cell><m>y_1</m></cell>
+                <cell><m>y_1</m></cell>
+                <cell><m>-y_1 - 2y_2 - 2y_3</m></cell>
+            </row>
+            <row>
+                <cell halign="left"><m>y_2</m> „ „ „</cell>
+                <cell><m>y_2</m></cell>
+                <cell><m>y_2</m></cell>
+                <cell><m>2y_1 + y_2 + 2y_3</m></cell>
+                <cell><m>2y_1 + 3y_2 + 2y_3</m></cell>
+            </row>
+            <row>
+                <cell halign="left"><m>y_3</m> „ „ „</cell>
+                <cell><m>y_3 - 2y_4</m></cell>
+                <cell><m>3y_3 - 2y_4</m></cell>
+                <cell><m>y_3</m></cell>
+                <cell><m>y_3</m></cell>
+            </row>
+            <row>
+                <cell halign="left"><m>y_4</m> „ „ „</cell>
+                <cell><m>y_4</m></cell>
+                <cell><m>2y_3 - y_4</m></cell>
+                <cell><m>2y_1 + 2y_3 + y_4</m></cell>
+                <cell><m>2y_1 + 2y_2 + 2y_3</m></cell>
+            </row>
+            <row>
+                <cell/>
+                <cell/>
+                <cell/>
+                <cell/>
+                <cell><m>+ y_4</m></cell>
+            </row>
+        </tabular>
+        <p>
+            Bildet man nun die 6 Verbindungen <m>(y_i y_k' - y_k y_i') = (ik)</m>, so erleiden
+            auch diese lineare homogene Substitutionen, und zwar folgende:
+        </p>
+        <!-- Original: a table with vertical rules after the first column and between the columns;
+             entries of two lines are set as two rows here. -->
+        <tabular halign="center">
+            <col right="minor"/>
+            <col right="minor"/>
+            <col right="minor"/>
+            <col right="minor"/>
+            <col/>
+            <row>
+                <cell/>
+                <cell><m>\delta</m></cell>
+                <cell><m>\gamma</m></cell>
+                <cell><m>\beta</m></cell>
+                <cell><m>\alpha</m></cell>
+            </row>
+            <row>
+                <cell><m>(12)</m></cell>
+                <cell><m>(12)</m></cell>
+                <cell><m>(12)</m></cell>
+                <cell><m>(12) + 2(13)</m></cell>
+                <cell><m>(12) + 2(23)</m></cell>
+            </row>
+            <row>
+                <cell/>
+                <cell/>
+                <cell/>
+                <cell/>
+                <cell><m>+ 2(13)</m></cell>
+            </row>
+            <row>
+                <cell><m>(43)</m></cell>
+                <cell><m>(43)</m></cell>
+                <cell><m>(43)</m></cell>
+                <cell><m>(43) + 2(13)</m></cell>
+                <cell><m>(43) + 2(23)</m></cell>
+            </row>
+            <row>
+                <cell/>
+                <cell/>
+                <cell/>
+                <cell/>
+                <cell><m>- 2(13)</m></cell>
+            </row>
+            <row>
+                <cell><m>(13)</m></cell>
+                <cell><m>(13) - 2(14)</m></cell>
+                <cell><m>3(13)</m></cell>
+                <cell><m>(13)</m></cell>
+                <cell><m>-(13) - 2(23)</m></cell>
+            </row>
+            <row>
+                <cell/>
+                <cell/>
+                <cell><m>- 2(14)</m></cell>
+                <cell/>
+                <cell/>
+            </row>
+            <row>
+                <cell><m>(24)</m></cell>
+                <cell><m>(24)</m></cell>
+                <cell><m>2(23)</m></cell>
+                <cell><m>(24) + 2(14) - 2(12)</m></cell>
+                <cell><m>-2(12) - 2(23)</m></cell>
+            </row>
+            <row>
+                <cell/>
+                <cell/>
+                <cell><m>- (24)</m></cell>
+                <cell><m>- 2(23) + 2(34)</m></cell>
+                <cell><m>+ 2(14) + 3(24) + 2(34)</m></cell>
+            </row>
+            <row>
+                <cell><m>(14)</m></cell>
+                <cell><m>(14)</m></cell>
+                <cell><m>2(13)</m></cell>
+                <cell><m>2(13) + (14)</m></cell>
+                <cell><m>2(12) + 2(13)</m></cell>
+            </row>
+            <row>
+                <cell/>
+                <cell/>
+                <cell><m>- (14)</m></cell>
+                <cell/>
+                <cell><m>-2(24) - (14) - 2(34)</m></cell>
+            </row>
+            <row>
+                <cell><m>(23)</m></cell>
+                <cell><m>(23) - 2(24)</m></cell>
+                <cell><m>3(23)</m></cell>
+                <cell><m>2(13) + (23)</m></cell>
+                <cell><m>2(13) + 3(23)</m></cell>
+            </row>
+            <row>
+                <cell/>
+                <cell/>
+                <cell><m>- 2(24)</m></cell>
+                <cell/>
+                <cell/>
+            </row>
+        </tabular>
+        <!-- Original: the Anmerkung is set in small type, its head word spaced. -->
+        <paragraphs xml:id="nachtraege-4-e-anmerkung">
+            <title>Anmerkung</title>
+            <p>
+                Das Blatt in Riemanns Nachlaß enthält nur die Formeln mit
+                einigen hier verbesserten Versehen und einer verwischten Bleistiftskizze, aus
+                welcher das Verfahren zu erkennen ist. Die zweite Tabelle ist überdies lückenhaft.
+            </p>
+            <!-- page 103 (PDF 685) -->
+            <p>
+                Über den Gegenstand selbst, der erst von Fuchs, <pubtitle>Crelles J.</pubtitle>, Bd. 71 unabhängig
+                wieder aufgenommen wurde, und die Litteratur vgl. man Schlesinger, <pubtitle>Handbuch
+                d. Th. d. linearen Differentialgleichungen</pubtitle>, § 246<ndash/>250. Für den Zusammenhang
+                mit Riemanns Untersuchungen über Abelsche Funktionen <xref ref="ch6" text="custom">Th. A. F.</xref>, Art. 25<!-- XREF: ch6, Art. 25 --> (Werke,
+                S. 138<!-- XREF: ch6, Art. 25, page 138 (PDF 154), Art. 25 --> (131 der 1. Aufl.)), sowie den Schluß von <xref ref="nachtraege-4-f" text="custom">Nr. IV, F</xref> dieser Nachträge.
+                <!-- Original: the signature "W." is set at the right margin. -->
+                W.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: F. (a lettered note; PreTeXt numbers it as a section) -->
+    <section xml:id="nachtraege-4-f">
+        <title>Über die Abbildung der Verzweigungsfläche durch ein Integral erster Gattung</title>
+        <!-- Original: the line below is set centred in small type under the heading. -->
+        <p>
+            (Schriftliche Mitteilung Riemanns an Fr. Prym auf eine mündliche Frage.)
+        </p>
+        <p>
+            Ich habe in meinen Vorlesungen bemerkt, daß man die Zerschneidung
+            der Fläche <m>T</m> durch die <m>p</m> Linien <m>a</m> und <m>b</m> immer so einrichten
+            könne, daß das Bild <m>(S)</m> der Fläche in der <m>w</m>-Ebene aus <m>p</m> Blättern
+            bestehe, deren jedes durch zwei Paare kongruenter Kurven begrenzt
+            ist, und <m>2p - 2</m> einfache Verzweigungspunkte habe. Dies Verfahren
+            ist aber nicht in allen Fällen das bequemste und zweckmäßigste, so
+            z. B., wie ich schon sagte, nicht für die Integrale, die ich durch <m>u</m><fn>Die transcendent normierten Integrale erster Gattung.</fn>
+            bezeichne, und auch nicht in Ihrem Falle. In diesen beiden Fällen
+            kann man eine einblättrige Fläche <m>(S)</m> erhalten.
+        </p>
+        <p>
+            Sie wünschen jedoch zu wissen, was aus der obigen <m>p</m>-blättrigen
+            Fläche für <m>p = 2</m> in Ihrem speziellen Falle wird.
+        </p>
+        <p>
+            Dies läßt sich am leichtesten übersehen, wenn man an die Fläche <m>(S)</m>
+            eine kongruente benachbarte Fläche anfügt. In der Figur sind die
+            beiden benachbarten Flächen längs einer Seite der kleineren Parallelogramme
+            aneinander gefügt, so daß diese zusammen ein (blau gezeichnetes)
+            Blatt bilden. Außerdem hat sowohl die Fläche <m>(S)</m>, als die ihr
+            kongruente ein anderes Blatt, welches für die eine rot, für die andere
+            schwarz gezeichnet ist. Die Kreuzungslinien zweier Flächen haben die
+            Farben beider.<fn>In der Figur sind hier die blauen Linien durch Strichelung, die roten
+            durch Strichpunktierung gegeben.</fn>
+        </p>
+        <p>
+            Sie werden nun leicht erkennen, daß man, wenn man zwei
+            Verzweigungspunkte, einen von <m>(S)</m> und einen der benachbarten
+            Fläche, umkreist, erst nach drei Umläufen zum Ausgangspunkt zurückkommt.
+        </p>
+        <p>
+            Fallen also diese beiden Punkte zusammen, so erhält man einen
+            Punkt, um welchen die Fläche sich dreimal windet.
+        </p>
+        <p>
+            Ihr Integral kann als ein spezieller Fall angesehen werden von
+            dem Integral
+            <md>
+                <mrow>w = \int \frac{\varphi(s, z)\,dz}{\frac{\partial F}{\partial s}},</mrow>
+            </md>
+            <!-- page 104 (PDF 686) -->
+            worin <m>\varphi</m> das Quadrat einer sogenannten Abelschen Funktion, d. h. so
+            beschaffen ist, daß die <m>2p - 2</m> Punkte, für welche <m>\frac{\varphi(s, z)}{\frac{\partial F}{\partial s}}</m> unendlich klein
+            von der ersten Ordnung wird, paarweise zusammenfallen.
+        </p>
+        <!-- Original: Fig. 8 is set across the page inside the next paragraph (between "gemeinschaft-"
+             and "lichen"); it is placed after the paragraph. -->
+        <p>
+            In diesem Falle kann man diese <m>p - 1</m> Punkte zu gemeinschaftlichen
+            Anfangs- und Endpunkten von <m>p - 1</m> Paaren der Linien <m>a</m> und <m>b</m>
+            machen.
+        </p>
+        <figure xml:id="nachtraege-4-figure-8">
+            <!-- Original: Fig. 8. -->
+            <caption/>
+            <image source="nachtraege-4-figure-8" width="60%">
+                <description>
+                    <p>Overlapping parallelograms. A large parallelogram drawn in solid lines, labelled <m>S</m> inside at the left, is overlapped towards the lower right by a congruent parallelogram drawn in dash-dotted lines. Where the two overlap lies a smaller tilted parallelogram drawn in dashed lines, crossed by a solid line, and inside it a looping path: an oval drawn in solid, dashed and dash-dotted strands winding round, with a short doubled cut at its upper left and another at its lower right. The kinds of line stand for the colours of the manuscript figure: dashed for blue, dash-dotted for red.</p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            Die Fläche, welche die Werte von <m>w</m> repräsentiert, wird dann ein
+            Parallelogramm, dessen Seiten die Bilder des <m>p^{\text{ten}}</m> Paares <m>(a, b)</m> sind, und
+            aus welchem <m>p - 1</m> Parallelogramme ausgeschieden sind, in deren jedem
+            die vier Eckpunkte Bilder Eines Punktes sind, in welchem <m>\frac{\varphi}{\frac{\partial F}{\partial s}}</m> unendlich
+            klein von der zweiten Ordnung wird.
+        </p>
+        <p>
+            (Für <m>p = 2</m> erhalten Sie ein Parallelogramm, aus welchem ein
+            Parallelogramm ausgeschnitten ist.)
+        </p>
+        <p>
+            Die Betrachtung dieses Falles ist vorteilhaft für die Untersuchung
+            <!-- page 105 (PDF 687) -->
+            der Differentialgleichungen, welche bei beliebigem <m>p</m> der bekannten
+            Differentialgleichung
+            <md>
+                <mrow>k(1 - k^2)\frac{\partial^2 K}{\partial k^2} + (1 - 3k^2)\frac{\partial K}{\partial k} = kK</mrow>
+            </md>
+            entsprechen.
+        </p>
+        <!-- Original: place and date at the left, the initials "B. R." at the right margin. -->
+        <p>
+            Pisa, 27. März 65. B. R.
+        </p>
+        <!-- Original: the Anmerkung is set in small type, its head word spaced. -->
+        <paragraphs xml:id="nachtraege-4-f-anmerkung">
+            <title>Anmerkung</title>
+            <p>
+                Diese Mitteilung fand sich zunächst in einem Entwurf im
+                Akte 26 (<q>Varia</q>). Einer gütigen Mitteilung von Herrn F. Prym verdanken wir
+                dann den Text des in seinem Besitz befindlichen Originals und die weitere Nachricht,
+                daß dieser Aufsatz als Antwort auf seine mündliche Anfrage von Riemann
+                niedergeschrieben wurde, als diesem das Sprechen schwer fiel. Die Mitteilung enthält
+                auch die Skizze einer Figur, welche jedoch hier aus rein technischen Gründen
+                etwas abgeändert wurde. Zum Gegenstande vgl. <xref ref="ch6" text="custom">Th. A. F.</xref> Art. 12<!-- XREF: ch6, Art. 12 -->. Ferner F. Klein,
+                <pubtitle>Vorlesungen über Riemannsche Flächen</pubtitle>, I, S. 60<ndash/>77 mit weiteren Litteraturangaben.
+                <!-- Original: the signature "W." is set at the right margin. -->
+                W.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: G. (a lettered note; PreTeXt numbers it as a section) -->
+    <section xml:id="nachtraege-4-g">
+        <title>Über Thetafunktionen, welche zu besondern Riemannschen Flächen gehören</title>
+        <p>
+            Im Akt 19 (<q>Abelsche Funktionen VI</q>), sowie im Akt 25 (<q>Varia</q>)
+            der Göttinger Papiere finden sich auf einigen Bogen Rechnungen und
+            Andeutungen mit spärlichem Text, welche das im folgenden auseinandergesetzte
+            Problem behandeln. Es sind dies die Bogen 4′, 5′, 6′ von
+            Nr. <m>19_5</m>, d), von denen 4′ das Datum <q>Göttingen, Oktober 1862</q>, 5′ das
+            Datum <q>Göttingen, Januar 1865</q> trägt. Ferner Bogen 4, 10, 29, 31,
+            32, 33 von Akt 25. Es sind verschiedene Spezialfälle behandelt, welche
+            jedoch in der Bezeichnung nicht immer deutlich getrennt sind. Auch
+            für die Deutung der Schlußformeln reicht der Text nicht aus, jedoch
+            lassen sie etwa die Richtung erkennen, nach welcher Riemann vorzudringen
+            suchte. Der Ansatz Riemanns gibt übrigens auch einen
+            von den Thetafunktionen unabhängigen Existenzbeweis für die Wurzelfunktionen<fn>Vgl. Anm. (18)<!-- XREF: nachtraege-1, Anm. (18) --> zu der in diesen <q>Nachträgen</q> unter <xref ref="nachtraege-1" text="custom">I</xref> publizierten Vorlesung.</fn>.
+        </p>
+        <p>
+            Man denke sich eine Verzweigungsfläche vom Geschlechte <m>p</m> in
+            der Gestalt eines Systems <m>P</m> von <m>p</m> Parallelogrammen, welche durch
+            <m>2p - 2</m> Verzweigungspunkte zu einem Ganzen verbunden sind, gegeben
+            und diese Fläche über <m>a_p</m> hinaus fortgesetzt und <m>\lambda</m>-mal wiederholt.
+            Die Seite <m>b_p</m> wird dabei <m>\lambda</m>-mal so lang und die Seiten <m>a_\nu, b_\nu</m> (<m>\nu \lt p</m>)
+            vervielfältigen sich <m>\lambda</m>-mal zu <m>a_\nu^{(\alpha)}, b_\nu^{(\alpha)}</m> (<m>\alpha = 1, \cdots, \lambda</m>). Man sehe die Figur,
+            zu welcher sich Skizzen auf den erwähnten Blättern finden.
+        </p>
+        <!-- page 106 (PDF 688) -->
+        <!-- Original: Fig. 9 is set across the page inside the next paragraph (between "Am Querschnitt
+             b_ν^(α)" and "hat sie den Modul"); it is placed after the paragraph. -->
+        <p>
+            Das so entstehende System <m>P'</m> von <m>\lambda(p - 1) + 1</m> Parallelogrammen
+            mit <m>\lambda(2p - 2)</m> Verzweigungspunkten ist vom Geschlechte <m>\lambda(p - 1) + 1</m>
+            und definiert seinerseits eine Klasse algebraischer Funktionen. Diejenige
+            Funktion erster Gattung auf <m>P'</m>, welche am Querschnitt <m>a_\nu^{(\alpha)}</m>
+            den Periodizitätsmodul <m>1</m>, aber an den übrigen Schnitten <m>a</m> den Periodizitätsmodul
+            <m>0</m> hat, sei <m>w_\nu^{(\alpha)}</m>. Der Modul von <m>w_\nu^{(\alpha)}</m> am Querschnitt <m>b_\nu^{(\alpha + \beta)}</m>,
+            oder von <m>w_\nu^{(\alpha + \beta)}</m> an <m>b_\nu^{(\alpha)}</m>, sei <m>c_{\nu,\nu'}^{(\beta)} = c_{\nu',\nu}^{(-\beta)}</m>. Die Funktion, welche am Querschnitt
+            <m>a_p</m> den Modul <m>\pi i</m>, an den übrigen Schnitten <m>a</m> den Modul <m>0</m> hat,
+            ist <m>\frac{1}{\lambda} u_p</m>, wenn mit <m>u_\nu</m> die Funktion erster Gattung des Systems <m>P</m> bezeichnet
+            wird, welche an <m>a_\nu</m> den Modul <m>\pi i</m>, an den übrigen Schnitten <m>a</m>
+            den Modul <m>0</m> und am Schnitt <m>b_\mu'</m> den Modul <m>a_{\nu,\mu}</m> hat. Am Querschnitt <m>b_\nu^{(\alpha)}</m>
+            hat sie den Modul <m>\frac{1}{\lambda} a_{\nu,p}</m>, folglich ist auch der Modul von <m>w_\nu^{(\alpha)}</m> an dem
+            Querschnitt <m>b_p</m> gegeben durch <m>\frac{1}{\lambda} a_{\nu,p}</m>. Der Modul von <m>\frac{1}{\lambda} u_p</m> an diesem
+            Querschnitt ist <m>\frac{1}{\lambda} a_{p,p}</m>.
+        </p>
+        <figure xml:id="nachtraege-4-figure-9">
+            <!-- Original: Fig. 9. -->
+            <caption/>
+            <image source="nachtraege-4-figure-9" width="95%">
+                <description>
+                    <p>A long rectangle divided by vertical lines into three equal parallelograms (drawn as rectangles), each with base <m>b_p</m> below it. The left edge is labelled <m>a_p^{(0)}</m>, the dividing edges <m>a_p^{(1)}</m> and <m>a_p^{(2)}</m>, the right edge <m>a_p^{(3)}</m>. Inside each of the three parts are two smaller upright rectangles, each with a short vertical cut in its middle: in the first part their sides are labelled <m>a_1^{(1)}</m>, <m>b_1^{(1)}</m> and <m>a_2^{(1)}</m>, <m>b_2^{(1)}</m>, in the second <m>a_1^{(2)}</m>, <m>b_1^{(2)}</m> and <m>a_2^{(2)}</m>, <m>b_2^{(2)}</m>, in the third <m>a_1^{(3)}</m>, <m>b_1^{(3)}</m> and <m>a_1^{(3)}</m>, <m>b_2^{(3)}</m>. The letter <m>P</m> stands in the first part. Some superscripts are blurred in the print.</p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            Da nun das System <m>P'</m> längs <m>a_p^{(0)}</m> und <m>a_p^{(\lambda)}</m> geschlossen zu denken
+            ist, so bleibt es bei cyklischer Vertauschung der <m>\lambda</m> Parallelogramme
+            des Systems <m>P'</m> umgeändert. Es folgt dann aus der Betrachtung der
+            Periodeneigenschaften ohne weiteres:
+            <md>
+                <mrow>\sum_{\alpha=1}^{\lambda} w_\nu^{(\alpha)} = u_\nu.</mrow>
+            </md>
+        </p>
+        <p>
+            Versteht man unter <m>\varepsilon</m> eine primitive Wurzel der Gleichung <m>\varepsilon^\lambda = 1</m>
+            und setzt
+            <md>
+                <mrow>\sum_{\alpha=1}^{\lambda} w_\nu^{(\alpha)} \varepsilon^{\alpha\varkappa} = v_\nu^{(\varkappa)},</mrow>
+            </md>
+            so folgt
+            <md>
+                <mrow>\lambda w_\nu^{(\alpha)} = u_\nu + \sum_{\varkappa=1}^{\lambda-1} v_\nu^{(\varkappa)} \varepsilon^{-\alpha\varkappa}.</mrow>
+            </md>
+            <!-- page 107 (PDF 689) -->
+            Dabei haben die <m>dv_\nu^{(\varkappa)}</m> die Eigenschaft, daß sie an entsprechenden Stellen
+            des ersten, zweiten etc. Systems <m>P</m> sich verhalten wie <m>\varepsilon^\varkappa : \varepsilon^{2\varkappa} : \varepsilon^{3\varkappa}</m> etc.
+        </p>
+        <p>
+            Man erhält die Perioden der <m>v_\nu^{(\varkappa)}</m> an den Schnitten <m>a_\mu^{(\alpha)}</m> gleich Null,
+            wenn <m>\nu</m> von <m>\mu</m> verschieden ist und gleich <m>\pi i \varepsilon^{\alpha\varkappa}</m>, wenn <m>\mu = \nu</m> ist. Setzt
+            man ferner
+            <md>
+                <!-- As printed: the right side carries the superscript (α), the index of summation;
+                     (ϰ) seems meant, as in b_{ν,ν'}^{(ϰ)} in the next line. -->
+                <mrow>\sum_{\alpha=1}^{\lambda} c_{\nu',\nu}^{(\alpha)} \varepsilon^{\alpha\varkappa} = b_{\nu,\nu'}^{(\alpha)},</mrow>
+            </md>
+            so ist die Periode von <m>v_\nu^{(\varkappa)}</m> am Schnitte <m>b_\nu^{(\beta)}</m> gegeben durch <m>\varepsilon^{\beta\varkappa} b_{\nu,\nu'}^{(\varkappa)}</m>.
+        </p>
+        <p>
+            Nun folgen verschiedene Ansätze und Rechnungen, welche zeigen,
+            daß Riemann mit den Perioden der Größen <m>w_\nu^{(\alpha)}</m> Thetareihen bildete,
+            welche er mit <m>\Omega</m> bezeichnet, und ebenso aus den Perioden der <m>v_\nu^{(\varkappa)}</m> und
+            denen der <m>u_\nu</m>. Er untersuchte dann das Verhalten dieser drei Arten
+            von Thetafunktionen, wenn einfache Integrale für die Argumente eingeführt
+            werden und deren Beziehungen zueinander. Doch ist ein bestimmtes
+            Resultat nicht erkennbar.
+        </p>
+        <p>
+            Auf andern Blättern finden sich Ansätze, in denen zuerst das
+            System <m>P</m> über die Linie <m>a_p</m> hinaus einmal, sodann das ganze so entstandene
+            System über <m>b_p</m> hinaus <m>\lambda</m>-mal wiederholt wird. Es finden sich
+            Rechnungen, welche darauf hinweisen, daß Riemann diese Theta durch
+            Heranziehung von den Integralen <m>\int d\log\vartheta</m> und <m>\int \log\vartheta\,du</m> analogen Integralen
+            auf ihr Verschwinden auf dem System <m>P'</m> untersuchte. Nähere
+            Ausführungen beziehen sich auf <m>\lambda = 2</m>, also einmalige Wiederholung
+            der ursprünglichen Fläche. Diese tragen auch das Datum <q>Göttingen,
+            Oktober 1862</q>.
+        </p>
+        <p>
+            Hier bildet er <m>\vartheta(v_1 - e_1, v_2 - e_2, \cdots, v_{p-1} - e_{p-1})</m> und sodann die
+            Integrale <m>\int d\log\vartheta</m>, <m>\int \log\vartheta\,du_\nu</m>, <m>\int \log\vartheta\,dv_\nu</m> und erhält so, wenn die
+            Werte von <m>v_\nu</m> an den <m>2p - 2</m> Stellen, für welche <m>\vartheta = 0</m> ist, mit
+            <!-- As printed: "ν > 1" in the range of ν below, where "ν = 1" seems meant (compare
+                 "ν = 1, ..., p" after α_ν^(μ)). The letter after the opening bracket is read as μ. -->
+            <m>\beta_\nu^{(\mu)}</m> (<m>\mu = 1, \cdots, 2p - 2</m>, <m>\nu \gt 1, \cdots, p - 1</m>), entsprechend die von <m>u_\nu</m> mit
+            <m>\alpha_\nu^{(\mu)}</m> (<m>\nu = 1, \cdots, p</m>) bezeichnet werden:
+            <md>
+                <mrow>\sum_{\mu=1}^{2p-2} \alpha_\nu^{(\mu)} = (h_\nu' - h_\nu)\pi i + \sum_1^p a_{\nu,\mu}(g_\mu' - g_\mu) - 2a_{\nu,p} g_p,</mrow>
+                <mrow xml:id="nachtraege-4-g-eq-a">\frac{1}{2}\sum_1^{2p-2} \beta_\nu^{(\mu)} + \frac{h_\nu + h_\nu'}{2}\pi i + \sum_{\mu=1}^{p} \frac{g_\mu + g_\mu'}{2} b_{\nu,\mu} = r_\nu, \tag{A}</mrow>
+                <mrow>\sum_1^{2p-2} \alpha_p^{(\mu)} = h_p \pi i + \sum_{\mu=1}^{p-1} a_{p,\mu}(g_\mu' - g_\mu).</mrow>
+            </md>
+        </p>
+        <p>
+            <!-- page 108 (PDF 690) -->
+            Es findet sich noch die Notiz:
+            <md>
+                <mrow xml:id="nachtraege-4-g-eq-b">\begin{array}{l} \text{wenn } \vartheta \text{ gerade } \ h_p \equiv 0 \bmod 2 \text{ vorzusetzen } \genfrac{}{}{0pt}{}{1}{1} \\ \text{wenn } \vartheta \text{ ungerade } h_p \equiv 1 \bmod 2 \text{ vorzusetzen } \genfrac{}{}{0pt}{}{1}{0} \end{array} \text{ Gruppe } \genfrac{}{}{0pt}{}{0}{1}\binom{0}{0}^{p-1}, \tag{B}</mrow>
+            </md>
+            so daß unverkennbar der Plan vorhanden ist, das Verschwinden von
+            <m>\vartheta(g_h)(v_1 \cdots v_{p-1})</m> in Zusammenhang zu bringen mit den Charakteristiken
+            der auf <m>P</m> unverzweigten <m>\sqrt{\varphi}</m>. Die übrigen Aufzeichnungen
+            konnte ich nicht in bestimmter Weise deuten.
+        </p>
+        <p>
+            Am Schlusse finden sich die auch sonst wiederkehrenden Formeln
+            <md>
+                <mrow xml:id="nachtraege-4-g-eq-1">\frac{\Omega(2u_1, 2u_2, \cdots, 2u_p, 0, 0 \cdots 0)}{\vartheta(u_1 \cdots u_p)\,\vartheta\left(u_1, \cdots, u_{p-1}, u_p + \frac{\pi i}{2}\right)} \quad \text{unabhängig von den Größen } u, \tag*{1)}</mrow>
+                <mrow xml:id="nachtraege-4-g-eq-2">\frac{\Omega(0, 0 \cdots 0, 2v_1, 2v_2, \cdots, 2v_{p-1})}{\left(\Theta(v_1 \cdots v_{p-1})\right)^2} \quad \text{unabhängig von den Größen } v, \tag*{2)}</mrow>
+                <mrow xml:id="nachtraege-4-g-eq-3">\frac{\Omega(u_\nu - u_\nu' - a_{p,\nu}, v_\nu - v_\nu' - 2e_\nu)}{\Theta(v_\nu - e_\nu)\,\Theta(v_\nu' - e_\nu)} \quad \text{unabhängig von den Größen } e, \tag*{3)}</mrow>
+                <mrow xml:id="nachtraege-4-g-eq-4">\frac{\Omega(u_\nu - u_\nu' - 2e_\nu, v_\nu - v_\nu')}{\vartheta(u_\nu - u_\nu' - e_\nu)\,\vartheta\left(e_1 \cdots e_{p-1}, e_p + \frac{\pi i}{2}\right)} \quad \begin{array}{l} \text{unabhängig von den Größen } e, \\ \text{wenn } \vartheta(e_1 \cdots e_p) = 0, \end{array} \tag*{4)}</mrow>
+                <mrow xml:id="nachtraege-4-g-eq-3star">\frac{\Omega(u_\nu - u_\nu', 2s_\nu)}{\Theta\left(\frac{v_\nu - v_\nu'}{2} + s_\nu\right)\,\Theta\left(\frac{v_\nu' - v_\nu}{2} - s_\nu\right)} \quad \text{unabhängig von den Größen } s. \tag*{3*)}</mrow>
+            </md>
+        </p>
+        <p>
+            Hiernach steht es außer Zweifel, daß Riemann ähnliche Untersuchungen,
+            wie sie der Herausgeber im zweiten Teil seines Buches
+            <q><pubtitle>Untersuchungen über Thetafunktionen</pubtitle></q> 1895 angestellt hat, geplant
+            und teilweise durchgeführt hat. Man vergleiche zu den Formeln <xref ref="nachtraege-4-g-eq-a" text="custom">(A)</xref>
+            und <xref ref="nachtraege-4-g-eq-b" text="custom">(B)</xref> die § 40<ndash/>48 dieser Schrift, wo sich das Ergebnis am Ende
+            von § 48 mit <xref ref="nachtraege-4-g-eq-b" text="custom">(B)</xref> genau deckt.
+        </p>
+        <p>
+            Die Formeln <xref ref="nachtraege-4-g-eq-1" text="custom">1</xref>, <xref ref="nachtraege-4-g-eq-2" text="custom">2</xref>, <xref ref="nachtraege-4-g-eq-3" text="custom">3</xref>, <xref ref="nachtraege-4-g-eq-4" text="custom">4</xref>, <xref ref="nachtraege-4-g-eq-3star" text="custom">3*</xref> lassen erkennen, daß Riemann das Zerfallen
+            der <mdash/> übrigens wechselnd und nirgends vollständig definierten <mdash/>
+            Funktion <m>\Omega</m> nach einer Transformation zweiten Grades in bloß von
+            den <m>v_\nu</m> und den <m>u_\nu</m> einzeln abhängige Faktoren bereits ins Auge gefaßt
+            hat.
+        </p>
+        <!-- Original: the Anmerkung is set in small type, its head word spaced. -->
+        <paragraphs xml:id="nachtraege-4-g-anmerkung">
+            <title>Anmerkung</title>
+            <p>
+                Auf Bogen 4′, Akt <m>19_5</m>, d) der Riemann-Papiere stimmt die Tinte
+                des Datums (Göttingen, Oktober 1862) nicht mit der des Textes überein, wohl
+                aber mit Tinte des Textes und Datums (Pisa, Januar 1865) von Bogen 5′. Es
+                scheint also, daß Riemann sich diese Notizen aus Göttingen mitgenommen und
+                in Pisa nachträglich bei der Benutzung datiert hat. Beide Bögen machen einen
+                durchaus zusammengehörigen Eindruck, und stellen sie wohl einen Teil der Untersuchungen
+                über Abelsche Funktionen dar, welche Riemann in Italien auszuarbeiten
+                beabsichtigte.
+                <!-- Original: the signature "W." is set at the right margin. -->
+                W.
+            </p>
+        </paragraphs>
+    </section>
 </chapter>
