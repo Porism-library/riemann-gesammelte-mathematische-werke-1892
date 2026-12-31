@@ -315,7 +315,7 @@
         <paragraphs xml:id="ch7-anm-1">
             <title>(1)</title>
             <p>
-                (Zu <xref ref="ch7-p146-verhalten" text="custom">Seite 146</xref>.) Dies Verhalten der Function <m>\zeta(s)</m> ergiebt sich mit Benutzung der zweiten Form dieser Function
+                (Zu <xref ref="ch7-p146-verhalten" text="custom">Seite 146</xref>.) Dies Verhalten der Function <m>\zeta(s)</m> ergiebt sich mit Benutzung der zweiten Form dieser Function<fn xml:id="ch7-reading-1">The formula is printed <m>2\zeta(s) = \pi i\,\Pi(-s)\int_\infty^\infty \frac{(-x)^{s-1}\,dx}{e^x-1}</m>, which we keep. Multiplying the equation on p. 146 by <m>\Pi(-s)</m> and using <m>\Pi(-s)\Pi(s-1) = \pi/\sin\pi s</m> gives <m>2\pi\zeta(s) = i\,\Pi(-s)\int_\infty^\infty \frac{(-x)^{s-1}\,dx}{e^x-1}</m>, so the factor <m>\pi</m> belongs on the left side, not on the right. <url href="https://github.com/Porism-library/riemann-gesammelte-mathematische-werke-1892/issues/50" visual="the question on GitHub">See the question on GitHub</url></fn>
                 <md>
                     <mrow>2 \zeta(s) = \pi i\, \Pi(-s) \int_{\infty}^{\infty} \frac{(-x)^{s-1}\, dx}{e^x - 1}</mrow>
                 </md>
@@ -326,7 +326,7 @@
         <paragraphs xml:id="ch7-anm-2">
             <title>(2)</title>
             <p>
-                (Zu <xref ref="ch7-p149-fourier" text="custom">Seite 149</xref>.) Der Ausdruck dieses Satzes ist nicht ganz genau. Die beiden Gleichungen, einzeln in der angegebenen Weise behandelt, ergeben, wenn die Integrationsgrenzen <m>0, \infty</m> auf <m>\log x</m> bezogen werden, <m>\pi y^{-\alpha} \left(h(y) \pm h\left(\frac{1}{y}\right)\right)</m><!-- As printed: the exponent is a Greek alpha (zoomed at 600 dpi, PDF 170); the text on p. 149 has a Latin a, πh(y)y^{-a}, which is meant here. -->, und also erst in ihrer Summe die Formel des Textes.
+                (Zu <xref ref="ch7-p149-fourier" text="custom">Seite 149</xref>.) Der Ausdruck dieses Satzes ist nicht ganz genau. Die beiden Gleichungen, einzeln in der angegebenen Weise behandelt, ergeben, wenn die Integrationsgrenzen <m>0, \infty</m> auf <m>\log x</m> bezogen werden, <m>\pi y^{-\alpha} \left(h(y) \pm h\left(\frac{1}{y}\right)\right)</m><fn xml:id="ch7-reading-2">The original prints <m>\pi y^{-\alpha}</m>, perhaps a misprint for <m>\pi y^{-a}</m>. The note comments on the result <m>\pi h(y) y^{-a}</m> on p. 149, where <m>a</m> is the real part of <m>s</m>; the roots of <m>\xi</m> are called <m>\alpha</m> in this paper. <url href="https://github.com/Porism-library/riemann-gesammelte-mathematische-werke-1892/issues/50" visual="the question on GitHub">See the question on GitHub</url></fn>, und also erst in ihrer Summe die Formel des Textes.
             </p>
         </paragraphs>
         <!-- Original: (3) -->
@@ -335,10 +335,9 @@
             <p>
                 (Zu <xref ref="ch7-p151-fx" text="custom">Seite 151</xref>.) Die Function <m>Li(x)</m> ist für reelle Werthe von <m>x</m>, die grösser als 1 sind, zu definiren durch das Integral <m>\int_0^x \frac{dx}{\log x} \pm \pi i</m>, wo das obere oder das untere Zeichen zu nehmen ist, je nachdem die Integration durch complexe
                 <!-- page 155 (PDF 171) -->
-                Werthe mit positivem oder negativem Arcus geschieht. Daraus leitet man leicht die von Scheibner (<pubtitle>Schlömilch's Zeitschrift</pubtitle> Bd. V) gegebene Entwicklung her
-                <!-- As printed: the summation sign has x above it (zoomed at 800 dpi, PDF 171), where the summation variable n is meant; the book writes the summation variable above the sign and its range below. -->
+                Werthe mit positivem oder negativem Arcus geschieht. Daraus leitet man leicht die von Scheibner (<pubtitle>Schlömilch's Zeitschrift</pubtitle> Bd. V) gegebene Entwicklung her<fn xml:id="ch7-corrected-1">The original prints <m>x</m> above the summation sign, an apparent misprint for <m>n</m> above the summation sign. The book writes the summation variable above the sign and its range below, and the series <m>\sum (\log x)^n/(n \cdot n!)</m> runs over <m>n</m> from <m>1</m> to <m>\infty</m>.</fn>
                 <md>
-                    <mrow>Li(x) = \log \log x - \Gamma'(1) + \sum_{1,\, \infty}^{x} \frac{(\log x)^n}{n \cdot n!},</mrow>
+                    <mrow>Li(x) = \log \log x - \Gamma'(1) + \sum_{1,\, \infty}^{n} \frac{(\log x)^n}{n \cdot n!},</mrow>
                 </md>
                 die für alle Werthe von <m>x</m> gilt, und für negative reelle Werthe eine Unstetigkeit ergiebt. (Vgl. <pubtitle>Gauss-Bessel Briefwechsel</pubtitle>.)
             </p>
