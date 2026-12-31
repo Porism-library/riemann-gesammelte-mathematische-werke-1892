@@ -104,10 +104,9 @@
         </p>
         <!-- page 291 (PDF 307) -->
         <p>
-            Das Potential der von sämmtlichen Massen <m>\varepsilon</m> des Leiters <m>S</m> auf die Massen <m>\varepsilon'</m> des Leiters <m>S'</m> von der Zeit 0 bis zur Zeit <m>t</m> ausgeübten Kräfte wird daher
+            Das Potential der von sämmtlichen Massen <m>\varepsilon</m> des Leiters <m>S</m> auf die Massen <m>\varepsilon'</m> des Leiters <m>S'</m> von der Zeit 0 bis zur Zeit <m>t</m> ausgeübten Kräfte wird daher<fn xml:id="ch14-corrected-1">The original prints <m>t - \frac{r}{\alpha}</m> as the first argument of <m>F</m>, an apparent misprint for <m>\tau - \frac{r}{\alpha}</m>. The potential at time <m>\tau</m> is <m>-\varepsilon\varepsilon' F(\tau - \frac{r}{\alpha}, \tau)</m>, integrated over <m>\tau</m> from <m>0</m> to <m>t</m>; the next paragraph takes <m>F(\tau - \frac{r}{\alpha}, \tau)</m> from this expression for <m>P</m>.</fn>
             <md>
-                <!-- As printed: the first argument of F is printed with a Latin t (zoomed at 600 dpi), "t - r/alpha"; the variable of integration is tau, and the same sum is written with tau - r/alpha below (PDF 307) and in the editor's note (PDF 309), so tau is probably meant. -->
-                <mrow>P = -\int_0^t \Sigma\Sigma\varepsilon\varepsilon' F\left(t - \frac{r}{\alpha},\, \tau\right) d\tau,</mrow>
+                <mrow>P = -\int_0^t \Sigma\Sigma\varepsilon\varepsilon' F\left(\tau - \frac{r}{\alpha},\, \tau\right) d\tau,</mrow>
             </md>
             die Summen über sämmtliche Massen beider Leiter ausgedehnt.
         </p>
