@@ -1,0 +1,25 @@
+entry: ch25
+decisions:
+  - pdf_page: 454
+    where: "display after 'erhält man die gesuchte Umformung', last term of the second line"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: '\frac{\partial \mu}{\partial \nu}'
+    corrected: '\frac{\partial u}{\partial \nu}'
+    prints: '$\frac{\partial \mu}{\partial \nu}$ in the last term'
+    means: '$\frac{\partial u}{\partial \nu}$'
+    reason: 'The first variation of the integral in elliptic coordinates gives the derivative of $u$ in each term, as the first two terms have $\frac{\partial u}{\partial \lambda}$ and $\frac{\partial u}{\partial \mu}$, and the third term of [[ch25-eq-7]] has it with respect to $\nu$.'
+    note: "the zoom shows a clear μ with descender over ∂ν; by the symmetry of the three terms and by the third term of (7), ∂u/∂ν is meant; nothing later uses the printed form"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 454
+    where: "display (7), second line, outer denominator of the second term"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: glyph
+    glyphs: ["u", "\\mu"]
+    note: "Not a misprint; the transcription misread the page. On the full-size photograph the outer denominator of the second term of (7) has the thin, straight-stemmed letter with small top serifs of the μ in the inner ∂μ just above it, not the heavier, curved italic u of the numerator ∂u; its left descender is broken, only a dot of it shows directly below the stem. The page therefore prints ∂μ (reading from the page, which agrees with the second reviewer); it is also what the mathematics needs, as in the λ and ν terms. Entry corrected to ∂μ, reading note and its mark removed."
+summary: "Pages 453-455 match the transcription. The reviewer's two findings are real slips of the original on PDF 454 (∂μ/∂ν for ∂u/∂ν in the variation display, ∂u for ∂μ in (7)); both are marked CORRECTED 1 and 2 and their 'As printed' comments removed."
