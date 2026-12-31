@@ -1,0 +1,47 @@
+entry: ch31
+decisions:
+  - pdf_page: 511
+    where: "p. 495, display after 'Hieraus erhält man mittelst (11) und (12)'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    about: mathematics
+    note: "Possible mathematical error: the page is clear and the transcription matches it. With (12) f = zζ − xξ − yη, (11) f² = 4xξyη and φ = f + 2λyξ (as (8), ψ = αxy + f, gives with α = 2λ), φ² = 4λyξ(zζ − xξ − yη + xη/λ + λyξ), so the bracket has the opposite sign to the printed one. The printed display and the next line for pq both hold if φ = f − 2λyξ, or if f in (12) has the opposite sign (only f² is fixed by (11), and f is used nowhere else). Since λ is an unknown constant, this only changes λ's sign. Two corrections work equally well, so this is not a certain misprint. Nothing later is affected: it is a constant factor −1 in pq, and the text disregards constant factors. A mathematician decides whether readers get a note."
+    card:
+      ask: "Riemann writes φ = f + 2λyξ and then a formula for φ² whose bracket starts xξ + yη − zζ. With (11) and (12), that bracket should start zζ − xξ − yη. Should readers get a note about the sign?"
+      place: "p. 495, the two displays after (13)"
+      after: "mittelst (11) und (12)"
+      box: [40, 960, 1000, 140]
+      marks: [[377, 974, 20, 22], [289, 1058, 162, 32]]
+      ours: '$\varphi = f + 2\lambda y\xi$, then $\varphi^2 = 4\lambda y\xi\bigl(x\xi + y\eta - z\zeta + \frac{x\eta}{\lambda} + \lambda y\xi\bigr)$, with $f = z\zeta - x\xi - y\eta$ from (12)'
+      choices:
+        - "No note. The text stays as printed: λ is an unknown constant, so the sign does no harm."
+        - "A note saying that the formula for $\\varphi^2$ follows only with $\\varphi = f - 2\\lambda y\\xi$ (that is, with $-\\lambda$ for $\\lambda$), and that nothing later is affected. The text stays as printed."
+        - "Correct the line to $\\varphi = f - 2\\lambda y\\xi$, with a note giving what was printed."
+      suggest: B
+      why: "The step does not follow as printed, but two different single changes would repair it, and the sign of an unknown constant changes nothing after it. So a note helps the reader more than a correction would."
+    number: 1
+    printed_page: '495'
+    asked: https://github.com/Porism-library/riemann-gesammelte-mathematische-werke-1892/issues/45
+  - pdf_page: 512
+    where: "p. 496, sentence after (15): 'also mit Hülfe von (13):'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: 'also mit Hülfe von <xref ref="ch31-eq-13"/>'
+    corrected: 'also mit Hülfe von <xref ref="ch31-eq-14"/>'
+    prints: '"(13)"'
+    means: '"(14)"'
+    reason: 'The next display comes from [[ch31-eq-15]] by putting $p = x + \lambda y + \mu z$, the first line of [[ch31-eq-14]], into it and dividing by $a$. Equation [[ch31-eq-13]] plays no part.'
+    note: "the page clearly prints (13); the display ax + aλy + aμz + ξ/a + η/(λa) + ζ/(μa) = 0 is (15) with p from (14) put in, divided by −a; (13), 4yξpq = φ², is not used, and nothing else changes"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 518
+    where: "p. 502, last display, after 'und hieraus:'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The 400 dpi photograph clearly prints 'k_2 = (n + d + e).' with no parentheses round k_2, and the entry has the same. Everywhere else the characteristic is written (k_2), but leaving them out here is an inconsistent notation, not a slip: the meaning is clear and the mathematics is right ((p+q+r) = (k_1+k_2) and (k_1) = (n+d+e+p+q+r) give it). A second reviewer agrees. Kept as printed with no note; the reading mark is taken out."
+summary: "The single reviewer found no transcription errors, and I agree after checking the three places on the scan. Two slips of the original are marked for correction: the missing parentheses round k_2 (PDF 518) and the reference '(13)' for (14) (PDF 512). The sign of the φ² bracket on PDF 511 is left as a question with a reader note, because it could be mended in two places."
