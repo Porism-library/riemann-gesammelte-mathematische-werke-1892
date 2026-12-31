@@ -1,0 +1,17 @@
+entry: ch14
+decisions:
+  - pdf_page: 307
+    where: "§ Ableitung dieses Gesetzes aus der neuen Theorie, first display on the page (P = -∫ ΣΣεε'F(...) dτ)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'F\left(t - \frac{r}{\alpha},\, \tau\right)'
+    corrected: 'F\left(\tau - \frac{r}{\alpha},\, \tau\right)'
+    prints: '$t - \frac{r}{\alpha}$ as the first argument of $F$'
+    means: '$\tau - \frac{r}{\alpha}$'
+    reason: 'The potential at time $\tau$ is $-\varepsilon\varepsilon'' F(\tau - \frac{r}{\alpha}, \tau)$, integrated over $\tau$ from $0$ to $t$; the next paragraph takes $F(\tau - \frac{r}{\alpha}, \tau)$ from this expression for $P$.'
+    note: "the zoom shows a clear Latin t, unlike the τ beside it. τ is the variable of integration, the integrand is the potential at time τ given on PDF 306 with t replaced by τ, and the text below ('In dem Ausdrucke von P ... F(τ − r/α, τ)') and the editor's note on PDF 309 use τ − r/α. The 'As printed' comment was removed and replaced by <!-- CORRECTED 1 -->."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+summary: "The only finding is a real slip of the original: the page prints t where τ belongs in the first P integral on PDF 307. It is now marked for correction (CORRECTED 1); the transcription is otherwise unchanged."
