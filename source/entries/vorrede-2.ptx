@@ -1,7 +1,71 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <preface xml:id="vorrede-2" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Vorrede zur zweiten Auflage</title>
+    <!-- page VI (PDF 12) -->
+    <!-- Original: a short rule under the title -->
     <p>
-        Not yet transcribed (printed pages VI-VII).
+        Sechzehn Jahre sind seit dem Erscheinen der ersten Auflage der
+        Gesammtausgabe von Riemann's Werken verstrichen. Der Entwicklungsgang,
+        den in diesem Zeitraum die mathematische Wissenschaft genommen hat,
+        lässt vielfach und deutlich die Spuren von Riemann's Wirken erkennen;
+        wir brauchen nur an den Ausbau der Theorie der Abel'schen Functionen
+        und der linearen Differentialgleichungen, an die Lehre von den mehrfach
+        ausgedehnten Mannigfaltigkeiten und die nicht-euklidische Geometrie zu
+        erinnern, die mit Allem, was damit zusammenhängt, jetzt im Vordergrund
+        des wissenschaftlichen Interesses stehen. Nicht nur Riemann's
+        ausgeführte Arbeiten, sondern auch manche der im Nachlass vorgefundenen,
+        in den gesammten Werken mitgetheilten Andeutungen und Fragmente haben
+        den Anstoss zu weitergehenden Forschungen gegeben.
+    </p>
+    <p>
+        Die Form und Art der Ausgabe der Gesammtwerke hat die Zustimmung der
+        Mathematiker gefunden. Bedenken und Einwendungen, die hier und da in der
+        Literatur hervorgetreten sind, und sich meist auf die von den
+        Herausgebern zugefügten Noten beziehen, sind in der neuen Auflage nach
+        Möglichkeit berücksichtigt, und erledigen sich wohl durch eine etwas
+        ausführlichere Darstellung.
+    </p>
+    <p>
+        Der handschriftliche Nachlass wurde im Laufe der Jahre mehrfach und
+        besonders bei der Vorbereitung der neuen Ausgabe einer Durchsicht
+        unterworfen. Die Ausbeute war zwar nicht sehr gross, lieferte aber doch
+        manchen schätzbaren Zusatz, der unter die Anmerkungen aufgenommen werden
+        konnte. Neu hinzugefügt ist das kleine Fragment <xref ref="ch25" text="custom">XXV</xref> über die
+        Bewegung der Wärme im Ellipsoid, ferner ein Zusatz zu Nr. XXX (jetzt
+        <xref ref="ch31" text="custom">XXXI</xref>) über die quadratischen Relationen, die zwischen den
+        Functionen <m>\varphi</m> der Theorie der Abel'schen Functionen bestehen.
+        Dem XXV. (jetzt <xref ref="ch26" text="custom">XXVI.</xref>) Fragment wurde ein Zusatz im Titel
+        gegeben, wodurch deutlicher auf<!-- The page shows a small stray speck above the space after "auf"; not a mark of the text. --> seine grosse allgemeine
+        Bedeutung<!-- The page shows a raised dot between "Bedeutung" and "hingewiesen", most likely a spacing piece that took ink; read as a word space. --> hingewiesen werden sollte.
+    </p>
+    <p>
+        Sorgfältig durchgearbeitet und erweitert sind die Anmerkungen, wodurch
+        wir hoffen, ihre Brauchbarkeit zu erhöhen. Die Erläuterungen
+        <!-- page VII (PDF 13) -->
+        von Dedekind zu dem <xref ref="ch28" text="custom">Fragment über die Grenzfälle der elliptischen
+        Modulfunctionen</xref> sind ganz neu redigirt und erleichtern in dieser
+        Form noch mehr den Zugang zu den Formeln Riemann's.
+    </p>
+    <p>
+        Auch die Erläuterungen zu Nr. <xref ref="ch22" text="custom">XXII</xref> <q>Commentatio mathematica
+        etc.</q> sind etwas ausführlicher gestaltet worden, da die Darstellung in
+        der ersten Auflage das Verständniss noch nicht hinlänglich zu fördern
+        schien. Der Herausgeber hat es dagegen nicht unternommen, die Anwendung
+        auf die Preisaufgabe der Pariser Akademie weiter zu verfolgen; auch ist
+        ihm kein Versuch bekannt geworden, diese Frage weiter zu fördern, so
+        dass das Problem immer noch nicht als vollständig gelöst betrachtet
+        werden kann. Vielleicht ermuthigen diese Zeilen jüngere Fachgenossen,
+        die vor mühseligen Rechnungen nicht zurückschrecken, das Problem aufs
+        Neue in Angriff zu nehmen, das nicht nur durch sich selbst, sondern
+        besonders auch durch die tiefen und eigenartigen Hülfsmittel, die
+        Riemann zu seiner Lösung geschaffen hat, von hohem wissenschaftlichem
+        Werthe ist.
+    </p>
+    <!-- Original: place and date indented as a paragraph, in spaced type (Marburg); the signature set flush right, in bold. -->
+    <p>
+        Marburg, im Juli 1892.
+    </p>
+    <p>
+        H. Weber.
     </p>
 </preface>
