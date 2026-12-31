@@ -1,0 +1,108 @@
+entry: nachtraege-3
+decisions:
+  - pdf_page: 655
+    where: "A, display (-1)^m π P(a, d, c, 1 - x) = ..., first quotient on the right"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: '\frac{\partial P(d, c, b, x)}{\partial a}'
+    corrected: '\frac{\partial P(a, b, c, x)}{\partial a}'
+    prints: '$\partial P(d, c, b, x)/\partial a$ as the first quotient on the right'
+    means: '$\partial P(a, b, c, x)/\partial a$'
+    reason: 'The display differentiates $\sin \pi(c + d) P(a, d, c, 1 - x) = \sin \pi b\, P(a, b, c, x) - \sin \pi c\, P(d, c, b, x) x^{c + d + 1}$ with respect to $a$, so the factor of $\sin \pi b$ is the derivative of $P(a, b, c, x)$, the quotient given by the integral just below.'
+    note: "the page clearly prints ∂P(d, c, b, x)/∂a; differentiating the relation above with respect to a (d = -a-b-c-2) gives exactly the display with ∂P(a, b, c, x)/∂a, which the next display then evaluates. The 'As printed' comment was removed."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 657
+    where: "Anmerkungen to A, formula 0 = sin sπ P_1 + ... + sin(s+β+γ+δ)π P_8 = 0, last subscript"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    about: reading
+    note: "This page can only be seen at 300 dpi (no full-size photograph), and the subscript is about 6 px high. Side by side with the 3 of the third P in the same line and the 3 in ∂P_3/∂m below, the last subscript looks closed on the left with two even bowls, like an 8, where the sure 3s are open on the left. The 1/8 in the editor's note below has the same doubtful shape, so it cannot settle this. Either way the digit seems to be a slip for 4: the four terms are the integrals over the four arcs a–b, b–c, c–d, d–a of a closed line, with the phases s, s+β, s+β+γ, s+β+γ+δ. The correction can only be proposed once the printed digit is known. The text keeps P_8 with its comment."
+    card:
+      ask: "In this formula, is the subscript of the last $P$ printed as an 8 or as a 3?"
+      place: "A, editor's notes, the formula after \"erhält man ähnlich wie im Text die Formel\""
+      after: "ähnlich wie im Text die Formel]:"
+      box: [50, 925, 720, 42]
+      marks: [[682, 938, 20, 22]]
+      compare:
+        - pdf_page: 657
+          box: [400, 925, 100, 42]
+          marks: [[471, 938, 20, 22]]
+          shows: "certainly 3 (the third $P$ in the same line)"
+          place: "p. 75, same formula"
+        - pdf_page: 657
+          box: [540, 1025, 70, 60]
+          marks: [[583, 1028, 16, 20]]
+          shows: "certainly 3"
+          place: "p. 75, next display"
+      ours: "$\\sin (s + \\beta + \\gamma + \\delta) \\pi P_8$"
+      choices:
+        - "An 8. The text stays $P_8$. It is then proposed as a slip for $P_4$."
+        - "A 3. The text changes to $P_3$. It is then proposed as a slip for $P_4$."
+      suggest: A
+      why: "The digit looks closed on the left with two equal bowls. The two sure 3s next to it are open on the left."
+    reading: 1
+    reader_note: 'The subscript of the last $P$ in this formula is printed so small that it may be read as $3$ or $8$; we give $P_8$. The four integrals between consecutive points of a closed line through $a, b, c, d$ suggest that $P_4$ is meant.'
+    number: 1
+    printed_page: '75'
+    asked: https://github.com/Porism-library/riemann-gesammelte-mathematische-werke-1892/issues/59
+  - pdf_page: 657
+    where: "Anmerkungen to A, last paragraph: \"nur aus Versehen geschriebenen 1/8\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    note: "the small denominator is the same 3-or-8 type as the subscript above and the zoom does not decide it; it only reports what Riemann's sheet had and changes no mathematics of the entry, so the reading 1/8 stays with its existing comment."
+  - pdf_page: 662
+    where: "B 3, line element on the sphere"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: "d\\Theta^2 + \\sin \\Theta^2 d\\varphi\n                </md>"
+    corrected: "d\\Theta^2 + \\sin \\Theta^2 d\\varphi^2\n                </md>"
+    prints: '$d\varphi$ in the last term'
+    means: '$d\varphi^2$'
+    reason: 'The line element on the unit sphere is quadratic in the differentials, and the ratio in the next display has the square.'
+    note: "page clearly prints dφ with no square; the next display's numerator has dφ². The printed string includes the closing </md> because it is otherwise a substring of the next display. The 'As printed' comment was removed."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 665
+    where: "B 5, \"den Wert ξ₁ annimmt\", \"für x₁ = ξ₁\", \"Dies gibt ξ₁ = ½\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: glyph
+    glyphs: ["\\xi", "\\mathfrak{x}"]
+    note: "the glyph is upright, not slanted like the italic Greek of this type, and has the same shape as the Fraktur 𝔵 of ch17 (PDF 322, x + 𝔵i = 2X); it names the value of x₁ at z = 0. Changed to \\mathfrak{x}_1 in all three places."
+  - pdf_page: 669
+    where: "B 7, P-integral after \"Es war\", exponent of (1 - xs)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: '(1 - xs)^{\alpha - \beta - \gamma}'
+    corrected: "(1 - xs)^{-\\alpha - \\beta' - \\gamma}"
+    prints: '$(1 - xs)^{\alpha - \beta - \gamma}$'
+    means: "$(1 - xs)^{-\\alpha - \\beta' - \\gamma}$"
+    reason: 'The formula recalls ("Es war") the integral representation of part A, where the other two exponents agree with this line and the third is the one given here.'
+    note: "zoom shows α − β − γ clearly; A (PDF 652, all six P-integrals) has −α − β′ − γ, with the other two exponents identical to this line. Nothing later uses the printed exponent (α = γ = 0 and a general c follow). The 'As printed' comment was removed."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 671
+    where: "B 8, first display, the differential equation for v"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 4
+    source: page
+    printed: "\\frac{d}{ds} (v (\\alpha - 1) f'(s) + g(s))"
+    corrected: "\\frac{d}{ds} (v ((\\alpha - 1) f'(s) + g(s)))"
+    prints: "$v (\\alpha - 1) f'(s) + g(s)$ after $d/ds$"
+    means: "$v ((\\alpha - 1) f'(s) + g(s))$"
+    reason: 'Expanding $f(x)$ and $g(x)$ about $s$ makes the coefficient of $\alpha (x - s)^{\alpha - 1}$ equal to $v$ times $(\alpha - 1) f''(s) + g(s)$, whose derivative the integration by parts produces; the boundary expression below has this bracket.'
+    note: "zoom confirms the page; the derivation (terms α(α−1)f v, α((α−1)f′+g) v, (½α(α−1)f″+αg′+c₀) v, then integration by parts) forces v to multiply g(s) too, as in the boundary term two lines below. One opening and one closing bracket added."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+summary: "Seven findings settled: the Fraktur 𝔵₁ on PDF 665 fixed; four slips of the original (PDF 655, 662, 669, 671) passed on as misprint corrections with their 'As printed' comments removed; the 3-or-8 subscript on PDF 657 left as a question with reader note 1; the 1/8 in the editors' note rejected as not affecting the mathematics."

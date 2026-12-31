@@ -2,7 +2,1472 @@
 <!-- Original: III. Vorlesungen über die hypergeometrische Reihe -->
 <chapter xml:id="nachtraege-3" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Vorlesungen über die hypergeometrische Reihe</title>
-    <p>
-        Not yet transcribed (printed pages 69-94).
-    </p>
+    <!-- No byline is printed; the closing notes of parts A and B are signed "W." -->
+    <!-- page 69 (PDF 651) -->
+    <!-- Original: the line below is set centred in small type, in parentheses, under the title
+         (PreTeXt allows no subtitle on a chapter). -->
+    <introduction>
+        <p>
+            (Wintersemester 1858/59.)
+        </p>
+    </introduction>
+
+    <!-- Original: A. (a lettered part; PreTeXt numbers it as a section) -->
+    <section xml:id="nachtraege-3-a">
+        <title>Über die Definition der <m>P</m>-Funktion durch bestimmte Integrale</title>
+        <p>
+            Wir haben das Resultat erhalten, daß Integrale von der Form
+            <md>
+                \int s^a (1 - s)^b (1 - xs)^c ds
+            </md>
+            zwischen den Grenzen <m>0</m>, <m>1</m>, <m>\infty</m>, <m>x^{-1}</m> genommen auf sehr viele Arten
+            durch hypergeometrische Reihen darstellbar sind, und daher auch einer
+            linearen Differentialgleichung genügen.
+        </p>
+        <p>
+            Wir wollen nun umgekehrt untersuchen, wie sich ein solches
+            Integral als Funktion von <m>x</m> verhält, und werden direkt zeigen, daß es
+            eine <m>P</m>-Funktion ist.
+        </p>
+        <p>
+            Betrachten wir nämlich das Integral
+            <md>
+                \int_0^1 s^a (1 - s)^b (1 - xs)^c ds,
+            </md>
+            so wird die Funktion unter dem Integralzeichen nur unstetig, wenn <m>s</m>
+            einen der Werte <m>0</m>, <m>\infty</m>, <m>1</m>, <m>x^{-1}</m> annimmt, sonst ändert sich die Funktion
+            stetig.
+        </p>
+        <p>
+            Das Integral ist längs der reellen Achse von <m>0</m> bis <m>1</m> erstreckt,
+            wir können es aber auch auf jedem andern Weg nehmen, wenn dieser
+            nur keinen der Unstetigkeitspunkte mit der Strecke der reellen Zahlen
+            von Null bis <m>1</m> einschließt.
+        </p>
+        <!-- Original: Fig. 1 is set at the right of the next paragraph's first lines. -->
+        <figure xml:id="nachtraege-3-figure-1">
+            <!-- Original: Fig. 1. -->
+            <caption/>
+            <image source="nachtraege-3-figure-1" width="30%">
+                <description>
+                    <p>A path of integration. A line starts at the point marked <m>0</m> on the left, runs to the right in a shallow wave, then bends upward and round in a loop that encloses the point marked <m>x^{-1}</m>, and comes back down to end at the point marked <m>1</m>, which lies above the line and to the left of <m>x^{-1}</m>.</p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            Lassen wir daher <m>x^{-1}</m> einen positiven
+            Umlauf um den Punkt <m>1</m> machen, so ändert
+            sich das Integral immer stetig, solange <m>x^{-1}</m>
+            nicht durch den Integrationsweg hindurchgeht.
+            Lassen wir also den Integrationsweg immer
+            in geeigneter Weise ausweichen, wenn <m>x^{-1}</m> den Umlauf um <m>1</m> macht,
+            so wird auch am Ende des Umlaufes das Integral übergegangen sein
+            in ein anderes, welches von Null ausgehend um <m>x^{-1}</m> herumläuft und
+            dann erst nach <m>1</m> zurückkehrt.
+        </p>
+        <p>
+            <!-- page 70 (PDF 652) -->
+            Der Faktor <m>(1 - xs)^c</m> wird während der Integration von <m>1</m> nach
+            <m>x^{-1}</m> einen andern Wert haben, als bei der Integration von <m>x^{-1}</m> nach <m>1</m>,
+            weil bei Umlaufung von <m>x^{-1}</m> das Argument um <m>2\pi c</m> sich ändert.
+            Ziehen wir daher die beiden Integrale zusammen, so erhalten wir
+            <md>
+                \int_0^1 + (1 - e^{2\pi i c}) \int_1^{x^{-1}}.
+            </md>
+        </p>
+        <p>
+            Wir sehen also, daß das Integral von Null bis <m>1</m> bei einem Umlauf
+            von <m>x^{-1}</m> um den Punkt <m>1</m> übergeht in eine lineare Verbindung
+            zweier der 6 Integrale, welche zwischen den Punkten <m>0</m>, <m>1</m>, <m>\infty</m>, <m>x^{-1}</m>
+            möglich sind. Dasselbe Resultat würden wir bei jedem der 6 andern
+            Integrale und den Verzweigungspunkten <m>0</m>, <m>\infty</m>, <m>1</m> finden.
+        </p>
+        <p>
+            Wir werden nun zeigen, daß man die folgenden Gleichungen ansetzen
+            kann:
+            <md>
+                <mrow>P_{\alpha} = \text{const.} \int_0^1 x^{\alpha} (1 - x)^{\gamma} s^{-\alpha' - \beta' - \gamma'} (1 - s)^{-\alpha' - \beta - \gamma} (1 - xs)^{-\alpha - \beta' - \gamma} ds</mrow>
+                <mrow>P_{\alpha'} = \text{const.} \int_{x^{-1}}^{\infty} x^{\alpha} (1 - x)^{\gamma} s^{-\alpha' - \beta' - \gamma'} (1 - s)^{-\alpha' - \beta - \gamma} (1 - xs)^{-\alpha - \beta' - \gamma} ds</mrow>
+                <mrow>P_{\beta} = \text{const.} \int_0^{x^{-1}} x^{\alpha} (1 - x)^{\gamma} s^{-\alpha' - \beta' - \gamma'} (1 - s)^{-\alpha' - \beta - \gamma} (1 - xs)^{-\alpha - \beta' - \gamma} ds</mrow>
+                <mrow>P_{\beta'} = \text{const.} \int_1^{\infty} x^{\alpha} (1 - x)^{\gamma} s^{-\alpha' - \beta' - \gamma'} (1 - s)^{-\alpha' - \beta - \gamma} (1 - xs)^{-\alpha - \beta' - \gamma} ds</mrow>
+                <mrow>P_{\gamma} = \text{const.} \int_{-\infty}^0 x^{\alpha} (1 - x)^{\gamma} s^{-\alpha' - \beta' - \gamma'} (1 - s)^{-\alpha' - \beta - \gamma} (1 - xs)^{-\alpha - \beta' - \gamma} ds</mrow>
+                <mrow>P_{\gamma'} = \text{const.} \int_1^{x^{-1}} x^{\alpha} (1 - x)^{\gamma} s^{-\alpha' - \beta' - \gamma'} (1 - s)^{-\alpha' - \beta - \gamma} (1 - xs)^{-\alpha - \beta' - \gamma} ds.</mrow>
+            </md>
+        </p>
+        <p>
+            Wir untersuchen nämlich, wie sich diese Integrale verhalten für
+            <m>x = 0, \infty, 1</m>.
+        </p>
+        <p>
+            Das erste Integral verhält sich in der Nähe von <m>x = 0</m> wie
+            <m>x^{\alpha} \cdot \text{const.}</m>, und um das zweite zu untersuchen braucht man bloß die
+            Substitution <m>s = (s'x)^{-1}</m> zu machen. Die Grenzen gehen dann in <m>0</m> und
+            <m>1</m> über, und für <m>x = 0</m> verhält sich das Integral wie <m>x^{\alpha'} \cdot \text{const.}</m>
+        </p>
+        <p>
+            Das Integral für <m>P_{\beta'}</m> verhält sich im Unendlichen in der Tat wie
+            <m>x^{-\beta'}</m>. Das Integral für <m>P_{\beta}</m> zeigt aber nach der Substitution <m>s' = xs</m>,
+            daß es sich im Unendlichen verhält wie <m>\text{const.}\, x^{\alpha + \gamma + \alpha' + \beta' + \gamma' - 1} = x^{-\beta}</m>.
+        </p>
+        <p>
+            <!-- page 71 (PDF 653) -->
+            Das Integral für <m>P_{\gamma}</m> zeigt direkt, daß es sich für <m>x = 1</m> verhält
+            wie <m>\text{const.}\, (1 - x)^{\gamma}</m> und das Integral für <m>P_{\gamma'}</m> zeigt nach der Substitution
+            <m>s = 1 - \frac{x - 1}{x} s'</m>, daß es sich für <m>x = 1</m> verhält wie <m>\text{const.}\, (1 - x)^{\gamma'}</m>.
+        </p>
+        <p>
+            Jetzt bleibt nur noch zu zeigen, daß sich alle die obigen Integrale
+            immer durch zwei unter ihnen linear ausdrücken lassen.
+        </p>
+        <p>
+            Wir haben die Funktionen <m>P_{\alpha}</m>, <m>P_{\alpha'}</m>, <m>P_{\beta}</m>, <m>P_{\beta'}</m>, <m>P_{\gamma}</m>, <m>P_{\gamma'}</m> erst bis auf
+            konstante Faktoren bestimmt. Wir bestimmen nun diese konstanten
+            Faktoren im ersten und letzten Paar so, daß wir die Basen der Potenzen
+            für positives reelles <m>x</m> zwischen Null und Eins zwischen den Integrationsgrenzen
+            immer reell und positiv haben.
+        </p>
+        <p>
+            Integrieren wir dann die Funktion
+            <md>
+                (- s)^a (1 - s)^b (1 - xs)^c ds
+            </md>
+            um das gesamte Gebiet der Größen mit positivem imaginärem Bestandteil,
+            so ist das Integral Null und wir erhalten
+            <md>
+                \int_{-\infty}^0 + \int_0^1 + \int_1^{x^{-1}} + \int_{x^{-1}}^{\infty} = 0.
+            </md>
+        </p>
+        <p>
+            Drücken wir nun die einzelnen Integrale durch die nach der
+            früheren Bedingung bestimmten <m>P_{\alpha}</m>, <m>P_{\alpha'}</m>, <m>\cdots</m> etc. aus, so bekommen wir:
+            <md>
+                P_{\gamma} + e^{-a\pi i} P_{\alpha} + e^{-(a + b)\pi i} P_{\gamma'} + e^{-(a + b + c)\pi i} P_{\alpha'} = 0,
+            </md>
+            und wenn wir ebenso um das Gebiet der <m>s</m>-Werte mit negativem imaginärem
+            Teil integrieren:
+            <md>
+                P_{\gamma} + e^{+a\pi i} P_{\alpha} + e^{(a + b)\pi i} P_{\gamma'} + e^{(a + b + c)\pi i} P_{\alpha'} = 0,
+            </md>
+            wo
+            <md>
+                a = - \alpha' - \beta' - \gamma',\ b = - \alpha' - \beta - \gamma,\ c = - \alpha - \beta' - \gamma
+            </md>
+            gesetzt ist. Multipliziert man die erste Gleichung mit <m>e^{(\sigma - \alpha')\pi i}</m>, die
+            zweite mit <m>e^{-(\sigma - \alpha')\pi i}</m> und subtrahiert, so kommt
+            <md>
+                <mrow>P_{\gamma} \sin (\sigma - \alpha') \pi + P_{\alpha} \sin (\sigma + \beta' + \gamma') \pi - P_{\gamma'} \sin (\sigma - \alpha) \pi</mrow>
+                <mrow>- P_{\alpha'} \sin (\sigma + \beta' + \gamma) \pi = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Um aus dieser Formel eine Funktion zu eliminieren, braucht man
+            bloß <m>\sigma</m> so zu wählen, daß der Faktor dieser Funktion verschwindet, so
+            z. B. <m>\sigma = \alpha'</m> für <m>P_{\gamma}</m> oder <m>\sigma = \alpha</m> für <m>P_{\gamma'}</m>.
+        </p>
+        <p>
+            Aus diesen Formeln folgt dann, daß sich in der Tat jedes der
+            6 Integrale durch irgend zwei andere ausdrücken läßt. Denn es lassen
+            sich die Integrale von <m>- \infty</m> bis Null und von <m>1</m> bis <m>x^{-1}</m> ausdrücken
+            durch die Integrale von Null bis <m>1</m> und von <m>x^{-1}</m> bis <m>\infty</m>, und für die
+            beiden übrigen Integrale hat man
+            <!-- page 72 (PDF 654) -->
+            <md>
+                <mrow>\int_0^{x^{-1}} = \int_0^1 + \int_1^{x^{-1}}</mrow>
+                <mrow>\int_1^{\infty} = \int_1^{x^{-1}} + \int_{x^{-1}}^{\infty}.</mrow>
+            </md>
+        </p>
+        <p>
+            Es haben also in der Tat diese Integrale alle Eigenschaften, welche
+            die <m>P</m>-Funktion definieren und zwar liefern sie gerade die Funktionen
+            <m>P_{\alpha}</m>, <m>P_{\alpha'}</m>, <m>P_{\beta}</m>, <m>P_{\beta'}</m>, <m>P_{\gamma}</m>, <m>P_{\gamma'}</m>.
+        </p>
+        <p>
+            Denn sie gehen bei Umläufen um die Verzweigungspunkte in
+            lineare Verbindungen derselben Integrale über, lassen sich durch zwei
+            unter ihnen ausdrücken und zeigen das für die Verzweigungspunkte
+            vorgeschriebene Verhalten.
+        </p>
+        <p>
+            Führt man zur Abkürzung die Bezeichnung ein:
+            <md>
+                P(a, b, c, x) = \int_0^1 s^a (1 - s)^b (1 - xs)^c ds,
+            </md>
+            so gibt das obige Verfahren, angewendet auf die Funktion
+            <md>
+                (- s)^a (1 - s)^b (1 - xs)^c ds,
+            </md>
+            die Relation
+            <md>
+                <mrow>\sin \pi\sigma \int_{-\infty}^0 (- s)^a (1 - s)^b (1 - xs)^c ds + \sin \pi (\sigma + a) \int_0^1 s^a (1 - s)^b (1 - xs)^c ds</mrow>
+                <mrow>+ \sin \pi (\sigma + a + b) \int_1^{x^{-1}} s^a (s - 1)^b (1 - xs)^c ds</mrow>
+                <mrow>+ \sin \pi (\sigma + a + b + c) \int_{x^{-1}}^{\infty} s^a (s - 1)^b (xs - 1)^c ds = 0</mrow>
+            </md>
+            oder wenn man sämtliche Integrale auf die Grenzen <m>0</m>, <m>1</m> transformiert,
+            was im ersten durch die Substitution <m>s' = \frac{s}{s - 1}</m>, im dritten durch
+            <m>s' = \frac{x}{1 - x} (s - 1)</m> und im vierten durch <m>s' = (xs)^{-1}</m> geschieht und
+            <m>a + b + c + d + 2 = 0</m> setzt:
+            <md>
+                <mrow>\sin \pi\sigma\, P(a, d, c, 1 - x) + \sin \pi (\sigma + a) P(a, b, c, x)</mrow>
+                <mrow>+ \sin \pi (\sigma + a + b) P\left(b, c, a, \frac{x - 1}{x}\right) x^{-b - 1} (1 - x)^{b + c + 1}</mrow>
+                <mrow>+ \sin \pi (\sigma + a + b + c) P(d, c, b, x) x^{c + d + 1} = 0.</mrow>
+            </md>
+            Setzt man <m>\sigma = - a - b</m>, so erhält man
+            <md>
+                \sin \pi (c + d) P(a, d, c, 1 - x) = \sin \pi b\, P(a, b, c, x) - \sin \pi c\, P(d, c, b, x) x^{c + d + 1},
+            </md>
+            <!-- page 73 (PDF 655) -->
+            und diese Relation gestattet das Integral <m>P(a, d, c, 1 - x)</m> durch Potenzreihen
+            nach <m>x</m> darzustellen, was direkt nicht möglich ist. Dabei ist
+            aber vorausgesetzt, daß nicht etwa <m>c + d</m> gleich einer ganzen Zahl wird.
+        </p>
+        <p>
+            Doch kann man auch in diesem Fall die Darstellung von
+            <m>P(a, d, c, 1 - x)</m> finden durch Differentiation der obigen Gleichung.
+            Denken wir uns <m>b</m> und <m>c</m> konstant und <m>a</m> variabel, so ist <m>d</m> auch von
+            <m>a</m> abhängig und wir erhalten
+            <md>
+                \frac{\partial d}{\partial a} = - 1.
+            </md>
+            Nach der Differentiation nach <m>a</m> ist dann <m>a + b + 1 = - (c + d + 1) = m</m>
+            zu setzen. Wir erhalten so:<fn xml:id="nachtraege-3-corrected-1">The original prints <m>\partial P(d, c, b, x)/\partial a</m> as the first quotient on the right, an apparent misprint for <m>\partial P(a, b, c, x)/\partial a</m>. The display differentiates <m>\sin \pi(c + d) P(a, d, c, 1 - x) = \sin \pi b\, P(a, b, c, x) - \sin \pi c\, P(d, c, b, x) x^{c + d + 1}</m> with respect to <m>a</m>, so the factor of <m>\sin \pi b</m> is the derivative of <m>P(a, b, c, x)</m>, the quotient given by the integral just below.</fn>
+            <md>
+                <mrow>(- 1)^m \pi P(a, d, c, 1 - x) = \frac{\partial P(a, b, c, x)}{\partial a} \sin \pi b + \frac{\partial P(d, c, b, x)}{\partial d} x^{-m} \sin \pi c</mrow>
+                <mrow>+ lx \cdot x^{-m} P(d, c, b, x) \sin \pi c</mrow>
+            </md>
+            und bekommen
+            <md>
+                <mrow>\frac{\partial P(a, b, c, x)}{\partial a} = \int_0^1 ls \cdot s^a (1 - s)^b (1 - xs)^c ds</mrow>
+                <mrow>\frac{\partial P(d, c, b, x)}{\partial d} = \int_0^1 ls \cdot s^d (1 - s)^c (1 - xs)^b ds.</mrow>
+            </md>
+        </p>
+        <p>
+            Diese Integrale lassen sich nach Potenzen von <m>x</m> entwickeln, bequemer
+            geht man aber von den Reihenentwicklungen selbst aus.
+        </p>
+        <p>
+            Es ist
+            <md>
+                <mrow>\sin \pi b\, P(a, b, c, x)</mrow>
+                <mrow>= - \frac{\pi}{\Pi(- 1 - b) \Pi(- 1 - c)} \sum_0^{\infty} \frac{\Pi(- 1 - c + n) \Pi(a + n)}{\Pi n\, \Pi(a + b + n + 1)} x^n</mrow>
+            </md>
+            und daher
+            <md>
+                <mrow>\sin \pi (c + d) P(a, d, c, 1 - x)</mrow>
+                <mrow>= - \frac{\pi}{\Pi(- 1 - b) \Pi(- 1 - c)} \left( \sum_0^{\infty} \frac{\Pi(- 1 - c + n) \Pi(a + n)}{\Pi n\, \Pi(a + b + n + 1)} x^n \right.</mrow>
+                <mrow>\left. - \sum_0^{\infty} \frac{\Pi(n - 1 - b) \Pi(n + d)}{\Pi(n) \Pi(n + c + d + 1)} x^{n + c + d + 1} \right).</mrow>
+            </md>
+        </p>
+        <p>
+            Wird hier <m>a + b + 1 = - (c + d + 1) = m</m> gesetzt, so würden
+            bei positivem <m>m</m> in der zweiten Reihe <m>\Pi</m>-Funktionen mit negativen
+            ganzen Zahlen als Argument auftreten, solange <m>n \lt m</m>. Diese müssen
+            vorher umgeformt werden, indem man Zähler und Nenner mit
+            <m>\Pi(- 2 - n - c - d)</m> multipliziert.
+        </p>
+        <p>
+            <!-- page 74 (PDF 656) -->
+            Man erhält dann für diese Glieder:
+            <md>
+                \frac{\sin \pi (c + d)}{\pi} \sum_0^{m - 1} (- 1)^n \frac{\Pi(n - 1 - b) \Pi(n + d) \Pi(- 2 - n - c - d)}{\Pi(n)} x^{n + c + d + 1}.
+            </md>
+        </p>
+        <p>
+            Differenziert man nun nach <m>a</m>, so erhält man
+            <md>
+                <mrow>(- 1)^{m - 1} P(a, d, c, 1 - x)</mrow>
+                <mrow>= \frac{(- 1)^m}{\Pi(- 1 - b) \Pi(- 1 - c)} \sum_0^{m - 1} (- 1)^n \frac{\Pi(n - 1 - b) \Pi(n + d) \Pi(m - n - 1)}{\Pi(n)} x^{n - m}</mrow>
+                <mrow>+ \frac{1}{\Pi(- 1 - b) \Pi(- 1 - c)} \sum_0^{\infty} \frac{\Pi(- 1 - c + n) \Pi(n + a)}{\Pi(n) \Pi(n + m)} (\Psi(n + a) - \Psi(n + m)) x^n</mrow>
+                <mrow>+ \frac{1}{\Pi(- 1 - b) \Pi(- 1 - c)} \sum_m^{\infty} \frac{\Pi(n - 1 - b) \Pi(n + d)}{\Pi(n) \Pi(n - m)} (\Psi(n + d) - \Psi(n - m) + lx) x^{n - m}</mrow>
+            </md>
+            oder nach Reduktion
+            <md>
+                <mrow>(- 1)^{m - 1} P(a, d, c, 1 - x) \Pi(a - m) \Pi(d + m)</mrow>
+                <mrow>= \sum_{n = -1}^{n = -m} (- 1)^n \frac{\Pi(n + a) \Pi(n + m + d) \Pi(- n - 1)}{\Pi(m + n)} x^n</mrow>
+                <mrow>+ \sum_0^{\infty} \frac{\Pi(n + a) \Pi(n + m + d)}{\Pi n\, \Pi(n + m)} x^n (\Psi(n + a) + \Psi(n + m + d) - \Psi(n) - \Psi(n + m) + lx).</mrow>
+            </md>
+        </p>
+
+        <!-- Original: "Anmerkungen." in spaced type, run in; the notes are set in small type. -->
+        <paragraphs xml:id="nachtraege-3-a-anmerkungen">
+            <title>Anmerkungen</title>
+            <p>
+                Diese Abhandlung und die folgende ist der v. Bezoldschen
+                Nachschrift einer Vorlesung über die hypergeometrische Reihe entnommen, über
+                welche (s. auch <xref ref="nachtraege-vorrede" text="custom">Vorrede</xref>) weiter unten ausführlich berichtet wird. Für die hier
+                behandelte Frage siehe Werke pag. 81<!-- XREF: ch4, Art. 7, page 81 (PDF 97), foot of the page: the representation of the P-function by a definite integral --> (76 der ersten Aufl.)<!-- XREF: first edition, not in this book --> unten.
+            </p>
+            <p>
+                Die Behandlung des Grenzfalles <m>c + d + 1 = - m</m> ist in dieser Nachschrift
+                von dem vorhergehenden durch eine Auseinandersetzung über die Normierung der
+                konstanten Faktoren getrennt, welche aber ebenso wie die Entwicklungen über den
+                Grenzfall in den Rechnungen und zum Teil auch im Text lückenhaft ist. Der
+                letztere wurde daher nach einer Vorlesungspräparation mit dem Datum 12./II. 1857
+                (Heft <m>19_2</m> von Akt 19) gegeben, jedoch die Bezeichnung mit der vorhergehenden in
+                Übereinstimmung gebracht. <m>\Psi(n)</m> ist das Gaußsche Zeichen, dessen <pubtitle>Werke</pubtitle> III, S. 153.
+            </p>
+            <p>
+                Zur Behandlung des Ausnahmefalles sei bemerkt, daß er im wesentlichen
+                mit den Nummern 44<ndash/>47 der von Gauß nachgelassenen Abhandlung über die
+                hypergeometrische Reihe Problem und Methode gemeinsam hat. Für die neuere
+                Litteratur der hier behandelten Fragen vgl. man die Dissertation
+                von Schellenberg, Göttingen 1892.
+            </p>
+            <!-- Original: Fig. 2 is set at the left of the next lines of the note. -->
+            <figure xml:id="nachtraege-3-figure-2">
+                <!-- Original: Fig. 2. -->
+                <caption/>
+                <image source="nachtraege-3-figure-2" width="20%">
+                    <description>
+                        <p>The double loop curve. Two points, side by side, each marked with a dot. A figure-eight curve winds round both points, crossing itself between them; a larger oval passes above both points and a second oval passes below them, the two ovals crossing the figure eight and each other near its ends, so that the whole drawing looks like two overlapping ovals with a figure eight between them.</p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                Was die Doppelumlaufintegrale betrifft (vgl. die Anmerkung <xref ref="ch5-anm-3" text="custom">(3)</xref>
+                Werke pag. 87<!-- XREF: ch5, page 87 (PDF 103), Anmerkung (3) zur Abhandlung IV --> der 2. Aufl.), so ist es vielleicht von Interesse,
+                daß sich in den Riemannschen Papieren im Akt <q>Varia 28</q> auf
+                einem einzelnen Blatt ohne jeden Text verschiedene Skizzen zu
+                Integrationswegen, wie sie den kanonischen Querschnitten entsprechen, finden
+                <!-- page 75 (PDF 657) -->
+                und ebenda auch zweimal die Doppelumlaufkurve gezeichnet ist und zwar in der
+                vorstehenden Gestalt.
+            </p>
+            <p>
+                Hierher gehört auch noch ein Blatt aus <q>Varia 26</q>, welches zwar ohne Text
+                ist, jedoch zeigt, daß Riemann bereits das hypergeometrische Integral als absolute
+                Invariante auffaßte.
+            </p>
+            <p>
+                Es sind die folgenden Formeln:
+                <md>
+                    <mrow>P dz = \left(\frac{a - b}{c - d}\right)^{\frac{\gamma + \delta + 1}{2}} \left(\frac{a - c}{d - b}\right)^{\frac{\delta + \beta + 1}{2}} \left(\frac{a - d}{b - c}\right)^{\frac{\beta + \gamma + 1}{2}}</mrow>
+                    <mrow>\cdot [(a - b) (c - d) (a - d) (d - b) (a - c) (b - c)]^{1/6} \cdot (z - a)^{\alpha} (z - b)^{\beta} (z - c)^{\gamma} (z - d)^{\delta} dz</mrow>
+                </md>
+                <md>
+                    \alpha + \beta + \gamma + \delta + 2 = 0
+                </md>
+                <md>
+                    x = \frac{(a - b) (c - d)}{(c - b) (a - d)}
+                </md>
+                <md>
+                    <mrow>\int_a^b P dz = x^{\frac{\alpha + \beta + 1}{2} + \frac{1}{6}} (1 - x)^{\frac{\alpha + \gamma + 1}{2} + \frac{1}{6}} \int_0^1 y^{\alpha} (1 - y)^{\beta} (1 - xy)^{\delta} dy</mrow>
+                    <mrow>= \frac{\Pi \alpha\, \Pi \beta}{\Pi(\alpha + \beta + 1)} x^{\frac{\alpha + \beta + 1}{2} + \frac{1}{6}} (1 - x)^{\frac{\alpha + \gamma + 1}{2} + \frac{1}{6}} F(\alpha + 1, - \delta, \alpha + \beta + 2, x)</mrow>
+                    <mrow>= \frac{\Pi \alpha\, \Pi \beta}{\Pi(\alpha + \beta + 1)} x^{\frac{\alpha + \beta + 1}{2} + \frac{1}{6}} (1 - x)^{\frac{\beta + \delta + 1}{2} + \frac{1}{6}} F(\beta + 1, - \gamma, \alpha + \beta + 2, x)</mrow>
+                </md>
+                <md>
+                    <mrow>\int_c^d P dz = x^{\frac{\gamma + \delta + 1}{2} + \frac{1}{6}} (1 - x)^{\frac{\alpha + \gamma + 1}{2} + \frac{1}{6}} \int_0^1 y^{\gamma} (1 - y)^{\delta} (1 - xy)^{\beta} dy</mrow>
+                    <mrow>= \frac{\Pi(\gamma) \Pi(\delta)}{\Pi(\gamma + \delta + 1)} x^{\frac{\gamma + \delta + 1}{2} + \frac{1}{6}} (1 - x)^{\frac{\delta + \beta + 1}{2} + \frac{1}{6}} F(\delta + 1, - \beta, \gamma + \delta + 2, x)</mrow>
+                    <mrow>= \frac{\Pi(\gamma) \Pi(\delta)}{\Pi(\gamma + \delta + 1)} x^{\frac{\gamma + \delta + 1}{2} + \frac{1}{6}} (1 - x)^{\frac{\gamma + \alpha + 1}{2} + \frac{1}{6}} F(\gamma + 1, - \beta, \gamma + \delta + 2, x).</mrow>
+                </md>
+            </p>
+            <p>
+                [Durch Integration längs beider Seiten einer geschlossenen Linie durch
+                <m>a</m>, <m>b</m>, <m>c</m>, <m>d</m> erhält man ähnlich wie im Text die Formel]:<fn xml:id="nachtraege-3-reading-1">The subscript of the last <m>P</m> in this formula is printed so small that it may be read as <m>3</m> or <m>8</m>; we give <m>P_8</m>. The four integrals between consecutive points of a closed line through <m>a, b, c, d</m> suggest that <m>P_4</m> is meant. <url href="https://github.com/Porism-library/riemann-gesammelte-mathematische-werke-1892/issues/59" visual="the question on GitHub">See the question on GitHub</url></fn>
+                <!-- The subscript of the last P is printed with a closed lower bowl, like an 8, where
+                     the third P has an open 3; read as 8 on a 1200-dpi zoom. A fourth function
+                     P_4 may be meant. -->
+                <md>
+                    0 = \sin s\pi\, P_1 + \sin (s + \beta) \pi P_2 + \sin (s + \beta + \gamma) \pi P_3 + \sin (s + \beta + \gamma + \delta) \pi P_8 = 0
+                </md>
+                [und hieraus für]
+                <md>
+                    <mrow>\alpha + \beta + 1 = m = - (\gamma + \delta + 1):</mrow>
+                    <mrow>\pi \cos (m - 1) \pi P_2 = - \sin \alpha\pi \frac{\partial P_1}{\partial m} + \sin \delta\pi \frac{\partial P_3}{\partial m}.</mrow>
+                </md>
+            </p>
+            <p>
+                Die Worte in eckiger Klammer sind hier hinzugefügt, und in der ersten
+                Formel <m>1/6</m> statt dem, wie das folgende zeigt, nur aus Versehen geschriebenen <m>1/8</m><!-- The small denominator looks like an 8 (closed bowls) on a 900-dpi zoom; it could be a 3. -->
+                gesetzt.
+                <!-- Original: the signature "W." is set flush right on the last line of the note. -->
+                W.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- page 76 (PDF 658) -->
+    <!-- Original: B. (a lettered part; PreTeXt numbers it as a section) -->
+    <section xml:id="nachtraege-3-b">
+        <title>Über die aus linearen Differentialgleichungen entspringenden Funktionen</title>
+
+        <!-- Original: 1. -->
+        <subsection xml:id="nachtraege-3-b-1">
+            <title/>
+            <p>
+                Wir wollen eine Funktion betrachten, welche einer Differentialgleichung
+                genügt
+                <!-- Original: (1) -->
+                <md xml:id="nachtraege-3-eq-1" number="yes">
+                    a_0 y'' + a_1 y' + a_2 y = 0.
+                </md>
+            </p>
+            <p>
+                Wenn wir zwei partikuläre Lösungen der Differentialgleichung mit
+                <m>Y_1</m>, <m>Y_2</m> bezeichnen, so muß sich jede Lösung der Differentialgleichung
+                durch <m>Y_1</m>, <m>Y_2</m> linear und homogen darstellen lassen.
+            </p>
+            <p>
+                Durchläuft <m>x</m> einen geschlossenen Weg, auf welchem <m>a_0</m>, <m>a_1</m>, <m>a_2</m>
+                wieder ihre ursprünglichen Werte annehmen, so werden <m>Y_1</m>, <m>Y_2</m> übergehen
+                in lineare homogene Funktionen der nämlichen Größen mit konstanten
+                Koeffizienten.
+            </p>
+            <p>
+                Bezeichnen wir nun den Quotienten von <m>Y_1</m>, <m>Y_2</m> etwa mit <m>z</m>, so
+                wird dieser auf einem solchen Weg übergeführt in
+                <!-- Original: (2) -->
+                <md xml:id="nachtraege-3-eq-2" number="yes">
+                    z' = \frac{\alpha z + \beta}{\gamma z + \delta}.
+                </md>
+            </p>
+            <p>
+                Betrachten wir umgekehrt <m>x</m> als Funktion von <m>z</m>, so wird die
+                Funktion
+                <md>
+                    x = f(z)
+                </md>
+                die Eigenschaft haben, daß
+                <md>
+                    f(z) = f\left(\frac{\alpha z + \beta}{\gamma z + \delta}\right).
+                </md>
+            </p>
+            <p>
+                Wenn die Funktion <m>z</m> mehrere Verzweigungsstellen hat, so wird
+                es mehrere solche rationale Transformationen ersten Grades geben, bei
+                denen <m>f(z)</m> ungeändert bleibt, und da durch wiederholte Anwendung
+                mehrerer solcher Transformationen nacheinander wieder eine rationale
+                Transformation ersten Grades entsteht, welche man aus diesen <term>zusammengesetzt</term>
+                nennen kann, so wird <m>f(z)</m> ungeändert bleiben bei den
+                zu Verzweigungsstellen gehörigen und den daraus zusammengesetzten
+                Transformationen.
+            </p>
+            <p>
+                Nehmen wir nun an, wir hätten eine Funktion, welche die Eigenschaft
+                hat, ungeändert zu bleiben bei gewissen Substitutionen dieser
+                Art und stellen wir uns die Aufgabe, die Differentialgleichung, mit
+                welcher die Funktion zusammenhängt, daraus abzuleiten.
+            </p>
+            <p>
+                <!-- page 77 (PDF 659) -->
+                Wenn <m>z</m> in <m>\frac{\alpha z + \beta}{\gamma z + \delta}</m> übergeht, so nimmt <m>x = f(z)</m> wieder denselben
+                Wert an. Wenn wir nach <m>x</m> differenzieren, so geht <m>\frac{dz}{dx}</m> bei Durchlaufung
+                eines geschlossenen Weges von <m>x</m> über in die Derivierte von
+                <m>\frac{\alpha z + \beta}{\gamma z + \delta}</m> nach <m>x</m>, wir haben also
+                <md>
+                    \frac{dz'}{dx} = \frac{\alpha\delta - \beta\gamma}{(\gamma z + \delta)^2} \cdot \frac{dz}{dx}.
+                </md>
+            </p>
+            <p>
+                Wir wollen nun voraussetzen, daß <m>\alpha\delta - \beta\gamma = 1</m> sei. Wir erhalten
+                dann
+                <md>
+                    <mrow>\left(\frac{dz'}{dx}\right)^{-1/2} = \left(\frac{dz}{dx}\right)^{-1/2} (\gamma z + \delta)</mrow>
+                    <mrow>z' \left(\frac{dz'}{dx}\right)^{-1/2} = \left(\frac{dz}{dx}\right)^{-1/2} (\alpha z + \beta).</mrow>
+                </md>
+            </p>
+            <p>
+                Es gehen also <m>\left(\frac{dz}{dx}\right)^{-1/2}</m> und <m>z \left(\frac{dz}{dx}\right)^{-1/2}</m> über in lineare Ausdrücke derselben
+                Funktionen.
+            </p>
+            <p>
+                Setzen wir daher
+                <md>
+                    <mrow>Y_1 = \left(\frac{dz}{dx}\right)^{-1/2}</mrow>
+                    <mrow>Y_2 = z \left(\frac{dz}{dx}\right)^{-1/2},</mrow>
+                </md>
+                so sind <m>Y_1</m>, <m>Y_2</m> zwei partikuläre Lösungen derselben Differentialgleichung
+                zweiter Ordnung, deren Koeffizienten algebraische Funktionen sind.
+            </p>
+            <p>
+                Wenn also eine Funktion mit einer solchen Eigenschaft gegeben
+                ist, so kann man umgekehrt wieder zur Differentialgleichung übergehen
+                und man wird die Koeffizienten der Differentialgleichung ableiten
+                können, wenn man die Eigenschaften der Funktion <m>x</m> kennt. Man
+                wird daraus die Eigenschaften von <m>Y_1</m>, <m>Y_2</m> ableiten können und hieraus
+                die Differentialgleichung. Wir verfahren so, daß wir aus <m>Y_1</m>, <m>Y_2</m> die
+                Ausdrücke bilden <m>Y_2' Y_1 - Y_1' Y_2</m>, <m>Y_1'' Y_2 - Y_2'' Y_1</m>, <m>Y_2'' Y_1' - Y_1'' Y_2'</m>.
+            </p>
+            <p>
+                Sind diese Funktionen proportional zu <m>a_0</m>, <m>a_1</m>, <m>a_2</m>, so findet die
+                Gleichung
+                <md>
+                    a_0 y'' + a_1 y' + a_2 y = 0
+                </md>
+                statt.
+            </p>
+            <p>
+                Wir erhalten
+                <md>
+                    <mrow>Y_2' Y_1 - Y_1' Y_2 = 1,\quad Y_1'' Y_2 - Y_2'' Y_1 = 0,</mrow>
+                    <mrow>Y_2'' Y_1' - Y_1'' Y_2' = - \left(\frac{dz}{dx}\right)^{1/2} \frac{d^2}{dx^2} \left(\frac{dz}{dx}\right)^{-1/2}.</mrow>
+                </md>
+            </p>
+            <p>
+                Die Differentialgleichung für <m>Y_1</m>, <m>Y_2</m> lautet also
+                <!-- page 78 (PDF 660) -->
+                <md>
+                    y'' - \left(\frac{dz}{dx}\right)^{1/2} \frac{d^2}{dx^2} \left(\frac{dz}{dx}\right)^{-1/2} y = 0,
+                </md>
+                und die Funktion <m>z</m> genügt der Differentialgleichung
+                <md>
+                    \left(\frac{dz}{dx}\right)^{1/2} \frac{d^2}{dx^2} \left(\frac{dz}{dx}\right)^{-1/2} = - a_2,
+                </md>
+                wo <m>a_2</m> eine algebraische Funktion von <m>x</m> ist.<xref ref="nachtraege-3-anm-1" text="custom">(1)</xref>
+            </p>
+            <p>
+                Dies ist also der Weg, den man einzuschlagen hat, um die Differentialgleichung
+                abzuleiten, wenn eine Funktion mit der Eigenschaft gegeben
+                ist, daß sie durch rationale Substitutionen ersten Grades ungeändert
+                bleibt. Es lassen sich aber fast immer unmittelbar aus der Aufgabe
+                noch andere Bedingungen herleiten, wodurch sich diese algebraische
+                Funktion bestimmen läßt.
+            </p>
+        </subsection>
+
+        <!-- Original: 2. -->
+        <subsection xml:id="nachtraege-3-b-2">
+            <title/>
+            <p>
+                Wir wollen dies anwenden auf die Funktionen, die sich in
+                hypergeometrische Reihen und die damit zusammenhängenden Funktionen
+                entwickeln lassen. Die Funktion, die wir durch <m>P\left(\begin{matrix} \alpha, \beta, \gamma \\ \alpha', \beta', \gamma' \end{matrix}, x\right)</m>
+                bezeichnet haben, wollen wir jetzt als Funktion von <m>x</m> durch <m>y</m> bezeichnen
+                und <m>x</m> betrachten als Funktion des Quotienten zweier Partikularlösungen
+                der Differentialgleichung, welcher diese Funktion <m>y</m> genügt.
+                Dann können wir <m>P^{(\alpha)}</m> als die Funktion <m>Y_1</m> und als die andere
+                Funktion <m>P^{(\alpha')}</m> betrachten.
+            </p>
+            <p>
+                Wir müssen zunächst untersuchen, welche Änderungen <m>Y_1/Y_2</m> mit
+                <m>x</m> erfährt. Für <m>P^{(\alpha)}</m> erhalten wir eine Reihe, welche mit <m>x^{\alpha}</m> anfängt
+                und für <m>P^{(\alpha')}</m> eine ähnliche Reihe, welche mit <m>x^{\alpha'}</m> beginnt und nach
+                um 1 steigenden Potenzen von <m>x</m> fortschreitet.
+            </p>
+            <p>
+                Wenn wir zunächst annehmen, daß <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m>; <m>\alpha'</m>, <m>\beta'</m>, <m>\gamma'</m> reell
+                sind und daß die Koeffizienten der Anfangsglieder der Reihen für
+                <m>P^{(\alpha)}</m>, <m>P^{(\alpha')}</m> reell sind, dann sind die Koeffizienten aller folgenden Glieder
+                ebenfalls reell, und es sind <m>P^{(\alpha)}</m> und <m>P^{(\alpha')}</m> für ein reelles <m>x</m> zwischen
+                <m>0</m> und <m>1</m> beide reell und positiv. Daher wird auch <m>Y_1/Y_2 = z</m> reell
+                und positiv sein, während <m>x</m> von <m>0</m> nach <m>1</m> übergeht. Ist <m>\alpha \gt \alpha'</m>, so
+                wird <m>z = 0</m> für <m>x = 0</m> und für <m>x = 1</m> wird es einen endlichen Wert
+                haben.
+            </p>
+            <p>
+                Wie verhält sich nun die Funktion für negative Werte von <m>x</m>?
+                Hier wird
+                <!-- The prime of the second α in the exponent is set low, like a comma (PDF 660). -->
+                <md>
+                    z = x^{\alpha - \alpha'} Q(x),
+                </md>
+                wo <m>Q</m> der Quotient zweier nach ganzen Potenzen von <m>x</m> fortschreitenden
+                Reihen mit reellen Koeffizienten und für kleine Werte von <m>x</m> positiv ist.
+                <!-- page 79 (PDF 661) -->
+                Also wird in der Nähe von <m>x = 0</m>
+                <md>
+                    z = Q \cdot r^{\alpha - \alpha'} e^{(\alpha - \alpha') i\varphi},
+                </md>
+                wo <m>x = re^{i\varphi}</m> gesetzt ist und <m>\varphi</m> zwischen <m>- \pi</m> und <m>+ \pi</m> genommen ist.
+                Geht <m>x</m> in der Nähe der Null von <m>+ r</m> nach <m>- r</m> durch Werte mit
+                positivem imaginärem Bestandteil, so wird für <m>x = - r</m>
+                <md>
+                    z = Q(- r) \cdot r^{\alpha - \alpha'} e^{(\alpha - \alpha') i\pi},
+                </md>
+                also, da für genügend kleines <m>r</m> <m>Q(- r)</m> positiv ist, eine Größe mit
+                dem Argument <m>(\alpha - \alpha')\pi</m>.
+            </p>
+            <p>
+                Es sei zunächst <m>(\alpha - \alpha') \lt 1</m>, dann wird <m>z</m> für negative Werte
+                von <m>x</m> Werte durchlaufen, deren Argument <m>(\alpha - \alpha')\pi</m> ist. Diese Werte
+                liegen daher in der <m>z</m>-Ebene auf einer geraden Linie, welche mit der
+                Achse der reellen <m>z</m> den Winkel <m>(\alpha - \alpha')\pi</m> bildet.
+            </p>
+            <p>
+                Wir haben noch den Verlauf von <m>z</m> zu untersuchen, wenn <m>x</m> von
+                <m>1</m> bis <m>\infty</m> geht. Wir wissen, daß <m>P^{(\alpha)}</m> und <m>P^{(\alpha')}</m> gleich sind linearen
+                Ausdrücken von <m>P^{(\gamma)}</m>, <m>P^{(\gamma')}</m> mit konstanten Koeffizienten, und zwar sind
+                diese Koeffizienten reell. Wenn <m>x</m> größer wird als <m>1</m>, so ist
+                <md>
+                    \frac{P^{(\gamma')}}{P^{(\gamma)}} = (1 - x)^{\gamma' - \gamma} (1 + A_1 (1 - x) + \cdots).
+                </md>
+            </p>
+            <p>
+                Wenn wir für <m>0 \lt x \lt 1</m> das Argument von <m>x</m> gleich Null nehmen,
+                so erhalten wir für die Werte von <m>z</m> die Form
+                <md>
+                    z = \frac{p + p' e^{(\gamma - \gamma')\pi i}}{q + q' e^{(\gamma - \gamma')\pi i}}
+                </md>
+                und <m>p, p'</m>, <m>q, q'</m> bleiben immer reell. Die Werte von <m>z</m> liegen daher auf
+                einem Kreisbogen.
+            </p>
+            <p>
+                Es fragt sich nur noch, ob <m>z</m> jeden Wert, der innerhalb dieser
+                Figur liegt, einmal und nur einmal annimmt.
+            </p>
+            <p>
+                Innerhalb dieses Größengebietes ist <m>z</m> eine stetige Funktion von <m>x</m>.
+                Wenn wir umgekehrt <m>x</m> als Funktion von <m>z</m> betrachten, so wird
+                die Derivierte <m>\frac{dz}{dx}</m> immer endlich und stetig bleiben, wenn nicht <m>x</m> eine
+                mehrdeutige Funktion von <m>z</m> ist; und umgekehrt, wenn dieses der Fall
+                wäre, so würde für einen Verzweigungswert dieser Funktion <m>\frac{dz}{dx} = \infty</m>
+                oder <m>\frac{dz}{dx} = 0</m> werden müssen.
+            </p>
+            <p>
+                Um also zu untersuchen, ob <m>\frac{dz}{dx}</m> immer endlich bleibt, bilden wir
+                <md>
+                    \frac{dz}{dx} = \frac{Y_1 Y_2' - Y_2 Y_1'}{Y_2^2}
+                </md>
+                Nun ist
+                <md>
+                    Y_1 Y_2' - Y_2 Y_1' = C x^{\alpha + \alpha' - 1} (1 - x)^{\gamma + \gamma' - 1},
+                </md>
+                <!-- page 80 (PDF 662) -->
+                und <m>Y_2</m> nirgends im Innern unendlich. Also kann <m>\frac{dz}{dx}</m> nicht verschwinden,
+                außer in den Stellen <m>0</m>, <m>1</m>, <m>\infty</m>. [Es wird aber auch nicht unendlich]
+                und darum ist <m>x</m> innerhalb des von zwei Geraden und dem Kreisbogen
+                begrenzten Gebietes eine eindeutige Funktion von <m>z</m>.<xref ref="nachtraege-3-anm-2" text="custom">(2)</xref>
+            </p>
+            <p>
+                Bei komplizierteren Differentialgleichungen wird im allgemeinen <m>x</m>
+                nicht eine eindeutige Funktion von <m>z</m> werden.
+            </p>
+            <p>
+                In der Theorie der ganzen elliptischen Integrale hat man auch
+                den Quotienten <m>\frac{K'}{K}</m> als Variable eingeführt, und ähnlich ist es auch bei
+                diesen Funktionen.
+            </p>
+        </subsection>
+
+        <!-- Original: 3. -->
+        <subsection xml:id="nachtraege-3-b-3">
+            <title/>
+            <p>
+                Wir bedürfen jetzt der Abbildung der Kugelfläche auf eine Ebene,
+                so daß die kleinsten Teile einander ähnlich werden.<xref ref="nachtraege-3-anm-3" text="custom">(3)</xref> Wir führen
+                auf der Kugel vom Radius 1 Polarkoordinaten ein und verstehen
+                unter <m>\Theta</m> den Bogen eines größten Kreises durch einen festen Punkt <m>O</m>,
+                von <m>0</m> an gezählt, und unter <m>\varphi</m> den Winkel dieses größten Kreises mit
+                einem festen größten Kreis in <m>O</m>, so daß <m>\Theta = \text{const.}</m> die Gleichung der
+                Parallelkreise und <m>\varphi = \text{const.}</m> die Gleichung der Meridiankurven wird.
+            </p>
+            <p>
+                Die Koordinaten eines Punktes in der Ebene bezeichnen wir mit
+                <m>u, v</m> und diese werden zufolge der Abbildung Funktionen von <m>\Theta, \varphi</m>.
+            </p>
+            <p>
+                Das Linienelement auf der Kugelfläche wird<fn xml:id="nachtraege-3-corrected-2">The original prints <m>d\varphi</m> in the last term, an apparent misprint for <m>d\varphi^2</m>. The line element on the unit sphere is quadratic in the differentials, and the ratio in the next display has the square.</fn>
+                <md>
+                    d\Theta^2 + \sin \Theta^2 d\varphi^2
+                </md>
+                und in der Ebene
+                <md>
+                    du^2 + dv^2.
+                </md>
+                Das Verhältnis
+                <md>
+                    \frac{d\Theta^2 + \sin \Theta^2 d\varphi^2}{du^2 + dv^2} = \frac{(d\Theta + i \sin \Theta d\varphi) (d\Theta - i \sin \Theta d\varphi)}{(du + i dv) (du - i dv)}
+                </md>
+                soll nun unabhängig von dem Verhältnis <m>d\Theta : d\varphi</m> sein. Daher müssen
+                die Faktoren des Zählers einzeln durch die des Nenners teilbar sein,
+                und zwar können wir immer annehmen, daß <m>du + idv</m> den Faktor
+                <m>d\Theta + i \sin \Theta d\varphi</m> teilt. Denn wir können ja die Koordinaten in der
+                Ebene beliebig annehmen. Würden wir die andere Annahme machen,
+                so würde die Ähnlichkeit die entgegengesetzte sein.
+            </p>
+            <p>
+                Wenn wir <m>u + iv = z</m> setzen, so ist
+                <md>
+                    dz = m (d\Theta + i \sin \Theta d\varphi),
+                </md>
+                wo <m>m</m> eine Funktion von <m>\Theta</m> und <m>\varphi</m> bedeutet und so zu wählen ist,
+                daß die rechte Seite ein vollständiges Differential ist. Setzen wir
+                <m>m = (\sin \Theta)^{-1}</m>, so bekommen wir
+                <md>
+                    z = \log \operatorname{tang} \frac{\Theta}{2} + i\varphi.
+                </md>
+                <!-- page 81 (PDF 663) -->
+                Die allgemeinste Lösung der Aufgabe bekommen wir, wenn wir eine
+                Funktion der complexen Variablen <m>\log \operatorname{tang} \frac{\Theta}{2} + i\varphi</m> für <m>z</m> nehmen.
+            </p>
+            <p>
+                Wir setzen <m>z = \operatorname{tang} \frac{\Theta}{2} e^{i\varphi}</m>.
+            </p>
+            <p>
+                Diese Funktion nimmt auf der Kugeloberfläche jeden Wert einmal
+                und nur einmal an, wenn <m>\Theta</m> von <m>0</m> bis <m>\pi</m> geht und <m>\varphi</m> von <m>0</m> bis <m>2\pi</m>.
+                Für den einen Pol wird dann <m>z = 0</m> und für den andern unendlich.
+                Man kann den Punkt der Kugel, welcher einem Punkt der Ebene entspricht,
+                leicht finden, wenn man sich die Kugel die <m>z</m>-Ebene im Nullpunkt
+                berührend denkt, und dann von diesem aus auf der Kugel den
+                Winkel <m>\Theta</m> zählt. Man hat nur den andern Pol mit <m>z</m> zu verbinden
+                und den Schnittpunkt von <m>Pz</m> mit der Kugel aufzusuchen. Zwei
+                Punkten, welche auf der Kugel diametral gegenüber liegen, entsprechen
+                die Werte <m>c</m> und <m>1/c'</m>, wenn <m>c</m> und <m>c'</m> konjugierte Größen sind. Geht
+                ein Kreis durch die Punkte <m>a</m> und <m>b</m>, so ist auf diesem Kreis das Argument
+                von <m>\frac{z - a}{z - b}</m> konstant.
+            </p>
+        </subsection>
+
+        <!-- Original: 4. -->
+        <subsection xml:id="nachtraege-3-b-4">
+            <title/>
+            <p>
+                Wir haben früher den Quotienten zweier Partikularlösungen
+                <m>P^{(\alpha)} : P^{(\alpha')}</m> durch <m>z</m> bezeichnet und haben untersucht, wie sich <m>z</m> ändert,
+                wenn <m>x</m> die Begrenzung des Gebietes der Größen mit positivem imaginärem
+                Bestandteil durchläuft. Wir erhalten so als Begrenzung des
+                Gebietes für <m>z</m> zwei gerade Linien, welche den Winkel <m>(\alpha - \alpha')\pi</m> miteinander
+                bilden in dem <m>x = 0</m> entsprechenden Punkte, und einen Kreisbogen,
+                welcher mit den beiden Geraden resp. die Winkel <m>(\beta - \beta')\pi</m>,
+                <m>(\gamma - \gamma')\pi</m> bildet.
+            </p>
+            <p>
+                Wir setzen diese drei Winkel als positiv und kleiner als <m>\pi</m> voraus
+                [Ist dann auch noch ihre Summe größer als <m>\pi</m>,] so kann man die
+                Übertragung dieser ebenen Figur auf die Kugel immer so einrichten,
+                daß den Begrenzungslinien größte Kreise entsprechen.
+            </p>
+            <p>
+                Dann wird das Gebiet von <m>z</m> auf der Kugel auf ein sphärisches
+                Dreieck abgebildet, dessen Winkel <m>(\alpha - \alpha')\pi</m>, <m>(\beta - \beta')\pi</m>, <m>(\gamma - \gamma')\pi</m> sind,
+                und die wir mit <m>\lambda\pi</m>, <m>\mu\pi</m>, <m>\nu\pi</m> bezeichnen. Betrachten wir die Verteilung
+                der Werte von <m>x</m> auf diesem sphärischen Dreieck, so wird an der
+                Spitze des Winkels <m>\lambda\pi</m>: <m>x = 0</m>, an der Spitze von <m>\mu\pi</m>: <m>x = \infty</m> und an
+                der Spitze von <m>\nu\pi</m>: <m>x = 1</m> werden. Denken wir uns die Funktion <m>x</m>
+                fortgesetzt über eine der Begrenzungslinien, so wird, während <m>x</m> die
+                Werte mit negativem imaginärem Bestandteil durchläuft, <m>z</m> die Werte
+                durchlaufen müssen, welche in einem symmetrisch-kongruenten anstoßenden
+                sphärischen Dreieck liegen. Es würden sich so beständig
+                <!-- page 82 (PDF 664) -->
+                symmetrisch-kongruente sphärische Dreiecke anschließen. Auf diese
+                Weise lassen sich die Werte, welche die Funktion <m>z</m> von <m>x</m> annimmt,
+                wenn diese Funktion beliebig weit fortgesetzt wird, geometrisch darstellen.
+            </p>
+        </subsection>
+
+        <!-- Original: 5. -->
+        <subsection xml:id="nachtraege-3-b-5">
+            <title/>
+            <p>
+                Betrachten wir also <m>x</m> als Funktion von <m>z</m>, <m>x = f(z)</m>, so wird diese
+                Funktion außer von <m>z</m> nur noch abhängen von den Exponentendifferenzen
+                <m>\lambda, \mu, \nu</m>. Denn die Ausdrücke für <m>z</m> bleiben ungeändert, wenn
+                wir <m>y</m> mit einem Ausdruck von der Form <m>x^{\delta} (1 - x)^{\varepsilon}</m> multiplizieren.
+                Bezeichnet <m>x_1</m> eine andere ähnliche Funktion von <m>z</m> mit den Exponentendifferenzen
+                <m>\lambda_1</m>, <m>\mu_1</m>, <m>\nu_1</m>, so kann man sich die Frage stellen: <em>In welchen
+                Fällen findet zwischen <m>x</m> und <m>x_1</m> eine algebraische Relation statt?</em>
+            </p>
+            <p>
+                Wenn wir nun annehmen, daß zwischen <m>x</m> und <m>x_1</m> eine algebraische
+                Gleichung <m>F(\overset{m}{x}, \overset{n}{x_1}) = 0</m> besteht, so können wir ein Gebiet für <m>z</m> abgrenzen,
+                so daß in diesem Gebiet die Funktionen <m>x</m> und <m>x_1</m> jedes der
+                Gleichung <m>F = 0</m> genügende Wertepaar einmal und nur einmal annehmen.
+                Nun entsprechen einem bestimmten Werte von <m>x</m> <m>n</m> Werte
+                von <m>x_1</m>, es wird also jeder Wert von <m>x</m> in diesem Gebiete <m>n</m>-mal vorkommen
+                müssen, also das Größengebiet von <m>x</m> die ganze unendliche
+                Ebene <m>n</m>-mal überdecken. Dann aber besteht das Gebiet von <m>z</m> aus
+                <m>n</m> Paaren symmetrisch-kongruenter, sphärischer Dreiecke, mit den
+                Winkeln <m>\lambda\pi</m>, <m>\mu\pi</m>, <m>\nu\pi</m>. Ebenso wird aber jeder Wert von <m>x_1</m> <m>m</m>-mal
+                vorkommen müssen und es muß daher dieselbe Figur sich auch aus
+                <m>m</m> Paaren symmetrisch-kongruenter Dreiecke mit den Winkeln <m>\lambda_1\pi</m>,
+                <m>\mu_1\pi</m>, <m>\nu_1\pi</m> zusammensetzen lassen.
+            </p>
+            <p>
+                Es muß sich also dann ein und dieselbe sphärische Figur sowohl
+                aus <m>n</m> Paaren symmetrisch-kongruenter Dreiecke mit den Winkeln <m>\lambda\pi</m>,
+                <m>\mu\pi</m>, <m>\nu\pi</m> zusammensetzen lassen, als auch aus <m>m</m> Paaren solcher Dreiecke
+                mit den Winkeln <m>\lambda_1\pi</m>, <m>\mu_1\pi</m>, <m>\nu_1\pi</m>.
+            </p>
+            <p>
+                Das ist dieselbe Frage, wie die folgende: Wann läßt sich eine
+                Funktion <m>z(x)</m> durch eine algebraische Substitution in eine ähnliche
+                transformieren?<xref ref="nachtraege-3-anm-4" text="custom">(4)</xref>
+            </p>
+            <p>
+                Wir haben nun schon einige solche algebraische Transformationen
+                kennen gelernt und wollen diese jetzt geometrisch deuten.
+            </p>
+            <p>
+                Es konnte jede der Funktionen <m>P(\mu, \nu, \frac{1}{2}, x)</m>, <m>P(\nu, 2\mu, \nu, x_1)</m>,
+                <m>P(\mu, 2\nu, \mu, x_2)</m> durch die andern ausgedrückt werden, wobei
+                <md>
+                    x = 4x_1 (1 - x_1) = \frac{1}{4x_2 (1 - x_2)}
+                </md>
+                war.
+            </p>
+            <p>
+                <!-- page 83 (PDF 665) -->
+                Wir hätten also ein rechtwinkliges sphärisches Dreieck, in welchem
+                ein Winkel <m>\mu\pi</m>, der andere <m>\nu\pi</m> ist.
+            </p>
+            <p>
+                Wenn wir an dieses längs der Basis ein symmetrisch-kongruentes
+                Dreieck anlegen, so können wir das sphärische Viereck <m>ABCD</m> auch
+                zerlegen in zwei symmetrisch-kongruente Dreiecke
+                mit den Winkeln <m>2\mu\pi</m>, <m>\nu\pi</m>, <m>\nu\pi</m> oder <m>2\nu\pi</m>, <m>\mu\pi</m>, <m>\mu\pi</m>.
+            </p>
+            <!-- Original: Fig. 3 is set at the right of the next paragraph. -->
+            <figure xml:id="nachtraege-3-figure-3">
+                <!-- Original: Fig. 3. -->
+                <caption/>
+                <image source="nachtraege-3-figure-3" width="22%">
+                    <description>
+                        <p>A spherical quadrilateral <m>ABCD</m> shaped like a lens standing upright: <m>B</m> at the top, <m>D</m> at the bottom, <m>A</m> at the left and <m>C</m> at the right, its four sides curved arcs. A vertical line joins <m>B</m> and <m>D</m> and a horizontal line joins <m>A</m> and <m>C</m>; they cross at the point <m>O</m>. The angles at <m>B</m> and at <m>D</m> are each split by the vertical line into two angles marked <m>\nu</m>; the angles at <m>A</m> and at <m>C</m> are each split by the horizontal line into two angles marked <m>\mu</m>; the four right angles at <m>O</m> are marked one half.</p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                Wir können auch leicht die algebraischen Gleichungen
+                zwischen den Funktionen <m>x</m>, <m>x_1</m>, <m>x_2</m> finden,
+                welche zu den einzelnen Dreiecken gehören, nämlich
+                <m>x</m> zu <m>AOB</m>, <m>x_1</m> zu <m>ADB</m> und <m>x_2</m> zu <m>ACB</m>. Nehmen
+                wir an, <m>x</m> erhalte in <m>O</m> den Wert <m>1</m>, in <m>B</m> den
+                Wert <m>0</m> und in <m>C</m> <mdash/> und daher auch in <m>A</m> <mdash/>
+                den Wert <m>\infty</m>. Weil nun das Viereck einerseits aus
+                zwei Paaren zu <m>x</m> gehöriger und andrerseits aus
+                einem Paar zu <m>x_1</m> gehöriger Dreiecke zusammengesetzt
+                ist, so ist <m>x</m> eine rationale Funktion von <m>x_1</m>,
+                welche jeden Wert zweimal annimmt, wenn <m>x_1</m> alle seine Werte einmal
+                annimmt. Nehmen wir an, <m>x_1</m> nehme die Werte <m>\infty</m>, <m>1</m>, <m>0</m> an resp. in
+                <m>ADB</m>, so wird <m>x_1</m> auch in <m>C</m> den Wert <m>\infty</m> annehmen. Dann wird <m>x</m>
+                nur unendlich, wenn es auch <m>x_1</m> wird, und ist daher eine ganze rationale
+                Funktion zweiten Grades von <m>x_1</m>, welche für <m>x_1 = 0, 1</m> verschwindet.
+                Daher ist
+                <md>
+                    x = c x_1 (1 - x_1),
+                </md>
+                wo die Konstante <m>c</m> durch die Bemerkung bestimmt werden kann, daß
+                bei einmaliger Umlaufung des Punktes <m>0</m> mit der Variablen <m>z</m> der zugehörige
+                Wert von <m>x_1</m> einmal umkreist wird, dagegen von <m>x</m> der Wert <m>1</m>
+                zweimal. Also verschwindet, wenn <m>x_1</m> für <m>z = 0</m> den Wert <m>\mathfrak{x}_1</m> annimmt,
+                auch die Derivierte <m>\frac{dx}{dx_1}</m> für <m>x_1 = \mathfrak{x}_1</m>. Dies gibt <m>\mathfrak{x}_1 = \frac{1}{2}</m>, <m>c = 4</m>. Damit
+                ist die frühere Transformation
+                <md>
+                    x = 4x_1 (1 - x_1)
+                </md>
+                wiedergewonnen. Ebenso könnte man die Gleichung <m>x = \frac{1}{4x_2 (1 - x_2)}</m>
+                erhalten.
+            </p>
+            <p>
+                Man würde auch auf geometrischem Wege finden, daß, wenn zwei
+                Exponentendifferenzen ganz willkürlich bleiben sollen, keine andern
+                Transformationen möglich sind, indem sich keine andere Figur auf
+                mehr als eine Art aus Paaren symmetrisch-kongruenter Dreiecke zusammensetzen
+                läßt. Für den Fall, daß nur eine Exponentendifferenz
+                willkürlich ist, haben wir zunächst das gleichseitige Dreieck <m>ABC</m>
+                (<xref ref="nachtraege-3-figure-4" text="custom">Fig. 4</xref>) mit den Winkeln <m>\nu\pi</m>. Zerlegen wir dieses durch die Winkelhalbierenden,
+                <!-- page 84 (PDF 666) -->
+                so erhalten wir drei Paare symmetrisch-kongruenter Dreiecke mit den Winkeln
+                <m>\frac{\pi}{2}</m>, <m>\frac{\pi}{3}</m>, <m>\frac{\nu\pi}{2}</m>, und daher läßt sich die Funktion
+                <m>P(\nu, \nu, \nu, x)</m> durch eine algebraische Transformation
+                in die Funktion
+                <md>
+                    P\left(\frac{1}{2}, \frac{1}{3}, \frac{\nu}{2}, x_1\right)
+                </md>
+                überführen oder auch unter Anwendung der
+                vorigen Transformation in die Funktion
+                <md>
+                    P\left(\frac{1}{3}, \frac{1}{3}, \nu, x_2\right) \text{ und } P\left(\frac{2}{3}, \frac{\nu}{2}, \frac{\nu}{2}, x_3\right),
+                </md>
+                und auch in
+                <md>
+                    P\left(\nu, \frac{\nu}{2}, \frac{1}{2}, x_4\right),\quad P\left(\frac{\nu}{2}, 2\nu, \frac{\nu}{2}, x_5\right).
+                </md>
+            </p>
+            <!-- Original: Fig. 4 is set at the left of the paragraphs above and below. -->
+            <figure xml:id="nachtraege-3-figure-4">
+                <!-- Original: Fig. 4. -->
+                <caption/>
+                <image source="nachtraege-3-figure-4" width="25%">
+                    <description>
+                        <p>A tall pointed oval made of two curved arcs meeting at <m>C</m> at the top and <m>D</m> at the bottom, with a vertical line from <m>C</m> to <m>D</m>. A horizontal line joins <m>A</m> on the left arc to <m>B</m> on the right arc, crossing the vertical line at <m>M</m>. Above it, arcs from <m>A</m> to <m>F</m> (on the right arc) and from <m>B</m> to <m>E</m> (on the left arc) cross on the vertical line at <m>K</m>; below it, arcs from <m>A</m> to <m>G</m> (on the right arc) and from <m>B</m> to <m>H</m> (on the left arc) cross on the vertical line at <m>L</m>. Angles are marked: <m>\nu/2</m> on each side of the vertical line at <m>C</m> and at <m>D</m>; <m>\nu/2</m> twice at <m>A</m> and at <m>B</m>, above the horizontal line; one half twice at <m>E</m> and at <m>F</m>; one third six times round <m>K</m>; one half on each side of the vertical line at <m>M</m>; one third twice at <m>L</m>, above the crossing.</p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                Das rechtwinklig gleichschenklige sphärische
+                Dreieck <m>ABC</m> (<xref ref="nachtraege-3-figure-5" text="custom">Fig. 5</xref>) würde zur Funktion
+                <md>
+                    P\left(\frac{1}{2}, \nu, \nu, x\right)
+                </md>
+                gehören und die Transformation ergeben in
+                <m>P(\nu, 2\nu, \nu, x_1)</m> und <m>P\left(\frac{1}{4}, \nu, \frac{1}{2}, x_2\right)</m>, sowie in <m>P\left(\frac{1}{4}, 2\nu, \frac{1}{4}, x_3\right)</m>.
+            </p>
+            <p>
+                Außer diesen Transformationen, bei denen noch eine Exponentendifferenz
+                willkürlich bleibt, müssen aber noch
+                einige andere stattfinden, bei welchen alle Exponentendifferenzen
+                feste Werte haben. Jeder
+                reguläre Körper muß auf eine solche Transformation
+                führen, denn wir haben ja hier
+                die Zusammensetzung einer und derselben sphärischen
+                Figur aus kongruenten sphärischen
+                Dreiecken. Ist aber diese bekannt, so lassen
+                sich die Transformationen leicht wirklich aufstellen.
+            </p>
+            <!-- Original: Fig. 5 is set at the left of the paragraphs above and below. -->
+            <figure xml:id="nachtraege-3-figure-5">
+                <!-- Original: Fig. 5. -->
+                <caption/>
+                <image source="nachtraege-3-figure-5" width="27%">
+                    <description>
+                        <p>A figure bounded on the left by a vertical line from <m>C</m> at the top through <m>A</m> to <m>E</m> at the bottom, and on the right by curved arcs: an arc from <m>C</m> over to <m>D</m> at the upper right, an arc from <m>D</m> down to <m>B</m>, an arc from <m>B</m> down to <m>H</m> at the lower right, and an arc from <m>H</m> back to <m>E</m>. A horizontal line joins <m>A</m> to <m>B</m>. Straight lines run from <m>A</m> to <m>D</m> and from <m>A</m> to <m>H</m>; an arc from <m>C</m> to <m>B</m> crosses <m>AD</m> at <m>F</m>, and an arc from <m>B</m> to <m>E</m> crosses <m>AH</m> at <m>G</m>. Angles are marked: <m>\nu</m> at <m>C</m> and at <m>E</m> (twice each), <m>\nu</m> four times round <m>B</m>; one quarter four times at <m>A</m> and twice each at <m>D</m> and at <m>H</m>; one half at <m>F</m> and at <m>G</m> (three times each).</p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                Eine besondere Behandlung würde der Fall
+                erfordern, wo eine Exponentendifferenz gleich
+                Null [oder die Summe der drei Winkel <m>\leqq \pi</m>
+                ist].<xref ref="nachtraege-3-anm-5" text="custom">(5)</xref> In diesem Falle wird man statt der
+                sphärischen Dreiecke ebene Figuren zu betrachten
+                haben.
+            </p>
+        </subsection>
+
+        <!-- Original: 6. -->
+        <subsection xml:id="nachtraege-3-b-6">
+            <title/>
+            <p>
+                Wir wurden auf diese letztere Betrachtung geführt durch die Einführung
+                des Quotienten zweier Partikularlösungen unserer Differentialgleichung
+                <!-- page 85 (PDF 667) -->
+                oder vielmehr durch Betrachtung des Quotienten als Funktion
+                der unabhängigen Variablen.
+            </p>
+            <p>
+                Wir müssen nun noch andere Funktionen betrachten, die ebenfalls
+                mit den Lösungen linearer homogener Differentialgleichungen zusammenhängen.
+            </p>
+            <p>
+                Wir haben bisher nur Differentialgleichungen von der Form behandelt
+                <md>
+                    a_0 \frac{d^n y}{dx^n} + a_1 \frac{d^{n-1} y}{dx^{n-1}} + a_2 \frac{d^{n-2} y}{dx^{n-2}} + \cdots + a_n y = 0,
+                </md>
+                wo die <m>a_0, a_1, a_2, \cdots, a_n</m> rationale Funktionen von <m>x</m> waren, und die
+                wesentlichste Eigenschaft der Lösungen war, daß, wenn wir <m>n</m> Partikularlösungen
+                haben, jede andere Lösung ein linearer Ausdruck mit
+                konstanten Koeffizienten eben dieser ist. Daraus folgt, daß, wenn die
+                Koeffizienten und <m>x</m> wieder denselben Wert annehmen, diese Funktionen
+                lineare Funktionen der früheren sein müssen. Wir haben aber
+                den Fall noch nicht behandelt, wo die Differentialgleichung linear ist,
+                aber nicht homogen, so daß die rechte Seite nicht Null ist, sondern
+                eine gegebene Funktion von <m>x</m>. Wir wollen annehmen, wir hätten eine
+                solche Differentialgleichung
+                <md>
+                    a_0 \frac{d^n \eta}{dx^n} + a_1 \frac{d^{n-1} \eta}{dx^{n-1}} + a_2 \frac{d^{n-2} \eta}{dx^{n-2}} + \cdots + a_n \eta = C(x).
+                </md>
+                Die Auflösung einer solchen Gleichung läßt sich zurückführen auf die
+                Auflösung einer linearen homogenen Gleichung <m>n^{\text{ter}}</m> Ordnung, und zwar
+                gibt es hauptsächlich zwei Methoden, die beide von Lagrange herrühren.
+            </p>
+            <p>
+                Wenn man die <m>n</m> partikulären Integrale <m>y_1, y_2, y_3, \cdots, y_n</m> der Gleichung
+                für <m>C(x) = 0</m> kennt, so wird, wenn man für <m>y</m> den Ausdruck
+                <m>C_1 y_1 + C_2 y_2 + C_3 y_3 + \cdots + C_n y_n</m> setzt, dieser Ausdruck der ersten Differentialgleichung
+                genügen, wenn die <m>C_i</m> Konstanten sind. Wenn man
+                aber diesen Ausdruck in die zweite Differentialgleichung einführt und
+                die <m>C_i</m> als Funktionen von <m>x</m> betrachtet, so verschwinden die Glieder,
+                welche die <m>C_i</m> selbst enthalten und man hat dann noch einen Ausdruck,
+                der nur die Derivierten der <m>C_i</m> enthält. Diese Differentialgleichung
+                für die Derivierten der <m>C_i</m> läßt sich dann integrieren und <m>\eta</m> daraus
+                bestimmen. Man bekommt dann die <m>C_i</m> durch bloße Quadraturen, aber
+                es sind mehrere Integrationen nacheinander auszuführen.
+            </p>
+            <p>
+                Es gibt nun eine andere, ebenfalls von Lagrange herrührende
+                Methode, die bequemer ist. Diese besteht darin, daß man die gegebene
+                Differentialgleichung mit einem unbestimmten Faktor <m>v</m> multipliziert
+                und dann zwischen den Grenzen <m>0</m> und <m>x</m> beiderseits integriert. Die
+                <!-- page 86 (PDF 668) -->
+                einzelnen Glieder der linken Seite sind dann durch partielle Integration
+                so umzuformen, daß in jedem Glied <m>\eta</m> als Faktor unter dem Integralzeichen
+                erscheint.
+            </p>
+            <p>
+                Man erhält so bei unbestimmter Integration
+                <md>
+                    <mrow>\int \eta \left(a_n v - \frac{d(a_{n-1} v)}{dx} + \frac{d^2(a_{n-2} v)}{dx^2} - \frac{d^3(a_{n-3} v)}{dx^3} + \cdots\right) dx</mrow>
+                    <mrow>+ \eta \left(a_{n-1} v - \frac{d(a_{n-2} v)}{dx} + \cdots\right) + \frac{d\eta}{dx} \left(a_{n-2} v - \frac{d(a_{n-3} v)}{dx} + \cdots\right)</mrow>
+                    <mrow>+ \cdots + a_0 v \frac{d^{n-1} \eta}{dx^{n-1}} = \int C(x) v dx.</mrow>
+                </md>
+            </p>
+            <p>
+                Wird dann für <m>v</m> eine Lösung der Differentialgleichung<xref ref="nachtraege-3-anm-6" text="custom">(6)</xref>
+                <md>
+                    a_n v - \frac{d(a_{n-1} v)}{dx} + \frac{d^2(a_{n-2} v)}{dx^2} - \cdots + (- 1)^n \frac{d^n(a_0 v)}{dx^n} = 0
+                </md>
+                gesetzt, so fällt das Integral links weg. Bezeichnen wir die <m>n</m> unabhängigen
+                partikulären Lösungen derselben mit <m>v_1, v_2, v_3, \cdots, v_n</m>, so können
+                wir für <m>v</m> setzen <m>c_1 v_1 + c_2 v_2 + \cdots + c_n v_n</m> und die Verhältnisse der <m>c_1, c_2, \cdots, c_n</m>
+                so bestimmen, daß, wenn wir die Integration zwischen <m>0</m> und <m>x</m> ausführen,
+                an der obern Grenze alle Koeffizienten von <m>\eta</m> und seinen Derivierten
+                verschwinden bis auf eine. Wir erhalten so <m>\eta</m> und seine
+                Derivierten ausgedrückt durch einfache Integrale. Was nun die Eigenschaften
+                dieser Funktionen betrifft, so haben wir früher nur bemerkt,
+                daß dieselben sich zurückführen lassen auf die Lösungen einer homogenen
+                Differentialgleichung <m>n^{\text{ter}}</m> Ordnung. Wenn <m>\eta</m> irgend eine Lösung bedeutet,
+                so ist auch <m>\eta + c_1 y_1 + c_2 y_2 + c_3 y_3 + \cdots + c_n y_n</m> eine solche und
+                jede andere ist in dieser Form enthalten, denn der Teil, der von
+                den <m>y</m> herrührt, wird gleich <m>0</m> und der von <m>\eta</m> herrührende <m>= C(x)</m>.
+                Daraus folgt nun, daß die Funktion <m>\eta</m> übergeht in <m>\eta + c_1 y_1 + c_2 y_2
+                + c_3 y_3 + \cdots + c_n y_n</m>, wenn <m>x</m> und die Koeffizienten wieder denselben
+                Wert annehmen.
+            </p>
+        </subsection>
+
+        <!-- Original: 7. -->
+        <subsection xml:id="nachtraege-3-b-7">
+            <title/>
+            <p>
+                Gehen wir jetzt zu speziellen Fällen über, so haben wir gefunden,
+                daß das Integral
+                <md>
+                    \int s^a (1 - s)^b (1 - xs)^c ds
+                </md>
+                zwischen irgend zwei Werten genommen, für welche die Funktion unter
+                dem Integralzeichen gleich Null wird, als Funktion von <m>x</m> einer Differentialgleichung
+                zweiter Ordnung mit rationalen Koeffizienten in <m>x</m> genügen
+                muß, und zwar folgt dies daraus, daß sich die Werte, in welche
+                <!-- page 87 (PDF 669) -->
+                das Integral übergeht, wenn <m>x</m> einen der Punkte <m>0</m>, <m>1</m>, <m>\infty</m> umläuft,
+                homogen und linear mit konstanten Koeffizienten durch zwei unter
+                ihnen ausdrücken ließen. Die Differentialgleichung können wir leicht
+                verifizieren, indem wir das Integral einsetzen. Wenn wir nun links statt
+                des bestimmten Integrals das unbestimmte einsetzen, so läßt sich die
+                Integration auch unbestimmt ausführen, aber das Resultat verschwindet
+                dann nicht an den Grenzen und die rechte Seite wird dann nicht
+                gleich Null.
+            </p>
+            <p>
+                Es war<fn xml:id="nachtraege-3-corrected-3">The original prints <m>(1 - xs)^{\alpha - \beta - \gamma}</m>, an apparent misprint for <m>(1 - xs)^{-\alpha - \beta' - \gamma}</m>. The formula recalls (<q>Es war</q>) the integral representation of part A, where the other two exponents agree with this line and the third is the one given here.</fn>
+                <md>
+                    <mrow>P \begin{pmatrix} 0 \amp \infty \amp 1 \amp \\ \alpha \amp \beta \amp \gamma \amp x \\ \alpha' \amp \beta' \amp \gamma' \amp \end{pmatrix}</mrow>
+                    <mrow>= \text{const.}\, x^{\alpha} (1 - x)^{\gamma} \int s^{-\alpha' - \beta' - \gamma'} (1 - s)^{-\alpha' - \beta - \gamma} (1 - xs)^{-\alpha - \beta' - \gamma} ds,</mrow>
+                </md>
+                das Integral genommen zwischen irgend zweien der Werte <m>0</m>, <m>1</m>, <m>\infty</m>, <m>x^{-1}</m>.
+                Wir wollen noch <m>\alpha</m> und <m>\gamma</m> gleich Null setzen und schreiben
+                <md>
+                    y = \int s^a (1 - s)^b (1 - xs)^c ds.
+                </md>
+                Die linke Seite der Differentialgleichung wird dann
+                <md>
+                    (1 - x) \frac{d^2 y}{(d \log x)^2} + (a + b + 1 - (a - c + 1) x) \frac{dy}{d \log x} + c (1 + a) xy.
+                </md>
+                Substituieren wir für <m>y</m> die Funktion
+                <md>
+                    \eta = \int_0^s s^a (1 - s)^b (1 - xs)^c ds,
+                </md>
+                so wird der obige Ausdruck eine Funktion von <m>s</m> und <m>x</m>, <m>F(s, x)</m>. Wenn
+                nun <m>s</m> einen geschlossenen Weg durchläuft, so wird sich <m>\eta</m> ändern, aber
+                der neue Wert von <m>\eta</m> wird sich homogen und linear ausdrücken lassen
+                durch das Integral von <m>0</m> bis <m>s</m> und Integrale zwischen den Grenzen
+                <m>0, 1, \infty, x^{-1}</m>. Da nun die letzteren Integrale den Differentialausdruck
+                zu Null machen, so kann sich <m>F(s, x)</m> nur um einen konstanten Faktor
+                ändern, wenn <m>s</m> einen geschlossenen Weg durchläuft; außerdem muß
+                es für <m>s = 0, 1, \infty, x^{-1}</m> verschwinden bei geeigneter Beschränkung
+                von <m>a, b, c</m>. Dadurch könnte man den Ausdruck direkt bestimmen.
+                Rechnet man denselben durch Einsetzen des Integrals für <m>\eta</m> aus, so
+                erhält man
+                <!-- The closing bracket of (1 - s) at the end of the first line is faint (PDF 669). -->
+                <md>
+                    <mrow>F(s, x) = cx \int s^a (1 - s)^b (1 - xs)^{c - 2} ((a + 1) (1 - xs) (1 - s)</mrow>
+                    <mrow>- (b + 1) s (1 - xs) - (c - 1) s (1 - s) x) ds = cxs^{a + 1} (1 - s)^{b + 1} (1 - xs)^{c - 1},</mrow>
+                </md>
+                wenn für die untere Grenze eine Nullstelle der rechten Seite gewählt wird.
+            </p>
+            <p>
+                <!-- page 88 (PDF 670) -->
+                Wir erhalten also für das Integral
+                <md>
+                    \eta = \int_0^s s^a (1 - s)^b (1 - xs)^c ds
+                </md>
+                die Differentialgleichung
+                <md>
+                    <mrow>(1 - x) \frac{d^2 \eta}{(d \log x)^2} + (a + b + 1 - (a - c + 1) x) \frac{d\eta}{d \log x} + c (1 + a) x\eta</mrow>
+                    <mrow>= cxs^{a + 1} (1 - s)^{b + 1} (1 - xs)^{c - 1}.</mrow>
+                </md>
+            </p>
+        </subsection>
+
+        <!-- Original: 8. -->
+        <subsection xml:id="nachtraege-3-b-8">
+            <title/>
+            <p>
+                Wir wollen annehmen, wir hätten eine Differentialgleichung von
+                der Form
+                <md>
+                    f(x) \frac{d^2 y}{dx^2} + g(x) \frac{dy}{dx} + h(x) y = 0
+                </md>
+                und wollen versuchen, unsere Differentialgleichung durch ein bestimmtes
+                Integral zu lösen.
+            </p>
+            <p>
+                Dies gelingt sehr häufig durch den Ansatz<xref ref="nachtraege-3-anm-7" text="custom">(7)</xref>
+                <md>
+                    y = \int (x - s)^{\alpha} v ds,
+                </md>
+                wobei <m>v</m> eine Funktion von <m>s</m> allein ist, und die Grenzen von <m>x</m> unabhängig
+                sein sollen. Wir substituieren den Ausdruck in die Differentialgleichung
+                und bekommen dann unter dem Integralzeichen
+                <md>
+                    v \left(\alpha (\alpha - 1) f(x) (x - s)^{\alpha - 2} + \alpha g(x) (x - s)^{\alpha - 1} + h(x) (x - s)^{\alpha}\right).
+                </md>
+                Wir können nun <m>f(x), g(x), h(x)</m> nach Potenzen von <m>(x - s)</m> entwickeln,
+                und wenn die Funktionen <m>f, g, h</m> ganze rationale Funktionen sind, so
+                werden wir nur eine endliche Anzahl von Gliedern erhalten von der Form
+                <md>
+                    C\varphi(s) (x - s)^{\alpha + h} v.
+                </md>
+                Durch partielle Integration können wir dann den Exponenten von <m>(x - s)</m>
+                beliebig in jedem Glied erhöhen und so erreichen, daß wir unter dem
+                Integralzeichen einen Ausdruck bekommen
+                <md>
+                    (x - s)^{\alpha + n} P(v),
+                </md>
+                wo <m>P(v) = 0</m> eine homogene lineare Differentialgleichung für <m>v</m> ist,
+                welche zwar noch den Parameter <m>\alpha</m>, aber nicht mehr <m>x</m> enthält.
+            </p>
+            <p>
+                Die Grenzen müssen dann so gewählt werden, daß der Ausdruck,
+                welcher bei der partiellen Integration heraustritt, an diesen verschwindet.
+            </p>
+            <p>
+                Wenn wir z. B. setzen
+                <md>
+                    f(x) = a_0 + a_1 x + a_2 x^2,\quad g(x) = b_0 + b_1 x,\quad h(x) = c_0,
+                </md>
+                so würde die Entwicklung von <m>f(x)</m> nach Potenzen von <m>(x - s)</m> nur
+                drei Glieder, die von <m>g(x)</m> nur zwei erhalten und der höchste Exponent
+                von <m>(x - s)</m> würde <m>\alpha</m> sein.
+            </p>
+            <p>
+                <!-- page 89 (PDF 671) -->
+                Wir würden dann für <m>v</m> die Differentialgleichung erhalten<fn xml:id="nachtraege-3-corrected-4">The original prints <m>v (\alpha - 1) f'(s) + g(s)</m> after <m>d/ds</m>, an apparent misprint for <m>v ((\alpha - 1) f'(s) + g(s))</m>. Expanding <m>f(x)</m> and <m>g(x)</m> about <m>s</m> makes the coefficient of <m>\alpha (x - s)^{\alpha - 1}</m> equal to <m>v</m> times <m>(\alpha - 1) f'(s) + g(s)</m>, whose derivative the integration by parts produces; the boundary expression below has this bracket.</fn>
+                <md>
+                    \frac{d^2 (v f(s))}{ds^2} + \frac{d}{ds} (v ((\alpha - 1) f'(s) + g(s))) + \left(\frac{1}{2} \alpha (\alpha - 1) f''(s) + \alpha g'(s) + c_0\right) v = 0,
+                </md>
+                und die Grenzen <m>s_0</m>, <m>s_1</m> im Integral wären so zu bestimmen, daß
+                <md>
+                    \Big|_{s_0}^{s_1} \alpha (x - s)^{\alpha - 1} \cdot v f(s) + (x - s)^{\alpha} \left(\frac{d (v f(s))}{ds} + v ((\alpha - 1) f'(s) + g(s))\right)
+                </md>
+                verschwindet.
+            </p>
+            <p>
+                Ließen wir aber z. B. die obere Grenze veränderlich, so würden
+                wir eine nicht homogene lineare Differentialgleichung erhalten, welcher
+                das Integral
+                <md>
+                    \eta = \int_{s_0}^s (x - s)^{\alpha} v ds
+                </md>
+                genügt.
+            </p>
+            <p>
+                Wendet man dieses Verfahren auf die Differentialgleichung für
+                <md>
+                    y = \int_0^1 s^a (1 - s)^b (1 - xs)^c ds
+                </md>
+                an, nachdem man für <m>x</m> geschrieben hat <m>x^{-1}</m>, so erhält man wieder
+                die früher abgeleitete Differentialgleichung für
+                <md>
+                    \eta = \int_0^s s^a (1 - s)^b (1 - xs)^c ds.
+                </md>
+            </p>
+            <p>
+                Wenden wir nun diese Betrachtung auf die <term>elliptischen Integrale
+                erster Gattung</term> an.
+            </p>
+            <p>
+                Man bezeichnet so die Integrale
+                <md>
+                    \frac{1}{2} \int (1 - x)^{-1/2} (1 - k^2 x)^{-1/2} x^{-1/2} dx.
+                </md>
+                Sind die Grenzen <m>0</m> und <m>1</m>, so heißt das Integral ein <term>ganzes elliptisches
+                Integral</term>:
+                <!-- The minus sign in the exponent of x is broken in the print (PDF 671). -->
+                <md>
+                    K = \frac{1}{2} \int_0^1 (1 - x)^{-1/2} (1 - k^2 x)^{-1/2} x^{-1/2} dx.
+                </md>
+                Die Differentialgleichung für die ganzen elliptischen Integrale lautet
+                <md>
+                    (1 - k^2) \frac{d^2 K}{(2 d \log k)^2} - k^2 \frac{dK}{(2 d \log k)} - \frac{1}{4} k^2 K = 0.
+                </md>
+            </p>
+            <p>
+                Wenn wir nun aus dieser Differentialgleichung die für das Integral
+                <md>
+                    u = \int_0^x (1 - x)^{-1/2} (1 - k^2 x)^{-1/2} x^{-1/2} dx
+                </md>
+                herleiten, so ergibt sich
+                <!-- page 90 (PDF 672) -->
+                <md>
+                    (1 - k^2) \frac{d^2 u}{(2 d \log k)^2} - k^2 \frac{du}{(2 d \log k)} - \frac{1}{4} k^2 u = - \frac{1}{2} k^2 x^{1/2} (1 - x)^{1/2} (1 - k^2 x)^{-3/2}
+                </md>
+                als Differentialgleichung, welcher das unbestimmte elliptische Integral
+                genügt.
+            </p>
+            <p>
+                Die allgemeine Lösung ist dann
+                <md>
+                    u + CK + C'K'.
+                </md>
+            </p>
+            <p>
+                Sehr viele Eigenschaften der ganzen elliptischen Integrale wurden
+                erst gefunden durch die Untersuchung des unbestimmten Integrals, und
+                in der That ist dieses eine sehr einfache Funktion des Parameters <m>x</m>.
+                Ebenso verhält es sich mit dem allgemeineren Integral
+                <md>
+                    \eta = \int_0^s s^a (1 - s)^b (1 - xs)^c ds.
+                </md>
+            </p>
+            <p>
+                Es ist eine viel einfachere Funktion von <m>s</m> wie von <m>x</m> und die
+                bestimmten Integrale zwischen den Grenzen <m>0</m> und <m>1</m> oder <m>1</m> und <m>x^{-1}</m>
+                treten dann bei der Untersuchung des <m>\eta</m> als Funktion von <m>s</m> auf. Die
+                allgemeine Lösung der Differentialgleichung ist dann
+                <md>
+                    \eta + C \int_0^1 + C' \int_1^{1/x}.
+                </md>
+            </p>
+            <p>
+                Auf die Differentialgleichungen, welche sich nach der auseinandergesetzten
+                Methode durch bestimmte Integrale lösen lassen, kann man
+                dieselben Bemerkungen anwenden. Aber auch bei solchen, welche sich
+                nicht durch bestimmte Integrale lösen lassen, kann man ähnlich verfahren.
+            </p>
+            <p>
+                Sei die Differentialgleichung
+                <md>
+                    a_0 \frac{d^n y}{dx^n} + a_1 \frac{d^{n-1} y}{dx^{n-1}} + \cdots + a_n y = 0
+                </md>
+                und setzt man in die linke Seite für <m>y</m> eine Funktion von <m>x</m>, welche
+                einen Parameter enthält, so wird die rechte Seite eine Funktion von <m>x</m>
+                und dem Parameter, welche wir mit <m>X</m> bezeichnen. Betrachten wir
+                dann die Differentialgleichung
+                <md>
+                    a_0 \frac{d^n \eta}{dx^n} + a_1 \frac{d^{n-1} \eta}{dx^{n-1}} + a_2 \frac{d^{n-2} \eta}{dx^{n-2}} + \cdots + a_n \eta = X,
+                </md>
+                so wird bei passender Wahl von <m>X</m> und dem Parameter sehr häufig <m>\eta</m>
+                eine viel einfachere Funktion vom Parameter sein als von <m>x</m>. Diese
+                Transcendenten spielen eine sehr wichtige Rolle für die Theorie dieser
+                Differentialgleichungen.
+            </p>
+        </subsection>
+
+        <!-- page 91 (PDF 673) -->
+        <!-- Original: 9. -->
+        <subsection xml:id="nachtraege-3-b-9">
+            <title/>
+            <p>
+                Wir wollen noch die ganzen elliptischen Integrale etwas ausführlicher
+                betrachten und untersuchen, wie sich <m>K</m> und <m>K'</m> ändern, wenn
+                <m>k^2</m> nach einem Umlauf um den Punkt <m>1</m> wieder denselben Wert annimmt.
+                <m>K</m> würde dann übergehen in ein Integral von <m>0</m> ausgehend positiv um
+                <m>k^{-2}</m> herum und wieder nach <m>1</m> zurück, und wenn wir den letzten Teil
+                dieses Integrationsweges auf das Stück von <m>1</m> bis <m>k^{-2}</m> zusammenziehen,
+                so erhalten wir für den neuen Wert von <m>K</m>
+                <md>
+                    <mrow>\int_0^1 \frac{1}{2} x^{-1/2} (1 - x)^{-1/2} (1 - k^2 x)^{-1/2} dx</mrow>
+                    <mrow>- 2 \int_1^{k^{-2}} \frac{1}{2} x^{-1/2} (1 - x)^{-1/2} (1 - k^2 x)^{-1/2} dx = K - 2iK'.</mrow>
+                </md>
+            </p>
+            <p>
+                Das Integral für <m>K'</m> wird dabei gar nicht geändert. Bei einem
+                positiven Umlauf von <m>k^{-2}</m> um den Nullpunkt geht <m>K</m> über in
+                <m>3K - 2iK'</m> und <m>iK'</m> in <m>2K - iK'</m>. Ein positiver Umlauf um den
+                Punkt <m>\infty</m>, oder was dasselbe ist ein negativer um die Punkte <m>0</m>, <m>1</m>,
+                würde <m>K</m> unverändert lassen und <m>iK'</m> überführen in <m>iK' + 2K</m>.
+            </p>
+            <p>
+                Die Formeln, welche die Abhängigkeit der ganzen elliptischen
+                Integrale vom Modul <m>k^2</m> geben, sind von Jacobi in den <pubtitle>Fundamenta
+                nova theoriae functionum ellipticarum</pubtitle> entwickelt worden. Er nahm als
+                Variable <m>q = e^{-\pi \frac{K'}{K}}</m>, aber in der Differentialgleichung führte er bereits
+                den Quotienten <m>K'/K</m>, also den Quotienten zweier Partikularlösungen,
+                als Variable ein. Wenn wir nun <m>K'/K</m> als Variable einführen und <m>k^2</m>
+                als Funktion derselben betrachten wollen,<xref ref="nachtraege-3-anm-8" text="custom">(8)</xref> so müssen wir fragen: Wie
+                verhält sich <m>K'/K</m>, wenn <m>k^2</m> die Werte mit positivem imaginärem Teil
+                durchläuft?
+            </p>
+            <p>
+                Wenn <m>k^2</m> von <m>0</m> bis <m>1</m> geht, so bleibt <m>K'/K</m> reell, und zwar wird
+                es <m>\infty</m> für <m>k^2</m> gleich <m>0</m> und <m>0</m> für <m>k'^2 = 1 - k^2 = 0</m>, also <m>k^2 = 1</m>.
+            </p>
+            <p>
+                Nun läßt sich <m>K</m> in der Nähe von <m>k^2 = 0</m> nach ganzen positiven
+                Potenzen dieser Größe entwickeln und <m>K'</m> darstellen in der Form
+                <md>
+                    - \frac{1}{\pi} \log k^2 - \frac{2}{\pi} (a_0 + a_1 k^2 + \cdots).
+                </md>
+            </p>
+            <p>
+                Daraus erkennt man, daß wenn <m>k^2</m> durch Werte mit positivem
+                imaginärem Teil übergeführt wird in <m>- k^2</m> und dann nach <m>- \infty</m> geht,
+                <m>\frac{K'}{K}</m> Werte annimmt, deren imaginärer Bestandteil beständig gleich <m>- i</m>
+                ist, also die Strecke <m>0, - \infty</m> auf eine zur reellen Achse parallele
+                Gerade durch den Punkt <m>- i</m> abgebildet wird.
+            </p>
+            <p>
+                <!-- page 92 (PDF 674) -->
+                Ferner gehen <m>K</m> und <m>K'</m> ineinander über, wenn <m>k^2</m> und <m>1 - k^2</m>
+                miteinander vertauscht werden. Damit folgt dann aus der angegebenen
+                Reihenentwicklung, daß der imaginäre Teil von <m>\frac{K}{K'}</m> konstant, und zwar
+                <m>+ i</m> wird, wenn <m>k^2</m> von <m>1</m> bis <m>\infty</m> geht, die Werte von <m>K'/K</m> also auf
+                einem Halbkreis vom Radius <m>1/2</m> liegen, dessen Mittelpunkt im Punkte
+                <m>- \frac{1}{2} i</m> gelegen ist, und der daher die beiden geraden Linien, nämlich die
+                reelle Achse und die durch den Punkt <m>- i</m> zu ihr gezogene Parallele,
+                berührt. Diese Figur würde uns die Werte veranschaulichen, welche
+                <m>K'/K</m> annimmt, wenn <m>k^2</m> die Werte mit positivem imaginärem Bestandteil
+                annimmt. Fügen wir dazu das Gebiet der Werte von <m>K'/K</m>, welche
+                den Werten mit negativen imaginären Bestandteilen entsprechen und
+                welches längs der Linie <m>k^2 = 0</m> bis <m>k^2 = 1</m> mit dem ersten zusammenhängt,
+                so gibt uns das Innere dieser Figur die Werte, welche <m>\frac{K'}{K}</m>
+                annimmt, wenn <m>k^2</m> die ganze Ebene durchläuft, ohne jedoch eine der
+                Strecken <m>0, - \infty</m> oder <m>1, \infty</m> zu überschreiten.
+            </p>
+            <p>
+                Wir können nun auch untersuchen, welche Werte <m>\frac{K'}{K}</m> annimmt,
+                wenn <m>k^2</m> eine dieser Strecken überschreitet und also z. B. einen positiven
+                Umlauf um den Punkt <m>1</m> macht. Dann geht <m>\frac{K'}{K}</m> über in <m>\frac{K'}{K - 2iK'}</m>,
+                und wir haben nur nachzusehen, welche Größen <m>\frac{K'}{K - 2iK'}</m> durchläuft,
+                wenn <m>\frac{K'}{K}</m> die erste Figur durchläuft. Wir würden dann finden, daß
+                dieses Größengebiet ebenfalls von einem Halbkreis, welcher über der
+                Strecke <m>0, i</m> steht und drei kleineren Halbkreisen, von denen einer
+                über <m>\frac{1}{2} i, i</m> und die beiden andern über <m>\frac{1}{2} i, \frac{1}{3} i</m> und <m>\frac{1}{3} i, 0</m> stehen, begrenzt
+                wird.
+            </p>
+            <p>
+                Dem Werte <m>k^2 = 0</m> würde jetzt der Wert <m>\frac{1}{2} i</m> entsprechen, dem
+                Werte <m>k^2 = 1</m> der Wert <m>\frac{1}{3} i</m>. Wir würden überhaupt <m>k</m> bestimmen
+                können, wenn <m>\frac{K'}{K}</m> gleich wird <m>\sqrt{- 1}</m> multipliziert mit rationalen
+                Zahlen, bloß dadurch, daß wir untersuchen, wie sich die Funktion <m>\frac{K'}{K}</m>
+                ändert, wenn <m>k^2</m> immer wieder denselben Wert, aber auf verschiedenen
+                Wegen, annimmt.
+            </p>
+            <p>
+                Wenn wir auf diese Weise die Funktion <m>\frac{K'}{K}</m> verfolgen, so würden
+                wir auch finden, daß, wie weit wir auch die Funktion fortsetzen mögen,
+                <m>\frac{K'}{K}</m> doch jeden Wert nur einmal annimmt, wenn <m>k^2</m> beliebig oft sich
+                um die Punkte <m>0</m>, <m>1</m>, <m>\infty</m> herum bewegt. Die Funktion nimmt also jeden
+                komplexen Wert [mit positivem reellem Teil] nur einmal an.
+            </p>
+            <p>
+                <!-- page 93 (PDF 675) -->
+                Haben wir nun eine Funktion <m>Y</m>, die nur unstetig und vieldeutig
+                wird für <m>0</m>, <m>1</m>, <m>\infty</m>, so können wir in diese Funktion für <m>x</m> setzen <m>\varphi(z)</m>,
+                wo <m>k^2 = \varphi\left(\frac{K'}{K}\right)</m> ist. Dann wird <m>Y</m> eine Funktion von <m>z</m>, die für
+                jeden Wert von <m>z</m> nur einen bestimmten Wert annimmt. Es würde
+                dann <m>z</m>, wenn <m>x</m> sich z. B. um Null herumbewegt, aus einem Gebiet in
+                ein anderes übergehen. Wir erhalten also <m>Y</m> und beliebige eindeutige
+                Funktionen von <m>Y</m> als eindeutige Funktionen von <m>z</m>, wenn wir für <m>x</m>
+                setzen <m>\varphi(z)</m>, wo <m>\varphi</m> die Funktion ist, welche <m>k^2</m> [als Funktion von <m>\frac{K'}{K}</m>
+                liefert].<xref ref="nachtraege-3-anm-9" text="custom">(9)</xref>
+            </p>
+            <!-- Original: Fig. 6 is set in the middle of the paragraph above, after "die für". -->
+            <figure xml:id="nachtraege-3-figure-6">
+                <!-- Original: Fig. 6. -->
+                <caption/>
+                <image source="nachtraege-3-figure-6" width="62%">
+                    <description>
+                        <p>A vertical axis with the points <m>i</m>, <m>\frac{1}{2}i</m>, <m>\frac{1}{3}i</m>, <m>0</m>, <m>-\frac{1}{3}i</m>, <m>-\frac{1}{2}i</m>, <m>-i</m> marked on it from top to bottom. Three horizontal lines run to the right from <m>i</m>, from <m>0</m> and from <m>-i</m>. Between <m>i</m> and <m>0</m>, semicircles stand on the axis, bulging to the right: a large one over the segment from <m>0</m> to <m>i</m>, and smaller ones over the segments from <m>\frac{1}{2}i</m> to <m>i</m>, from <m>\frac{1}{3}i</m> to <m>\frac{1}{2}i</m>, and from <m>0</m> to <m>\frac{1}{3}i</m>. The same pattern of semicircles is mirrored between <m>0</m> and <m>-i</m>.</p>
+                    </description>
+                </image>
+            </figure>
+            <!-- Original: a short rule ends the text (PDF 675). -->
+        </subsection>
+
+        <!-- page 94 (PDF 676) -->
+        <!-- Original: Anmerkungen. (a centred heading; the editors' notes to part B, keyed (1)-(9)
+             in the text, set in small type). PreTeXt numbers this subsection. -->
+        <subsection xml:id="nachtraege-3-b-anmerkungen">
+            <title>Anmerkungen</title>
+            <p>
+                Die hier entwickelten Gedanken Riemanns sind erst viel später und unabhängig
+                von ihm zur Geltung gekommen. Für die hypergeometrische Reihe kommt
+                hierbei zunächst die Arbeit von H. A. Schwarz, <pubtitle>Crelles J.</pubtitle> 75 (<pubtitle>Ges. Abh.</pubtitle> II, S. 211 ff.,
+                vgl. auch S. 353<ndash/>355 u. 363 ff.) in Betracht.
+            </p>
+            <p>
+                Was die Entwicklung und Bedeutung der Lehre von den Kreisbogendreiecken,
+                den Dreiecksfunktionen, elliptischen Modulfunktionen und allgemeinen automorphen
+                Funktionen betrifft, so sei hier auf die autographierten Vorlesungen von F. Klein
+                über die hypergeometrische Funktion und über lineare Differentialgleichungen,
+                sowie auf dessen gemeinsam mit Fricke herausgegebenen Vorlesungen über Modulfunktionen
+                und über automorphe Funktionen, ferner auf das <pubtitle>Handbuch der Theorie
+                der linearen Differentialgleichungen</pubtitle> von Schlesinger verwiesen. Die Redaktion
+                des Textes schließt so eng als möglich an den Wortlaut des Heftes an.
+            </p>
+            <paragraphs xml:id="nachtraege-3-anm-1">
+                <title>(1)</title>
+                <p>
+                    (Zu <xref ref="nachtraege-3-b-1" text="custom">Seite 78</xref>.) Vgl. Schwarz, <pubtitle>Ges. Abh.</pubtitle> II, S. 353 ff.
+                </p>
+            </paragraphs>
+            <paragraphs xml:id="nachtraege-3-anm-2">
+                <title>(2)</title>
+                <p>
+                    (Zu <xref ref="nachtraege-3-b-2" text="custom">Seite 80</xref>.) Die Richtigkeit dieser Behauptung hängt wesentlich von den
+                    Voraussetzungen über <m>\alpha</m>, <m>\alpha'</m>, <m>\beta</m>, <m>\beta'</m>, <m>\gamma</m>, <m>\gamma'</m> ab. Vgl. Schwarz, <pubtitle>Ges. Abh.</pubtitle> II, S. 221<ndash/>233.
+                    Weitere Untersuchungen über allgemeine Kreisbogendreiecke bei Klein, <pubtitle>Math.
+                    Ann.</pubtitle> 37; Schilling, <pubtitle>Math. Ann.</pubtitle> 39, 44, 46.
+                </p>
+            </paragraphs>
+            <paragraphs xml:id="nachtraege-3-anm-3">
+                <title>(3)</title>
+                <p>
+                    (Zu <xref ref="nachtraege-3-b-3" text="custom">Seite 80</xref>.) Dieser Abschnitt wurde aufgenommen, weil C. Neumann in der
+                    Vorrede seiner <pubtitle>Vorlesungen über Abelsche Funktionen</pubtitle> und auch Klein in
+                    seiner Schrift über <pubtitle>Riemanns Theorie der algebraischen Funktionen und ihrer
+                    Integrale</pubtitle> auf eine derartige Mitteilung aus Riemanns Vorlesungen Bezug
+                    nehmen.
+                </p>
+            </paragraphs>
+            <paragraphs xml:id="nachtraege-3-anm-4">
+                <title>(4)</title>
+                <p>
+                    (Zu <xref ref="nachtraege-3-b-5" text="custom">Seite 82</xref>.) Man sehe hierzu E. Papperitz, <pubtitle>Math. Ann.</pubtitle> 27. Dort auch weitere
+                    Litteraturangaben.
+                </p>
+            </paragraphs>
+            <paragraphs xml:id="nachtraege-3-anm-5">
+                <title>(5)</title>
+                <p>
+                    (Zu <xref ref="nachtraege-3-b-5" text="custom">Seite 84</xref>.) Die in eckige Klammern eingeschlossenen Worte sind Zusatz
+                    des Herausgebers.
+                </p>
+            </paragraphs>
+            <paragraphs xml:id="nachtraege-3-anm-6">
+                <title>(6)</title>
+                <p>
+                    (Zu <xref ref="nachtraege-3-b-6" text="custom">Seite 86</xref>.) Vgl. Schlesinger, <pubtitle>Handbuch</pubtitle> I, Abschnitt 2, Kap. 3, 4.
+                </p>
+            </paragraphs>
+            <paragraphs xml:id="nachtraege-3-anm-7">
+                <title>(7)</title>
+                <p>
+                    (Zu <xref ref="nachtraege-3-b-8" text="custom">Seite 88</xref>.) Vgl. Schlesinger, <pubtitle>Handbuch</pubtitle> II, Abschnitt 12.
+                </p>
+            </paragraphs>
+            <paragraphs xml:id="nachtraege-3-anm-8">
+                <title>(8)</title>
+                <p>
+                    (Zu <xref ref="nachtraege-3-b-9" text="custom">Seite 91</xref>.) Über die weitverzweigte Litteratur der elliptischen Modulfunktionen
+                    sehe man Klein-Fricke, <pubtitle>Modulfunktionen</pubtitle>; Schlesinger, <pubtitle>Handbuch</pubtitle> II,
+                    Abschnitt 13.
+                </p>
+            </paragraphs>
+            <paragraphs xml:id="nachtraege-3-anm-9">
+                <title>(9)</title>
+                <p>
+                    (Zu <xref ref="nachtraege-3-b-9" text="custom">Seite 93</xref>.) Zu diesem Theorem s. F. Klein, <pubtitle>Math. Ann.</pubtitle> 14; E. Papperitz,
+                    <pubtitle>Math. Ann.</pubtitle> 34. Die Litteratur über weitergehende Verwertung und Verallgemeinerung
+                    dieses Satzes bei W. Osgood, <pubtitle>Encyklop. d. math. Wiss.</pubtitle> II B 2, Nr. 27<ndash/>29.
+                    <!-- Original: the signature "W." is set flush right on the last line of the notes. -->
+                    W.
+                </p>
+            </paragraphs>
+            <!-- Original: a short rule ends the Anmerkungen (PDF 676). -->
+        </subsection>
+    </section>
 </chapter>
