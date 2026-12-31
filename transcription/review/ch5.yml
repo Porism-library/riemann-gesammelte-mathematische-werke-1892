@@ -1,0 +1,24 @@
+entry: ch5
+decisions:
+  - pdf_page: 103
+    where: "Anmerkung (2), 'in dem Viereck 0, ∞ 1, 1/x'"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the full-size photograph, zoomed closely, plainly prints '0, ∞ 1, 1/x' with no comma after ∞, and the entry has exactly that. A missing separator in a list is missing punctuation, not a slip to correct, and it changes neither the mathematics nor the sense: the figure beside the text labels the four vertices 0, ∞, 1, 1/x. Kept as printed, with no note."
+  - pdf_page: 103
+    where: "Anmerkung (2), list of coefficients after the two relations, fifth entry"
+    reviewers: [claude, codex]
+    severity: meaning
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: '<m>a_{\gamma}</m>'
+    corrected: '<m>\alpha_{\gamma}</m>'
+    prints: '$a_{\gamma}$'
+    means: '$\alpha_{\gamma}$'
+    reason: 'The list names the eight coefficients of Anmerkung (1), $\alpha_{\beta}$, $\alpha_{\beta^\prime}$, $\alpha^\prime_{\beta}$, $\alpha^\prime_{\beta^\prime}$, $\alpha_{\gamma}$, $\alpha_{\gamma^\prime}$, $\alpha^\prime_{\gamma}$, $\alpha^\prime_{\gamma^\prime}$; no coefficient $a_{\gamma}$ occurs anywhere.'
+    note: "zoomed at 300 dpi: a Latin italic a with closed bowl, unlike the α of the other seven entries on the same lines; α_γ is the only reading that fits the list"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+summary: "Both reviewers found the transcription faithful and reported the same two slips of the original on PDF 103 (a missing comma in '0, ∞ 1, 1/x' and a_γ for α_γ). The zooms confirm both, so each is now marked for correction with a CORRECTED comment in place of its 'as printed' comment. The text itself is unchanged."
