@@ -2,7 +2,114 @@
 <!-- Original: XXV. Verbreitung der Wärme im Ellipsoid -->
 <chapter xml:id="ch25" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Verbreitung der Wärme im Ellipsoid</title>
+    <!-- No byline is printed; the survey lists no authors. -->
+    <!-- Equations: the printed (1) to (11) are number="yes" here, so PreTeXt prints 25.1 to 25.11; each keeps its printed label in an Original comment. -->
+    <!-- page 437 (PDF 453) -->
     <p>
-        Not yet transcribed (printed pages 437-439).
+        Bei dem Problem der Wärmebewegung in einem homogenen isotropen Körper handelt es sich nach der Theorie von Fourier um die Integration der partiellen Differentialgleichung
+        <!-- Original: (1) -->
+        <md xml:id="ch25-eq-1" number="yes">
+            \frac{\partial u}{\partial t} = a^2 \left(\frac{\partial^2 u}{\partial x^2} + \frac{\partial^2 u}{\partial y^2} + \frac{\partial^2 u}{\partial z^2}\right),
+        </md>
+        worin <m>a^2</m> eine positive Constante ist (das Verhältniss der Leitungsfähigkeit zu dem Product aus der Dichtigkeit und der specifischen Wärme). Es ist die Function <m>u</m> so zu bestimmen, dass sie im Innern eines gegebenen Körpers der Differentialgleichung <xref ref="ch25-eq-1"/> genügt, dass sie für <m>t = 0</m> stetig in eine gegebene Function der Coordinaten (den Anfangszustand) übergeht, und dass sie ausserdem an der Oberfläche noch einer Bedingung genügt, z. B. in eine gegebene Function übergeht.
+    </p>
+    <p>
+        Handelt es sich um einen von einem Ellipsoid mit den Halbaxen <m>\sqrt{\alpha}</m>, <m>\sqrt{\beta}</m>, <m>\sqrt{\gamma}</m> begrenzten Körper, so kann man <term>elliptische Coordinate</term> einführen, indem man unter <m>\lambda</m>, <m>\mu</m>, <m>\nu</m> die drei Wurzeln der cubischen Gleichung
+        <!-- Original: (2) -->
+        <md xml:id="ch25-eq-2" number="yes">
+            \frac{x^2}{\alpha - \lambda} + \frac{y^2}{\beta - \lambda} + \frac{z^2}{\gamma - \lambda} - 1 \equiv f(\lambda) = 0
+        </md>
+        versteht, mit der Grenzbestimmung
+        <md>
+            <mrow>-\infty \lt \lambda \lt \gamma \lt \mu \lt \beta \lt \nu \lt \alpha,</mrow>
+        </md>
+        so dass an der Oberfläche des gegebenen Ellipsoids <m>\lambda = 0</m> ist.
+    </p>
+    <p>
+        Die Transformation der Gleichung <xref ref="ch25-eq-1"/> wird am leichtesten nach der Methode von Jacobi ausgeführt. Man erhält durch Differentiation von <xref ref="ch25-eq-2"/>
+        <!-- Original: (3), one label for the three lines, printed beside the middle line -->
+        <md>
+            <mrow number="no">\frac{2x}{\alpha - \lambda} + f'(\lambda) \frac{\partial \lambda}{\partial x} \amp = 0</mrow>
+            <mrow xml:id="ch25-eq-3" number="yes">\frac{2y}{\beta - \lambda} + f'(\lambda) \frac{\partial \lambda}{\partial y} \amp = 0</mrow>
+            <mrow number="no">\frac{2z}{\gamma - \lambda} + f'(\lambda) \frac{\partial \lambda}{\partial z} \amp = 0</mrow>
+        </md>
+        <!-- Original: (4) -->
+        <md xml:id="ch25-eq-4" number="yes">
+            f'(\lambda) = \frac{x^2}{(\alpha - \lambda)^2} + \frac{y^2}{(\beta - \lambda)^2} + \frac{z^2}{(\gamma - \lambda)^2} = \frac{(\lambda - \mu)(\lambda - \nu)}{\theta(\lambda)},
+        </md>
+        <!-- page 438 (PDF 454) -->
+        wenn zur Abkürzung
+        <!-- Original: (5) -->
+        <md xml:id="ch25-eq-5" number="yes">
+            (\alpha - \lambda)(\beta - \lambda)(\gamma - \lambda) = \theta(\lambda)
+        </md>
+        gesetzt ist. Ferner aus <xref ref="ch25-eq-3"/> und <xref ref="ch25-eq-4"/>
+        <!-- Original: (6) -->
+        <md xml:id="ch25-eq-6" number="yes">
+            \left(\frac{\partial \lambda}{\partial x}\right)^2 + \left(\frac{\partial \lambda}{\partial y}\right)^2 + \left(\frac{\partial \lambda}{\partial z}\right)^2 = \frac{4}{f'(\lambda)}.
+        </md>
+        Darnach erhält man für das Volumelement <m>d\tau</m> in den neuen Coordinaten den Ausdruck
+        <md>
+            <mrow>d\tau = \frac{1}{8} \sqrt{f'(\lambda) f'(\mu) f'(\nu)}\, d\lambda\, d\mu\, d\nu,</mrow>
+        </md>
+        und die Umformung des über einen beliebigen Raum erstreckten Integrals
+        <md>
+            <mrow>\int\!\!\int\!\!\int \left(\left(\frac{\partial u}{\partial x}\right)^2 + \left(\frac{\partial u}{\partial y}\right)^2 + \left(\frac{\partial u}{\partial z}\right)^2\right) dx\, dy\, dz</mrow>
+            <mrow>= \int\!\!\int\!\!\int \left(\left(\frac{\partial u}{\partial \lambda}\right)^2 \frac{1}{f'(\lambda)} + \left(\frac{\partial u}{\partial \mu}\right)^2 \frac{1}{f'(\mu)} + \left(\frac{\partial u}{\partial \nu}\right)^2 \frac{1}{f'(\nu)}\right) \frac{1}{2} \sqrt{f'(\lambda) f'(\mu) f'(\nu)}\, d\lambda\, d\mu\, d\nu.</mrow>
+        </md>
+        Indem man von diesem Integral in beiden Formen die erste Variation bildet, erhält man die gesuchte Umformung
+        <md>
+            <mrow>\left(\frac{\partial^2 u}{\partial x^2} + \frac{\partial^2 u}{\partial y^2} + \frac{\partial^2 u}{\partial z^2}\right) \frac{1}{4} \sqrt{f'(\lambda) f'(\mu) f'(\nu)}</mrow>
+            <mrow>= \frac{\partial}{\partial \lambda} \sqrt{\frac{f'(\mu) f'(\nu)}{f'(\lambda)}}\, \frac{\partial u}{\partial \lambda} + \frac{\partial}{\partial \mu} \sqrt{\frac{f'(\nu) f'(\lambda)}{f'(\mu)}}\, \frac{\partial u}{\partial \mu} + \frac{\partial}{\partial \nu} \sqrt{\frac{f'(\lambda) f'(\mu)}{f'(\nu)}}\, \frac{\partial \mu}{\partial \nu},</mrow>
+        </md>
+        <!-- As printed: the last fraction is "∂μ/∂ν"; by the pattern of the first two terms "∂u/∂ν" is meant. -->
+        und durch Einführung der Bezeichnung <xref ref="ch25-eq-4"/>, <xref ref="ch25-eq-5"/> geht die Differentialgleichung <xref ref="ch25-eq-1"/> in folgende über
+        <!-- Original: (7), the label printed beside the first line -->
+        <md>
+            <mrow xml:id="ch25-eq-7" number="yes">- (\mu - \nu)(\nu - \lambda)(\lambda - \mu) \frac{\partial u}{\partial t}</mrow>
+            <mrow number="no">= 4a^2 \left\{ (\mu - \nu) \sqrt{\theta(\lambda)}\, \frac{\partial \sqrt{\theta(\lambda)}\, \frac{\partial u}{\partial \lambda}}{\partial \lambda} + (\nu - \lambda) \sqrt{\theta(\mu)}\, \frac{\partial \sqrt{\theta(\mu)}\, \frac{\partial u}{\partial \mu}}{\partial u} \right.</mrow>
+            <mrow number="no">\left. + (\lambda - \mu) \sqrt{\theta(\nu)}\, \frac{\partial \sqrt{\theta(\nu)}\, \frac{\partial u}{\partial \nu}}{\partial \nu} \right\}.</mrow>
+        </md>
+        <!-- As printed: the denominator of the second term reads "∂u" (a u with no descender, a speck below it, on a 600-dpi zoom, PDF 454); "∂μ" is meant, as in the first and third terms. It may be a μ whose descender did not print. -->
+        Um particulare Lösungen dieser Gleichung aufzusuchen, setze man
+        <!-- Original: (8) -->
+        <md xml:id="ch25-eq-8" number="yes">
+            u = e^{-4a^2 g^2 t} u_\lambda u_\mu u_\nu,
+        </md>
+        worin <m>g</m> eine willkürliche Constante ist, und nehme <m>u_\lambda</m> nur von <m>\lambda</m>, <m>u_\mu</m> nur von <m>\mu</m> und <m>u_\nu</m> nur von <m>\nu</m> abhängig an. So ergiebt sich, wenn
+        <!-- Original: (9) -->
+        <md xml:id="ch25-eq-9" number="yes">
+            U_\lambda = \frac{\sqrt{\theta(\lambda)}}{u_\lambda}\, \frac{d \sqrt{\theta(\lambda)}\, \frac{du_\lambda}{d\lambda}}{d\lambda}
+        </md>
+        gesetzt wird, so dass <m>U_\lambda</m> nur von <m>\lambda</m> abhängig ist, und <m>U_\mu</m>, <m>U_\nu</m> die entsprechende Bedeutung haben
+        <!-- Original: (10) -->
+        <md xml:id="ch25-eq-10" number="yes">
+            g^2 (\mu - \nu)(\nu - \lambda)(\lambda - \mu) = (\mu - \nu) U_\lambda + (\nu - \lambda) U_\mu + (\lambda - \mu) U_\nu.
+        </md>
+        <!-- page 439 (PDF 455) -->
+        Wenn man diese Gleichung zweimal nach <m>\lambda</m> differentiirt, so folgt
+        <md>
+            <mrow>- 2 g^2 = \frac{d^2 U_\lambda}{d\lambda^2}</mrow>
+        </md>
+        oder
+        <md>
+            <mrow>U_\lambda = - g^2 \lambda^2 - h\lambda - k</mrow>
+        </md>
+        und ebenso
+        <!-- Original: U_ν is printed before U_μ. -->
+        <md>
+            <mrow>U_\nu \amp = - g^2 \nu^2 - h\nu - k</mrow>
+            <mrow>U_\mu \amp = - g^2 \mu^2 - h\mu - k,</mrow>
+        </md>
+        wenn <m>h</m> und <m>k</m> willkürliche Constanten sind, die, damit <xref ref="ch25-eq-10"/> erfüllt sei, in allen drei Formeln die gleichen sein müssen. Es ergiebt sich also aus <xref ref="ch25-eq-9"/> für <m>u_\lambda</m> eine lineare Differentialgleichung zweiter Ordnung
+        <md>
+            <mrow>\sqrt{\theta(\lambda)}\, \frac{d \sqrt{\theta(\lambda)}\, \frac{du}{d\lambda}}{d\lambda} + (g^2 \lambda^2 + h\lambda + k) u = 0</mrow>
+        </md>
+        oder in rationaler Form
+        <!-- Original: (11) -->
+        <md xml:id="ch25-eq-11" number="yes">
+            \theta(\lambda) \frac{d^2 u}{d\lambda^2} + \frac{1}{2} \theta'(\lambda) \frac{du}{d\lambda} + (g^2 \lambda^2 + h\lambda + k) u = 0
+        </md>
+        und die gleiche Differentialgleichung ergiebt sich auch für <m>u_\mu</m>, <m>u_\nu</m>, nur dass die Variable <m>\lambda</m> durch <m>\mu</m> oder <m>\nu</m> zu ersetzen ist.<!-- Original: footnote *) --><fn xml:id="ch25-fn-1">Dieser Untersuchung liegt ein Blatt aus Riemann's Nachlass zu Grunde, das die Zeitbestimmung Ostern bis Pfingsten 1856 trägt. Die Differentialgleichung <xref ref="ch25-eq-11"/>, auf die hier das Problem zurückgeführt ist, geht in die sogenannte Lamé'sche über, wenn <m>g = 0</m> gesetzt wird. Wir haben hier ein Beispiel einer Differentialgleichung, deren Integral in dem singulären Punkt <m>\lambda = \infty</m> sich, um uns eines neuerdings gebräuchlichen Ausdrucks zu bedienen, nicht regulär verhält. W.<!-- Original: the editor's initial "W." is set flush right on the line. --></fn>
     </p>
 </chapter>
