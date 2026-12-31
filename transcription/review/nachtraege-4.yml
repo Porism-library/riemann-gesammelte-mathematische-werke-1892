@@ -1,0 +1,148 @@
+entry: nachtraege-4
+decisions:
+  - pdf_page: 679
+    where: "A, last line of the display after 'daher'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: '+ (ab)[(cd) - (ca) - (cb)] = 0,'
+    corrected: '+ (ab)[(cd) - (ca) - (cb)]^2 = 0,'
+    prints: 'no exponent $2$ on the bracket $[(cd) - (ca) - (cb)]$ in the last line'
+    reason: 'The line comes from the term $-\lambda\mu\nu\, n''^2/(\nu\nu'')$ of the identity above, with $n'' = (cd) - (ca) - (cb)$ and $\lambda\mu\nu/(\nu\nu'') = -(ab)$, so it carries $n''^2$ like the two terms before it.'
+    about: reading
+    note: "The full-size photograph shows the closing bracket of the last line clearly, with clean paper above it and no exponent. The two brackets in the line above carry a 2. The mathematics needs the 2. Every other term has degree 3 in the symbols (ab), (ac), …, and this one would have degree 2. The term comes from n'^2/νν' of the identity just above, as the two before it come from l'^2 and m'^2. The entry keeps the printed text. A person must decide whether this is a printer's slip to correct with a note. Old 'As printed' comment removed."
+    card:
+      ask: "In the last line of this identity the bracket $[(cd) - (ca) - (cb)]$ is printed with no exponent. The two brackets in the line above carry a $2$. Is the missing $2$ a printer's slip that we should correct?"
+      place: "Note A, last line of the display after \"daher\""
+      after: "− 4) = 0, daher"
+      box: [90, 545, 680, 65]
+      marks: [[482, 578, 18, 32]]
+      ours: "$+ (ab)[(cd) - (ca) - (cb)] = 0$"
+      choices:
+        - "A slip. The text changes to $+ (ab)[(cd) - (ca) - (cb)]^2 = 0$, with a note saying the original prints no exponent."
+        - "Not a slip, or not ours to mend. The text stays as printed, with no note."
+      suggest: A
+      why: "Every other term of the identity has degree 3 in the symbols $(ab), (ac), \\dots$, and only this one has degree 2. The term comes from $n'^2/(\\nu\\nu')$ just above, as the two before it come from $l'^2$ and $m'^2$."
+    number: 1
+    printed_page: '97'
+    asked: https://github.com/Porism-library/riemann-gesammelte-mathematische-werke-1892/issues/62
+  - pdf_page: 682
+    where: "E, first paragraph, 'zusammenhängen Ist dann w'"
+    reviewers: [claude]
+    severity: minor
+    verdict: as-printed
+    source: page
+    printed: 'zusammenhängen'
+    corrected: 'zusammenhängen.'
+    prints: 'no full stop after "zusammenhängen"'
+    reason: 'The sentence ends there; the next one begins with "Ist dann".'
+    note: "zoomed: a word space and no stop before 'Ist'. A dropped full stop between two sentences, an obvious typesetting slip. Old 'As printed' comment removed. Left as printed: the decision does not say what the note should give."
+  - pdf_page: 684
+    where: "E, second table, row (43), column α, second line"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: '- 2(13)'
+    corrected: '+ 2(13)'
+    prints: '$-2(13)$ in row $(43)$, column $\alpha$'
+    reason: 'With $y_3 \to y_3$ and $y_4 \to 2y_1 + 2y_2 + 2y_3 + y_4$ from the first table, $(43)$ becomes $(43) + 2(23) + 2(13)$, and only so does $(12) + (34)$ of equation [[nachtraege-4-e-eq-6]] stay invariant, since $(12)$ becomes $(12) + 2(23) + 2(13)$.'
+    about: mathematics
+    note: "On the full-size photograph the minus is clear. I recomputed every cell of the second table from the first table, with (ik) → Σ A_ia A_kb (ab). All the cells agree except three. In each of the three, one sign is opposite. This cell is one of them. Row (24), column α, first line and row (24), column β, second line are the other two, and this question covers them. A second check: the substitutions must preserve the form (12) + (34) of equation (6). With the first table, column α preserves it only if row (43) has +2(13). The pairing of (14) with (24) is also preserved only with +2(23) in row (24). The editor's Anmerkung says the sheet held slips that he corrected. The entry keeps the printed text. A mathematician decides whether to correct the three signs."
+    card:
+      ask: "In the second table, three entries have a sign opposite to what the substitutions of the first table give. Should these three signs be corrected?"
+      place: "Note E, second table, row (43), column α"
+      after: "und zwar folgende:"
+      box: [60, 760, 700, 380]
+      marks: [[603, 880, 22, 16], [641, 971, 22, 16], [354, 996, 22, 16]]
+      compare:
+        - pdf_page: 684
+          box: [70, 500, 700, 185]
+          marks: [[600, 636, 158, 48]]
+          shows: "the first table, from which the second is computed: under α, $y_3 \\to y_3$ and $y_4 \\to 2y_1 + 2y_2 + 2y_3 + y_4$"
+          place: "Note E, first table"
+      ours: "$-2(13)$ in row $(43)$, column $\\alpha$. The same question covers $-2(23)$ in row $(24)$, column $\\alpha$ (first line), and $-2(23)$ in row $(24)$, column $\\beta$ (second line)."
+      choices:
+        - "Slips. All three become plus signs: $+2(13)$, $+2(23)$, $+2(23)$, each with a note giving the printed sign."
+        - "Keep all three as printed, with no note."
+      suggest: A
+      why: "From the first table, $(43)$ goes to $(43) + 2(23) + 2(13)$ under $\\alpha$. Only with $+2(13)$ is $(12) + (34)$ of equation (6) preserved. The same bilinear computation gives $+2(23)$ in both cells of row $(24)$, and every other cell of the table agrees with it."
+    number: 2
+    printed_page: '102'
+    asked: https://github.com/Porism-library/riemann-gesammelte-mathematische-werke-1892/issues/63
+  - pdf_page: 684
+    where: "E, second table, row (24), column β, second line"
+    reviewers: [claude]
+    severity: meaning
+    verdict: rejected
+    cause: settled
+    source: page
+    printed: '- 2(23) + 2(34)'
+    corrected: '+ 2(23) + 2(34)'
+    prints: '$-2(23)$ in row $(24)$, column $\beta$'
+    reason: 'With $y_2 \to 2y_1 + y_2 + 2y_3$ and $y_4 \to 2y_1 + 2y_3 + y_4$ from the first table, the coefficient of $(23)$ in the image of $(24)$ is $1 \cdot 2 - 2 \cdot 0 = 2$.'
+    note: "The full-size photograph clearly shows −2(23). The bilinear computation from the first table gives −2(12) + 2(14) + (24) + 2(23) + 2(34), and the other four terms agree with the page. This is the same doubt as the question on row (43), column α of this table, which asks about all three signs. The printed/corrected fields are kept for that answer."
+  - pdf_page: 684
+    where: "E, second table, row (24), column α, first line"
+    reviewers: [claude]
+    severity: meaning
+    verdict: rejected
+    cause: settled
+    source: page
+    printed: '-2(12) - 2(23)'
+    corrected: '-2(12) + 2(23)'
+    prints: '$-2(23)$ in row $(24)$, column $\alpha$'
+    reason: 'With $y_2 \to 2y_1 + 3y_2 + 2y_3$ and $y_4 \to 2y_1 + 2y_2 + 2y_3 + y_4$ from the first table, the coefficient of $(23)$ in the image of $(24)$ is $3 \cdot 2 - 2 \cdot 2 = 2$.'
+    note: "The full-size photograph clearly shows −2(23). The computation from the first table gives −2(12) + 2(23) + 2(14) + 3(24) + 2(34), and the other terms agree with the page. This is the same doubt as the question on row (43), column α of this table, which asks about all three signs. The printed/corrected fields are kept for that answer."
+  - pdf_page: 685
+    where: "F, footnotes on 'u' and 'Farben beider.'; G, footnote on 'Wurzelfunktionen' (PDF 687)"
+    pdf_pages: [685, 687]
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: convention
+    note: "the book keeps printed footnote marks as '<!-- Original: footnote *) -->' before the fn (ch21, nachtraege-1); added *), **) on PDF 685 and *) on PDF 687, as the page prints them"
+  - pdf_page: 681
+    where: "D, paragraphs 2 and 3, the italic 'Begriff ... Doppelintegrals erster Gattung' and 'totalen einfachen Differentials ...'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the note reports that Riemann's papers contain these concepts; it does not define them here, so they are mentions in stressed italic, not defined terms: em is right"
+  - pdf_page: 689
+    where: "G, 'am Schnitte b_{ν'}^{(β)} gegeben durch'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: dropped
+    note: "zoomed at 300 dpi: the subscript is ν′, as in b_{ν,ν'}^{(ϰ)} right after; the prime was dropped"
+  - pdf_page: 689
+    where: "G, display Σ_{α=1}^{λ} c_{ν',ν}^{(α)} ε^{αϰ} = b_{ν,ν'}^{(α)}"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 6
+    source: page
+    printed: '= b_{\nu,\nu''}^{(\alpha)},'
+    corrected: '= b_{\nu,\nu''}^{(\varkappa)},'
+    prints: '$b_{\nu,\nu''}^{(\alpha)}$'
+    means: '$b_{\nu,\nu''}^{(\varkappa)}$'
+    reason: 'The left side is summed over $\alpha$ and depends on $\varkappa$ only, and the next line uses the quantity as $b_{\nu,\nu''}^{(\varkappa)}$.'
+    note: "zoomed: the page clearly prints (α); α is the bound summation index, so only (ϰ) works. Old 'As printed' comment removed."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 689
+    where: "G, 'β_ν^{(μ)} (μ = 1, ⋯, 2p − 2, ν > 1, ⋯, p − 1)'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 7
+    source: page
+    printed: '\nu \gt 1, \cdots, p - 1'
+    corrected: '\nu = 1, \cdots, p - 1'
+    prints: '$\nu > 1$'
+    means: '$\nu = 1$'
+    reason: 'The bracket lists the range of the indices, as in $\mu = 1, \cdots, 2p - 2$ before it and $\nu = 1, \cdots, p$ in the next line.'
+    note: "zoomed: the sign is clearly '>'. A range list 'ν > 1, ⋯, p − 1' makes no sense; '=' is the only reading that fits. The 'As printed' part of the comment is removed; the remark that the letter after the bracket is read as μ stays."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+summary: "One transcription error fixed (dropped prime in b_{ν'}^{(β)}, PDF 689) and the printed footnote marks added as comments; the <em>→<term> finding is rejected. Seven slips of the original are passed on for correction: the missing exponent on PDF 679, the missing full stop on PDF 682, three sign slips in the second table of E on PDF 684 (each confirmed by computing from the first table), and the superscript (α) and 'ν > 1' on PDF 689."
