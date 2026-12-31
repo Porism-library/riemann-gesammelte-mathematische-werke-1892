@@ -1,0 +1,17 @@
+entry: ch15
+decisions:
+  - pdf_page: 312
+    where: "p. 296, 'wenn θ_2 der grösste gemeinschaftliche Theiler von θ_1 und m_2 ist'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'von <m>\theta_1</m> und <m>m_2</m>'
+    corrected: 'von <m>\theta_1</m> und <m>m_3</m>'
+    prints: '$m_2$'
+    means: '$m_3$'
+    reason: 'The step combines $c_1$ with $a_3$, and the display that follows divides $\theta_1 c_1 + m_3 a_3$ by $\theta_2$, so $\theta_2$ must be the greatest common divisor of $\theta_1$ and $m_3$.'
+    note: "the zoom clearly shows m_2; the next step repeats the first one with (θ_1, m_3) in place of (m_1, m_2), and the display θ_1 c_1 + m_3 a_3 over θ_2 makes sense only with gcd(θ_1, m_3). Nothing later depends on m_2. The 'As printed' comment is replaced by CORRECTED 1."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+summary: "The single finding is a real slip of the original (m_2 for m_3 on p. 296), confirmed on the zoomed page and marked for correction; the transcription otherwise needed no change."
