@@ -1,0 +1,38 @@
+entry: ch21
+decisions:
+  - pdf_page: 403
+    where: "§ Bestimmung der Form der Differentialgleichung, display after 'durch ω bezeichnet in die Form:'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: 'X_n y + \omega X_{n-1} y'' + \cdots \omega^n X_0 y^{(n)} = 0'
+    corrected: 'X_n y + \omega X_{n-1} y'' + \cdots + \omega^n X_0 y^{(n)} = 0'
+    prints: 'no plus sign between $\cdots$ and $\omega^n X_0 y^{(n)}$'
+    reason: 'The equation is a sum of terms set equal to zero, and the same equation, written out again on page 389, has a plus sign between every pair of terms.'
+    note: "the page image shows '+ ··· ω^n X_0 y^(n)' with no plus before the last term; the restated equation on PDF 405 has '+ ... +' throughout, so only the plus works. The 'As printed' comment is removed. Left as printed: the decision does not say what the note should give."
+    number: 1
+    printed_page: '387'
+    asked: https://github.com/Porism-library/riemann-gesammelte-mathematische-werke-1892/issues/29
+  - pdf_page: 405
+    where: "matrix after 'Die aus der Matrix', second row, second entry"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: 'y_2, \amp y_2 \amp \ldots \amp y_2^{(n)}'
+    corrected: 'y_2, \amp y_2'' \amp \ldots \amp y_2^{(n)}'
+    prints: '$y_2$ in the second column of the second row'
+    means: '$y_2''$'
+    reason: 'The columns of the matrix are $y, y'', \ldots, y^{(n)}$, as the first and last rows show, and its $n$-rowed minors must be the coefficients $\Delta_0, \ldots, \Delta_n$ of the differential equation that follows.'
+    note: "the page prints y_2 with no prime where the rows above and below have y_1' and y_n'; the worker's 600 dpi zoom and the reviewer agree, and the 150 dpi page shows no prime. The 'As printed' comment is removed."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 404
+    where: "paragraph 'Man setze nun zweitens voraus', 'Es werden also zwei Linearfactoren von a_n = 0'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "no word is missing: '= 0' is the predicate ('werden … = 0', i.e. 'become zero'): two linear factors of a_n vanish, so a_n has a double root. The sentence is complete as printed."
+summary: "The single reviewer's three findings concern the original, not the transcription: the missing plus sign (PDF 403) and the missing prime in the matrix (PDF 405) are marked as misprints for correction (CORRECTED 1 and 2), and the supposed missing word on PDF 404 is rejected, because '= 0' is the predicate of the sentence. Shell commands were not allowed in this session, so ./scan zoom could not be run; I settled the findings on the 150 dpi page images, which agree with the worker's earlier 600 dpi readings."

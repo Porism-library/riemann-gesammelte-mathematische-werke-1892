@@ -201,9 +201,8 @@
             Wenn in dem System der <m>n \,.\, n + 1</m> Grössen <m>y</m> statt der letzten Verticalreihe die <m>(n + 1 - t)</m>te weggelassen wird, so muss die aus ihnen gebildete Determinante allgemein zu reden mit um <m>t</m> höheren Potenzen von <m>x - a</m>, <m>x - b, \ldots, x - g</m> multiplicirt werden und wird dadurch eine ganze Function vom Grade <m>r + (m - 1)t</m> [nur für <m>t = n</m> ist dieser Grad <m>r + (m - 2)n</m>].
         </p>
         <p>
-            Die Differentialgleichung lässt sich daher, wenn man das Product <m>(x - a)(x - b) \ldots (x - g)</m> durch <m>\omega</m> bezeichnet in die Form:
+            Die Differentialgleichung lässt sich daher, wenn man das Product <m>(x - a)(x - b) \ldots (x - g)</m> durch <m>\omega</m> bezeichnet in die Form<!-- CORRECTED 1 -->:
             <md>
-                <!-- As printed: no plus sign between the dots and the last term (", ... ω^n X_0 y^(n)"). -->
                 <mrow>X_n y + \omega X_{n-1} y' + \cdots \omega^n X_0 y^{(n)} = 0</mrow>
             </md>
             setzen, so dass die Grössen <m>X_t</m> ganze rationale Functionen vom Grade <m>r + (m - 1)t</m> sind. [<m>X_n</m> vom Grade <m>r + (m - 2)n</m>.]
@@ -263,10 +262,9 @@
             bezeichnen.
         </p>
         <p>
-            Die aus der Matrix
+            Die aus der Matrix<fn xml:id="ch21-corrected-1">The original prints <m>y_2</m> in the second column of the second row, an apparent misprint for <m>y_2'</m>. The columns of the matrix are <m>y, y', \ldots, y^{(n)}</m>, as the first and last rows show, and its <m>n</m>-rowed minors must be the coefficients <m>\Delta_0, \ldots, \Delta_n</m> of the differential equation that follows.</fn>
             <md>
-                <!-- As printed: the second entry of the second row has no prime (y_2 where y_2' is meant), unlike the first and last rows. -->
-                <mrow>\begin{matrix} y_1, \amp y_1' \amp \ldots \amp y_1^{(n)} \\ y_2, \amp y_2 \amp \ldots \amp y_2^{(n)} \\ \cdot \amp \cdot \amp \cdot \amp \cdot \\ y_n, \amp y_n' \amp \ldots \amp y_n^{(n)} \end{matrix}</mrow>
+                <mrow>\begin{matrix} y_1, \amp y_1' \amp \ldots \amp y_1^{(n)} \\ y_2, \amp y_2' \amp \ldots \amp y_2^{(n)} \\ \cdot \amp \cdot \amp \cdot \amp \cdot \\ y_n, \amp y_n' \amp \ldots \amp y_n^{(n)} \end{matrix}</mrow>
             </md>
             gebildeten <m>n</m>-reihigen Determinanten sollen mit <m>\Delta_0, \Delta_1, \ldots, \Delta_n</m> bezeichnet sein, so dass <m>y_1, y_2, \ldots, y_n</m> particulare Lösungen der Differentialgleichung
             <md>
