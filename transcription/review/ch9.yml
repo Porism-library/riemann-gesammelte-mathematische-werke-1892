@@ -1,0 +1,69 @@
+entry: ch9
+decisions:
+  - pdf_page: 192
+    pdf_pages: [192, 193]
+    where: "Selbstanzeige, footnotes to 'Fragen', 'Stokes', 'Ettinghausen' (PDF 192) and 'Bravais' (PDF 193)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "The page marks the footnotes *), **), ***) and starts again with *) on PDF 193. PreTeXt numbers its own footnotes, and neither conventions.md nor the standing rules ask for a comment recording the printed marks. All four footnotes are in the right places."
+  - pdf_page: 194
+    where: "Selbstanzeige, p. 178, 'Verdünnungswellen ... Verdichtungswellen ... Verdichtungsstösse'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "All three words are plain type on the page. Only Verdünnungswellen is defined explicitly ('d. h. die Theile der Welle, ...'), so the transcription marks only that one as a term. Verdichtungswellen and Verdichtungsstösse are mentioned but not defined, so they rightly stay plain. Nothing changed."
+  - pdf_page: 196
+    where: "Anm. (1), the power-series display, numerator"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: '\left(-\left(\frac{\sigma \mu^{-2}}{2}\right)\right)^n'
+    corrected: '\left(-\left(\frac{\sigma \mu}{2}\right)^{2}\right)^n'
+    prints: '$\left(-\left(\frac{\sigma \mu^{-2}}{2}\right)\right)^n$ in the numerator'
+    means: '$\left(-\left(\frac{\sigma \mu}{2}\right)^{2}\right)^n$'
+    reason: 'Substituting the power series in $\sigma$ into the differential equation just above multiplies each term by $-\mu^2\sigma^2/4$, i.e. by $-(\sigma\mu/2)^2$.'
+    note: "The page clearly shows the exponent −2 set after μ, inside the bracket. With ψ = Σ c_n σ^{2n}, the equation ψ'' − (2/σ)(1/2 − 1/(k−1))ψ' + μ²ψ = 0 gives 4n(n − 1 + 1/(k−1)) c_n = −μ² c_{n−1}. So the numerator must be (−(σμ/2)²)^n: the square belongs outside the inner bracket."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 196
+    where: "Anm. (1), the power-series display, second factor of the denominator"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: '\Pi\left(n + \frac{1}{k} - 1\right)'
+    corrected: '\Pi\left(n + \frac{1}{k - 1} - 1\right)'
+    prints: '$\Pi\left(n + \frac{1}{k} - 1\right)$'
+    means: '$\Pi\left(n + \frac{1}{k - 1} - 1\right)$'
+    reason: 'The recurrence from the differential equation above has the factor $n - 1 + \frac{1}{k-1}$, and the next line has the matching starting value $1 - \frac{1}{k-1}$.'
+    note: "The page clearly prints 1/k − 1. The recurrence 4n(n − 1 + 1/(k−1)) c_n = −μ² c_{n−1} gives Π(n)Π(n + 1/(k−1) − 1) in the denominator. The second solution then starts at n = 1 − 1/(k−1), as the text says."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 197
+    where: "Anm. (1), the two contour integrals for the particular integrals"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    about: mathematics
+    card:
+      ask: "The text sums two power series (solutions of $\\psi'' - \\frac{2}{\\sigma}(\\frac{1}{2} - \\frac{1}{k-1})\\psi' + \\mu^2\\psi = 0$) into these two contour integrals. Are the printed exponents wrong, and should readers get a note with the right ones?"
+      place: "Anmerkungen, note (1), the last display"
+      after: "für die beiden particularen Integrale"
+      box: [235, 245, 360, 150]
+      marks: [[285, 253, 40, 34], [452, 253, 72, 34], [285, 324, 67, 34], [474, 324, 68, 34]]
+      ours: "$\\left(\\frac{\\sigma\\mu}{2}\\right)^{\\frac{1}{k-1}} \\int e^{\\frac{\\sigma\\mu}{2}\\left(x - \\frac{1}{x}\\right)} x^{\\frac{1}{k-1} - 1}\\, dx$ and $\\left(\\frac{\\sigma\\mu}{2}\\right)^{1 - \\frac{3}{k-1}} \\int e^{\\frac{\\sigma\\mu}{2}\\left(x - \\frac{1}{x}\\right)} x^{1 - \\frac{1}{k-1}}\\, dx$, exactly as printed."
+      choices:
+        - "The printed formulas are wrong. The text stays as printed, and readers get a note giving the right ones: with $\\beta = \\frac{1}{k-1}$ and $z = \\frac{\\sigma\\mu}{2}$, $z^{1-\\beta}\\int e^{z(x-1/x)} x^{-\\beta}dx$ and $z^{1-\\beta}\\int e^{z(x-1/x)} x^{\\beta-2}dx$, i.e. $\\sigma^{1-\\beta} J_{\\mp(1-\\beta)}(\\mu\\sigma)$."
+        - "The printed formulas are wrong, but the text stays as printed with no note."
+        - "The printed formulas are right (the derivation above misses something). The text stays as printed with no note."
+      suggest: A
+      why: "Summing the series with the printed formula for $1/\\Pi(-\\alpha)$ gives $z^{1-\\beta}$ in front of both integrals; two separate derivations agree. The printed integrals are $z^{\\beta}J_{-\\beta}(2z)$ and $z^{1-3\\beta}J_{\\beta-2}(2z)$, which do not solve the equation for general $k$."
+    note: "Possible mathematical error: the transcription matches the page (checked on the full-size photograph: exponents 1/(k−1) and 1/(k−1) − 1 in the first line, 1 − 3/(k−1) and 1 − 1/(k−1) in the second). But summing the (corrected) series of PDF 196 with 1/Π(−α) = (1/2iπ)∫e^x x^{α−1}dx and the substitution x → (σμ/2)x gives (σμ/2)^{1−1/(k−1)}∫e^{(σμ/2)(x−1/x)} x^{−1/(k−1)}dx and (σμ/2)^{1−1/(k−1)}∫e^{(σμ/2)(x−1/x)} x^{1/(k−1)−2}dx. These are σ^ν J_{∓ν}(μσ) with ν = 1 − 1/(k−1). The printed exponents, 1/(k−1) with x^{1/(k−1)−1}, and 1 − 3/(k−1) with x^{1−1/(k−1)}, do not agree with this, and no single slip turns one into the other. A second, separate derivation (also checking that σ^{1−β}J_{±(1−β)}(μσ), β = 1/(k−1), solve the differential equation) gives the same result; the printed integrals are z^β J_{−β}(2z) and z^{1−3β} J_{β−2}(2z), z = σμ/2, which do not solve it for general k. A mathematician should decide whether readers get a note. The text stays as printed."
+    number: 1
+    printed_page: '181'
+    asked: https://github.com/Porism-library/riemann-gesammelte-mathematische-werke-1892/issues/53
+summary: "The transcription of PDF 192–197 matches the scan. Two findings were rejected: the footnote-mark comment and the term marking. The two slips in the series display on PDF 196 (σμ^{−2} inside the bracket, and 1/k − 1) are marked for correction as CORRECTED 1 and 2, and the old 'As printed' comment was taken out. The exponents of the two contour integrals on PDF 197 are left as printed, as a question of possible mathematical error."

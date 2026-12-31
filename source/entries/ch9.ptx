@@ -122,10 +122,9 @@
                 </md>
             </p>
             <p>
-                Integrirt man sie durch Potenzreihen, so erhält man zwei particulare Integrale in der Form
-                <!-- As printed (PDF 196): the numerator is set as (-(σμ^{-2}/2))^n, the "2" with a dash before it raised after μ inside the inner bracket; (-(σμ/2)^2)^n is evidently meant. And the second Π has n + 1/k - 1, where n + 1/(k-1) - 1 is evidently meant (compare 1 - 1/(k-1) in the next line and the exponents on PDF 197). -->
+                Integrirt man sie durch Potenzreihen, so erhält man zwei particulare Integrale in der Form<fn xml:id="ch9-corrected-1">The original prints <m>\left(-\left(\frac{\sigma \mu^{-2}}{2}\right)\right)^n</m> in the numerator, an apparent misprint for <m>\left(-\left(\frac{\sigma \mu}{2}\right)^{2}\right)^n</m>. Substituting the power series in <m>\sigma</m> into the differential equation just above multiplies each term by <m>-\mu^2\sigma^2/4</m>, i.e. by <m>-(\sigma\mu/2)^2</m>.</fn><fn xml:id="ch9-corrected-2">The original prints <m>\Pi\left(n + \frac{1}{k} - 1\right)</m>, an apparent misprint for <m>\Pi\left(n + \frac{1}{k - 1} - 1\right)</m>. The recurrence from the differential equation above has the factor <m>n - 1 + \frac{1}{k-1}</m>, and the next line has the matching starting value <m>1 - \frac{1}{k-1}</m>.</fn>
                 <md>
-                    <mrow>\sum^{n} \frac{\left(-\left(\frac{\sigma \mu^{-2}}{2}\right)\right)^n}{\Pi(n)\, \Pi\left(n + \frac{1}{k} - 1\right)},</mrow>
+                    <mrow>\sum^{n} \frac{\left(-\left(\frac{\sigma \mu}{2}\right)^{2}\right)^n}{\Pi(n)\, \Pi\left(n + \frac{1}{k - 1} - 1\right)},</mrow>
                 </md>
                 wenn man <m>n</m> das eine Mal von Null, das andere Mal von <m>1 - \dfrac{1}{k - 1}</m> in Stufen von einer Einheit ins Unendliche wachsen lässt.
             </p>
