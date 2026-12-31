@@ -2,7 +2,131 @@
 <!-- Original: II. Die Integrale einer linearen Differentialgleichung zweiter Ordnung in einem Verzweigungspunkt -->
 <chapter xml:id="nachtraege-2" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Die Integrale einer linearen Differentialgleichung zweiter Ordnung in einem Verzweigungspunkt</title>
+    <!-- No byline is printed; the closing note is signed "W." (see the Anmerkung). -->
+    <!-- page 67 (PDF 649) -->
+    <!-- Original: the line below is set centred in small type, in parentheses, under the title
+         (PreTeXt allows no subtitle on a chapter). -->
     <p>
-        Not yet transcribed (printed pages 67-68).
+        (Aus einer Vorlesung Wintersemester 1856/57.)
     </p>
+    <p>
+        Ist <m>a</m> ein Verzweigungspunkt der Lösung einer linearen Differentialgleichung
+        zweiter Ordnung und geht, während <m>x</m> sich im positiven Sinn um <m>a</m> bewegt,
+        <m>z_1</m> über in <m>z_3</m> und <m>z_2</m> in <m>z_4</m>, was kurz durch
+        <m>z_1 \rightarrow z_3</m> und <m>z_2 \rightarrow z_4</m> angedeutet werden soll, so ist
+        <!-- Original: (1), one label for both lines -->
+        <md xml:id="nachtraege-2-eq-1" number="yes">
+            \begin{aligned} z_3 \amp = t z_1 + u z_2 \\ z_4 \amp = r z_1 + s z_2. \end{aligned}
+        </md>
+    </p>
+    <p>
+        Ist <m>\varepsilon</m> irgend eine Konstante, so ist
+        <md>
+            z_1 + \varepsilon z_2 \rightarrow z_3 + \varepsilon z_4.
+        </md>
+        Nun ist
+        <!-- Original: (2) -->
+        <md xml:id="nachtraege-2-eq-2" number="yes">
+            z_3 + \varepsilon z_4 = (t + \varepsilon r) z_1 + (u + \varepsilon s) z_2.
+        </md>
+        Nimmt man ein solches <m>\varepsilon</m>, daß
+        <!-- Original: (3) -->
+        <md xml:id="nachtraege-2-eq-3" number="yes">
+            \varepsilon (t + \varepsilon r) = u + \varepsilon s
+        </md>
+        wird, so ist
+        <!-- Original: (4) -->
+        <md xml:id="nachtraege-2-eq-4" number="yes">
+            z_3 + \varepsilon z_4 = (t + \varepsilon r) (z_1 + \varepsilon z_2).
+        </md>
+        Es gibt also ein bestimmtes <m>\varepsilon</m> so, daß <m>z_1 + \varepsilon z_2</m> in
+        <m>(z_1 + \varepsilon z_2) \cdot \text{const.}</m> übergeht.
+    </p>
+    <p>
+        Eine solche Funktion ist auch <m>(x - a)^\alpha</m>, welche nach einem positiven Umlauf
+        den Faktor <m>e^{2\pi i \alpha}</m> erlangt. Bestimmt man <m>\alpha</m> so, daß
+        <m>t + \varepsilon r = e^{2\pi i \alpha}</m> wird, so nimmt die Funktion
+        <m>(z_1 + \varepsilon z_2) (x - a)^{-\alpha}</m> wieder denselben Wert an, wenn
+        <m>x</m> einen positiven Umlauf um <m>a</m> macht. Daher ist
+        <!-- Original: (5) -->
+        <md xml:id="nachtraege-2-eq-5" number="yes">
+            (z_1 + \varepsilon z_2) = (x - a)^\alpha \sum_{n = -\infty}^{n = +\infty} a_n (x - a)^n.
+        </md>
+        Ist <m>\varepsilon'</m> die andere Wurzel der Gleichung <xref ref="nachtraege-2-eq-3"/>, so ist ebenso
+        <!-- page 68 (PDF 650) -->
+        <!-- Original: (6) -->
+        <md xml:id="nachtraege-2-eq-6" number="yes">
+            z_1 + \varepsilon' z_2 = (x - a)^{\alpha'} \sum_{n = -\infty}^{n = +\infty} a'_n (x - a)^n,
+        </md>
+        wo <m>e^{2\pi i \alpha'} = t + \varepsilon' r</m>.
+    </p>
+    <p>
+        Sind <m>\varepsilon</m> und <m>\varepsilon'</m> nicht einander gleich, so sind die beiden
+        Lösungen <m>z_1 + \varepsilon z_2 = z^{(\alpha)}</m> und
+        <m>z_1 + \varepsilon' z_2 = z^{(\alpha')}</m> voneinander verschieden, also ist jede
+        andere Lösung durch <m>z^{(\alpha)}</m>, <m>z^{(\alpha')}</m> linear darstellbar.
+    </p>
+    <p>
+        Sind aber die Wurzeln der Gleichung <xref ref="nachtraege-2-eq-3"/> einander gleich, so ist
+        <md>
+            - u = r \varepsilon^2, \ - 2 r \varepsilon = t - s = \frac{2u}{\varepsilon},
+        </md>
+        also
+        <md>
+            z_3 = t z_1 + u z_2 = (t + \varepsilon r) z_1 + \frac{u}{\varepsilon} (z_1 + \varepsilon z_2)
+        </md>
+        und
+        <md>
+            z_3 (x - a)^{-\alpha} e^{-2\pi i \alpha} = z_1 (x - a)^{-\alpha} + (z_1 + \varepsilon z_2) k (x - a)^{-\alpha},
+        </md>
+        wenn <m>e^{2\pi i \alpha} = t + \varepsilon r</m> und
+        <m>k = \frac{u}{\varepsilon (t + \varepsilon r)}</m> gesetzt wird.
+    </p>
+    <p>
+        Da nun
+        <md>
+            z_1 (x - a)^{-\alpha} \rightarrow z_3 (x - a)^{-\alpha} e^{-2 \alpha \pi i},
+        </md>
+        so muß
+        <md>
+            z_1 (x - a)^{-\alpha} \rightarrow z_1 (x - a)^{-\alpha} + (z_1 + \varepsilon z_2) k (x - a)^{-\alpha}.
+        </md>
+    </p>
+    <p>
+        Da ferner
+        <md>
+            <mrow>\frac{k}{2\pi i} (x - a)^{-\alpha} (z_1 + \varepsilon z_2) \, l (x - a) \rightarrow \amp \frac{k}{2\pi i} (x - a)^{-\alpha} (z_1 + \varepsilon z_2) \, l (x - a)</mrow>
+            <mrow>\amp + k (x - a)^{-\alpha} (z_1 + \varepsilon z_2),</mrow>
+        </md>
+        so muß die Funktion
+        <md>
+            z_1 (x - a)^{-\alpha} - \frac{k}{2\pi i} (x - a)^{-\alpha} (z_1 + \varepsilon z_2) \, l (x - a)
+        </md>
+        bei einem Umlauf von <m>x</m> um <m>a</m> ungeändert bleiben, also sich in der Form
+        <m>\displaystyle\sum_{-\infty}^{+\infty} b_n (x - a)^n</m> darstellen lassen, daher ist
+        <md>
+            z_1 = (x - a)^\alpha \, l (x - a) \sum_{-\infty}^{+\infty} a_n (x - a)^n + (x - a)^\alpha \sum_{-\infty}^{+\infty} b_n (x - a)^n,
+        </md>
+        wenn
+        <md>
+            z_1 + \varepsilon z_2 = (x - a)^\alpha \sum_{-\infty}^{+\infty} a_n (x - a)^n
+        </md>
+        ist.
+    </p>
+
+    <!-- Original: "Anmerkung:" in spaced type, run in; the note is set in small type. -->
+    <paragraphs xml:id="nachtraege-2-anmerkung">
+        <title>Anmerkung</title>
+        <p>
+            Die vorstehenden Ausführungen sind wörtliche Wiedergabe aus einer von E. Schering
+            angefertigten Nachschrift der Riemannschen Vorlesung über Differentialgleichungen im
+            Wintersemester 1856/57 und zwar von Seiten 222, 223 des Heftes. Sie zeigen ebenso wie
+            die in III, A<!-- XREF: nachtraege-3, A (part A, Vorlesungen über die hypergeometrische Reihe, p. 69, PDF 651) --> mitgeteilten
+            Formeln, daß Riemann das Auftreten logarithmischer Integrale in der Tat in seinen
+            Publikationen nur aus äußeren Gründen ausgeschlossen hat. Vgl. Werke pag. 69<!-- XREF: ch4, Art. 1, page 69 (PDF 85), top of the page: the exponents of the P-function and the assumption that no difference α − α′, β − β′, γ − γ′ is an integer -->, oben
+            (64 der 1. Aufl.)<!-- XREF: first edition, not in this book --> und pag. 381<!-- XREF: ch21, page 381 (PDF 397) and following --> (359)<!-- XREF: first edition, not in this book --> ff.
+            <!-- Original: the signature "W." is set flush right on the last line of the note. -->
+            W.
+        </p>
+    </paragraphs>
 </chapter>
