@@ -1,0 +1,9 @@
+figure: nachtraege-4-figure-8
+findings:
+  - kind: annotation
+    severity: minor
+    where: "annotation of loop-dashdot, where the outer strand reaches the right cut near (687, 562)"
+    scan_shows: "The outer dash-dotted lap comes down the right side and meets the right cut partway along it, at about x = 687. The cut runs from x = 619 to x = 769, so the strand does not reach its end. Below the cut the strand goes on dashed."
+    redraw_shows: "The drawing is right: the strand meets the cut at x = 689. The annotation, though, says the strand runs 'down the right side to the outer end of the right cut'. A listener would place the meeting point at the cut's far right tip (x = 769), not partway along it. 'to the right cut, between its two ends' or 'to the right cut, outside the solid strand' would be accurate."
+    confidence: medium
+summary: "The two large parallelograms, the dashed small parallelogram and its join line, the S label, both doubled cuts and all four loop strands match the scan in place, line style and topology. Every point where the path changes kind of line at a cut matches, as does the three-way meeting at the bottom of the loop (640, 509). The only finding is one loosely worded phrase in an annotation."

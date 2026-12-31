@@ -1,0 +1,8 @@
+# ch6-figure-2 (Zweifach zusammenhängende Fläche)
+
+- What's drawn: a hatched rectangle (16,9.2)–(723.5,412) with a white egg-shaped surface cut out of it, a hatched oval hole in the middle, a closed curve `a` round the hole, and a straight cross-cut `q` from the edge of the hole (480.3,255.6) to the outer edge (674.2,307.7). `q` crosses `a` once, at about (599.4,287.6). That crossing is a knot on `a`'s spline, so the two meet exactly.
+- How I measured: I traced the outlines from zooms of each quadrant at 5–8 px per unit, reading points off the edge where the hatching meets the paper. I used `sample --rows` only to check the left side of `a`, because the blotchy paper makes the sampled runs noisy. The splines are closed with roughly even knot spacing (about 35–50 units) and a high `N`. With uneven spacing or the default sampling they wobbled visibly.
+- Shading: the horizontal line hatching of the ground and the hole is drawn as a flat grey fill (#707070), not as individual hatch lines. Fill order: grey rectangle, then the white surface, then the grey hole.
+- Labels: both are italic lower-case: `a` left of the curve at about (147,194), and `q` below the cut at about (539,249.5).
+- Overlay: most of the remaining red is the light-grey, blotchy paper inside the ring, which the default ink threshold counts as ink. There is also a thin strip along the top and bottom edges of the rectangle, where the hatching gets paler. Neither is a misplaced line.
+- Unsettled: the scan has small breaks in `a` near (310–340, 83) and on its right side near (565,175). They look like printing gaps, so I drew `a` as unbroken. There is also a tiny stray dot at about (233,200) inside the ring, which I took for a speck and left out.

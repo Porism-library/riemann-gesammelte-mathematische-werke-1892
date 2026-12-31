@@ -152,8 +152,98 @@
         <!-- Original: two drawings side by side, without number or caption. -->
         <figure xml:id="ch23-figure-paths">
             <caption/>
-            <image source="ch23-figure-1" width="90%">
+            <image width="90%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch23-figure-1.pdf, which stays beside it. -->
                 <description><p>Two drawings of curves of constant modulus of e to the f of s in the plane of s, with the integration paths dotted. Left: a figure-eight curve with its double point at sigma, its large loop round the point 0 and its small loop round the point 1, a straight line from 0 through sigma to 1; to the right, a second curve with a double point at sigma prime, its loop round the point 1 over x, and its two branches running off upward and downward; a dotted circle through sigma prime encloses 1 and 1 over x. Right: the same configuration drawn differently, a figure-eight with double point sigma round the points 0 and 1 below, a loop with double point sigma prime round 1 over x above, and dotted paths from 0 to 1 and from 1 round 1 over x through sigma prime.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="ch23-figure-1-diagram">
+                    <diagram dimensions="(1358,533)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1358,533)">
+                        <!-- Left drawing -->
+                        <definition>SA=(300,263)</definition>
+                        <definition>SPA=(610,259)</definition>
+                        <definition>ZA=(140,263.6)</definition>
+                        <definition>EA=(371.4,260.6)</definition>
+                        <definition>XA=(455,257.5)</definition>
+                        <!-- Right drawing -->
+                        <definition>SB=(1011,95.5)</definition>
+                        <definition>SPB=(1053.7,379.4)</definition>
+                        <definition>ZB=(880,144)</definition>
+                        <definition>EB=(1115.7,148)</definition>
+                        <definition>XB=(1034.3,241.7)</definition>
+
+                        <group at="left">
+                          <spline at="eight-a" stroke="black" thickness="2.5" points="(SA,(290,274),(270,293),(240,325),(200,354.5),(160,366),(130,365),(100,356.5),(70,335.5),(50,304.5),(43,265),(50,222.5),(70,192),(100,170),(140,158.8),(180,165),(220,185.5),(250,210),(280,243),SA,(320,280),(340,290.8),(360,295.2),(380,287.8),(396,274),(401,260),(396,246),(380,233),(360,228),(340,231.8),(320,244),SA)"/>
+                          <spline at="curve-a" stroke="black" thickness="2.5" points="((706,497),(705.8,480),(701.5,440),(692,400),(684,375),(670,340),(650,306.5),(630,280),SPA,(600,250.5),(580,236.5),(560,226.5),(540,219),(520,215),(500,213.8),(470,218.8),(450,228),(432,244),(426,260),(431,276),(450,295.5),(480,304.5),(500,306),(520,304.5),(540,300),(560,291.8),(580,280),(600,265.5),SPA,(620,245),(640,218),(662.5,180),(677.5,148.8),(690,117.5),(697.5,86),(701,55),(702,33))"/>
+                          <line at="path-a" endpoints="(ZA,EA)" thickness="2"/>
+                          <circle at="circle-a" center="(490,259)" radius="120" stroke="black" thickness="2.5" dash="6 4"/>
+                          <point at="zero-a" p="ZA" size="2.5" fill="black"/>
+                          <point at="one-a" p="EA" size="2.5" fill="black"/>
+                          <point at="inv-a" p="XA" size="2.5" fill="black"/>
+                          <label at="lab-zero-a" anchor="(125,264)" alignment="c" scale="1.8"><m>0</m></label>
+                          <label at="lab-one-a" anchor="(387,261)" alignment="c" scale="1.8"><m>1</m></label>
+                          <label at="lab-inv-a" anchor="(478.6,259)" alignment="c" scale="1.8"><m>\frac{1}{x}</m></label>
+                          <label at="lab-sigma-a" anchor="(300,240)" alignment="c" scale="1.8"><m>\sigma</m></label>
+                          <label at="lab-sigmap-a" anchor="(637,262)" alignment="c" scale="1.8"><m>\sigma'</m></label>
+                        </group>
+
+                        <group at="right">
+                          <spline at="eight-b" stroke="black" thickness="2.5" points="(SB,(991.2,115),(966.9,149.3),(926,193),(864.5,213.9),(819,200),(800,180),(791,160),(789,135),(796,100),(815,70),(839,50),(880.7,37.1),(942.5,42),(983,66.4),SB,(1048.8,144.4),(1081.3,173.6),(1131.6,189.5),(1170.6,168.8),(1183.6,136.3),(1170.6,95.6),(1138,66.4),(1094.3,56.6),(1048.8,71.3),SB)"/>
+                          <spline at="curve-b" stroke="black" thickness="2.5" points="((808,494),(840,495.8),(870,493.5),(910,486),(950,470),(990,445.5),(1020,420),(1040,398),SPB,(1066.5,362.5),(1077.8,328.8),(1082.3,283.8),(1075.5,238.8),(1057.5,211.8),(1026,201.6),(1001.3,214),(987.8,261.3),(994.5,306.3),(1012.5,340),(1035,364.8),SPB,(1080,394),(1125,407.5),(1170,415.4),(1215,416.9),(1254.4,412))"/>
+                          <spline at="path-b-lower" stroke="black" thickness="2.5" dash="6 4" points="(ZB,(893.7,131.4),(926.2,108.6),(958.7,98),(991,93.2),SB,(1032.5,97.3),(1053.6,102.9),(1076,111.9),(1097.5,129.8),EB)"/>
+                          <spline at="path-b-upper" stroke="black" thickness="2.5" dash="6 4" points="(EB,(1090,143.5),(1060,146),(1030,155),(1000,168),(970,192),(950,220),(936,250),(929.5,285),(935,320),(950,348),(970,366),(995,378),(1020,382.3),SPB,(1080,364.8),(1107,340),(1125,313),(1134,283.8),(1138.5,250),(1136.5,225),(1132,200),(1125,168.8),EB)"/>
+                          <point at="zero-b" p="ZB" size="2.5" fill="black"/>
+                          <point at="one-b" p="EB" size="2.5" fill="black"/>
+                          <point at="inv-b" p="XB" size="2.5" fill="black"/>
+                          <label at="lab-zero-b" anchor="(880,122.4)" alignment="c" scale="1.8"><m>0</m></label>
+                          <label at="lab-one-b" anchor="(1118.6,125)" alignment="c" scale="1.8"><m>1</m></label>
+                          <label at="lab-inv-b" anchor="(1018,243.3)" alignment="c" scale="1.8"><m>\frac{1}{x}</m></label>
+                          <label at="lab-sigma-b" anchor="(1010.8,71.3)" alignment="c" scale="1.8"><m>\sigma</m></label>
+                          <label at="lab-sigmap-b" anchor="(1063,409)" alignment="c" scale="1.8"><m>\sigma'</m></label>
+                        </group>
+                      </coordinates>
+
+                      <annotations>
+                        <annotation ref="figure" text="Two drawings, side by side, of curves in the plane of s along which the modulus of e to the f of s is constant, with the integration paths dotted. Left drawing and right drawing follow.">
+                          <annotation ref="left" text="Left drawing. A figure-eight with its double point at sigma, a straight line from 0 through sigma to 1, a curve with a double point at sigma prime looping round 1 over x, and a dotted circle through sigma prime. Four parts.">
+                            <annotation ref="eight-a" text="A figure-eight curve with its double point at sigma; its large loop goes round the point 0, its small loop round the point 1.">
+                              <annotation ref="sigma-a" text="Sigma, the double point of the figure-eight, on the line from 0 to 1."><annotation ref="lab-sigma-a"/></annotation>
+                            </annotation>
+                            <annotation ref="path-a" text="A straight line, printed solid, from the point 0 through sigma to the point 1: the integration path from 0 to 1.">
+                              <annotation ref="zero-a" text="The point 0, at the left end of the line, inside the large loop."><annotation ref="lab-zero-a"/></annotation>
+                              <annotation ref="sigma-a-on-line" text="Sigma, where the line crosses the double point of the figure-eight."/>
+                              <annotation ref="one-a" text="The point 1, at the right end of the line, inside the small loop, and on the dotted circle as drawn."><annotation ref="lab-one-a"/></annotation>
+                            </annotation>
+                            <annotation ref="curve-a" text="A curve with a double point at sigma prime: a loop to the left round the point 1 over x, and two branches running off upward and downward on the right.">
+                              <annotation ref="inv-a" text="The point 1 over x, inside the loop."><annotation ref="lab-inv-a"/></annotation>
+                              <annotation ref="sigmap-a" text="Sigma prime, the double point of this curve, also on the dotted circle."><annotation ref="lab-sigmap-a"/></annotation>
+                            </annotation>
+                            <annotation ref="circle-a" text="A dotted circle through sigma prime and, as drawn, through the point 1, enclosing 1 over x: the integration path from 1 to sigma prime and back round 1 over x."/>
+                          </annotation>
+                          <annotation ref="right" text="Right drawing, the same configuration drawn differently. Below, a figure-eight with double point sigma round 0 and 1; above, a curve with double point sigma prime looping round 1 over x; dotted paths from 0 to 1 and from 1 round 1 over x through sigma prime. Four parts.">
+                            <annotation ref="eight-b" text="A figure-eight curve at the bottom with its double point at sigma; its left loop goes round the point 0, its right loop round the point 1.">
+                              <annotation ref="zero-b" text="The point 0, inside the left loop."><annotation ref="lab-zero-b"/></annotation>
+                              <annotation ref="sigma-b" text="Sigma, the double point of the figure-eight."><annotation ref="lab-sigma-b"/></annotation>
+                              <annotation ref="one-b" text="The point 1, inside the right loop."><annotation ref="lab-one-b"/></annotation>
+                            </annotation>
+                            <annotation ref="path-b-lower" text="A dotted path from 0 down to sigma and up again to 1: the integration path from 0 to 1 through sigma.">
+                              <annotation ref="zero-b"/>
+                              <annotation ref="sigma-b"/>
+                              <annotation ref="one-b"/>
+                            </annotation>
+                            <annotation ref="curve-b" text="A curve above with a double point at sigma prime: an arc coming down from the upper left, a loop hanging below sigma prime round the point 1 over x, and a branch running off to the right.">
+                              <annotation ref="inv-b" text="The point 1 over x, inside the loop."><annotation ref="lab-inv-b"/></annotation>
+                              <annotation ref="sigmap-b" text="Sigma prime, the double point of this curve."><annotation ref="lab-sigmap-b"/></annotation>
+                            </annotation>
+                            <annotation ref="path-b-upper" text="A dotted closed path from 1 up the right side to sigma prime and back down the left side to 1, enclosing 1 over x: the integration path from 1 to sigma prime and back round 1 over x.">
+                              <annotation ref="one-b"/>
+                              <annotation ref="sigmap-b"/>
+                              <annotation ref="inv-b"/>
+                            </annotation>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
         <p>

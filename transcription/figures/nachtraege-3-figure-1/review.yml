@@ -1,0 +1,9 @@
+figure: nachtraege-3-figure-1
+findings:
+  - kind: annotation
+    severity: minor
+    where: "annotation ref start-zero (the 0 end of the path)"
+    scan_shows: "the path's left end at about (24, 42), labelled 0 below it; no dot there"
+    redraw_shows: "the annotation ref=\"start-zero\" points at no element in diagram.xml (no at=\"start-zero\"), so only the label lab-zero gets highlighted for this stop. The tree still reads correctly, so this matters only if the build does not resolve the handle"
+    confidence: low
+summary: "The path, its wave, its loop round x^{-1}, its end at the heavy dot 1, the small dot x^{-1}, and the labels 0, 1, x^{-1} all match the scan. The overlay shows no stray ink. The only doubt is an annotation handle, start-zero, that names no drawn element."

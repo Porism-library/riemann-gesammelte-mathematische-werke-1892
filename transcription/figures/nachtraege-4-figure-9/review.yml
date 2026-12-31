@@ -1,0 +1,15 @@
+figure: nachtraege-4-figure-9
+findings:
+  - kind: missing
+    severity: minor
+    where: "third parallelogram, between the rectangle labelled a_1^(3) and the right small rectangle, near (1114, 163)"
+    scan_shows: "a tiny isolated speck of ink, about 3 units across, that touches no line or label"
+    redraw_shows: "nothing there"
+    confidence: low
+  - kind: annotation
+    severity: minor
+    where: "the c11 ... c32 cuts"
+    scan_shows: "a short vertical cut inside each small rectangle. The text counts lambda(2p-2) branch points, which are presumably the ends of these cuts"
+    redraw_shows: "each cut is announced only as 'the short vertical cut inside it', and its ends are not tied to branch points. This is a choice of grouping and wording, not an error"
+    confidence: low
+summary: "The redraw matches the scan: the outer frame and its three parts, the six small rectangles with their cuts, and all 23 labels are in place. That includes the print's repeated a_1^(3) on the last rectangle and a_p^(3) on the right edge. The only differences are a probable ink speck and an optional addition to the annotations."

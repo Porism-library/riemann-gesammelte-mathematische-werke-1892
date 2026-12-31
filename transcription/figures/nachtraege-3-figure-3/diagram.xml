@@ -1,0 +1,111 @@
+<diagram dimensions="(312,529)" margins="(0,0,0,0)">
+  <coordinates bbox="(0,0,312,529)">
+    <definition>A=(37,262)</definition>
+    <definition>B=(176,487.5)</definition>
+    <definition>D=(175,41)</definition>
+    <definition>O=(175.5,262)</definition>
+    <definition>CU=(312,277.5)</definition>
+    <definition>CL=(312,245)</definition>
+    <definition>C=(316.5,262)</definition>
+
+    <spline at="arc-AB" points="(A,(47.5,300),(63.1,340),(87,382),(113.7,420),(146,460),B)" stroke="black" thickness="2.5"/>
+    <path at="arc-BC" start="B" stroke="black" thickness="2.5">
+      <cubic-bezier controls="((201.9,467.6),(224.7,442.7),(242.6,415.3))"/>
+      <cubic-bezier controls="((271,373.4),(298,323.5),CU)"/>
+      <lineto point="C"/>
+    </path>
+    <path at="arc-CD" start="D" stroke="black" thickness="2.5">
+      <cubic-bezier controls="((209.2,70.3),(232,94.7),(252.8,127.5))"/>
+      <cubic-bezier controls="((276.3,164.6),(295.1,204.6),CL)"/>
+      <lineto point="C"/>
+    </path>
+    <spline at="arc-DA" points="(A,(51,220),(68,180),(91.3,140),(120,100),(155,60),D)" stroke="black" thickness="2.5"/>
+
+    <line at="seg-BO" endpoints="(B,O)" thickness="2.5"/>
+    <line at="seg-OD" endpoints="(O,D)" thickness="2.5"/>
+    <line at="seg-AO" endpoints="(A,O)" thickness="2.5"/>
+    <line at="seg-OC" endpoints="(O,C)" thickness="2.5"/>
+
+    <label at="lab-A" anchor="(17,270)" alignment="c" scale="1.6"><m>A</m></label>
+    <label at="lab-B" anchor="(177,507)" alignment="c" scale="1.6"><m>B</m></label>
+    <label at="lab-D" anchor="(179,22)" alignment="c" scale="1.6"><m>D</m></label>
+    <label at="lab-O" anchor="(161,243)" alignment="c" scale="1.5"><m>O</m></label>
+
+    <label at="lab-nu-B-left" anchor="(162,452)" alignment="c" scale="1.4"><m>\nu</m></label>
+    <label at="lab-nu-B-right" anchor="(190,452)" alignment="c" scale="1.4"><m>\nu</m></label>
+    <label at="lab-nu-D-left" anchor="(159,86)" alignment="c" scale="1.4"><m>\nu</m></label>
+    <label at="lab-nu-D-right" anchor="(194,86)" alignment="c" scale="1.4"><m>\nu</m></label>
+
+    <label at="lab-mu-A-upper" anchor="(66,281)" alignment="c" scale="1.5"><m>\mu</m></label>
+    <label at="lab-mu-A-lower" anchor="(65,238)" alignment="c" scale="1.5"><m>\mu</m></label>
+    <label at="lab-mu-C-upper" anchor="(289,281)" alignment="c" scale="1.5"><m>\mu</m></label>
+    <label at="lab-mu-C-lower" anchor="(287,240)" alignment="c" scale="1.5"><m>\mu</m></label>
+
+    <label at="lab-half-ul" anchor="(157,282)" alignment="c" scale="1.2"><m>\frac{1}{2}</m></label>
+    <label at="lab-half-ur" anchor="(194,282)" alignment="c" scale="1.2"><m>\frac{1}{2}</m></label>
+    <label at="lab-half-ll" anchor="(143.5,245)" alignment="c" scale="1.2"><m>\frac{1}{2}</m></label>
+    <label at="lab-half-lr" anchor="(195,245)" alignment="c" scale="1.2"><m>\frac{1}{2}</m></label>
+  </coordinates>
+
+  <annotations>
+    <annotation ref="figure" text="Das sphärische Viereck A B C D, linsenförmig aufrecht. Die Geraden B D und A C schneiden sich in O und teilen es in vier rechtwinklige Dreiecke. Vier Teile: das Viereck mit seinen Ecken, die vier Dreiecke an O, das Dreieck A D B, das Dreieck A C B.">
+      <annotation ref="quadrilateral" text="Das Viereck A B C D: B oben, D unten, A links, C rechts; dazu der Schnittpunkt O.">
+        <annotation ref="vertex-A" text="A, die linke Ecke, auf den Bögen D A und A B und am Anfang von A C."><annotation ref="lab-A"/></annotation>
+        <annotation ref="vertex-B" text="B, die obere Ecke, auf den Bögen A B und B C und am oberen Ende von B D."><annotation ref="lab-B"/></annotation>
+        <annotation ref="vertex-C" text="C, die rechte Ecke, auf den Bögen B C und C D und am rechten Ende von A C; gegenüber von A, spiegelbildlich zu B D."/>
+        <annotation ref="vertex-D" text="D, die untere Ecke, auf den Bögen C D und D A und am unteren Ende von B D."><annotation ref="lab-D"/></annotation>
+        <annotation ref="vertex-O" text="O, Schnittpunkt von B D und A C; der Buchstabe steht links unter dem Schnittpunkt."><annotation ref="lab-O"/></annotation>
+      </annotation>
+      <annotation ref="right-triangles" text="Die vier rechtwinkligen Dreiecke an O, je mit einem Winkel mü an A oder C, einem Winkel nü an B oder D und dem rechten Winkel an O, mit ein halb bezeichnet.">
+        <annotation ref="tri-AOB" text="Dreieck A O B, oben links: das rechtwinklige Dreieck mit den Winkeln mü an A und nü an B. Zu ihm gehört x.">
+          <annotation ref="arc-AB" text="Bogen A B, von A links hinauf nach B oben."/>
+          <annotation ref="seg-AO" text="Die Strecke A O, waagerecht."/>
+          <annotation ref="seg-BO" text="Die Strecke B O, senkrecht."/>
+          <annotation ref="angle-mu-A-upper" text="Mü an A, über A O."><annotation ref="lab-mu-A-upper"/></annotation>
+          <annotation ref="angle-nu-B-left" text="Nü an B, links von B O."><annotation ref="lab-nu-B-left"/></annotation>
+          <annotation ref="angle-half-ul" text="Ein halb, der rechte Winkel an O, oben links."><annotation ref="lab-half-ul"/></annotation>
+        </annotation>
+        <annotation ref="tri-AOD" text="Dreieck A O D, unten links: an A O gespiegeltes Bild von A O B, längs der Basis angelegt.">
+          <annotation ref="arc-DA" text="Bogen D A, von D unten hinauf nach A links."/>
+          <annotation ref="seg-AO" text="Die Strecke A O, die gemeinsame Seite mit A O B."/>
+          <annotation ref="seg-OD" text="Die Strecke O D, senkrecht."/>
+          <annotation ref="angle-mu-A-lower" text="Mü an A, unter A O."><annotation ref="lab-mu-A-lower"/></annotation>
+          <annotation ref="angle-nu-D-left" text="Nü an D, links von O D."><annotation ref="lab-nu-D-left"/></annotation>
+          <annotation ref="angle-half-ll" text="Ein halb, der rechte Winkel an O, unten links, vor dem Buchstaben O; schlecht gedruckt."><annotation ref="lab-half-ll"/></annotation>
+        </annotation>
+        <annotation ref="tri-BOC" text="Dreieck B O C, oben rechts, an B O gespiegelt zu A O B.">
+          <annotation ref="arc-BC" text="Bogen B C, von B oben rechts hinab nach C."/>
+          <annotation ref="seg-BO" text="Die Strecke B O, die gemeinsame Seite mit A O B."/>
+          <annotation ref="seg-OC" text="Die Strecke O C, waagerecht."/>
+          <annotation ref="angle-nu-B-right" text="Nü an B, rechts von B O."><annotation ref="lab-nu-B-right"/></annotation>
+          <annotation ref="angle-mu-C-upper" text="Mü an C, über O C."><annotation ref="lab-mu-C-upper"/></annotation>
+          <annotation ref="angle-half-ur" text="Ein halb, der rechte Winkel an O, oben rechts."><annotation ref="lab-half-ur"/></annotation>
+        </annotation>
+        <annotation ref="tri-COD" text="Dreieck C O D, unten rechts, an O D gespiegelt zu A O D.">
+          <annotation ref="arc-CD" text="Bogen C D, von C rechts hinab nach D unten."/>
+          <annotation ref="seg-OC" text="Die Strecke O C, die gemeinsame Seite mit B O C."/>
+          <annotation ref="seg-OD" text="Die Strecke O D, die gemeinsame Seite mit A O D."/>
+          <annotation ref="angle-mu-C-lower" text="Mü an C, unter O C."><annotation ref="lab-mu-C-lower"/></annotation>
+          <annotation ref="angle-nu-D-right" text="Nü an D, rechts von O D."><annotation ref="lab-nu-D-right"/></annotation>
+          <annotation ref="angle-half-lr" text="Ein halb, der rechte Winkel an O, unten rechts."><annotation ref="lab-half-lr"/></annotation>
+        </annotation>
+      </annotation>
+      <annotation ref="tri-ADB" text="Dreieck A D B, die linke Hälfte des Vierecks, von der Geraden B D abgeschnitten; aus A O B und A O D. Winkel zweimal mü an A, nü an B, nü an D. Zu ihm gehört x eins; die rechte Hälfte C D B ist sein Spiegelbild.">
+        <annotation ref="arc-AB" text="Bogen A B, Seite von A nach B."/>
+        <annotation ref="arc-DA" text="Bogen D A, Seite von D nach A."/>
+        <annotation ref="line-BD" text="Die senkrechte Gerade B D, die dritte Seite, durch O.">
+          <annotation ref="seg-BO" text="Von B bis O."/>
+          <annotation ref="seg-OD" text="Von O bis D."/>
+        </annotation>
+      </annotation>
+      <annotation ref="tri-ACB" text="Dreieck A C B, die obere Hälfte des Vierecks, von der Geraden A C abgeschnitten; aus A O B und B O C. Winkel zweimal nü an B, mü an A, mü an C. Zu ihm gehört x zwei; die untere Hälfte A C D ist sein Spiegelbild.">
+        <annotation ref="arc-AB" text="Bogen A B, Seite von A nach B."/>
+        <annotation ref="arc-BC" text="Bogen B C, Seite von B nach C."/>
+        <annotation ref="line-AC" text="Die waagerechte Gerade A C, die dritte Seite, durch O.">
+          <annotation ref="seg-AO" text="Von A bis O."/>
+          <annotation ref="seg-OC" text="Von O bis C."/>
+        </annotation>
+      </annotation>
+    </annotation>
+  </annotations>
+</diagram>

@@ -201,10 +201,99 @@
         <figure xml:id="ch20-figure-1">
             <!-- Original: the key is set as four lines under the figure; in lines 2) and 3) a ditto mark („, standing for "Spannungscurve") is kept as printed. -->
             <caption>1) Spannungscurve der Gesammtladung, 2) „ der disponiblen Ladung, 3) „ des Rückstandes. Gesammtladung: <m>= ac</m>, disponible Ladung: <m>ab</m>, Rückstand: <m>= bc</m>.</caption>
-            <image source="ch20-figure-1" width="80%">
+            <image width="80%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch20-figure-1.pdf, which stays beside it. -->
                 <description>
                     <p>Four panels side by side, labelled <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m>. Each shows a vertical strip between two pairs of vertical lines: the thick outer lines and thin inner lines mark the two coated surfaces of the wall. In <m>A</m> a straight line rises from a short horizontal stub low at the left surface to a short stub high at the right surface. In <m>B</m> a smooth S-shaped curve rises from a level at the left to a higher level at the right. In <m>C</m> three curves cross at the centre of the wall: a dashed straight line, a thick S-shaped curve marked 1 and a thin curve marked 2; a dotted horizontal line through the centre meets the right surface at <m>a</m>, the thin and thick curves end at <m>b</m> on the right surface, and the dashed line reaches <m>c</m> above it. In <m>D</m> a wavy curve marked 3 dips below and rises above a dotted horizontal line through the middle.</p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch20-figure-1-diagram">
+                    <diagram dimensions="(1250,458)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1250,458)">
+                        <!-- Panel A -->
+                        <group at="walls-A">
+                          <line endpoints="((42.9,360.7),(42.9,14.3))" thickness="4"/>
+                          <line endpoints="((72.1,360.7),(72.1,12.9))" thickness="1.5"/>
+                          <line endpoints="((210.4,357.9),(210.4,17.2))" thickness="1.5"/>
+                          <line endpoints="((239.9,357.9),(239.9,14.3))" thickness="4"/>
+                        </group>
+                        <polygon at="curve-A" points="((44,55.8),(72.1,55.8),(210.4,322),(238,322))" stroke="black" thickness="2.5"/>
+                        <label at="lab-A" anchor="(126,410)" alignment="c"><m>A</m></label>
+
+                        <!-- Panel B -->
+                        <group at="walls-B">
+                          <line endpoints="((362.9,365.9),(362.9,21.5))" thickness="4"/>
+                          <line endpoints="((392.1,365.9),(392.1,22.3))" thickness="1.5"/>
+                          <line endpoints="((532.7,364.1),(532.7,20))" thickness="1.5"/>
+                          <line endpoints="((562.5,365),(562.5,20))" thickness="4"/>
+                        </group>
+                        <spline at="curve-B" points="((364,99.6),(392.1,100.2),(415.9,108.8),(438.8,131.7),(453.1,157.5),(464.6,188.9),(473.1,214.7),(484.6,240.5),(498.9,260.5),(516.1,272.5),(532.7,275.4),(561,275.7))" stroke="black" thickness="3"/>
+                        <label at="lab-B" anchor="(459,410)" alignment="c"><m>B</m></label>
+
+                        <!-- Panel C -->
+                        <definition>Cm=(786,189.4)</definition>
+                        <definition>Cb=(854.5,262.5)</definition>
+                        <group at="walls-C">
+                          <line endpoints="((685.8,366.4),(685.8,14.3))" thickness="4"/>
+                          <line endpoints="((714.6,366.4),(710.8,12.9))" thickness="1.5"/>
+                          <line endpoints="((854.5,356.4),(854.5,10))" thickness="1.5"/>
+                          <line endpoints="((886.2,356.4),(886.2,8.6))" thickness="4"/>
+                        </group>
+                        <line at="dotted-C" endpoints="((714.5,190.6),(853.8,188.6))" thickness="1.5" dash="5 3"/>
+                        <line at="dashed-C" endpoints="((712.5,36.2),(853.5,327))" thickness="1.8" dash="7 3"/>
+                        <group at="curve-1">
+                          <spline points="((687,110),(712.5,111.2),(725,113.7),(737.5,120),(750,128.7),(760,140),(770,157.5),(780,176.2),Cm,(795,210),(805,228.7),(817.5,245),(832.5,255),(845,260),Cb)" stroke="black" thickness="3.5"/>
+                          <line endpoints="(Cb,(885,262.5))" thickness="2.5"/>
+                        </group>
+                        <spline at="curve-2" points="((718.7,117.5),(752.5,151.2),(780,180),Cm,(805,210),(817.5,222.5),(830,235),(842.5,248.7),Cb)" stroke="black" thickness="1.5"/>
+                        <label at="lab-C" anchor="(792,406.5)" alignment="c"><m>C</m></label>
+                        <label at="lab-1" anchor="(842.5,271.3)" alignment="c">1</label>
+                        <label at="lab-2" anchor="(829.4,219.4)" alignment="c">2</label>
+                        <label at="lab-a" anchor="(866.5,187.5)" alignment="c"><m>a</m></label>
+                        <label at="lab-b" anchor="(868.8,278)" alignment="c"><m>b</m></label>
+                        <label at="lab-c" anchor="(868.1,338.8)" alignment="c"><m>c</m></label>
+
+                        <!-- Panel D -->
+                        <group at="walls-D">
+                          <line endpoints="((1006.3,360.7),(1005.2,20))" thickness="4"/>
+                          <line endpoints="((1037.3,360.7),(1034.4,20))" thickness="1.5"/>
+                          <line endpoints="((1174.7,357.3),(1169.5,15.7))" thickness="1.5"/>
+                          <line endpoints="((1204.7,357.9),(1200.4,15.7))" thickness="4"/>
+                        </group>
+                        <line at="dotted-D" endpoints="((1037.3,189.5),(1170.4,188.4))" thickness="1.2" dash="5 3"/>
+                        <spline at="curve-3" points="((1007,189),(1035.8,189),(1051.6,183.2),(1068.7,176.6),(1085.9,181.8),(1097.4,189),(1108.8,199),(1126,203.8),(1146,199),(1163.2,189),(1171.8,188.1),(1201,188.1))" stroke="black" thickness="2.5"/>
+                        <label at="lab-3" anchor="(1127.4,212.4)" alignment="c">3</label>
+                        <label at="lab-D" anchor="(1106,406.5)" alignment="c"><m>D</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Four tension curves A, B, C and D across the wall of a charged plate, side by side. In each panel two heavy outer verticals and two thin inner verticals mark the coated surfaces. Four parts.">
+                          <annotation ref="panel-A" text="Panel A: the tension a discharge destroys, a straight line across the wall.">
+                            <annotation ref="lab-A"/>
+                            <annotation ref="walls-A" text="The two surfaces of the wall, each a heavy and a thin vertical."/>
+                            <annotation ref="curve-A" text="Curve A: a short level stub low at the left surface, a straight line rising through the wall, and a short level stub high at the right surface."/>
+                          </annotation>
+                          <annotation ref="panel-B" text="Panel B: the tension curve after electricity has entered the interior.">
+                            <annotation ref="lab-B"/>
+                            <annotation ref="walls-B" text="The two surfaces of the wall, each a heavy and a thin vertical."/>
+                            <annotation ref="curve-B" text="Curve B: an S-shaped curve, level low at the left surface, rising steeply in the middle, level high at the right surface."/>
+                          </annotation>
+                          <annotation ref="panel-C" text="Panel C: three curves crossing at the middle of the wall, with points a, b, c on the right surface.">
+                            <annotation ref="lab-C"/>
+                            <annotation ref="walls-C" text="The two surfaces of the wall, each a heavy and a thin vertical."/>
+                            <annotation ref="dotted-C" text="A dotted level line through the middle of the wall, meeting the right surface at a."><annotation ref="lab-a"/></annotation>
+                            <annotation ref="curve-1" text="Curve 1, heavy and S-shaped, level at the left surface, through the middle crossing, and level into b on the right surface."><annotation ref="lab-1"/><annotation ref="lab-b"/></annotation>
+                            <annotation ref="curve-2" text="Curve 2, thin and nearly straight, from the left surface through the middle crossing to b."><annotation ref="lab-2"/></annotation>
+                            <annotation ref="dashed-C" text="A dashed straight line, steeper than both curves, from the bottom of the left surface through the middle crossing up to c on the right surface, above b."><annotation ref="lab-c"/></annotation>
+                          </annotation>
+                          <annotation ref="panel-D" text="Panel D: a wavy curve about a level line.">
+                            <annotation ref="lab-D"/>
+                            <annotation ref="walls-D" text="The two surfaces of the wall, each a heavy and a thin vertical."/>
+                            <annotation ref="dotted-D" text="A dotted level line across the middle of the wall."/>
+                            <annotation ref="curve-3" text="Curve 3: level at both surfaces, dipping below the dotted line in the left half and rising above it in the right half."><annotation ref="lab-3"/></annotation>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
     </section>

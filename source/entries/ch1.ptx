@@ -1261,10 +1261,75 @@
             <!-- The figure stands at the left of the next lines in the original. -->
             <figure xml:id="ch1-figure-1">
                 <caption/>
-                <image source="ch1-figure-1" width="37%">
+                <image width="37%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/ch1-figure-1.pdf, which stays beside it. -->
                     <description>
                         <p>A shaded rectangle with a large white oval inside it: the white oval is the surface <m>T</m>, its outer rim the outer boundary. Inside the oval are two dark blobs, holes in the surface, one on the left and one on the right. A thin line joins a point <m>a</m> on the left hole to a point <m>b</m> on the right hole; from a point <m>c</m> on this line a second thin line runs down to a point <m>d</m> on the outer boundary. The letter <m>T</m> stands above <m>c</m>.</p>
                     </description>
+                    <prefigure xmlns="https://prefigure.org" label="ch1-figure-1-diagram">
+                        <diagram dimensions="(592,446)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,592,446)">
+                            <definition>Pa=(281,238.5)</definition>
+                            <definition>Pc=(320.6,247.7)</definition>
+                            <definition>Pb=(379,259)</definition>
+                            <definition>Pd=(293,101.5)</definition>
+
+                            <rectangle at="ground" lower-left="(10,8.5)" dimensions="(581,421.5)" corner-radius="4" fill="gray" stroke="gray"/>
+
+                            <spline at="surface" closed="yes" fill="white" stroke="black" thickness="1.5"
+                              points="((128,225),(131,190),(140,160),(152,140),(174,121),(200,108),(240,98.5),(270,97),(293,101.5),(320,109),(350,120.5),(380,138),(420,167),(452,197),(468,228),(472,255),(468,285),(455,312),(432,334),(400,348),(360,356),(320,356),(280,349),(240,338),(200,322),(168,300),(146,277),(133,252),(128,225))"/>
+
+                            <spline at="hole-left" closed="yes" fill="gray" stroke="black" thickness="1"
+                              points="((191,230),(197,206),(217.5,188.5),(237,193),(255,205),(268,220),(278.5,234.5),(280,248.5),(272,265.5),(250,274),(230,270),(211,261),(198,247),(191,230))"/>
+
+                            <spline at="hole-right" closed="yes" fill="gray" stroke="black" thickness="1"
+                              points="((363.6,215),(364,222),(372,248.4),(381.6,272),(389.4,281.3),(398.8,290.6),(408,293),(415,286),(416,273.4),(409.7,248.4),(399,229.7),(389.4,219.5),(376,216.5),(363.6,215))"/>
+
+                            <circle at="patch-a" center="(270.6,241.4)" radius="5" fill="white" stroke="none"/>
+                            <circle at="patch-b" center="(383,255.5)" radius="5.5" fill="white" stroke="none"/>
+
+                            <spline at="ac" stroke="black" thickness="1"
+                              points="(Pa,(300,243),Pc)"/>
+                            <spline at="cb" stroke="black" thickness="1"
+                              points="(Pc,(351.9,250.8),(368,254.5),Pb)"/>
+                            <spline at="cd" stroke="black" thickness="1"
+                              points="(Pc,(316,230),(312.2,215),(310.2,200),(306.2,185),(303,175),(299.2,165),(297,155),(296.5,140),(295.6,122.5),Pd)"/>
+
+                            <label at="lab-T" anchor="(323,307.5)" alignment="c"><m>T</m></label>
+                            <label at="lab-c" anchor="(321.4,262.5)" alignment="c"><m>c</m></label>
+                            <label at="lab-a" anchor="(270.6,241.4)" alignment="c"><m>a</m></label>
+                            <label at="lab-b" anchor="(383,255.5)" alignment="c"><m>b</m></label>
+                            <label at="lab-d" anchor="(307.5,117.5)" alignment="c"><m>d</m></label>
+                          </coordinates>
+
+                          <annotations>
+                            <annotation ref="figure" text="A threefold connected surface T: a white oval in a shaded rectangle, with two shaded holes inside it. A first cross-cut joins a on the left hole to b on the right hole; a second runs from c on it to d on the outer rim. Three parts.">
+                              <annotation ref="surface" text="The surface T, the white oval. Its rim is the outer boundary; d lies on it at the bottom.">
+                                <annotation ref="lab-T"/>
+                                <annotation ref="ground" text="The shaded rectangle around the oval, outside the surface."/>
+                              </annotation>
+                              <annotation ref="holes" text="The two holes in T, shaded like the outside.">
+                                <annotation ref="hole-left" text="The left hole, a rounded blob. The point a is on its right end."/>
+                                <annotation ref="hole-right" text="The right hole, a slanted narrow blob. The point b is on its left side."/>
+                              </annotation>
+                              <annotation ref="cuts" text="The two cross-cuts, thin lines.">
+                                <annotation ref="q1" text="The first cross-cut q one, the line a b from the left hole to the right hole, through c. Value difference A on a c, B on c b.">
+                                  <annotation ref="point-a" text="a, on the left hole, start of q one."><annotation ref="patch-a"/><annotation ref="lab-a"/></annotation>
+                                  <annotation ref="ac" text="The piece a c of q one, where the value difference is A."/>
+                                  <annotation ref="point-c" text="c, on q one, where q two begins.">
+                                    <annotation ref="lab-c"/>
+                                  </annotation>
+                                  <annotation ref="cb" text="The piece c b of q one, where the value difference is B."/>
+                                  <annotation ref="point-b" text="b, on the right hole, end of q one."><annotation ref="patch-b"/><annotation ref="lab-b"/></annotation>
+                                </annotation>
+                                <annotation ref="cd" text="The second cross-cut q two, the line c d, running down from c on q one to d on the outer rim. Value difference C.">
+                                  <annotation ref="point-d" text="d, on the outer boundary at the bottom of the oval, end of q two."><annotation ref="lab-d"/></annotation>
+                                </annotation>
+                              </annotation>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
             <p>

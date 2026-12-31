@@ -1,0 +1,9 @@
+figure: nachtraege-3-figure-3
+findings:
+  - kind: missing
+    severity: must-fix
+    where: "right vertex C, beyond x = 312 at y = 262"
+    scan_shows: "The crop is cut at its right edge (x = 312): arcs B C and C D run out of the crop at y about 279 and 245 and the line A C runs to the edge, so the vertex C and its label are not in the crop. The printed figure is the quadrilateral A B C D, and the transcription's description and the text (x_2 belongs to A C B, x takes the value infinity in C) both name C as the right corner. So the printed page almost certainly shows the corner C with a label 'C', as it does A, B and D."
+    redraw_shows: "The redraw copies the cut. Arcs B C and C D are clipped at the canvas edge, with C defined at (316.5, 262) outside the 312-wide canvas, and there is no label C. A reader of the published book sees a quadrilateral that is open on the right and has no letter C, though the text and the annotation (vertex-C) speak of it. The canvas should be widened so that the meeting point of the two arcs at C is drawn and labelled 'C' to the right of it, mirroring A (check the page scan if you can)."
+    confidence: medium
+summary: "All lines, arcs, the crossing at O, and the nu, mu and one-half labels match the scan in place, shape and side, and the annotations agree with the text. The one flaw comes from the crop: the right vertex C and its label are cut off, and the redraw copies that cut instead of drawing the closed corner C."

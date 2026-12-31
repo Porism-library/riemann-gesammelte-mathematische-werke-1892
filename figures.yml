@@ -1,0 +1,411 @@
+# The figures of this book: redrawn in PreFigure, or still the scan's crop.
+# Written by porism-worker's figures job; the catalog reads it.  A figure is settled
+# when it is redrawn, or after 2 jobs without a redraw that passed its review.
+count: 17
+settled: 16
+figures:
+  ch1-figure-1:
+    entry: ch1
+    original: (3)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.11
+    review:
+      findings: 3
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.918
+      redraw_ink_matched: 0.969
+      renderer: rsvg-convert
+    note: The redraw is faithful. The oval, both holes, both cross-cuts, the junction c on ab, d on the outer rim, and the labels T, a, b, c, d all lie where the scan's do, and the annotations state every incidence the text uses (a and b on the holes, c on ab, d on the rim, A, B and C on ac, cb and cd). The only findings are small rim offsets, a tiny hook at a, and some annotation wording.
+  ch20-figure-1:
+    entry: ch20
+    original: the four curves A, B, C, D side by side, with the key below them; no figure number.
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.04
+    review:
+      findings: 4
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.13
+      redraw_ink_matched: 0.998
+      renderer: rsvg-convert
+    note: "Every line, curve, dashed or dotted line and label of all four panels is present, in the right place, and crosses and meets the same things as in the scan (the three curves of C meet at the centre and at b, a and c lie on the right surface, curve 3 dips and rises in the right halves). The only differences are small: panel A's stubs are too heavy, the dashed line in C ends slightly short at the bottom, a doubtful mark on the b, and some annotation wording."
+  ch23-figure-1:
+    entry: ch23
+    original: two drawings side by side, without number or caption.
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.35
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.196
+      redraw_ink_matched: 0.995
+      renderer: rsvg-convert
+    note: "Geometry, topology, dash styles and labels of both drawings match the scan within a line's width: the solid line 0–σ–1, the dotted circle through 1 and σ′, both curve crossings, and the dotted paths of the right drawing are all correct. The only issue is that five annotation refs name elements that do not exist."
+  ch5-figure-1:
+    entry: ch5
+    original: the figure is set to the right of the paragraph above, unnumbered and without caption.
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.61
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.135
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: Corners, sides, both diagonals and their crossing, all six arrows (place, length, direction, arrowheads) and the ten labels match the scan within a line's width; the annotation tree names every corner, line and labelled arrow with the directions the text relies on. The all-red overlay is the scan's grey background, not missing ink; small breaks in the printed strokes (alpha shaft, horizontal diagonal near 1/x) are print defects.
+  ch5-figure-2:
+    entry: ch5
+    original: the figure is set to the right of the paragraph above, unnumbered and without caption.
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 4
+      cost_usd: 1.55
+    review:
+      findings: 0
+      must_fix: 0
+      caught:
+        - job: 1
+          round: 1
+          kind: annotation
+          where: annotation of arrow-top, near (172..247, 243)
+          what: "scan shows: The top arrow lies just inside (below) the top edge of the large outer curve: arrow at y about 243-245, the curve's top at y about 250-255. The redraw draws it in the same place. redraw shows: The annotation says 'Pfeil über dem oberen Rand des großen Bogens', which means above the top edge, i.e. outside the curve. That is the wrong side. It should say something like 'unter dem oberen "
+    match:
+      scan_ink_matched: 0.197
+      redraw_ink_matched: 0.956
+      renderer: rsvg-convert
+    note: "Faithful. The single closed path matches the scan within a line's width: the figure eight, the outer curve, and the three self-crossings at (229,122), (153,68) and (302,66). The four arrows match in place, direction and tail extension, as do the crosses at a and b, the labels and the dashed line. The annotations state the path's direction and crossings correctly, and the order of the arrows agrees with the way the spline runs."
+  ch6-figure-1:
+    entry: ch6
+    original: unnumbered drawing under the heading "Einfach zusammenhängende Fläche.", with the text beside it at the left
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.86
+    review:
+      findings: 2
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.503
+      redraw_ink_matched: 0.914
+      renderer: rsvg-convert
+    note: The redraw is faithful. It has the shaded rectangle with the white oval cut out, with matching extents and a boundary that follows the scan within a couple of units almost everywhere, and correct annotations. The only differences are a slight outward bulge on the upper-right arc and the intentional omission of what look like print blemishes inside the oval.
+  ch6-figure-2:
+    entry: ch6
+    original: unnumbered drawing under the heading "Zweifach zusammenhängende Fläche.", with the text beside it at the right
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.37
+    review:
+      findings: 2
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.683
+      redraw_ink_matched: 0.971
+      renderer: rsvg-convert
+    note: "Faithful in parts, places, topology and labels. The ground, ring, hole, curve a, cross-cut q (hole edge to outer edge, crossing a once at about (599,288)) and the labels a and q all match the scan within a line's width, and the annotations are correct. The only differences are minor: the edges are stroked heavier than the scan's, the hole gets an outline the scan lacks, and the bend in a at the crossing is rounded off. A one-pixel speck in the scan near (233,202) looks like a printing flaw, and "
+  ch6-figure-3:
+    entry: ch6
+    original: two unnumbered drawings, one above the other, under the heading "Dreifach zusammenhängende Fläche.", with the text beside them at the right
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 4
+      cost_usd: 4.8
+    review:
+      findings: 3
+      must_fix: 0
+      caught:
+        - job: 1
+          round: 1
+          kind: annotation
+          where: annotation refs lower-holes, quad, corner-alpha, corner-beta, corner-gamma, corner-delta
+          what: 'scan shows: The text relies on the quadrilateral alpha beta gamma delta and its corners (In dem Theile αβγδ der Ebene ist die Fläche doppelt). redraw shows: diagram.xml has no element with at="lower-holes", at="quad" or at="corner-*". The three holes and the four quad sides are not in groups, and the corners are only `definition`s, not drawn points. `./fig annotations` lists these nodes, but in th'
+        - job: 1
+          round: 1
+          kind: place
+          where: upper drawing, closed curve a2, lower right (x 600-635, y 730-850), bottom (x 500-545, y 680-700) and upper left (x 388-401, y 725-790)
+          what: "scan shows: a2 is a smooth convex oval round the right hole (leftmost about x 396, y 760; top about y 865; right about x 641; bottom about y 680). redraw shows: a2 is lumpy. Its lower right side has an S-shaped wiggle with concave dents near (622,755) and (616,847), the bottom dents near (510,681), and the upper left turns in a near-corner around (388-401, 727-790), about 8 units left of the scan'"
+    match:
+      scan_ink_matched: 0.763
+      redraw_ink_matched: 0.959
+      renderer: rsvg-convert
+    note: "The redraw matches the print closely. Every line, hole, cross-cut, label and crossing is there and lies within a line's width of the scan's. That includes the quadrilateral αβγδ, with solid sides αβ and δγ and dotted sides αδ and βγ, the dotted stretch of a1 under the other arm, and the crossing of a1 and a2 below the lower hole. The annotations are accurate and complete. The only differences are cosmetic: a grey fill instead of hatching, slightly heavier outlines, and a slightly flattened stret"
+  nachtraege-3-figure-1:
+    entry: nachtraege-3
+    original: Fig. 1 is set at the right of the next paragraph's first lines.
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 4
+      cost_usd: 1.01
+    review:
+      findings: 1
+      must_fix: 0
+      caught:
+        - job: 1
+          round: 1
+          kind: missing
+          where: the end of the path at the point 1, near (252, 60)
+          what: "scan shows: The path ends in a heavy round dot about 6-7 units across, more than twice the stroke's width, just right of the label 1. It marks the point 1, the same way the dot inside the loop marks x^{-1}. redraw shows: The spline just stops at S1 = (253, 60.5) with no dot. The point 1 is left unmarked, while x^{-1} has a dot, so 1 now reads as a loose end of the line and not as a point. Add a po"
+    match:
+      scan_ink_matched: 0.107
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: The path, its wave, its loop round x^{-1}, its end at the heavy dot 1, the small dot x^{-1}, and the labels 0, 1, x^{-1} all match the scan. The overlay shows no stray ink. The only doubt is an annotation handle, start-zero, that names no drawn element.
+  nachtraege-3-figure-2:
+    entry: nachtraege-3
+    original: Fig. 2 is set at the left of the next lines of the note.
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 4
+      cost_usd: 1.42
+    review:
+      findings: 2
+      must_fix: 0
+      caught:
+        - job: 1
+          round: 1
+          kind: topology
+          where: the ink blot on the upper arc near its right end, about (288, 150)
+          what: "scan shows: The blot is a lump of ink fused to the upper arc. It sits on the outer side of the stroke and touches it, with no gap (the stroke runs through about (284,151) and (291,141); the blot's lower edge reaches about y = 145 at x = 289). redraw shows: The blot point at (288.5,152) is drawn clear of the curve. The upper-arc spline passes through (272,156.5) and (287.5,144), so it runs about 5 "
+    match:
+      scan_ink_matched: 0.861
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: "Geometry matches the scan within a line's width throughout: both ovals, the figure eight, the three crossings (left at about (36,97), middle at (162,93), right at (279,88)), both dots and the ink blot on the upper arc. The traversal in the annotations agrees with how the strands join. The red in the overlay is the grey halo of the scan's strokes, not a misplaced line. The only findings are two minor ones about the annotations."
+  nachtraege-3-figure-3:
+    entry: nachtraege-3
+    original: Fig. 3 is set at the right of the next paragraph.
+    status: crop
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 6
+      cost_usd: 3.35
+    review:
+      findings: 1
+      must_fix: 1
+      caught:
+        - job: 1
+          round: 1
+          kind: annotation
+          where: annotation tree as a whole
+          what: 'scan shows: The text around the figure works with the triangles of the quadrilateral: before it, the right spherical triangle with angles mu pi and nu pi (AOB) and its mirror image laid along the base, and the split into two triangles with angles 2 mu pi, nu pi, nu pi or 2 nu pi, mu pi, mu pi. After it, x belongs to AOB, x_1 to ADB and x_2 to ACB. redraw shows: The tree is grouped only as sides, d'
+        - job: 1
+          round: 2
+          kind: missing
+          where: right edge, the vertex C near (314, 262) and its label C beyond it, around x = 330
+          what: "scan shows: The crop is cut off on the right just short of C. The figure is symmetric about B D (A at x = 37, O at x = 175.5, so C belongs at x of about 314). At the crop's edge the arcs B C and C D are still 32 units apart (y = 277.5 and y = 245) and closing in, and the two mu labels at C touch the edge. The printed page almost certainly shows the corner C, where the arcs meet the line A C, and a"
+        - job: 1
+          round: 2
+          kind: annotation
+          where: vertex-C, quadrilateral, arc-BC, line-AC, seg-OC, tri-BOC, tri-COD annotations
+          what: "scan shows: C is cut off by the crop. It is not missing from the printed figure, as far as the symmetry and the text show (see the previous finding). redraw shows: The annotations say 'C, die rechte Ecke: nicht gedruckt', that the arcs and A C 'laufen am rechten Rand aus, bevor sie sich in C treffen', and 'C rechts jenseits des Randes'. This tells a listener that the book does not print C, which i"
+        - job: 1
+          round: 3
+          kind: missing
+          where: right vertex C, beyond x = 312 at y = 262
+          what: "scan shows: The crop is cut at its right edge (x = 312): arcs B C and C D run out of the crop at y about 279 and 245 and the line A C runs to the edge, so the vertex C and its label are not in the crop. The printed figure is the quadrilateral A B C D, and the transcription's description and the text (x_2 belongs to A C B, x takes the value infinity in C) both name C as the right corner. So the pri"
+    match:
+      scan_ink_matched: 0.152
+      redraw_ink_matched: 0.983
+      renderer: rsvg-convert
+    note: 'All lines, arcs, the crossing at O, and the nu, mu and one-half labels match the scan in place, shape and side, and the annotations agree with the text. The one flaw comes from the crop: the right vertex C and its label are cut off, and the redraw copies that cut instead of drawing the closed corner C.'
+  nachtraege-3-figure-4:
+    entry: nachtraege-3
+    original: Fig. 4 is set at the left of the paragraphs above and below.
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.32
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.688
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: The redraw is faithful. Every line, arc, crossing (K and L on the vertical line, E, F, G and H on the sides), point label and angle mark matches the scan, and the annotations are correct and complete. The only difference is a slight wobble in the upper arcs near E and F.
+  nachtraege-3-figure-5:
+    entry: nachtraege-3
+    original: Fig. 5 is set at the left of the paragraphs above and below.
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 4
+      cost_usd: 1.41
+    review:
+      findings: 1
+      must_fix: 0
+      caught:
+        - job: 1
+          round: 1
+          kind: annotation
+          where: annotation of point A (ref A)
+          what: "scan shows: At A the right angle C A B of the triangle is split by the line A D alone into two quarters (the two upper 1/4 labels). The other two 1/4 labels lie below A B, in the angle B A E, which A H splits. Together the four quarters fill the straight angle C A E. redraw shows: The annotation says 'rechter Winkel des Dreiecks; die Linien A D, A B und A H teilen ihn, viermal ein Viertel eingetra"
+    match:
+      scan_ink_matched: 0.757
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: "The redraw is faithful: all lines, arcs, crossings at F, G and B, the eight point labels and all angle marks (nu at C, E and four at B; 1/4 four at A and two each at D and H; 1/2 three at F and four at G, as the scan prints them, though the transcription's description says three at G) match the scan in place and side, and the annotations are correct. The only difference is an isolated stray stroke right of G, probably a printing artifact."
+  nachtraege-3-figure-6:
+    entry: nachtraege-3
+    original: Fig. 6 is set in the middle of the paragraph above, after "die für".
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.69
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.068
+      redraw_ink_matched: 0.983
+      renderer: rsvg-convert
+    note: The redraw is faithful. The axis, the three horizontal lines and all eight semicircles are where the scan has them, within a few units, with the same ends and the same meetings at i, one half i, one third i, 0 and the negative points. The labels and annotations match the text. The only doubt is an unlabeled round dot near (152, 716), most likely a print speck, which the redraw rightly leaves out.
+  nachtraege-4-figure-7:
+    entry: nachtraege-4
+    original: (4), one number for the two lines
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 2.03
+    review:
+      findings: 4
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.09
+      redraw_ink_matched: 0.884
+      renderer: rsvg-convert
+    note: The redraw matches the scan closely. All five rows have the same lines, loops, dashed strands, cuts and labels in the right places. The order of strands at alpha, gamma and x, and which strand ends in a small dashed circle, match the print. The annotations are accurate. The findings are small stroke and label-contact details and four annotation handles that point to no element.
+  nachtraege-4-figure-8:
+    entry: nachtraege-4
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 6
+      cost_usd: 2.61
+    review:
+      findings: 1
+      must_fix: 0
+      caught:
+        - job: 1
+          round: 1
+          kind: annotation
+          where: the loop group and the two cuts (inner ends near x = 550, y = 677 and x = 620, y = 560)
+          what: 'scan shows: The text says that if you go round two branch points, one belonging to (S) and one to the neighbouring surface, you only get back to the start after three circuits. The figure shows this: one path winds round three times (outer, middle and inner strands), changing kind of line at the two doubled cuts, and the cuts end at the branch points inside the loop. redraw shows: The annotations '
+        - job: 1
+          round: 2
+          kind: annotation
+          where: annotation of 'loop' and its strands (loop-dashdot, loop-solid, loop-dashed, loop-inner)
+          what: 'scan shows: At each cut one strand goes straight across with no change of line: the dash-dotted outer strand crosses the left (dashed/solid) cut at x = 469 and stays dash-dotted. The solid strand crosses the right (dashed/dash-dotted) cut at x = 665 and stays solid. Only the strands whose colour belongs to the cut change line there. Traced round, the path runs: solid, out from the left cut at x = '
+    match:
+      scan_ink_matched: 0.191
+      redraw_ink_matched: 0.999
+      renderer: rsvg-convert
+    note: The two large parallelograms, the dashed small parallelogram and its join line, the S label, both doubled cuts and all four loop strands match the scan in place, line style and topology. Every point where the path changes kind of line at a cut matches, as does the three-way meeting at the bottom of the loop (640, 509). The only finding is one loosely worded phrase in an annotation.
+  nachtraege-4-figure-9:
+    entry: nachtraege-4
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.81
+    review:
+      findings: 2
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.196
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: "The redraw matches the scan: the outer frame and its three parts, the six small rectangles with their cuts, and all 23 labels are in place. That includes the print's repeated a_1^(3) on the last rectangle and a_p^(3) on the right edge. The only differences are a probable ink speck and an optional addition to the annotations."

@@ -1,0 +1,9 @@
+figure: ch23-figure-1
+findings:
+  - kind: annotation
+    severity: minor
+    where: "annotations sigma-a, sigma-a-on-line, sigmap-a, sigma-b, sigmap-b"
+    scan_shows: "sigma and sigma prime are the double points (crossings) of the curves; no dot is printed there."
+    redraw_shows: "these annotation refs name no element in diagram.xml (there is no point or other element with at=sigma-a, sigma-a-on-line, sigmap-a, sigma-b or sigmap-b). The listener still hears the text, and the stops with labels highlight only the label, but sigma-a-on-line highlights nothing at all. The statements themselves are correct, and every incidence the text needs is stated. Fix: add invisible points (or shapes) at SA, SPA, SB, SPB with these handles, or point the refs at the labels."
+    confidence: medium
+summary: "Geometry, topology, dash styles and labels of both drawings match the scan within a line's width: the solid line 0–σ–1, the dotted circle through 1 and σ′, both curve crossings, and the dotted paths of the right drawing are all correct. The only issue is that five annotation refs name elements that do not exist."

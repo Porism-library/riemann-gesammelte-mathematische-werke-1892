@@ -1,0 +1,15 @@
+figure: ch6-figure-1
+findings:
+  - kind: place
+    severity: minor
+    where: "upper-right arc of the oval boundary, x = 550 to 625, y = 300 to 345"
+    scan_shows: "The boundary passes about (550, 344), (587, 323), (616, 299), (634, 269): a smooth elliptical arc."
+    redraw_shows: "The spline through (559, 345) and (613, 306) bulges outward about 5-6 units beyond the scan's arc between those points. There is also a slight visible kink near (624, 175) to (636, 200) on the right, where the scan's curve is smooth. You only see this side by side; everywhere else the boundary matches within 2 units."
+    confidence: medium
+  - kind: missing
+    severity: minor
+    where: "inside the oval, near (322, 337) and (292, 324)"
+    scan_shows: "A small dark blot about 10 units wide at about (322, 337), and a tiny dot at about (292, 324), inside the white surface."
+    redraw_shows: "Nothing inside the oval. These marks are almost certainly ink specks or flaws in the print, not part of the drawing. The text and description say nothing is drawn in the surface, so leaving them out is probably right. Listed only so the omission is a deliberate choice."
+    confidence: low
+summary: "The redraw is faithful. It has the shaded rectangle with the white oval cut out, with matching extents and a boundary that follows the scan within a couple of units almost everywhere, and correct annotations. The only differences are a slight outward bulge on the upper-right arc and the intentional omission of what look like print blemishes inside the oval."
