@@ -874,10 +874,94 @@
             <figure xml:id="nachtraege-3-figure-3">
                 <!-- Original: Fig. 3. -->
                 <caption/>
-                <image source="nachtraege-3-figure-3" width="22%">
+                <image width="22%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/nachtraege-3-figure-3.pdf, which stays beside it. -->
                     <description>
                         <p>A spherical quadrilateral <m>ABCD</m> shaped like a lens standing upright: <m>B</m> at the top, <m>D</m> at the bottom, <m>A</m> at the left and <m>C</m> at the right, its four sides curved arcs. A vertical line joins <m>B</m> and <m>D</m> and a horizontal line joins <m>A</m> and <m>C</m>; they cross at the point <m>O</m>. The angles at <m>B</m> and at <m>D</m> are each split by the vertical line into two angles marked <m>\nu</m>; the angles at <m>A</m> and at <m>C</m> are each split by the horizontal line into two angles marked <m>\mu</m>; the four right angles at <m>O</m> are marked one half.</p>
                     </description>
+                    <prefigure xmlns="https://prefigure.org" label="nachtraege-3-figure-3-diagram">
+                        <diagram dimensions="(312,529)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,312,529)">
+                            <definition>A=(36,262)</definition>
+                            <definition>B=(175.5,487.5)</definition>
+                            <definition>D=(174.5,41)</definition>
+                            <definition>O=(174.5,261)</definition>
+
+                            <spline at="arc-AB" stroke="black" thickness="2.5"
+                                    points="(A,(50,314),(83,375),(132,443),B)"/>
+                            <spline at="arc-BC" stroke="black" thickness="2.5"
+                                    points="(B,(211.5,458),(256,397),(294,327),(312,287))"/>
+                            <spline at="arc-AD" stroke="black" thickness="2.5"
+                                    points="(A,(52,212),(88,144),(133,86),D)"/>
+                            <spline at="arc-DC" stroke="black" thickness="2.5"
+                                    points="(D,(224,86),(279,158),(312,241))"/>
+
+                            <line at="BD" endpoints="(B,D)" thickness="2.5"/>
+                            <line at="AC" endpoints="(A,(312,261))" thickness="2.5"/>
+
+                            <label at="lab-A" anchor="(20,265)" alignment="c"><m>A</m></label>
+                            <label at="lab-B" anchor="(177.5,508)" alignment="c"><m>B</m></label>
+                            <label at="lab-D" anchor="(179,21)" alignment="c"><m>D</m></label>
+                            <label at="lab-O" anchor="(161,243)" alignment="c"><m>O</m></label>
+
+                            <label at="lab-nu-B-left" anchor="(162,452)" alignment="c"><m>\nu</m></label>
+                            <label at="lab-nu-B-right" anchor="(190,452)" alignment="c"><m>\nu</m></label>
+                            <label at="lab-nu-D-left" anchor="(159,87)" alignment="c"><m>\nu</m></label>
+                            <label at="lab-nu-D-right" anchor="(193,87)" alignment="c"><m>\nu</m></label>
+
+                            <label at="lab-mu-A-up" anchor="(66,282)" alignment="c"><m>\mu</m></label>
+                            <label at="lab-mu-A-down" anchor="(64,240)" alignment="c"><m>\mu</m></label>
+                            <label at="lab-mu-C-up" anchor="(290,281)" alignment="c"><m>\mu</m></label>
+                            <label at="lab-mu-C-down" anchor="(288,241)" alignment="c"><m>\mu</m></label>
+
+                            <label at="lab-half-ul" anchor="(160,282)" alignment="c"><m>\frac{1}{2}</m></label>
+                            <label at="lab-half-ur" anchor="(193,282)" alignment="c"><m>\frac{1}{2}</m></label>
+                            <label at="lab-half-ll" anchor="(147,243)" alignment="c"><m>\frac{1}{2}</m></label>
+                            <label at="lab-half-lr" anchor="(195,244)" alignment="c"><m>\frac{1}{2}</m></label>
+                          </coordinates>
+
+                          <annotations>
+                            <annotation ref="figure" text="Das sphärische Viereck A B C D, wie eine aufrecht stehende Linse: B oben, D unten, A links, C rechts jenseits des Bildrandes. Die Geraden B D und A C schneiden sich in O. Vier Teile: Seiten, Geraden durch O, Ecken, Winkel.">
+                              <annotation ref="sides" text="Die vier Seiten, nach außen gewölbte Bögen.">
+                                <annotation ref="arc-AB" text="Seite A B, links oben, von A hinauf nach B."/>
+                                <annotation ref="arc-BC" text="Seite B C, rechts oben, von B hinab gegen C; sie läuft über den rechten Bildrand hinaus."/>
+                                <annotation ref="arc-DC" text="Seite D C, rechts unten, von D hinauf gegen C; sie läuft über den rechten Bildrand hinaus."/>
+                                <annotation ref="arc-AD" text="Seite A D, links unten, von A hinab nach D."/>
+                              </annotation>
+                              <annotation ref="diagonals" text="Die beiden Geraden B D und A C, die sich in O rechtwinklig schneiden.">
+                                <annotation ref="AC" text="Die waagrechte Gerade von A gegen C; sie läuft über den rechten Bildrand hinaus."/>
+                                <annotation ref="BD" text="Die senkrechte Gerade von B nach D, durch O."/>
+                                <annotation ref="O" text="O, Schnittpunkt von B D und A C."><annotation ref="lab-O"/></annotation>
+                              </annotation>
+                              <annotation ref="vertices" text="Die Ecken A, B und D; C liegt rechts jenseits des Bildrandes, sein Buchstabe ist nicht zu sehen.">
+                                <annotation ref="A" text="A, linke Ecke, auf A B, A D und der waagrechten Geraden."><annotation ref="lab-A"/></annotation>
+                                <annotation ref="B" text="B, obere Ecke, auf A B, B C und der senkrechten Geraden."><annotation ref="lab-B"/></annotation>
+                                <annotation ref="D" text="D, untere Ecke, auf A D, D C und der senkrechten Geraden."><annotation ref="lab-D"/></annotation>
+                              </annotation>
+                              <annotation ref="angles" text="Die Winkelbezeichnungen: nü bei B und D, mü bei A und C, ein halb bei O.">
+                                <annotation ref="nu-marks" text="Viermal nü, je eines beiderseits der senkrechten Geraden unter B und über D: sie teilt die Winkel bei B und D je in zwei Winkel nü.">
+                                  <annotation ref="lab-nu-B-left"/>
+                                  <annotation ref="lab-nu-B-right"/>
+                                  <annotation ref="lab-nu-D-left"/>
+                                  <annotation ref="lab-nu-D-right"/>
+                                </annotation>
+                                <annotation ref="mu-marks" text="Viermal mü, über und unter der waagrechten Geraden bei A und am rechten Rand gegen C: sie teilt die Winkel bei A und C je in zwei Winkel mü.">
+                                  <annotation ref="lab-mu-A-up"/>
+                                  <annotation ref="lab-mu-A-down"/>
+                                  <annotation ref="lab-mu-C-up"/>
+                                  <annotation ref="lab-mu-C-down"/>
+                                </annotation>
+                                <annotation ref="half-marks" text="Viermal ein halb, je eines in den vier rechten Winkeln bei O.">
+                                  <annotation ref="lab-half-ul"/>
+                                  <annotation ref="lab-half-ur"/>
+                                  <annotation ref="lab-half-ll"/>
+                                  <annotation ref="lab-half-lr"/>
+                                </annotation>
+                              </annotation>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
             <p>
