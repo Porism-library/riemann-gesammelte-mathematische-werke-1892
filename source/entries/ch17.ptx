@@ -757,7 +757,7 @@
             </md>
         </p>
         <p>
-            Es würde nicht schwer sein, die einzelnen Zweige der Function <m>k</m> in der Form von bestimmten Integralen herzustellen. Der Weg dazu ist in Art. 7<!-- XREF: ch4, Art. 7 (the paper on the Gauss series, called here "die Abhandlung über die Function P") --> der Abhandlung über die Function <m>P</m> vorgezeichnet.
+            Es würde nicht schwer sein, die einzelnen Zweige der Function <m>k</m> in der Form von bestimmten Integralen herzustellen. Der Weg dazu ist in <xref ref="ch4-art-7" text="custom">Art. 7</xref> der Abhandlung über die Function <m>P</m> vorgezeichnet.
         </p>
         <p>
             In dem besondern Falle, dass die drei begrenzenden geraden Linien den Coordinatenaxen parallel laufen, ist <m>\alpha = \beta = \gamma = \frac{1}{2}</m>. Dann erhält man

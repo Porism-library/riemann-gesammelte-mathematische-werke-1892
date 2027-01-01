@@ -10,7 +10,7 @@
         <md>
             <mrow>\vartheta(e_1, e_2, \ldots, e_p) = 0</mrow>
         </md>
-        ist. Nach Art. 23<!-- XREF: ch6, Art. 23 --> der Abhandlung über die <xref ref="ch6" text="custom">Theorie der Abel'schen Functionen</xref> (S. 134<!-- XREF: ch6, Art. 23, page 134 (PDF 150), the article cited -->) lässt sich unter dieser Voraussetzung die Congruenz befriedigen
+        ist. Nach <xref ref="ch6-art-23" text="custom">Art. 23</xref> der Abhandlung über die <xref ref="ch6" text="custom">Theorie der Abel'schen Functionen</xref> (S. 134<!-- XREF: ch6, Art. 23, page 134 (PDF 150), the article cited -->) lässt sich unter dieser Voraussetzung die Congruenz befriedigen
         <md>
             <mrow>(e_1, e_2, \ldots, e_p) \equiv \Bigl(\sum\limits_{1}^{p-1} \alpha_1^{(\nu)}, \ldots, \sum\limits_{1}^{p-1} \alpha_p^{(\nu)}\Bigr) \equiv \Bigl(-\sum\limits_{p}^{2p-2} \alpha_1^{(\nu)}, \ldots, -\sum\limits_{p}^{2p-2} \alpha_p^{(\nu)}\Bigr)</mrow>
         </md>
@@ -113,7 +113,7 @@
     </p>
 
     <p>
-        Zu demselben Ergebniss gelangt man auf folgendem Wege: Die Function <m>\frac{\partial F}{\partial \xi}</m> wird in <m>(2p - 2)(2p - 3)</m> Punkten unendlich klein von der ersten Ordnung, und diese Zahl ist <m>= \mathrm{w} + 2r</m>, wenn <m>\mathrm{w}</m> die Anzahl der einfachen Verzweigungspunkte ist. Andererseits ist (<xref ref="ch6" text="custom">Theorie der Abel'schen Functionen</xref> Art. 7<!-- XREF: ch6, Art. 7 -->, S. 113<!-- XREF: ch6, Art. 7, page 113 (PDF 129), the article cited -->)
+        Zu demselben Ergebniss gelangt man auf folgendem Wege: Die Function <m>\frac{\partial F}{\partial \xi}</m> wird in <m>(2p - 2)(2p - 3)</m> Punkten unendlich klein von der ersten Ordnung, und diese Zahl ist <m>= \mathrm{w} + 2r</m>, wenn <m>\mathrm{w}</m> die Anzahl der einfachen Verzweigungspunkte ist. Andererseits ist (<xref ref="ch6" text="custom">Theorie der Abel'schen Functionen</xref> <xref ref="ch6-art-7" text="custom">Art. 7</xref>, S. 113<!-- XREF: ch6, Art. 7, page 113 (PDF 129), the article cited -->)
         <md>
             <mrow>\mathrm{w} \amp = 2(n + p - 1), \quad n = 2p - 2,</mrow>
             <mrow>\mathrm{w} \amp = 2(3p - 3),</mrow>
@@ -146,7 +146,7 @@
     <!-- Original: a short horizontal rule separates the paragraphs -->
 
     <p>
-        Wie wir gesehen haben, ist unter den Functionen <m>\varphi</m> eine von der <m>(2p - 6)</m>ten Ordnung in Bezug auf <m>\xi, \eta</m>; bezeichnen wir diese mit <m>\psi</m>, so ist <m>\frac{\varphi}{\psi}</m> eine für endliche <m>\xi, \eta</m> immer endliche Function, die für unendliche <m>\xi</m> und <m>\eta</m> unendlich von der ersten Ordnung wird. Umgekehrt kann jede Function, die diese Eigenschaften hat, in der Form <m>\frac{\varphi}{\psi}</m> dargestellt werden. (<xref ref="ch6" text="custom">Theorie der Abel'schen Functionen</xref> Art. 10<!-- XREF: ch6, Art. 10 -->, S. 118<!-- XREF: ch6, Art. 10, page 118 (PDF 134), the article cited -->.)
+        Wie wir gesehen haben, ist unter den Functionen <m>\varphi</m> eine von der <m>(2p - 6)</m>ten Ordnung in Bezug auf <m>\xi, \eta</m>; bezeichnen wir diese mit <m>\psi</m>, so ist <m>\frac{\varphi}{\psi}</m> eine für endliche <m>\xi, \eta</m> immer endliche Function, die für unendliche <m>\xi</m> und <m>\eta</m> unendlich von der ersten Ordnung wird. Umgekehrt kann jede Function, die diese Eigenschaften hat, in der Form <m>\frac{\varphi}{\psi}</m> dargestellt werden. (<xref ref="ch6" text="custom">Theorie der Abel'schen Functionen</xref> <xref ref="ch6-art-10" text="custom">Art. 10</xref>, S. 118<!-- XREF: ch6, Art. 10, page 118 (PDF 134), the article cited -->.)
     </p>
 
     <p>
@@ -160,7 +160,7 @@
         <md>
             <mrow>(p - 1)(2p - 3) - r = 3p - 3</mrow>
         </md>
-        Constanten und kann daher (<xref ref="ch6" text="custom">Abel'sche Functionen</xref> Art. 5<!-- XREF: ch6, Art. 5 -->, S. 107<!-- XREF: ch6, Art. 5, page 107 (PDF 123), the article cited -->) jede Function von diesen Eigenschaften darstellen. Die Function <m>f(\xi, \eta)</m> wird, ausser in den <m>r</m> Werthepaaren <m>\gamma, \delta</m>, in <m>4p - 4</m> Punkten unendlich klein in der ersten Ordnung.
+        Constanten und kann daher (<xref ref="ch6" text="custom">Abel'sche Functionen</xref> <xref ref="ch6-art-5" text="custom">Art. 5</xref>, S. 107<!-- XREF: ch6, Art. 5, page 107 (PDF 123), the article cited -->) jede Function von diesen Eigenschaften darstellen. Die Function <m>f(\xi, \eta)</m> wird, ausser in den <m>r</m> Werthepaaren <m>\gamma, \delta</m>, in <m>4p - 4</m> Punkten unendlich klein in der ersten Ordnung.
     </p>
 
     <p>
