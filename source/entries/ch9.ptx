@@ -48,13 +48,13 @@
                 (Zu Seite 172<!-- XREF: ch8, Art. 9, page 172 (PDF 188), the place of the mark (1) -->.) Zum leichteren Verständniss dieser sehr kurzen Andeutungen sollen folgende Bemerkungen dienen.
             </p>
             <p>
-                Die durch die Bedingungen (3) des Art. 8<!-- XREF: ch8, Art. 8, conditions (3) --> definirte Function <m>v</m> enthält nichts mehr, was von den besonderen für die Function <m>w</m> geltenden Grenzbedingungen abhängt. Kann man aber unter einer speciellen Voraussetzung <m>w</m> bestimmen, so ergiebt umgekehrt die Formel (4)<!-- XREF: ch8, Art. 8, formula (4) --> eine auch für alle anderen Fälle gültige Bestimmung von <m>v</m>. Es kommt dabei nicht darauf an, dass die gewählten Grenzbedingungen von <m>w</m> auf das mechanische Problem passen; man kann <m>w</m> und seine beiden Differentialquotienten auf der Curve <m>c</m> beliebig wählen.
+                Die durch die Bedingungen (3) des <xref ref="ch8-art-8" text="custom">Art. 8</xref> definirte Function <m>v</m> enthält nichts mehr, was von den besonderen für die Function <m>w</m> geltenden Grenzbedingungen abhängt. Kann man aber unter einer speciellen Voraussetzung <m>w</m> bestimmen, so ergiebt umgekehrt die Formel (4)<!-- XREF: ch8, Art. 8, formula (4) --> eine auch für alle anderen Fälle gültige Bestimmung von <m>v</m>. Es kommt dabei nicht darauf an, dass die gewählten Grenzbedingungen von <m>w</m> auf das mechanische Problem passen; man kann <m>w</m> und seine beiden Differentialquotienten auf der Curve <m>c</m> beliebig wählen.
             </p>
             <p>
                 Wir nehmen also für <m>c</m> eine Curve, in der <m>\sigma</m> einen constanten Werth hat, und nehmen auf dieser Linie <m>w = 0</m>, <m>\dfrac{dw}{d\sigma}</m> aber gleich einer beliebigen Function von <m>u</m>.
             </p>
             <p>
-                Die Differentialgleichung (1) des Art. 8<!-- XREF: ch8, Art. 8, equation (1) --> wird nun durch Einführung von <m>u</m> und <m>\sigma</m> in folgende transformirt:
+                Die Differentialgleichung (1) des <xref ref="ch8-art-8" text="custom">Art. 8</xref> wird nun durch Einführung von <m>u</m> und <m>\sigma</m> in folgende transformirt:
                 <md>
                     <mrow xml:id="ch9-anm1-eq-1">\frac{\partial^2 w}{\partial \sigma^2} - \frac{\partial^2 w}{\partial u^2} - 2m\,\frac{\partial w}{\partial \sigma} = 0 \tag{1}</mrow>
                 </md>
@@ -70,7 +70,7 @@
                 <md>
                     <mrow>\psi_1\,\frac{d\psi_2}{d\sigma} - \psi_2\,\frac{d\psi_1}{d\sigma} = \text{Const.}\ e^{\int 2m\, d\sigma}</mrow>
                 </md>
-                und da (nach Art. 2<!-- XREF: ch8, Art. 2 -->) <m>2m = -\dfrac{d\log\frac{d\varrho}{d\sigma}}{d\sigma}</m> ist, so kann man die particularen Lösungen <m>\psi_1</m>, <m>\psi_2</m> so bestimmen, dass
+                und da (nach <xref ref="ch8-art-2" text="custom">Art. 2</xref>) <m>2m = -\dfrac{d\log\frac{d\varrho}{d\sigma}}{d\sigma}</m> ist, so kann man die particularen Lösungen <m>\psi_1</m>, <m>\psi_2</m> so bestimmen, dass
                 <md>
                     <mrow xml:id="ch9-anm1-eq-3">\psi_1\,\frac{d\psi_2}{d\sigma} - \psi_2\,\frac{d\psi_1}{d\sigma} = \frac{d\sigma}{d\varrho}, \tag{3}</mrow>
                 </md>
@@ -104,7 +104,7 @@
                 </md>
             </p>
             <p>
-                Nun giebt die Formel (4) des Art. 8<!-- XREF: ch8, Art. 8, formula (4) --> unter den gegenwärtigen Voraussetzungen
+                Nun giebt die Formel (4) des <xref ref="ch8-art-8" text="custom">Art. 8</xref> unter den gegenwärtigen Voraussetzungen
                 <md>
                     <mrow xml:id="ch9-anm1-eq-6">w_{\sigma', u'} = -\frac{1}{2} \int_{u' - \sigma + \sigma'}^{u' + \sigma - \sigma'} \frac{\partial w}{\partial \sigma}\, v\, du. \tag{6}</mrow>
                 </md>
