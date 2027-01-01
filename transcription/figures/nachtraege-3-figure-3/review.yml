@@ -1,9 +1,21 @@
 figure: nachtraege-3-figure-3
 findings:
-  - kind: missing
-    severity: must-fix
-    where: "right vertex C, beyond x = 312 at y = 262"
-    scan_shows: "The crop is cut at its right edge (x = 312): arcs B C and C D run out of the crop at y about 279 and 245 and the line A C runs to the edge, so the vertex C and its label are not in the crop. The printed figure is the quadrilateral A B C D, and the transcription's description and the text (x_2 belongs to A C B, x takes the value infinity in C) both name C as the right corner. So the printed page almost certainly shows the corner C with a label 'C', as it does A, B and D."
-    redraw_shows: "The redraw copies the cut. Arcs B C and C D are clipped at the canvas edge, with C defined at (316.5, 262) outside the 312-wide canvas, and there is no label C. A reader of the published book sees a quadrilateral that is open on the right and has no letter C, though the text and the annotation (vertex-C) speak of it. The canvas should be widened so that the meeting point of the two arcs at C is drawn and labelled 'C' to the right of it, mirroring A (check the page scan if you can)."
+  - kind: place
+    severity: minor
+    where: "arc B C where it meets the right edge, x = 312"
+    scan_shows: "The arc reaches the right edge at about y = 279-282 (zoom of x 250-312, y 200-340); it is still on the redraw's path at (294,327)."
+    redraw_shows: "The last spline point is (312,287), so the end is about 5-8 units higher than the scan's and the arc bends slightly less over its last 40 units."
     confidence: medium
-summary: "All lines, arcs, the crossing at O, and the nu, mu and one-half labels match the scan in place, shape and side, and the annotations agree with the text. The one flaw comes from the crop: the right vertex C and its label are cut off, and the redraw copies that cut instead of drawing the closed corner C."
+  - kind: missing
+    severity: minor
+    where: "vertex C and its label, right edge, about y = 261"
+    scan_shows: "The crop is cut at the right, through the μ labels near C. The arcs B C and D C and the line A C run off the edge, and C and its letter cannot be seen. The printed page probably had them, because the text uses C (ACB, 'in C den Wert ∞')."
+    redraw_shows: "It copies the cut: C is not drawn and has no label, and the annotations say C is beyond the edge. This is faithful to the crop. But once the crop is replaced, a reader will never see C, which the text names. Flagged in case the editors would rather restore it from the full page; not a fault against the crop."
+    confidence: low
+  - kind: annotation
+    severity: minor
+    where: "annotation tree, triangles"
+    scan_shows: "The text after the figure works with the triangles A O B (for x), A D B (for x_1) and A C B (for x_2)."
+    redraw_shows: "None of these triangles can be reached as a group; a listener has to put them together from the sides and the two lines. Every incidence they need (O on B D and A C; A, B, D on their sides) is stated, so this is a grouping choice."
+    confidence: medium
+summary: "The redraw is faithful. All four arcs, both lines through O, the labels A, B, D and O, and the four ν, four μ and four ½ marks sit where the scan's do (the garbled lower-left ½ next to O is read correctly as ½). Only minor points remain: the end of arc B C is a few units high at the cut edge, and C is missing because the crop itself is cut there."
